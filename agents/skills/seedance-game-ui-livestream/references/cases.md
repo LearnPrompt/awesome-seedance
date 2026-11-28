@@ -148,7 +148,7 @@ Inside the elevator: brushed-metal rear wall, side handrails, softly illuminated
 
 ## E3 · Neon Coastal City Gunfight and Police Chase Livestream
 
-- Seedance 2.5 · creator: @QAiStudio · heat: 81
+- Seedance 2.5 · creator: @QAiStudio · heat: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-gta-6-simulation-414a3b385a58) · [finished media](https://media.goodcase.ai/cases/afc80b70fcbb.mp4) · [poster](https://media.goodcase.ai/cases/f81388cc5f57.jpg) · [original source](https://x.com/QAiStudio/status/2099363620325048805)
 - Summary: GTA 6 Simulation Made with Seedance 2.5 on @Flovaai @Flovaai_Japan prompt Photorealistic fictional open-world coastal crime-action gameplay livestream, 16:9, on…
 

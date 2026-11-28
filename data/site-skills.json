@@ -6,7 +6,7 @@
     "creatorMethods": 51
   },
   "siteWide": {
-    "total": 118,
+    "total": 119,
     "stable": 48
   },
   "skills": [
@@ -24,8 +24,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 118,
-      "creatorCount": 80,
+      "caseCount": 119,
+      "creatorCount": 81,
       "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
       "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
       "cover": "https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261020/6ad4b41e000000000c009966/poster-cover.webp",
@@ -299,7 +299,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 111,
+      "caseCount": 112,
       "creatorCount": 69,
       "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography",
       "url": "https://goodcase.ai/skills/action-continuity-choreography",
@@ -336,6 +336,31 @@
       }
     },
     {
+      "slug": "action-continuity-choreography-by-18paelt",
+      "baseSlug": "action-continuity-choreography",
+      "kind": "creator_method",
+      "title": {
+        "en": "itsSaira_1 · Action continuity choreography",
+        "zh": "itsSaira_1 · 动作连续性编排"
+      },
+      "description": {
+        "en": "A recurring action continuity choreography method derived from 6 published cases by itsSaira_1.",
+        "zh": "从 itsSaira_1 的 6 个已发布 Case 中归纳出的「动作连续性编排」方法。"
+      },
+      "styleTag": null,
+      "creator": "itsSaira_1",
+      "caseCount": 6,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt",
+      "url": "https://goodcase.ai/skills/action-continuity-choreography-by-18paelt",
+      "cover": "https://media.goodcase.ai/cases/718e8a9ca656.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
       "slug": "action-continuity-choreography-by-15zo1bq",
       "baseSlug": "action-continuity-choreography",
       "kind": "creator_method",
@@ -358,31 +383,6 @@
         "status": "testing",
         "tested": 0,
         "passed": 0
-      }
-    },
-    {
-      "slug": "action-continuity-choreography-by-18paelt",
-      "baseSlug": "action-continuity-choreography",
-      "kind": "creator_method",
-      "title": {
-        "en": "itsSaira_1 · Action continuity choreography",
-        "zh": "itsSaira_1 · 动作连续性编排"
-      },
-      "description": {
-        "en": "A recurring action continuity choreography method derived from 5 published cases by itsSaira_1.",
-        "zh": "从 itsSaira_1 的 5 个已发布 Case 中归纳出的「动作连续性编排」方法。"
-      },
-      "styleTag": null,
-      "creator": "itsSaira_1",
-      "caseCount": 5,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt",
-      "url": "https://goodcase.ai/skills/action-continuity-choreography-by-18paelt",
-      "cover": "https://media.goodcase.ai/cases/5c410994d4f4.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 1,
-        "passed": 1
       }
     },
     {
@@ -1276,8 +1276,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 53,
-      "creatorCount": 46,
+      "caseCount": 56,
+      "creatorCount": 48,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",
       "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
@@ -1296,18 +1296,18 @@
         "zh": "Viniai_ · 体育与极限运动"
       },
       "description": {
-        "en": "A recurring sports and extreme stunts method derived from 3 published cases by Viniai_.",
-        "zh": "从 Viniai_ 的 3 个已发布 Case 中归纳出的「体育与极限运动」方法。"
+        "en": "A recurring sports and extreme stunts method derived from 4 published cases by Viniai_.",
+        "zh": "从 Viniai_ 的 4 个已发布 Case 中归纳出的「体育与极限运动」方法。"
       },
       "styleTag": null,
       "creator": "Viniai_",
-      "caseCount": 3,
+      "caseCount": 4,
       "creatorCount": 1,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec",
-      "cover": "https://media.goodcase.ai/cases/36cf5c70e1f5.jpg",
+      "cover": "https://media.goodcase.ai/cases/e6054ee8b421.jpg",
       "gate": {
-        "status": "untestable",
+        "status": "testing",
         "tested": 0,
         "passed": 0
       }
@@ -1326,8 +1326,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 49,
-      "creatorCount": 38,
+      "caseCount": 50,
+      "creatorCount": 39,
       "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait",
       "url": "https://goodcase.ai/skills/fashion-lookbook-portrait",
       "cover": "https://media.goodcase.ai/media/poster/aiwithnatalia-seedance-ai-12c56e79550f.jpg",

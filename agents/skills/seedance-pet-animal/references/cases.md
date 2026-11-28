@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Grandma Shops the Morning Market with a Tanuki and Sparrow
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 93
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 92
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-grandma-is-out-here-for-the-shopping-with-her-pet-sparrow-d6d07e610943) · [finished media](https://media.goodcase.ai/cases/d6d6d722a55c.mp4) · [poster](https://media.goodcase.ai/cases/8162eeaeac45.jpg) · [original source](https://x.com/Just_sharon7/status/2103503970815930610)
 - Summary: Grandma is out here for the shopping with her pet sparrow. Seedance 2.5 on @Flovaai Use my referral link to get offer: https://t.co/l1lPYN3ENF Skill Used: GTA 6…
 
