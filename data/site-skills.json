@@ -1276,7 +1276,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 56,
+      "caseCount": 57,
       "creatorCount": 48,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",

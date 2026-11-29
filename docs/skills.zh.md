@@ -23,7 +23,7 @@
 | [产品广告镜头](#product-ad-shot-design) | 72 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 72 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 63 | 2 |
-| [体育与极限运动](#sports-extreme-stunts) | 56 | 1 |
+| [体育与极限运动](#sports-extreme-stunts) | 57 | 1 |
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 50 | 0 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
@@ -205,7 +205,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-56 个案例，来自 48 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+57 个案例，来自 48 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 

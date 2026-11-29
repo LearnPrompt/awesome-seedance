@@ -23,7 +23,7 @@
 | [Product ad shot design](#product-ad-shot-design) | 72 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 56 | 1 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 57 | 1 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 50 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
@@ -205,7 +205,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-48 人のクリエイターによる 56 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+48 人のクリエイターによる 57 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 17 件を再テスト、14 件が合格
 

@@ -7,7 +7,7 @@
 見比べる: [元の動画と再実行の結果を並べて掲載。うまくいかなかったものも載せています →](https://goodcase.ai/?utm_source=awesome-seedance&utm_medium=github&utm_campaign=readme-ja&utm_content=hero#contrast)<br>
 インストール: `npx skills add LearnPrompt/goodcase --skill <slug>`。Skill は [LearnPrompt/goodcase](https://github.com/LearnPrompt/goodcase) にあり、slug は[動画 Skill 一覧](./docs/skills.ja.md)で確認できます。安定再現は実例の元のプロンプトを再実行した結果を指し、Skill で新しく生成した内容はテストしていません。
 
-**出典確認済みの Seedance 2.5 / 2.0 プロンプトライブラリ。** 1118 ケースをすべて元投稿と照合、494 回のクロスモデル再テスト、27 個の再利用可能テンプレート、88 個のインストール可能な AI 動画 Skill。ケースライブラリの母体は goodcase.ai の動画・画像・UI・コピーにまたがる 2390 件の出典確認済み AI ケースです。ケースデータは毎日同期し、新しいケースが追加されます。
+**出典確認済みの Seedance 2.5 / 2.0 プロンプトライブラリ。** 1119 ケースをすべて元投稿と照合、494 回のクロスモデル再テスト、27 個の再利用可能テンプレート、88 個のインストール可能な AI 動画 Skill。ケースライブラリの母体は goodcase.ai の動画・画像・UI・コピーにまたがる 2390 件の出典確認済み AI ケースです。ケースデータは毎日同期し、新しいケースが追加されます。
 
 [![ケース](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.cases&label=%E3%82%B1%E3%83%BC%E3%82%B9&color=e8541e&style=flat-square)](#-全プロンプト) [![クロスモデル再テスト](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.retestRuns&label=%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%E5%86%8D%E3%83%86%E3%82%B9%E3%83%88&color=111111&style=flat-square)](#-クロスモデル再テスト) [![テンプレート](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.templates&label=%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88&color=111111&style=flat-square)](#-カテゴリ別プロンプトテンプレート) [![AI 動画 Skill](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.skills&label=AI%20%E5%8B%95%E7%94%BB%20Skill&color=111111&style=flat-square)](#-skill) [![更新](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.lastUpdated&label=%E6%9B%B4%E6%96%B0&color=555555&style=flat-square)](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=readme-ja&utm_content=hero) [![npm](https://img.shields.io/npm/v/seedance-prompt-library?label=Agent%20Skill&color=111111&style=flat-square)](https://www.npmjs.com/package/seedance-prompt-library) [![License: MIT (code)](https://img.shields.io/badge/code-MIT-lightgrey.svg?style=flat-square)](./LICENSE) [![Content: CC BY 4.0 (curation)](https://img.shields.io/badge/curation-CC%20BY%204.0-lightgrey.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-lightgrey.svg?style=flat-square)](./contributing.md) [![Listed in Awesome Short Drama Skills](https://img.shields.io/badge/Listed_in-Awesome_Short_Drama_Skills-e8590c)](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)
 
@@ -43,7 +43,7 @@ AI 動画が初めてでも、この 5 ステップで自分のクリップが�
 | 4 | 参照画像と一緒に任意の AI チャット（ChatGPT、Claude、Gemini）に送ると、完成したプロンプトが返ってきます。 |
 | 5 | そのプロンプトを Seedance（Dreamina / 即夢）に貼って生成します。モデルの詳細は [Seedance 2.5 公式ページ](https://seed.bytedance.com/en/seedance2_5)をご覧ください。うまくいかないときはテンプレートの落とし穴を確認して再実行します。 |
 
-**テンプレートと Skill、どちらを使う？** テンプレートは 1118 件の出典確認済みケースから抽出されます。Skill はその構造の活用や制作の別工程を支援します。
+**テンプレートと Skill、どちらを使う？** テンプレートは 1119 件の出典確認済みケースから抽出されます。Skill はその構造の活用や制作の別工程を支援します。
 
 |  | [プロンプトテンプレート](#-カテゴリ別プロンプトテンプレート) | [Skill](#-skill) |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ Skill は Claude Code や Codex などのエージェントに入れる指示パ
 
 **安定再現**は、その Skill の実例のうち少なくとも 3 件を再実行し、8 割以上が 70 点以上だったことを示します。再テストに使ったのは実例の元のプロンプトなので、この Skill で新しく生成した内容まで同じように安定するとは限りません。**テスト待ち**は、再テスト済みの実例がまだ 3 件に満たない状態です。
 
-2026-11-29 時点で、goodcase.ai の Skill 119 個のうち 48 個が安定再現です。このリポジトリでは動画 Skill を掲載しています。この数は再テストが進むと変わります。
+2026-11-30 時点で、goodcase.ai の Skill 119 個のうち 48 個が安定再現です。このリポジトリでは動画 Skill を掲載しています。この数は再テストが進むと変わります。
 
 <table>
 <tr>
@@ -286,9 +286,9 @@ AI 動画 Skill は合計 88 個です。goodcase.ai の 72 個（公式 21 個 
 
 ## 🎬 全プロンプト
 
-全 1118 ケースのプロンプト全文は `docs/` 配下のギャラリーにあります（GitHub が描画できるようページ分割）。[ギャラリー索引](./docs/gallery.ja.md)から入るか、バージョンへ直接ジャンプ:
+全 1119 ケースのプロンプト全文は `docs/` 配下のギャラリーにあります（GitHub が描画できるようページ分割）。[ギャラリー索引](./docs/gallery.ja.md)から入るか、バージョンへ直接ジャンプ:
 
-- Seedance 2.5 - 808 件: [Part 1（1–82 件目）](./docs/gallery-seedance-2-5-part-1.ja.md) · [Part 2（83–165 件目）](./docs/gallery-seedance-2-5-part-2.ja.md) · [Part 3（166–238 件目）](./docs/gallery-seedance-2-5-part-3.ja.md) · [Part 4（239–332 件目）](./docs/gallery-seedance-2-5-part-4.ja.md) · [Part 5（333–421 件目）](./docs/gallery-seedance-2-5-part-5.ja.md) · [Part 6（422–520 件目）](./docs/gallery-seedance-2-5-part-6.ja.md) · [Part 7（521–617 件目）](./docs/gallery-seedance-2-5-part-7.ja.md) · [Part 8（618–709 件目）](./docs/gallery-seedance-2-5-part-8.ja.md) · [Part 9（710–781 件目）](./docs/gallery-seedance-2-5-part-9.ja.md) · [Part 10（782–808 件目）](./docs/gallery-seedance-2-5-part-10.ja.md)。
+- Seedance 2.5 - 809 件: [Part 1（1–82 件目）](./docs/gallery-seedance-2-5-part-1.ja.md) · [Part 2（83–165 件目）](./docs/gallery-seedance-2-5-part-2.ja.md) · [Part 3（166–238 件目）](./docs/gallery-seedance-2-5-part-3.ja.md) · [Part 4（239–332 件目）](./docs/gallery-seedance-2-5-part-4.ja.md) · [Part 5（333–421 件目）](./docs/gallery-seedance-2-5-part-5.ja.md) · [Part 6（422–520 件目）](./docs/gallery-seedance-2-5-part-6.ja.md) · [Part 7（521–617 件目）](./docs/gallery-seedance-2-5-part-7.ja.md) · [Part 8（618–710 件目）](./docs/gallery-seedance-2-5-part-8.ja.md) · [Part 9（711–782 件目）](./docs/gallery-seedance-2-5-part-9.ja.md) · [Part 10（783–809 件目）](./docs/gallery-seedance-2-5-part-10.ja.md)。
 - Seedance 2.0 - 310 件: [Part 1（1–91 件目）](./docs/gallery-seedance-2-0-part-1.ja.md) · [Part 2（92–199 件目）](./docs/gallery-seedance-2-0-part-2.ja.md) · [Part 3（200–288 件目）](./docs/gallery-seedance-2-0-part-3.ja.md) · [Part 4（289–310 件目）](./docs/gallery-seedance-2-0-part-4.ja.md)。
 
 ## 🌐 goodcase.ai で閲覧
@@ -311,13 +311,13 @@ AI 動画 Skill は合計 88 個です。goodcase.ai の 72 個（公式 21 個 
 
 | 指標                    | 値                     |
 | --------------------- | --------------------- |
-| このリポジトリの Seedance ケース | 1118                  |
-| Seedance 2.5          | 808                   |
+| このリポジトリの Seedance ケース | 1119                  |
+| Seedance 2.5          | 809                   |
 | Seedance 2.0          | 310                   |
 | 作者数                   | 249                   |
 | 他モデルでの再テスト            | 481 件 / 494 回         |
 | 安定度スコア（測定済み）          | 478 件 / 平均 78.0       |
-| 最終更新                  | 2026-11-29            |
+| 最終更新                  | 2026-11-30            |
 | goodcase.ai 全カテゴリ     | 2390 件 / クリエイター 577 人 |
 | goodcase.ai AI 動画     | 1394 件                |
 

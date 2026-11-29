@@ -1,11 +1,11 @@
 {
   "meta": {
-    "exportedAt": "2026-11-28T22:03:27.402Z",
-    "caseCount": 1118,
+    "exportedAt": "2026-11-29T22:01:16.376Z",
+    "caseCount": 1119,
     "sections": [
       {
         "model": "Seedance 2.5",
-        "count": 398
+        "count": 399
       },
       {
         "model": "Seedance 2.0",
@@ -66,8 +66,8 @@
     },
     "retestBatchNote": "Retest runs carry two MiniMax labels on purpose. The 2026-08 batches (runIds video-minimax-h3-768p-20260809-phase1 / -20260811-top-heat) ran on Flova's MiniMax H3 768p; the 2026-09 batches (video-minimax-h3-768p-20260906-phase1 / -20260907-phase1) ran on fal.ai's minimax/h3-max/text-to-video endpoint, which only existed from 2026-09-03. They are different model tiers on different platforms, so the labels are kept distinct rather than merged. The 2026-08 entries show finalScore: null because a later human-review pass overwrote their structured evidence notes with a prose verdict; those rows carry a human-reviewed verdict instead, and the original judge scores remain in the private eval evidence manifest.",
     "i18n": {
-      "titleEnCount": 1104,
-      "summaryEnCount": 1101,
+      "titleEnCount": 1105,
+      "summaryEnCount": 1102,
       "overlayEntries": 133
     }
   },
@@ -6751,6 +6751,34 @@
       "retestSummary": null
     },
     {
+      "slug": "nawalsehar-seedance-2-5-ai-7148aec54b52",
+      "title": "金发风衣女与斑猫展示金色护肤软管",
+      "summary": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it. Ca…",
+      "titleEn": "Blonde woman in a trench coat and a spotted cat show a gold cream tube",
+      "summaryEn": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it. Ca…",
+      "promptFull": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it.\nCapCut PC can put the product into the story sooner. Its Desktop Only first-month offer is 90% off ($3.99 or less) for eligible new users, users nearing subscription expiration, and lapsed users whose subscriptions expired over 30 days ago. Some eligible new users may also have a free trial; prices vary by region.\nCreate a product-led opener with Seedance 2.5, then lead into the existing atmosphere shots. Seedance supports up-to-4K generation through CapCut PC’s Video Studio or AI Video on the multi-track timeline. The 4K mode has fully rolled out outside the US, with US availability coming soon.\nOn the timeline, move the first benefit line alongside that product shot. Keep the music, but check that the product is recognizable before the ad asks anyone to care about the offer.\nSet the mood and show what’s for sale. Try CapCut PC: https://t.co/KXC4ynPJPg\n\n#CapCutPro90Off #CapCutPC #CapCutDidThat #ChatwithCapCutAgent #CapCutMarketing #CapCutSeedance254k",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@nawalsehar",
+      "sourceUrl": "https://x.com/nawalsehar/status/2122385471280214090",
+      "sourcePublishedAt": "2026-11-16T17:45:03+00:00",
+      "heatScore": 57,
+      "weightedInteractions": 420,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/7547794996aa.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/3358fee4e43f.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/nawalsehar-seedance-2-5-ai-7148aec54b52",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-a-cinematic-fantasy-adventure-video-featuring-a-brave-red-haired-heroine-wearin-f5606a6f6186",
       "title": "红发女英雄逃离石像巨人，开启浮岛秘境",
       "summary": "A brave heroine faces ancient stone giants with the power of magic Beyond the gates a breathtaking fantasy world awaits. Made with Seedance 2.5 Prompt: A cinema…",
@@ -6882,34 +6910,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/0c1c8aa71c94.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/e89d080fac28.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-a-peaceful-countryside-garden-on-a-warm-sunny-morning-73d9d998ca98",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "nawalsehar-seedance-2-5-ai-7148aec54b52",
-      "title": "金发风衣女与斑猫展示金色护肤软管",
-      "summary": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it. Ca…",
-      "titleEn": "Blonde woman in a trench coat and a spotted cat show a gold cream tube",
-      "summaryEn": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it. Ca…",
-      "promptFull": "Your Black Friday opener has mood, music, and a gorgeous background. What it doesn’t have is the product. Viewers shouldn’t need a second viewing to find it.\nCapCut PC can put the product into the story sooner. Its Desktop Only first-month offer is 90% off ($3.99 or less) for eligible new users, users nearing subscription expiration, and lapsed users whose subscriptions expired over 30 days ago. Some eligible new users may also have a free trial; prices vary by region.\nCreate a product-led opener with Seedance 2.5, then lead into the existing atmosphere shots. Seedance supports up-to-4K generation through CapCut PC’s Video Studio or AI Video on the multi-track timeline. The 4K mode has fully rolled out outside the US, with US availability coming soon.\nOn the timeline, move the first benefit line alongside that product shot. Keep the music, but check that the product is recognizable before the ad asks anyone to care about the offer.\nSet the mood and show what’s for sale. Try CapCut PC: https://t.co/KXC4ynPJPg\n\n#CapCutPro90Off #CapCutPC #CapCutDidThat #ChatwithCapCutAgent #CapCutMarketing #CapCutSeedance254k",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@nawalsehar",
-      "sourceUrl": "https://x.com/nawalsehar/status/2122385471280214090",
-      "sourcePublishedAt": "2026-11-16T17:45:03+00:00",
-      "heatScore": 56,
-      "weightedInteractions": 420,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/7547794996aa.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/3358fee4e43f.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/nawalsehar-seedance-2-5-ai-7148aec54b52",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -7059,6 +7059,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-create-an-ultra-realistic-cinematic-3d-action-film-using-seedance-2-5-e8b0c750e9aa",
+      "title": "古墓炎武士击败银发暗影术士",
+      "summary": "Fire meets shadow in an epic battle. Two warriors, one ancient tomb, and a fight that pushes cinematic AI video to the next level. Created with Seedance 2.5 on …",
+      "titleEn": "Flame samurai defeats a silver-haired shadow mystic in a tomb",
+      "summaryEn": "Fire meets shadow in an epic battle. Two warriors, one ancient tomb, and a fight that pushes cinematic AI video to the next level. Created with Seedance 2.5 on …",
+      "promptFull": "SAKURA VS RIRI — FLAME SAMURAI'S VICTORY\n\n60 Seconds | 30 Scenes × 2 Seconds | 16:9 | 8K | 60 FPS\n\nMASTER INSTRUCTIONS\n\nCreate an ultra-realistic cinematic 3D action film using Seedance 2.5. Start exactly from the final frame of @video1, preserving the characters' positions, camera angle, lighting, and ongoing flame motion. Continue seamlessly without restarting. Use uploaded character sheets as absolute identity references. Both characters are adult males.\n\nCHARACTER LOCK\n\nSakura — Male Protagonist: Preserve his recognizable face, masculine physique, dark wavy hair, beard, crimson-black-gold samurai armor, and dual Wakizashi. Crimson-gold flames surround his body and weapons.\n\nRiri — Male Antagonist: Preserve his recognizable face, amber eyes, long silver-white hair, beige mystical wraps, dark metallic accessory, and barefoot appearance. Dark green-black shadow energy surrounds him. No conventional weapons.\n\nENVIRONMENT\n\nAncient Underground Royal Tomb: towering engraved bronze pillars, ancient coffin, broken statues, blue-gray stone floor, green ghost flames, golden runes, falling debris, and supernatural mist. Maintain realistic lighting, physics, and spatial continuity.\n\n60-SECOND STORYBOARD\n\n00–10s: Continue the existing flame clash. Sakura attacks with dual Wakizashi while Riri blocks using mystical wraps. They exchange rapid sword combinations, aerial flips, dodges, and counterattacks between bronze pillars. Heavy impacts fracture the pillars and collapse the platform.\n\n10–20s: Both fighters fall toward the gigantic bronze coffin. Sakura swings using an iron chain and kicks the coffin toward Riri. Riri evades beneath it and launches shadow attacks through black mist. Sakura deflects the attacks and pursues him across the damaged coffin.\n\n20–30s: Riri activates Shadow Cross Binding, forcing Sakura backward. Their combined energy activates the ancient tomb seal. Golden runes illuminate the chamber. Both warriors charge toward the central platform for their final confrontation.\n\n30–40s: Sakura and Riri exchange extremely fast close-range attacks. Riri redirects Sakura's blade using supernatural wraps and delivers a powerful counterstrike. Sakura recovers, breaks the binding, and unleashes increasingly powerful crimson-gold flames.\n\n40–50s: Sakura raises both Wakizashi, forming gigantic supernatural flame swords. He shouts \"TENKA HONO NO KEN!\" Riri summons enormous shadow ribbons and a gigantic shadow entity, shouting \"SENRIKU KOKUIN!\" Both ultimate attacks collide before the ancient coffin.\n\n50–60s: Sakura's flames overpower Riri's shadow energy. The ultimate clash creates a massive circular shockwave, destroying the remaining platform. Riri is thrown backward, defeated but alive. Sakura lands safely, still holding both Wakizashi. Dust settles as Sakura stands victorious, surrounded by crimson-gold flames. Riri remains defeated in the background. End with a dramatic cinematic zoom-out.\n\nGLOBAL RULES\n\nMaintain exact character identities, masculine anatomy, outfits, weapons, and energy colors. Continuous realistic movement, believable momentum, dynamic tracking cameras, cinematic slow motion, detailed destruction. No anime, gore, duplicated characters, identity drift, subtitles, text, logos, or watermarks. Final shot clearly establishes Sakura as the victorious protagonist and Riri as the defeated antagonist.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@Xaroon_x",
+      "sourceUrl": "https://x.com/Xaroon_x/status/2124506878919213056",
+      "sourcePublishedAt": "2026-11-22T14:14:46+00:00",
+      "heatScore": 55,
+      "weightedInteractions": 414,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/1280642dabb9.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/08ce167502a8.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-an-ultra-realistic-cinematic-3d-action-film-using-seedance-2-5-e8b0c750e9aa",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-create-an-exactly-30-second-ultra-realistic-korean-live-action-mystery-thriller-0c299221d112",
       "title": "暗房照片中步步逼近的失踪哥哥",
       "summary": "One photograph. One impossible mystery. One message that changed everything. Created this using seedance 2.5 on @frameo_ai Prompt MASTER PROMPT: THE FINAL PHOTO…",
@@ -7134,34 +7162,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/4a762f895df3.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/ff8602c590f2.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-cinematic-30-second-photorealistic-sci-fi-short-film-set-in-a-futurist-92e51942d184",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-create-an-ultra-realistic-cinematic-3d-action-film-using-seedance-2-5-e8b0c750e9aa",
-      "title": "古墓炎武士击败银发暗影术士",
-      "summary": "Fire meets shadow in an epic battle. Two warriors, one ancient tomb, and a fight that pushes cinematic AI video to the next level. Created with Seedance 2.5 on …",
-      "titleEn": "Flame samurai defeats a silver-haired shadow mystic in a tomb",
-      "summaryEn": "Fire meets shadow in an epic battle. Two warriors, one ancient tomb, and a fight that pushes cinematic AI video to the next level. Created with Seedance 2.5 on …",
-      "promptFull": "SAKURA VS RIRI — FLAME SAMURAI'S VICTORY\n\n60 Seconds | 30 Scenes × 2 Seconds | 16:9 | 8K | 60 FPS\n\nMASTER INSTRUCTIONS\n\nCreate an ultra-realistic cinematic 3D action film using Seedance 2.5. Start exactly from the final frame of @video1, preserving the characters' positions, camera angle, lighting, and ongoing flame motion. Continue seamlessly without restarting. Use uploaded character sheets as absolute identity references. Both characters are adult males.\n\nCHARACTER LOCK\n\nSakura — Male Protagonist: Preserve his recognizable face, masculine physique, dark wavy hair, beard, crimson-black-gold samurai armor, and dual Wakizashi. Crimson-gold flames surround his body and weapons.\n\nRiri — Male Antagonist: Preserve his recognizable face, amber eyes, long silver-white hair, beige mystical wraps, dark metallic accessory, and barefoot appearance. Dark green-black shadow energy surrounds him. No conventional weapons.\n\nENVIRONMENT\n\nAncient Underground Royal Tomb: towering engraved bronze pillars, ancient coffin, broken statues, blue-gray stone floor, green ghost flames, golden runes, falling debris, and supernatural mist. Maintain realistic lighting, physics, and spatial continuity.\n\n60-SECOND STORYBOARD\n\n00–10s: Continue the existing flame clash. Sakura attacks with dual Wakizashi while Riri blocks using mystical wraps. They exchange rapid sword combinations, aerial flips, dodges, and counterattacks between bronze pillars. Heavy impacts fracture the pillars and collapse the platform.\n\n10–20s: Both fighters fall toward the gigantic bronze coffin. Sakura swings using an iron chain and kicks the coffin toward Riri. Riri evades beneath it and launches shadow attacks through black mist. Sakura deflects the attacks and pursues him across the damaged coffin.\n\n20–30s: Riri activates Shadow Cross Binding, forcing Sakura backward. Their combined energy activates the ancient tomb seal. Golden runes illuminate the chamber. Both warriors charge toward the central platform for their final confrontation.\n\n30–40s: Sakura and Riri exchange extremely fast close-range attacks. Riri redirects Sakura's blade using supernatural wraps and delivers a powerful counterstrike. Sakura recovers, breaks the binding, and unleashes increasingly powerful crimson-gold flames.\n\n40–50s: Sakura raises both Wakizashi, forming gigantic supernatural flame swords. He shouts \"TENKA HONO NO KEN!\" Riri summons enormous shadow ribbons and a gigantic shadow entity, shouting \"SENRIKU KOKUIN!\" Both ultimate attacks collide before the ancient coffin.\n\n50–60s: Sakura's flames overpower Riri's shadow energy. The ultimate clash creates a massive circular shockwave, destroying the remaining platform. Riri is thrown backward, defeated but alive. Sakura lands safely, still holding both Wakizashi. Dust settles as Sakura stands victorious, surrounded by crimson-gold flames. Riri remains defeated in the background. End with a dramatic cinematic zoom-out.\n\nGLOBAL RULES\n\nMaintain exact character identities, masculine anatomy, outfits, weapons, and energy colors. Continuous realistic movement, believable momentum, dynamic tracking cameras, cinematic slow motion, detailed destruction. No anime, gore, duplicated characters, identity drift, subtitles, text, logos, or watermarks. Final shot clearly establishes Sakura as the victorious protagonist and Riri as the defeated antagonist.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@Xaroon_x",
-      "sourceUrl": "https://x.com/Xaroon_x/status/2124506878919213056",
-      "sourcePublishedAt": "2026-11-22T14:14:46+00:00",
-      "heatScore": 54,
-      "weightedInteractions": 414,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/1280642dabb9.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/08ce167502a8.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-an-ultra-realistic-cinematic-3d-action-film-using-seedance-2-5-e8b0c750e9aa",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -8316,6 +8316,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-create-an-ultra-photorealistic-live-action-cinematic-travel-vlog-featuring-the-a9d2686f9f11",
+      "title": "橄榄夹克旅人漫步纽约地标",
+      "summary": "Exploring New York City with cinematic visuals. Created this travel vlog using Seedance 2.5 on @WizstarAI. From Times Square to Brooklyn Bridge, AI brings every…",
+      "titleEn": "Olive-jacket traveler walks New York landmarks",
+      "summaryEn": "Exploring New York City with cinematic visuals. Created this travel vlog using Seedance 2.5 on @WizstarAI. From Times Square to Brooklyn Bridge, AI brings every…",
+      "promptFull": "EXACT 30 SECONDS\n\nAspect Ratio: 16:9\n\nCreate an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 exploring New York City, USA. Preserve his exact facial identity, hairstyle, beard, skin tone and body proportions. Maintain the same olive-green travel jacket, white T-shirt, black cargo trousers, white sneakers, black backpack and wristwatch in every shot. Use the facial close-up panels of @image1 for identity consistency and the headless full-body panels for wardrobe and body proportions.\n\nCreate a professional 30-second travel documentary with 10 visually distinct shots, realistic human performance, cinematic multi-angle cinematography and smooth narrative continuity.\n\n00:00–00:03 — Times Square: Medium-wide 28mm handheld backward tracking shot. The vlogger smiles and gestures toward enormous digital billboards while yellow taxis and pedestrians move naturally behind him.\n\n00:03–00:06 — Brooklyn Bridge: Wide 24mm stabilized backward tracking shot as he walks along the pedestrian walkway with historic stone towers, suspension cables and Manhattan skyline.\n\n00:06–00:09 — Statue of Liberty: 50mm cinematic push-in at a New York Harbor viewpoint. The vlogger points toward the monument while realistic ferries and water reflections appear in the background.\n\n00:09–00:12 — Manhattan Streets: Dynamic 35mm lateral tracking shot. A yellow taxi passes naturally as the vlogger walks and speaks to camera.\n\n00:12–00:15 — Central Park: Smooth 35mm Steadicam push-in as he explores tree-lined pathways with green landscapes and distant skyscrapers.\n\n00:15–00:18 — Vlogger Close-Up: Intimate 85mm close-up with sharp eye focus, realistic facial expressions, natural dialogue and soft green background.\n\n00:18–00:21 — Empire State Building: Dramatic 24mm low-angle upward tilt revealing the iconic skyscraper as the vlogger looks upward and gestures toward it.\n\n00:21–00:24 — Midtown Manhattan: 50mm smooth backward tracking shot as he walks through towering skyscrapers while speaking directly to the audience.\n\n00:24–00:27 — Brooklyn Waterfront: Spectacular 35mm semicircular 180-degree orbit revealing the Manhattan skyline across the East River during golden hour.\n\n00:27–00:30 — Final Closing: 40mm slow cinematic dolly-out as the vlogger walks beside the waterfront, turns toward the camera and smiles with the glowing Manhattan skyline behind him. Fade to black exactly at 30 seconds.\n\nCinematography: Professional cinema-camera aesthetics, realistic lens characteristics, natural depth of field, smooth physically achievable camera movement, cinematic composition, authentic motion blur and subtle film grain.\n\nLighting: Natural daylight transitioning subtly into golden-hour warmth. Realistic shadows, physically accurate reflections and consistent environmental lighting.\n\nAudio: Original upbeat cinematic travel music combining acoustic guitar, electronic percussion, bass and orchestral strings. Gradually build the score, soften it during dialogue, reach an emotional peak during the skyline reveal and finish with a warm orchestral chord. Include authentic New York traffic, yellow taxi engines, horns, pedestrians, footsteps, harbor breeze and river ambience. Natural synchronized dialogue with clear voice priority.\n\nPerformance: Natural walking, realistic hand gestures, authentic facial expressions, subtle eye movement, confident travel-vlogger personality and believable interaction with the environment.\n\nContinuity: Same face, beard, hairstyle, clothing, backpack, accessories and body proportions in all 10 shots. Maintain realistic geography, consistent lighting and seamless visual progression. No random locations or unnecessary characters.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@Xaroon_x",
+      "sourceUrl": "https://x.com/Xaroon_x/status/2122266663987155105",
+      "sourcePublishedAt": "2026-11-16T09:52:57+00:00",
+      "heatScore": 48,
+      "weightedInteractions": 368,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/a2f6be31d4a9.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/07e0e6587119.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-live-action-cinematic-travel-vlog-featuring-the-a9d2686f9f11",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-cinematic-action-shot-in-4k-photorealistic-style-a-fierce-east-asian-female-wa-171e8e6762ea",
       "title": "日落桥上女战士蓝能枪清退尸潮",
       "summary": "One warrior an endless zombie horde a powerful plasma blast turns the battle into an epic survival showdown. Made with Seedance 2.5 Prompt: Cinematic action sho…",
@@ -8476,34 +8504,6 @@
           "finalScore": 80.2
         }
       }
-    },
-    {
-      "slug": "seedance-2-5-create-an-ultra-photorealistic-live-action-cinematic-travel-vlog-featuring-the-a9d2686f9f11",
-      "title": "橄榄夹克旅人漫步纽约地标",
-      "summary": "Exploring New York City with cinematic visuals. Created this travel vlog using Seedance 2.5 on @WizstarAI. From Times Square to Brooklyn Bridge, AI brings every…",
-      "titleEn": "Olive-jacket traveler walks New York landmarks",
-      "summaryEn": "Exploring New York City with cinematic visuals. Created this travel vlog using Seedance 2.5 on @WizstarAI. From Times Square to Brooklyn Bridge, AI brings every…",
-      "promptFull": "EXACT 30 SECONDS\n\nAspect Ratio: 16:9\n\nCreate an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 exploring New York City, USA. Preserve his exact facial identity, hairstyle, beard, skin tone and body proportions. Maintain the same olive-green travel jacket, white T-shirt, black cargo trousers, white sneakers, black backpack and wristwatch in every shot. Use the facial close-up panels of @image1 for identity consistency and the headless full-body panels for wardrobe and body proportions.\n\nCreate a professional 30-second travel documentary with 10 visually distinct shots, realistic human performance, cinematic multi-angle cinematography and smooth narrative continuity.\n\n00:00–00:03 — Times Square: Medium-wide 28mm handheld backward tracking shot. The vlogger smiles and gestures toward enormous digital billboards while yellow taxis and pedestrians move naturally behind him.\n\n00:03–00:06 — Brooklyn Bridge: Wide 24mm stabilized backward tracking shot as he walks along the pedestrian walkway with historic stone towers, suspension cables and Manhattan skyline.\n\n00:06–00:09 — Statue of Liberty: 50mm cinematic push-in at a New York Harbor viewpoint. The vlogger points toward the monument while realistic ferries and water reflections appear in the background.\n\n00:09–00:12 — Manhattan Streets: Dynamic 35mm lateral tracking shot. A yellow taxi passes naturally as the vlogger walks and speaks to camera.\n\n00:12–00:15 — Central Park: Smooth 35mm Steadicam push-in as he explores tree-lined pathways with green landscapes and distant skyscrapers.\n\n00:15–00:18 — Vlogger Close-Up: Intimate 85mm close-up with sharp eye focus, realistic facial expressions, natural dialogue and soft green background.\n\n00:18–00:21 — Empire State Building: Dramatic 24mm low-angle upward tilt revealing the iconic skyscraper as the vlogger looks upward and gestures toward it.\n\n00:21–00:24 — Midtown Manhattan: 50mm smooth backward tracking shot as he walks through towering skyscrapers while speaking directly to the audience.\n\n00:24–00:27 — Brooklyn Waterfront: Spectacular 35mm semicircular 180-degree orbit revealing the Manhattan skyline across the East River during golden hour.\n\n00:27–00:30 — Final Closing: 40mm slow cinematic dolly-out as the vlogger walks beside the waterfront, turns toward the camera and smiles with the glowing Manhattan skyline behind him. Fade to black exactly at 30 seconds.\n\nCinematography: Professional cinema-camera aesthetics, realistic lens characteristics, natural depth of field, smooth physically achievable camera movement, cinematic composition, authentic motion blur and subtle film grain.\n\nLighting: Natural daylight transitioning subtly into golden-hour warmth. Realistic shadows, physically accurate reflections and consistent environmental lighting.\n\nAudio: Original upbeat cinematic travel music combining acoustic guitar, electronic percussion, bass and orchestral strings. Gradually build the score, soften it during dialogue, reach an emotional peak during the skyline reveal and finish with a warm orchestral chord. Include authentic New York traffic, yellow taxi engines, horns, pedestrians, footsteps, harbor breeze and river ambience. Natural synchronized dialogue with clear voice priority.\n\nPerformance: Natural walking, realistic hand gestures, authentic facial expressions, subtle eye movement, confident travel-vlogger personality and believable interaction with the environment.\n\nContinuity: Same face, beard, hairstyle, clothing, backpack, accessories and body proportions in all 10 shots. Maintain realistic geography, consistent lighting and seamless visual progression. No random locations or unnecessary characters.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@Xaroon_x",
-      "sourceUrl": "https://x.com/Xaroon_x/status/2122266663987155105",
-      "sourcePublishedAt": "2026-11-16T09:52:57+00:00",
-      "heatScore": 47,
-      "weightedInteractions": 368,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/a2f6be31d4a9.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/07e0e6587119.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-live-action-cinematic-travel-vlog-featuring-the-a9d2686f9f11",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
     },
     {
       "slug": "seedance-2-5-create-a-hyper-realistic-15-second-hollywood-action-sequence-inside-a-gritty-re-a91e2ef8d2f9",
@@ -10628,6 +10628,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-high-budget-3d-cgi-fantasy-action-sequence-in-a-vast-snowy-mountain-valley-surr-5379a5b43d0a",
+      "title": "雪谷黑鹰擒女战士，白鹰救她远飞",
+      "summary": "A fierce battle unfolds in a frozen world where darkness meets courage when the black eagle strikes a legendary white eagle rises to save the warrior. Made with…",
+      "titleEn": "White eagle saves a warrior from a black eagle in a snowy valley",
+      "summaryEn": "A fierce battle unfolds in a frozen world where darkness meets courage when the black eagle strikes a legendary white eagle rises to save the warrior. Made with…",
+      "promptFull": "High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone pillars anchored to the frozen ground by heavy iron chains under a moody overcast sky with cold slate-blue and white lighting The sequence opens with a giant black eagle with speckled dark plumage and a sharp hooked beak soaring over the chained stone ruins as a hooded female warrior in dark armor and a flowing red and black cloak looks up in shock The giant black eagle swoops down, grabs the warrior in its talons, and slams her hard onto the snow covered ground kicking up plumes of snow as she struggles on her back while the massive bird screeches and looms over her with wide wings. Suddenly, a giant white eagle with snow-white feathers and piercing eyes dives down and drives the black eagle back, triggering a fierce mid-air aerial battle between the black eagle and the white eagle above the snowy valley and chained pillars with dark feathers scattering through the air as they clash with beaks and talons After the black eagle retreats, the giant white eagle lands in a burst of snow before the warrior; she rises, mounts onto the white eagle's back, and the white eagle leaps into flight, carrying her high over the frozen landscape, snow-covered mountains and chained stone towers toward the distant horizon. Dynamic camera movement sweeping aerial tracking shots, dramatic low-angle action shots cinematic motion blur realistic snow spray and feather physics epic fantasy tone.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@laviniavelle",
+      "sourceUrl": "https://x.com/laviniavelle/status/2126537953014886782",
+      "sourcePublishedAt": "2026-11-28T04:45:31+00:00",
+      "heatScore": 35,
+      "weightedInteractions": 281,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/5f9aee32a18f.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/0a6cc8ffc749.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-high-budget-3d-cgi-fantasy-action-sequence-in-a-vast-snowy-mountain-valley-surr-5379a5b43d0a",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-create-a-15-second-ultra-realistic-cinematic-fantasy-film-featuring-a-colossal-a5e4aef6a290",
       "title": "黑鳞巨龙掠过中世纪古城市集",
       "summary": "Dragons Are Real I created this stunning cinematic fantasy film featuring a massive dragon appearing above a medieval city using Seedance 2.5. Realistic dragon …",
@@ -10824,6 +10852,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-create-a-20-second-ultra-realistic-cinematic-camping-vlog-featuring-a-young-jap-e6f181daf03b",
+      "title": "日本女孩松林独自露营，夜闻异响",
+      "summary": "Solo camping peaceful vibes and a little nighttime surprise. Made with Seedance 2.5 Prompt: Create a 20-second ultra-realistic cinematic camping vlog featuring …",
+      "titleEn": "Japanese Woman Camping Solo in a Pine Forest Hears a Noise at Night",
+      "summaryEn": "Solo camping peaceful vibes and a little nighttime surprise. Made with Seedance 2.5 Prompt: Create a 20-second ultra-realistic cinematic camping vlog featuring …",
+      "promptFull": "Create a 20-second ultra-realistic cinematic camping vlog featuring a young Japanese woman with straight black hair and bangs, wearing a dusty pink outdoor jacket.\n\nScene 1 (0–4 sec): Selfie-style vlog in a beautiful pine forest during golden hour. She smiles at the camera while holding a beige tent bag and excitedly introduces her solo camping adventure. Natural handheld camera movement, realistic facial expressions.\n\nScene 2 (4–7 sec): Wide cinematic shot of her setting up a beige camping tent among tall pine trees. She happily raises both hands to celebrate after pitching the tent. Warm sunlight filters through the forest.\n\nScene 3 (7–12 sec): Nighttime campfire scene. She sits on a folding camping chair, roasting a marshmallow on a stick. Close-up of her gently blowing on the toasted marshmallow, with realistic firelight illuminating her face.\n\nScene 4 (12–16 sec): She sits beside the campfire holding a glowing marshmallow, enjoying the peaceful night in the forest. Natural expressions, cozy atmosphere, realistic shadows and warm orange lighting.\n\nScene 5 (16–20 sec): Inside her illuminated tent at night, she smiles at the camera while holding a camping lantern. Suddenly, she hears a mysterious noise outside, opens her eyes wide, and pulls her sleeping bag up to her nose with a cute, surprised expression.\n\nVisual style: Photorealistic live-action, 4K, cinematic depth of field, natural skin texture, realistic lighting, smooth camera transitions, authentic outdoor atmosphere, detailed facial expressions, cozy solo camping aesthetic.\n\nAudio: Natural forest ambience, birds chirping, gentle wind, crackling campfire, subtle fabric sounds, and soft nighttime forest ambience. No background music, no subtitles, no text, no watermark.\n\nConsistency: Maintain exactly the same woman, hairstyle, outfit, facial features, and tent throughout all scenes.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@ZorviaLux",
+      "sourceUrl": "https://x.com/ZorviaLux/status/2105892094032404502",
+      "sourcePublishedAt": "2026-10-02T05:26:15+00:00",
+      "heatScore": 35,
+      "weightedInteractions": 328,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/c18659f48af1.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/41d7375ef261.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-20-second-ultra-realistic-cinematic-camping-vlog-featuring-a-young-jap-e6f181daf03b",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-preserve-image-s-exact-identity-face-hairstyle-skin-tone-body-proportions-d4e2e403a0f6",
       "title": "女孩的磁带、旧照片与掌机时光",
       "summary": "Making memories before everything became digital. Seedance 2.5 on @frameo_ai #Madewithframeo Prompt: Preserve image’s exact identity, face, hairstyle, skin tone…",
@@ -10955,34 +11011,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/10ff08c4da57.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/e61b5722d4a6.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-when-cats-and-a-tiger-start-dancing-in-sync-56a8337d4e74",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-create-a-20-second-ultra-realistic-cinematic-camping-vlog-featuring-a-young-jap-e6f181daf03b",
-      "title": "日本女孩松林独自露营，夜闻异响",
-      "summary": "Solo camping peaceful vibes and a little nighttime surprise. Made with Seedance 2.5 Prompt: Create a 20-second ultra-realistic cinematic camping vlog featuring …",
-      "titleEn": "Japanese Woman Camping Solo in a Pine Forest Hears a Noise at Night",
-      "summaryEn": "Solo camping peaceful vibes and a little nighttime surprise. Made with Seedance 2.5 Prompt: Create a 20-second ultra-realistic cinematic camping vlog featuring …",
-      "promptFull": "Create a 20-second ultra-realistic cinematic camping vlog featuring a young Japanese woman with straight black hair and bangs, wearing a dusty pink outdoor jacket.\n\nScene 1 (0–4 sec): Selfie-style vlog in a beautiful pine forest during golden hour. She smiles at the camera while holding a beige tent bag and excitedly introduces her solo camping adventure. Natural handheld camera movement, realistic facial expressions.\n\nScene 2 (4–7 sec): Wide cinematic shot of her setting up a beige camping tent among tall pine trees. She happily raises both hands to celebrate after pitching the tent. Warm sunlight filters through the forest.\n\nScene 3 (7–12 sec): Nighttime campfire scene. She sits on a folding camping chair, roasting a marshmallow on a stick. Close-up of her gently blowing on the toasted marshmallow, with realistic firelight illuminating her face.\n\nScene 4 (12–16 sec): She sits beside the campfire holding a glowing marshmallow, enjoying the peaceful night in the forest. Natural expressions, cozy atmosphere, realistic shadows and warm orange lighting.\n\nScene 5 (16–20 sec): Inside her illuminated tent at night, she smiles at the camera while holding a camping lantern. Suddenly, she hears a mysterious noise outside, opens her eyes wide, and pulls her sleeping bag up to her nose with a cute, surprised expression.\n\nVisual style: Photorealistic live-action, 4K, cinematic depth of field, natural skin texture, realistic lighting, smooth camera transitions, authentic outdoor atmosphere, detailed facial expressions, cozy solo camping aesthetic.\n\nAudio: Natural forest ambience, birds chirping, gentle wind, crackling campfire, subtle fabric sounds, and soft nighttime forest ambience. No background music, no subtitles, no text, no watermark.\n\nConsistency: Maintain exactly the same woman, hairstyle, outfit, facial features, and tent throughout all scenes.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@ZorviaLux",
-      "sourceUrl": "https://x.com/ZorviaLux/status/2105892094032404502",
-      "sourcePublishedAt": "2026-10-02T05:26:15+00:00",
-      "heatScore": 34,
-      "weightedInteractions": 328,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/c18659f48af1.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/41d7375ef261.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-20-second-ultra-realistic-cinematic-camping-vlog-featuring-a-young-jap-e6f181daf03b",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -14357,7 +14385,7 @@
       "creator": "@mi7_crypto",
       "sourceUrl": "https://x.com/mi7_crypto/status/2110875842343768404",
       "sourcePublishedAt": "2026-10-15T23:29:53+00:00",
-      "heatScore": 40,
+      "heatScore": 41,
       "weightedInteractions": 361,
       "mediaType": "video",
       "mediaUrl": "https://media.goodcase.ai/cases/d5ebc7d440ee.mp4",
@@ -24726,6 +24754,34 @@
       }
     },
     {
+      "slug": "seedance-sometimes-the-smallest-moments-become-the-most-magical-adventures-3f69aef4c82b",
+      "title": "雨夜车站的奇妙邂逅",
+      "summary": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨ Created on seedance 2.5 Prompt Create a 15-second cinematic fantasy slice-of-life sequ…",
+      "titleEn": "A Magical Encounter at a Rainy Railway Station",
+      "summaryEn": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨ Created on seedance 2.5 Prompt Create a 15-second cinematic fantasy slice-of-life sequ…",
+      "promptFull": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨\n\nCreated on seedance 2.5\n\nPrompt\nCreate a 15-second cinematic fantasy slice-of-life sequence following a young boy waiting alone at a quiet rural railway station on a rainy evening. Begin with a wide establishing shot across multiple wet railway tracks, slowly revealing a small countryside station surrounded by endless green fields, distant mountains, utility poles, and a dark cloudy sky → reveal the young boy standing beneath the station shelter, wearing a bright yellow raincoat, white shorts, and vivid red rain boots, quietly waiting for his train as heavy rain falls around him → transition to a low-angle cinematic close-up of his red rain boots standing beside a shallow rain puddle, with the warm reflection of a small station lantern shimmering across the wet ground → cut to a side profile shot of the boy sitting alone on a wooden railway bench, looking quietly toward the empty tracks while rain falls in the background → transition to a mysterious close-up beneath the wooden bench as a tiny strange green creature wearing an oversized pointed green hat slowly peeks out from the shadows, watching the boy with large curious eyes → cut to a cinematic close-up of the boy's face as he notices the mysterious creature, his expression changing naturally from surprise to gentle curiosity and a warm smile → transition to a detailed close-up of the boy opening a small cloth lunch bag and taking out a piece of bread while sitting on the bench → cut to the tiny green creature watching the food from beneath the bench, cautiously moving closer with innocent curiosity → transition to a medium shot as the boy gently places a piece of bread on the bench for the little creature, creating a quiet emotional connection between them → cut to a wide cinematic shot of the empty railway tracks stretching into the rainy countryside as a distant train headlight slowly appears on the horizon → transition into a dramatic forward tracking shot along the wet railway tracks, the approaching train becoming brighter as rain continues falling and its warm headlights reflect across the rails → cut back to the station as the train arrives and stops beside the platform, its warm interior lights glowing against the cold blue rainy atmosphere → final shot becomes a cinematic medium-wide shot of the young boy stepping into the warmly illuminated train while briefly looking back toward the tiny green creature near the bench, as rain continues falling outside and the train prepares to leave the quiet countryside station",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@Elvorya",
+      "sourceUrl": "https://x.com/Elvorya/status/2104799320558256490",
+      "sourcePublishedAt": "2026-09-29T05:03:57+00:00",
+      "heatScore": 69,
+      "weightedInteractions": 460,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/6f8773891335.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/caed9bb862cb.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-sometimes-the-smallest-moments-become-the-most-magical-adventures-3f69aef4c82b",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-a-hidden-volcanic-spring-canyon-deep-in-a-pacific-northwest-pine-forest-on-a-br-ff48a4636c95",
       "title": "第一视角跃入火山峡谷碧泉",
       "summary": "omg...Seedance 2.5 can do real POV physics now one prompt on @FishCreativeHQ.. bookmark this 👇 Prompt: SEEDANCE 2.5 | TEXT TO VIDEO | SINGLE CONTINUOUS TAKE | …",
@@ -24974,34 +25030,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/523defa50087.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/17a2133f0f57.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-a-miniature-hand-drawn-2d-animated-girl-with-curly-black-hair-a-yellow-apron-e8eb28cbd332",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-sometimes-the-smallest-moments-become-the-most-magical-adventures-3f69aef4c82b",
-      "title": "雨夜车站的奇妙邂逅",
-      "summary": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨ Created on seedance 2.5 Prompt Create a 15-second cinematic fantasy slice-of-life sequ…",
-      "titleEn": "A Magical Encounter at a Rainy Railway Station",
-      "summaryEn": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨ Created on seedance 2.5 Prompt Create a 15-second cinematic fantasy slice-of-life sequ…",
-      "promptFull": "Sometimes the smallest moments become the most magical adventures. 🌧️🚂✨\n\nCreated on seedance 2.5\n\nPrompt\nCreate a 15-second cinematic fantasy slice-of-life sequence following a young boy waiting alone at a quiet rural railway station on a rainy evening. Begin with a wide establishing shot across multiple wet railway tracks, slowly revealing a small countryside station surrounded by endless green fields, distant mountains, utility poles, and a dark cloudy sky → reveal the young boy standing beneath the station shelter, wearing a bright yellow raincoat, white shorts, and vivid red rain boots, quietly waiting for his train as heavy rain falls around him → transition to a low-angle cinematic close-up of his red rain boots standing beside a shallow rain puddle, with the warm reflection of a small station lantern shimmering across the wet ground → cut to a side profile shot of the boy sitting alone on a wooden railway bench, looking quietly toward the empty tracks while rain falls in the background → transition to a mysterious close-up beneath the wooden bench as a tiny strange green creature wearing an oversized pointed green hat slowly peeks out from the shadows, watching the boy with large curious eyes → cut to a cinematic close-up of the boy's face as he notices the mysterious creature, his expression changing naturally from surprise to gentle curiosity and a warm smile → transition to a detailed close-up of the boy opening a small cloth lunch bag and taking out a piece of bread while sitting on the bench → cut to the tiny green creature watching the food from beneath the bench, cautiously moving closer with innocent curiosity → transition to a medium shot as the boy gently places a piece of bread on the bench for the little creature, creating a quiet emotional connection between them → cut to a wide cinematic shot of the empty railway tracks stretching into the rainy countryside as a distant train headlight slowly appears on the horizon → transition into a dramatic forward tracking shot along the wet railway tracks, the approaching train becoming brighter as rain continues falling and its warm headlights reflect across the rails → cut back to the station as the train arrives and stops beside the platform, its warm interior lights glowing against the cold blue rainy atmosphere → final shot becomes a cinematic medium-wide shot of the young boy stepping into the warmly illuminated train while briefly looking back toward the tiny green creature near the bench, as rain continues falling outside and the train prepares to leave the quiet countryside station",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@Elvorya",
-      "sourceUrl": "https://x.com/Elvorya/status/2104799320558256490",
-      "sourcePublishedAt": "2026-09-29T05:03:57+00:00",
-      "heatScore": 68,
-      "weightedInteractions": 460,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/6f8773891335.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/caed9bb862cb.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-sometimes-the-smallest-moments-become-the-most-magical-adventures-3f69aef4c82b",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -26368,6 +26396,35 @@
       }
     },
     {
+      "slug": "seedance-global-30-second-commercial-eedfe46e25bf",
+      "title": "水晶重构都市中的魔法少女",
+      "summary": "I made an ad for GPT Image 2.5, full prompt below. It's yours now. Put your own character in @[image1], your own poster in @[image2], change the city, change wh…",
+      "titleEn": "Magical Girl in a Crystalline Reconstructing City",
+      "summaryEn": "I made an ad for GPT Image 2.5, full prompt below. It's yours now. Put your own character in @[image1], your own poster in @[image2], change the city, change wh…",
+      "promptFull": "[GLOBAL] 30-second commercial. Photoreal live-action cinema texture, digital cinema camera, 35mm and 24mm lenses, shallow depth of field, real overcast rain-light, low-contrast cool grade, light film grain. 16:9. The spine of the film is one continuous over-the-shoulder tracking shot; all transitions are hidden inside motion blur and the crystallization effect.\n\n[CHARACTER ANCHOR] @[image1] = the protagonist, a Japanese woman in her early twenties with a Tokyo street-fashion look: bleached pale-blonde wolf-cut shag with dark roots and a single mint-green streak in the under-layer; clean Japanese makeup — thin brows, pearlescent eyeshadow, nude lip; an oversized charcoal coach jacket with an original graphic print on the back, a long white tee underneath, baggy black cargo pants, chunky platform sneakers, layered silver jewelry, wired over-ear headphones around her neck, a small crossbody bag. Her face, hair and wardrobe stay 100% identical from 0s to 28s — never altered, never touched by any \"generation\" effect. She is the only constant in the film until the final beat. Emotional arc: oblivious → noticing → confused → stunned → awestruck → transformed.\n\n[ARTWORK REFERENCE] @[image2] = the billboard artwork reference. Used ONLY for the flat graphic displayed on the bus-shelter digital billboard at 11–15s — including its complete typographic lockup (\"Higgsfield × OpenAI\" in small caps, \"GPT IMAGE\" in heavy white, the lime-green gradient \"2.5\", and the wide-tracked \"SUNBURST\" beneath), along with its layout, palette and composition. @[image2] must appear as a complete flat advertising image inside the billboard screen, carrying correct perspective, screen reflection and rain refraction across the glass surface. The woman pictured in @[image2] must NEVER be used for the protagonist's design, must NEVER leave the billboard screen, and must NEVER appear in the physical space of the scene. @[image1] and the woman in @[image2] are two entirely different people — never conflate them, never let one influence the other.\n\n[CORE VISUAL MOTIF — THE ONLY TRANSFORMATION LANGUAGE IN THE FILM] Anything being \"regenerated\" must follow the exact same three-stage process: ① the original object disintegrates from its edges into a cloud of tens of thousands of small translucent white crystalline beads — like bubble-film or shattered glass pearls, with real volume, specular highlights and real weight; ② the bead cloud hangs briefly and rapidly rearranges; ③ the new form grows outward from inside the cloud, the final layer of beads absorbing into its surface and vanishing. Do NOT use flash cuts, dissolves, particle-dispersal effects, or digital-glitch styling for any transformation.\n\n[SETTING] A Midtown Manhattan intersection after rain. Wet asphalt reflections, crosswalk stripes, yellow cabs, dense glass curtain walls and older stone buildings, neon and storefront signage, a fire hydrant, a newsstand, a bus-shelter digital billboard. Overcast diffused light throughout, no direct sun.\n\n0–3s: Over-the-shoulder medium shot, following behind @[image1]. Her back is to camera as she stands on the crosswalk. To frame right, a 1970s green sedan in motion crystallizes entirely and reassembles as a black muscle car; a few frames later it crystallizes again and reassembles as a white wheel-less hover car. She hasn't registered it yet.\n\n3–7s: The camera arcs around to her side. She starts looking around, the ends of her wolf cut swinging with the head turn. A businessman with a briefcase crystallizes mid-stride — the human-shaped bead cloud holds the walking pose for two full steps — and reassembles as a bare-chested barbarian warrior with feathered ornaments, continuing the same stride. Two or three more pedestrians crystallize in the background simultaneously, without pulling focus from her.\n\n7–11s: Handheld tracking accelerates. More and more people on the street are replaced: a purple-skinned alien warrior woman, white-armored robot troopers, an original gold-suited superhero character (all original designs — no real-world recognizable characters, logos or trademarks). She walks faster, keeps turning to look back, her breathing quickening, one hand instinctively gripping her crossbody strap. The replacement frequency keeps rising, but the street's spatial relationships, lighting and wet reflections remain continuous throughout — no jump cuts.\n\n11–15s: She stops in front of the bus shelter. The digital billboard inside cycles rapidly: a photoreal movie poster → a hand-painted concept illustration → a fashion editorial — each refresh executed with the same crystalline bead reassembly. It finally settles on the complete @[image2] artwork filling the entire screen, its typography and palette exactly as in @[image2]. She raises a hand and points at the screen, mouth open, unable to speak.\n\n15–18s: The camera tilts down to her feet. The sidewalk paving crystallizes outward from where she stands in a perfect circle, white beads spreading three meters along the joints between slabs, the manhole cover and the standing water turning crystalline with it. She looks down. The ground gives out beneath her platform sneakers.\n\n18–21s: Wide 24mm. The ground collapses and she falls straight down. The camera falls with her looking up — the entire city contracts above her into a shrinking square opening, the buildings on either side peeling away, tumbling and receding upward like building blocks, the sky turning to deep blue-black void. She throws her arms out, her hair, jacket hem and bag strap lifted by the updraft.\n\n21–24s: During the fall the visual style jumps repeatedly, each jump bridged by one full-frame sweep of crystalline beads. In order: ① rich 1980s film stock — high saturation, heavy halation, heavy grain; ② black-and-white halftone manga panel — the character rendered in ink linework and dot screens against dense radial speed lines; ③ a neon purple-blue digital vortex with long light streaks stretching backward at speed; ④ near-total darkness with extreme motion blur. Her facial structure, hair and wardrobe must remain recognizably the same person in every one of these styles.\n\n24–27s: She lands flat on her back on a smooth white floor. A wide lens pushes in slowly and tilts up to reveal the environment: an infinitely extending pure-white showroom/hangar with a gridded softbox ceiling. Hundreds of black circular pedestals cover the floor, each holding a character statue or a parked vehicle — original-design warriors, mechs, robots, sci-fi troopers, plus large military aircraft and helicopters. A small line of floating white label text sits in front of each pedestal: \"FANTASY CHARACTER\", \"VEHICLE\", \"MECH\" — set at a small point size, present purely as environmental information.\n\n27–28s: She sits up and pushes herself to her feet, turning slowly to take in the hall, eyes widening in awe. The camera settles into a full-body medium-wide, centered, the statue array receding out of focus behind her.\n\n28–30s [THE FINAL TRANSFORMATION]: The instant she stands fully upright, the crystalline beads rise from the floor around her feet and sweep up her body in one continuous wave — and for the first time in the film, SHE is the thing being regenerated. Her streetwear disintegrates into the bead cloud and a magical-girl battle uniform grows outward in its place, following the exact same three-stage motif, generating in a readable order from the torso outward: a white high-collar fitted bodice → a mint-green sailor collar with three silver stripes → a deep mint pleated skirt with silver trim, its pleats opening one by one → long white gloves to the upper arm with mint piping → white knee-high boots with a mid heel and mint cuffs → layered silver jewelry reforming as a silver star brooch at her chest → a large mint-green bow at her back with long ribbons falling to the backs of her knees → a fine silver tiara condensing across her forehead. Her face, hairstyle, hair color, the mint streak and the headphones around her neck remain completely unchanged — only the clothing is regenerated. The last beads absorb into the fabric. She looks down at her own hands, then slowly raises her head, the ribbons still settling behind her, and looks straight past camera with a small, dawning smile. The film cuts on that frame. No end card, no title, no tagline, no subtitle of any kind.\n\n[SOUND] Rain and wet-road traffic, urban ambient bed; high-frequency glass/ice shatter-and-rearrange sounds on every crystallization; a short bright locking tone as each reassembly completes; electronic refresh tones from the billboard; low-frequency collapse as the ground gives way; wind through the fall, with a distinct timbre shift for each of the four style jumps (film hiss / paper-and-ink texture / synth sweep / silence); one muffled impact on landing; near-total quiet inside the hall with only faint HVAC room tone; then, over the final transformation, an ascending shimmer of silk and crystal, each garment piece seating with a crisp click, the bow tying with a single sweep of ribbon, and one clear bell tone as the tiara locks in. One escalating electronic music bed ties it together, landing its final hit on her raised head.\n\n[HARD RULES] @[image1]'s face, hairstyle, hair color and headphones are absolutely unchanged across all 30 seconds. Her wardrobe is unchanged from 0s to 28s and may be regenerated ONLY in the 28–30s final beat — the transformation affects clothing only and must never alter her face, hair or identity. All other replacements happen only to the people, vehicles, ground and environment around her. The film may use only the single \"crystalline bead disintegration → rearrangement → growth\" transformation language, including for the final costume change; no other transition effect may be mixed in. From 0–18s the film must hold the logic of one spatially continuous tracking shot — the street's architecture, lighting and wet reflections must never jump. Every character and vehicle in the hall must be an original design; no real-world recognizable characters, brand marks, trademarks or identifiable film properties may appear, and the final magical-girl uniform must be an original design, not any existing anime character's costume. The only brand copy permitted anywhere in the film is the @[image2] artwork on the billboard screen at 11–15s, existing solely as a flat image inside that screen and never repeated elsewhere. No end card, no title card, no subtitles, no watermark, no overlaid text anywhere in the film. Avoid: cartoon rendering, game-CG feel, plastic materials, full-frame bloom, digital-glitch transitions, weightless floating, incorrect finger structure, garbled text, revealing or suggestive posing or camera angles.",
+      "category": "video",
+      "models": [
+        "Seedance",
+        "GPT Image"
+      ],
+      "creator": "@Iancu_ai",
+      "sourceUrl": "https://x.com/Iancu_ai/status/2098420840073236536",
+      "sourcePublishedAt": "2026-09-11T14:38:09+00:00",
+      "heatScore": 64,
+      "weightedInteractions": 458,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/13e815ef7238.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/43aa6deac978.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-global-30-second-commercial-eedfe46e25bf",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-create-a-30-second-1080p-ultra-realistic-personal-home-video-of-a-young-korean-906969cda347",
       "title": "小公寓里的失控舞蹈练习",
       "summary": "Made with seedance 2.5 Prompt: Create a 30-second, 1080p ultra-realistic personal home-video of a young Korean woman con",
@@ -26714,35 +26771,6 @@
           "finalScore": 80.5
         }
       }
-    },
-    {
-      "slug": "seedance-global-30-second-commercial-eedfe46e25bf",
-      "title": "水晶重构都市中的魔法少女",
-      "summary": "I made an ad for GPT Image 2.5, full prompt below. It's yours now. Put your own character in @[image1], your own poster in @[image2], change the city, change wh…",
-      "titleEn": "Magical Girl in a Crystalline Reconstructing City",
-      "summaryEn": "I made an ad for GPT Image 2.5, full prompt below. It's yours now. Put your own character in @[image1], your own poster in @[image2], change the city, change wh…",
-      "promptFull": "[GLOBAL] 30-second commercial. Photoreal live-action cinema texture, digital cinema camera, 35mm and 24mm lenses, shallow depth of field, real overcast rain-light, low-contrast cool grade, light film grain. 16:9. The spine of the film is one continuous over-the-shoulder tracking shot; all transitions are hidden inside motion blur and the crystallization effect.\n\n[CHARACTER ANCHOR] @[image1] = the protagonist, a Japanese woman in her early twenties with a Tokyo street-fashion look: bleached pale-blonde wolf-cut shag with dark roots and a single mint-green streak in the under-layer; clean Japanese makeup — thin brows, pearlescent eyeshadow, nude lip; an oversized charcoal coach jacket with an original graphic print on the back, a long white tee underneath, baggy black cargo pants, chunky platform sneakers, layered silver jewelry, wired over-ear headphones around her neck, a small crossbody bag. Her face, hair and wardrobe stay 100% identical from 0s to 28s — never altered, never touched by any \"generation\" effect. She is the only constant in the film until the final beat. Emotional arc: oblivious → noticing → confused → stunned → awestruck → transformed.\n\n[ARTWORK REFERENCE] @[image2] = the billboard artwork reference. Used ONLY for the flat graphic displayed on the bus-shelter digital billboard at 11–15s — including its complete typographic lockup (\"Higgsfield × OpenAI\" in small caps, \"GPT IMAGE\" in heavy white, the lime-green gradient \"2.5\", and the wide-tracked \"SUNBURST\" beneath), along with its layout, palette and composition. @[image2] must appear as a complete flat advertising image inside the billboard screen, carrying correct perspective, screen reflection and rain refraction across the glass surface. The woman pictured in @[image2] must NEVER be used for the protagonist's design, must NEVER leave the billboard screen, and must NEVER appear in the physical space of the scene. @[image1] and the woman in @[image2] are two entirely different people — never conflate them, never let one influence the other.\n\n[CORE VISUAL MOTIF — THE ONLY TRANSFORMATION LANGUAGE IN THE FILM] Anything being \"regenerated\" must follow the exact same three-stage process: ① the original object disintegrates from its edges into a cloud of tens of thousands of small translucent white crystalline beads — like bubble-film or shattered glass pearls, with real volume, specular highlights and real weight; ② the bead cloud hangs briefly and rapidly rearranges; ③ the new form grows outward from inside the cloud, the final layer of beads absorbing into its surface and vanishing. Do NOT use flash cuts, dissolves, particle-dispersal effects, or digital-glitch styling for any transformation.\n\n[SETTING] A Midtown Manhattan intersection after rain. Wet asphalt reflections, crosswalk stripes, yellow cabs, dense glass curtain walls and older stone buildings, neon and storefront signage, a fire hydrant, a newsstand, a bus-shelter digital billboard. Overcast diffused light throughout, no direct sun.\n\n0–3s: Over-the-shoulder medium shot, following behind @[image1]. Her back is to camera as she stands on the crosswalk. To frame right, a 1970s green sedan in motion crystallizes entirely and reassembles as a black muscle car; a few frames later it crystallizes again and reassembles as a white wheel-less hover car. She hasn't registered it yet.\n\n3–7s: The camera arcs around to her side. She starts looking around, the ends of her wolf cut swinging with the head turn. A businessman with a briefcase crystallizes mid-stride — the human-shaped bead cloud holds the walking pose for two full steps — and reassembles as a bare-chested barbarian warrior with feathered ornaments, continuing the same stride. Two or three more pedestrians crystallize in the background simultaneously, without pulling focus from her.\n\n7–11s: Handheld tracking accelerates. More and more people on the street are replaced: a purple-skinned alien warrior woman, white-armored robot troopers, an original gold-suited superhero character (all original designs — no real-world recognizable characters, logos or trademarks). She walks faster, keeps turning to look back, her breathing quickening, one hand instinctively gripping her crossbody strap. The replacement frequency keeps rising, but the street's spatial relationships, lighting and wet reflections remain continuous throughout — no jump cuts.\n\n11–15s: She stops in front of the bus shelter. The digital billboard inside cycles rapidly: a photoreal movie poster → a hand-painted concept illustration → a fashion editorial — each refresh executed with the same crystalline bead reassembly. It finally settles on the complete @[image2] artwork filling the entire screen, its typography and palette exactly as in @[image2]. She raises a hand and points at the screen, mouth open, unable to speak.\n\n15–18s: The camera tilts down to her feet. The sidewalk paving crystallizes outward from where she stands in a perfect circle, white beads spreading three meters along the joints between slabs, the manhole cover and the standing water turning crystalline with it. She looks down. The ground gives out beneath her platform sneakers.\n\n18–21s: Wide 24mm. The ground collapses and she falls straight down. The camera falls with her looking up — the entire city contracts above her into a shrinking square opening, the buildings on either side peeling away, tumbling and receding upward like building blocks, the sky turning to deep blue-black void. She throws her arms out, her hair, jacket hem and bag strap lifted by the updraft.\n\n21–24s: During the fall the visual style jumps repeatedly, each jump bridged by one full-frame sweep of crystalline beads. In order: ① rich 1980s film stock — high saturation, heavy halation, heavy grain; ② black-and-white halftone manga panel — the character rendered in ink linework and dot screens against dense radial speed lines; ③ a neon purple-blue digital vortex with long light streaks stretching backward at speed; ④ near-total darkness with extreme motion blur. Her facial structure, hair and wardrobe must remain recognizably the same person in every one of these styles.\n\n24–27s: She lands flat on her back on a smooth white floor. A wide lens pushes in slowly and tilts up to reveal the environment: an infinitely extending pure-white showroom/hangar with a gridded softbox ceiling. Hundreds of black circular pedestals cover the floor, each holding a character statue or a parked vehicle — original-design warriors, mechs, robots, sci-fi troopers, plus large military aircraft and helicopters. A small line of floating white label text sits in front of each pedestal: \"FANTASY CHARACTER\", \"VEHICLE\", \"MECH\" — set at a small point size, present purely as environmental information.\n\n27–28s: She sits up and pushes herself to her feet, turning slowly to take in the hall, eyes widening in awe. The camera settles into a full-body medium-wide, centered, the statue array receding out of focus behind her.\n\n28–30s [THE FINAL TRANSFORMATION]: The instant she stands fully upright, the crystalline beads rise from the floor around her feet and sweep up her body in one continuous wave — and for the first time in the film, SHE is the thing being regenerated. Her streetwear disintegrates into the bead cloud and a magical-girl battle uniform grows outward in its place, following the exact same three-stage motif, generating in a readable order from the torso outward: a white high-collar fitted bodice → a mint-green sailor collar with three silver stripes → a deep mint pleated skirt with silver trim, its pleats opening one by one → long white gloves to the upper arm with mint piping → white knee-high boots with a mid heel and mint cuffs → layered silver jewelry reforming as a silver star brooch at her chest → a large mint-green bow at her back with long ribbons falling to the backs of her knees → a fine silver tiara condensing across her forehead. Her face, hairstyle, hair color, the mint streak and the headphones around her neck remain completely unchanged — only the clothing is regenerated. The last beads absorb into the fabric. She looks down at her own hands, then slowly raises her head, the ribbons still settling behind her, and looks straight past camera with a small, dawning smile. The film cuts on that frame. No end card, no title, no tagline, no subtitle of any kind.\n\n[SOUND] Rain and wet-road traffic, urban ambient bed; high-frequency glass/ice shatter-and-rearrange sounds on every crystallization; a short bright locking tone as each reassembly completes; electronic refresh tones from the billboard; low-frequency collapse as the ground gives way; wind through the fall, with a distinct timbre shift for each of the four style jumps (film hiss / paper-and-ink texture / synth sweep / silence); one muffled impact on landing; near-total quiet inside the hall with only faint HVAC room tone; then, over the final transformation, an ascending shimmer of silk and crystal, each garment piece seating with a crisp click, the bow tying with a single sweep of ribbon, and one clear bell tone as the tiara locks in. One escalating electronic music bed ties it together, landing its final hit on her raised head.\n\n[HARD RULES] @[image1]'s face, hairstyle, hair color and headphones are absolutely unchanged across all 30 seconds. Her wardrobe is unchanged from 0s to 28s and may be regenerated ONLY in the 28–30s final beat — the transformation affects clothing only and must never alter her face, hair or identity. All other replacements happen only to the people, vehicles, ground and environment around her. The film may use only the single \"crystalline bead disintegration → rearrangement → growth\" transformation language, including for the final costume change; no other transition effect may be mixed in. From 0–18s the film must hold the logic of one spatially continuous tracking shot — the street's architecture, lighting and wet reflections must never jump. Every character and vehicle in the hall must be an original design; no real-world recognizable characters, brand marks, trademarks or identifiable film properties may appear, and the final magical-girl uniform must be an original design, not any existing anime character's costume. The only brand copy permitted anywhere in the film is the @[image2] artwork on the billboard screen at 11–15s, existing solely as a flat image inside that screen and never repeated elsewhere. No end card, no title card, no subtitles, no watermark, no overlaid text anywhere in the film. Avoid: cartoon rendering, game-CG feel, plastic materials, full-frame bloom, digital-glitch transitions, weightless floating, incorrect finger structure, garbled text, revealing or suggestive posing or camera angles.",
-      "category": "video",
-      "models": [
-        "Seedance",
-        "GPT Image"
-      ],
-      "creator": "@Iancu_ai",
-      "sourceUrl": "https://x.com/Iancu_ai/status/2098420840073236536",
-      "sourcePublishedAt": "2026-09-11T14:38:09+00:00",
-      "heatScore": 63,
-      "weightedInteractions": 458,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/13e815ef7238.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/43aa6deac978.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-global-30-second-commercial-eedfe46e25bf",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
     },
     {
       "slug": "seedance-let-s-go-to-shopping-and-be-kind-to-kids-7883b68d50b5",
@@ -27656,6 +27684,54 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec",
+      "title": "复古粉色卧室晨间变装",
+      "summary": "A Dreamy Pink Morning From a Cozy Bedtime Moment to a Beautiful, Glamorous Transformation Made with seedance 2.5 Prompt: Create a cinematic 25-second dreamy ret…",
+      "titleEn": "Morning Makeover in a Retro Pink Bedroom",
+      "summaryEn": "A Dreamy Pink Morning From a Cozy Bedtime Moment to a Beautiful, Glamorous Transformation Made with seedance 2.5 Prompt: Create a cinematic 25-second dreamy ret…",
+      "promptFull": "Create a cinematic 25-second dreamy retro-pink fashion commercial set inside a cozy feminine bedroom. Everything has a soft pastel pink color palette, warm morning sunlight, vintage 90s aesthetic, floral wallpaper, pink bed, vanity mirror, cute retro telephone, pink accessories and soft curtains.\n\nScene 1: Wide overhead shot of a beautiful pink bedroom in warm sunlight, soft shadows falling across the bed, dreamy nostalgic atmosphere.\n\nScene 2: A young woman in a cute pastel-pink sleepwear outfit lies comfortably on the bed wearing a pink sleep mask, holding a vintage pink telephone. A pink tumbler sits beside her. Slow cinematic camera movement.\n\nScene 3: Close-up beauty shot of her face as she lifts the sleep mask slightly and talks on the phone, soft glowing skin, natural makeup, gentle expressions, shallow depth of field.\n\nScene 4: She gets out of bed and walks toward the vanity. Smooth tracking shot following her through the sunlit bedroom.\n\nScene 5: At the vintage vanity, she sits in front of a large oval mirror and gets ready, surrounded by perfumes, makeup, hair accessories and jewelry. Show elegant close-ups of her brushing her hair and applying makeup.\n\nScene 6: She looks toward the bedroom door, walks over and slowly peeks outside with a playful expression.\n\nScene 7: Final glamorous mirror shot: she is now fully dressed in a stylish pastel-pink outfit, standing confidently in front of the vanity mirror. Soft sunlight, elegant pose, dreamy romantic-commercial atmosphere.\n\nVisual style: ultra-realistic cinematic photography, pastel pink tones, warm natural sunlight, nostalgic 1990s aesthetic, soft film grain, dreamy glow, realistic skin texture, shallow depth of field, smooth camera movements, subtle lens flare, premium fashion commercial, highly detailed, 4K, consistent character and wardrobe throughout, no text, no watermark.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@noorlewisx",
+      "sourceUrl": "https://x.com/noorlewisx/status/2097545178013950280",
+      "sourcePublishedAt": "2026-09-09T04:38:35+00:00",
+      "heatScore": 60,
+      "weightedInteractions": 417,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/fb331c8dcc12.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/7a69c00b3274.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec",
+      "evidenceLevel": "L2",
+      "stabilityScore": 88,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 88.3
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "Grok Imagine"
+        ],
+        "latest": {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 88.3
+        }
+      }
+    },
+    {
       "slug": "seedance-created-a-video-a-cinematic-cartoon-style-kitchen-story-featuring-a-curly-red-a64a9ed0a27d",
       "title": "灰猫误触按钮引发厨房大乱",
       "summary": "A tiny paw started the biggest kitchen disaster. Sometimes the cutest troublemakers make the funniest memories. Created on seedance 2.0 Prompt: Created a video,…",
@@ -27738,54 +27814,6 @@
       "provenanceVerified": true,
       "retests": [],
       "retestSummary": null
-    },
-    {
-      "slug": "seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec",
-      "title": "复古粉色卧室晨间变装",
-      "summary": "A Dreamy Pink Morning From a Cozy Bedtime Moment to a Beautiful, Glamorous Transformation Made with seedance 2.5 Prompt: Create a cinematic 25-second dreamy ret…",
-      "titleEn": "Morning Makeover in a Retro Pink Bedroom",
-      "summaryEn": "A Dreamy Pink Morning From a Cozy Bedtime Moment to a Beautiful, Glamorous Transformation Made with seedance 2.5 Prompt: Create a cinematic 25-second dreamy ret…",
-      "promptFull": "Create a cinematic 25-second dreamy retro-pink fashion commercial set inside a cozy feminine bedroom. Everything has a soft pastel pink color palette, warm morning sunlight, vintage 90s aesthetic, floral wallpaper, pink bed, vanity mirror, cute retro telephone, pink accessories and soft curtains.\n\nScene 1: Wide overhead shot of a beautiful pink bedroom in warm sunlight, soft shadows falling across the bed, dreamy nostalgic atmosphere.\n\nScene 2: A young woman in a cute pastel-pink sleepwear outfit lies comfortably on the bed wearing a pink sleep mask, holding a vintage pink telephone. A pink tumbler sits beside her. Slow cinematic camera movement.\n\nScene 3: Close-up beauty shot of her face as she lifts the sleep mask slightly and talks on the phone, soft glowing skin, natural makeup, gentle expressions, shallow depth of field.\n\nScene 4: She gets out of bed and walks toward the vanity. Smooth tracking shot following her through the sunlit bedroom.\n\nScene 5: At the vintage vanity, she sits in front of a large oval mirror and gets ready, surrounded by perfumes, makeup, hair accessories and jewelry. Show elegant close-ups of her brushing her hair and applying makeup.\n\nScene 6: She looks toward the bedroom door, walks over and slowly peeks outside with a playful expression.\n\nScene 7: Final glamorous mirror shot: she is now fully dressed in a stylish pastel-pink outfit, standing confidently in front of the vanity mirror. Soft sunlight, elegant pose, dreamy romantic-commercial atmosphere.\n\nVisual style: ultra-realistic cinematic photography, pastel pink tones, warm natural sunlight, nostalgic 1990s aesthetic, soft film grain, dreamy glow, realistic skin texture, shallow depth of field, smooth camera movements, subtle lens flare, premium fashion commercial, highly detailed, 4K, consistent character and wardrobe throughout, no text, no watermark.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@noorlewisx",
-      "sourceUrl": "https://x.com/noorlewisx/status/2097545178013950280",
-      "sourcePublishedAt": "2026-09-09T04:38:35+00:00",
-      "heatScore": 59,
-      "weightedInteractions": 417,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/fb331c8dcc12.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/7a69c00b3274.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec",
-      "evidenceLevel": "L2",
-      "stabilityScore": 88,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 88.3
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "Grok Imagine"
-        ],
-        "latest": {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-cinematic-25-second-dreamy-retro-pink-fashion-commercial-set-inside-a-e3eaf841edec/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 88.3
-        }
-      }
     },
     {
       "slug": "seedance-image1-image-0442b9e3-3e54-49fa-95ab-1dd25868733f-hypersonic-soni-do-space-802acc820b62",
@@ -34257,6 +34285,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-15s-cinematic-fantasy-action-69629478b3c4",
+      "title": "火焰长矛英雄决战石巨像",
+      "summary": "From ruins to a giant showdown. Created with Seedance 2.5 on @WizstarAI AEpic fantasy action, dynamic combat, and cinematic visuals brought to life with AI. Try…",
+      "titleEn": "Flaming Spear Hero Battles the Stone Colossi",
+      "summaryEn": "From ruins to a giant showdown. Created with Seedance 2.5 on @WizstarAI AEpic fantasy action, dynamic combat, and cinematic visuals brought to life with AI. Try…",
+      "promptFull": "15s cinematic fantasy action. REFERENCE IMAGE 1 is the EXACT STORYBOARD. Follow its 20 frames, timing, shot order, camera angles, poses, actions, composition and transitions exactly. REFERENCE IMAGE 2 is ONLY the male character identity. Replace the female warrior in Image 1 with the exact male from Image 2. Preserve his face, wavy dark hair, full beard, skin tone, body proportions and black outfit. Keep the flaming spear, ruined fortress, cracked stone floor, fog and grey-blue cinematic lighting.\n\n00:00–00:00.6 F1: Hero jumps from above with flaming spear.\n00:00.6–00:01.2 F2: Hero lands in deep crouch, dust bursts.\n00:01.2–00:01.8 F3: Hero stands as stone golems appear.\n00:01.8–00:02.4 F4: Golems surround him; spear ready.\n00:02.4–00:03.0 F5: Hero makes first powerful spear swing.\n00:03.0–00:03.6 F6: Spear hits golem; sparks and rocks explode.\n00:03.6–00:04.2 F7: Hero spins, flaming trail, hits multiple golems.\n00:04.2–00:05.0 F8: Another golem falls among debris.\n00:05.0–00:05.8 F9: Hero pauses and sees larger threat.\n00:05.8–00:06.6 F10: Massive stone golem rises through fog.\n00:06.6–00:07.4 F11: Giant close-up, blue-white eyes glowing.\n00:07.4–00:08.2 F12: Hero faces giant, spear diagonal.\n00:08.2–00:09.0 F13: Giant steps toward hero.\n00:09.0–00:09.8 F14: Hero charges with spear raised.\n00:09.8–00:10.6 F15: Spear hits giant; huge orange explosion.\n00:10.6–00:11.4 F16: Giant staggers; rocks fly.\n00:11.4–00:12.2 F17: Giant collapses; dust spreads.\n00:12.2–00:13.0 F18: Hero stands in dust with burning spear.\n00:13.0–00:14.0 F19: ENORMOUS stone face emerges behind ruins; blue eyes ignite.\n00:14.0–00:15.0 F20: Final wide shot; hero faces colossal face.\n\nPRIORITY: Image 1 controls the complete video sequence and choreography. Image 2 controls ONLY male identity. Maintain exact identity, costume, weapon, environment, scale, lighting and geography. No female, extra heroes, modern objects, cartoon style, text, subtitles or watermark.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@Xaroon_x",
+      "sourceUrl": "https://x.com/Xaroon_x/status/2100595334833422793",
+      "sourcePublishedAt": "2026-09-17T14:38:49+00:00",
+      "heatScore": 36,
+      "weightedInteractions": 313,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/3213936a04bc.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/4f05b16f382b.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-15s-cinematic-fantasy-action-69629478b3c4",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-historical-dramatization-an-original-cinematic-reconstruction-inspired-by-the-f70171db6cd8",
       "title": "冲绳战场军医冒火救援伤兵",
       "summary": "OKINAWA, 1945 — THE MEDIC Generated with Seedance 2.5 Try it with prompt : 30 seconds | 16:9 | hyper-realistic historical war-film recreation | documentary real…",
@@ -34636,34 +34692,6 @@
           "finalScore": 80
         }
       }
-    },
-    {
-      "slug": "seedance-15s-cinematic-fantasy-action-69629478b3c4",
-      "title": "火焰长矛英雄决战石巨像",
-      "summary": "From ruins to a giant showdown. Created with Seedance 2.5 on @WizstarAI AEpic fantasy action, dynamic combat, and cinematic visuals brought to life with AI. Try…",
-      "titleEn": "Flaming Spear Hero Battles the Stone Colossi",
-      "summaryEn": "From ruins to a giant showdown. Created with Seedance 2.5 on @WizstarAI AEpic fantasy action, dynamic combat, and cinematic visuals brought to life with AI. Try…",
-      "promptFull": "15s cinematic fantasy action. REFERENCE IMAGE 1 is the EXACT STORYBOARD. Follow its 20 frames, timing, shot order, camera angles, poses, actions, composition and transitions exactly. REFERENCE IMAGE 2 is ONLY the male character identity. Replace the female warrior in Image 1 with the exact male from Image 2. Preserve his face, wavy dark hair, full beard, skin tone, body proportions and black outfit. Keep the flaming spear, ruined fortress, cracked stone floor, fog and grey-blue cinematic lighting.\n\n00:00–00:00.6 F1: Hero jumps from above with flaming spear.\n00:00.6–00:01.2 F2: Hero lands in deep crouch, dust bursts.\n00:01.2–00:01.8 F3: Hero stands as stone golems appear.\n00:01.8–00:02.4 F4: Golems surround him; spear ready.\n00:02.4–00:03.0 F5: Hero makes first powerful spear swing.\n00:03.0–00:03.6 F6: Spear hits golem; sparks and rocks explode.\n00:03.6–00:04.2 F7: Hero spins, flaming trail, hits multiple golems.\n00:04.2–00:05.0 F8: Another golem falls among debris.\n00:05.0–00:05.8 F9: Hero pauses and sees larger threat.\n00:05.8–00:06.6 F10: Massive stone golem rises through fog.\n00:06.6–00:07.4 F11: Giant close-up, blue-white eyes glowing.\n00:07.4–00:08.2 F12: Hero faces giant, spear diagonal.\n00:08.2–00:09.0 F13: Giant steps toward hero.\n00:09.0–00:09.8 F14: Hero charges with spear raised.\n00:09.8–00:10.6 F15: Spear hits giant; huge orange explosion.\n00:10.6–00:11.4 F16: Giant staggers; rocks fly.\n00:11.4–00:12.2 F17: Giant collapses; dust spreads.\n00:12.2–00:13.0 F18: Hero stands in dust with burning spear.\n00:13.0–00:14.0 F19: ENORMOUS stone face emerges behind ruins; blue eyes ignite.\n00:14.0–00:15.0 F20: Final wide shot; hero faces colossal face.\n\nPRIORITY: Image 1 controls the complete video sequence and choreography. Image 2 controls ONLY male identity. Maintain exact identity, costume, weapon, environment, scale, lighting and geography. No female, extra heroes, modern objects, cartoon style, text, subtitles or watermark.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@Xaroon_x",
-      "sourceUrl": "https://x.com/Xaroon_x/status/2100595334833422793",
-      "sourcePublishedAt": "2026-09-17T14:38:49+00:00",
-      "heatScore": 35,
-      "weightedInteractions": 313,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/3213936a04bc.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/4f05b16f382b.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-15s-cinematic-fantasy-action-69629478b3c4",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
     },
     {
       "slug": "seedance-a-cinematic-3d-pixar-style-animated-short-of-a-beautiful-young-woman-with-long-7a1efe5f0a2a",
@@ -35824,6 +35852,54 @@
       }
     },
     {
+      "slug": "seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979",
+      "title": "夜市追踪与窄巷脱身",
+      "summary": "One glance back. One sudden run. And nowhere to be seen. Created on Seedance 2.5 Prompt: Create a 30-second ultra-photorealistic live-action urban chase thrille…",
+      "titleEn": "Night Market Pursuit and Narrow-Alley Escape",
+      "summaryEn": "One glance back. One sudden run. And nowhere to be seen. Created on Seedance 2.5 Prompt: Create a 30-second ultra-photorealistic live-action urban chase thrille…",
+      "promptFull": "Create a 30-second ultra-photorealistic live-action urban chase thriller set in a crowded evening street market. A young woman realizes a stranger is following her, accelerates into a run, weaves naturally through pedestrians and food stalls, ducks behind a market stall, then suddenly changes direction and disappears into a narrow alley just before the follower arrives.\n\nShow realistic human biomechanics, acceleration, momentum, friction, center-of-mass shifts, crowd reactions, fabric and bag physics, realistic object interaction, and natural environmental movement. Use handheld close-ups, over-the-shoulder shots, low running angles, side tracking, a hidden perspective behind the stall, and a tight alley shot with realistic camera inertia and autofocus.\n\nUse only diegetic sound: footsteps, breathing, crowd chatter, vendors, bicycles, fabric movement, traffic, and echoing alley footsteps. Natural mixed market lighting, realistic shadows, reflections, depth of field, and motion blur. End on a locked-off shot of the empty alley as her footsteps fade away.\n\nNo CGI, animation, superhero movement, impossible parkour, teleportation, unrealistic crowd behavior, distorted anatomy, floating objects, weapons, gore, text, logos, or watermark.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@aiwithaly",
+      "sourceUrl": "https://x.com/aiwithaly/status/2100462425308901480",
+      "sourcePublishedAt": "2026-09-17T05:50:41+00:00",
+      "heatScore": 33,
+      "weightedInteractions": 321,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/763fcafad439.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/f7a5645d8360.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979",
+      "evidenceLevel": "L2",
+      "stabilityScore": 73,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "Grok Imagine",
+          "verdict": "degraded",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 73.2
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "Grok Imagine"
+        ],
+        "latest": {
+          "model": "Grok Imagine",
+          "verdict": "degraded",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 73.2
+        }
+      }
+    },
+    {
       "slug": "seedance-a-cinematic-30-second-short-film-photorealistic-korean-riverside-picnic-aesth-3b0868a31904",
       "title": "江畔野餐偷吃炸鸡的虎帽猫",
       "summary": "She said just eat the cat took that personally. Made with seedance 2.5 Prompt: A cinematic 30-second short film, photorealistic, Korean riverside picnic aesthet…",
@@ -36376,54 +36452,6 @@
       }
     },
     {
-      "slug": "seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979",
-      "title": "夜市追踪与窄巷脱身",
-      "summary": "One glance back. One sudden run. And nowhere to be seen. Created on Seedance 2.5 Prompt: Create a 30-second ultra-photorealistic live-action urban chase thrille…",
-      "titleEn": "Night Market Pursuit and Narrow-Alley Escape",
-      "summaryEn": "One glance back. One sudden run. And nowhere to be seen. Created on Seedance 2.5 Prompt: Create a 30-second ultra-photorealistic live-action urban chase thrille…",
-      "promptFull": "Create a 30-second ultra-photorealistic live-action urban chase thriller set in a crowded evening street market. A young woman realizes a stranger is following her, accelerates into a run, weaves naturally through pedestrians and food stalls, ducks behind a market stall, then suddenly changes direction and disappears into a narrow alley just before the follower arrives.\n\nShow realistic human biomechanics, acceleration, momentum, friction, center-of-mass shifts, crowd reactions, fabric and bag physics, realistic object interaction, and natural environmental movement. Use handheld close-ups, over-the-shoulder shots, low running angles, side tracking, a hidden perspective behind the stall, and a tight alley shot with realistic camera inertia and autofocus.\n\nUse only diegetic sound: footsteps, breathing, crowd chatter, vendors, bicycles, fabric movement, traffic, and echoing alley footsteps. Natural mixed market lighting, realistic shadows, reflections, depth of field, and motion blur. End on a locked-off shot of the empty alley as her footsteps fade away.\n\nNo CGI, animation, superhero movement, impossible parkour, teleportation, unrealistic crowd behavior, distorted anatomy, floating objects, weapons, gore, text, logos, or watermark.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@aiwithaly",
-      "sourceUrl": "https://x.com/aiwithaly/status/2100462425308901480",
-      "sourcePublishedAt": "2026-09-17T05:50:41+00:00",
-      "heatScore": 32,
-      "weightedInteractions": 321,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/763fcafad439.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/f7a5645d8360.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979",
-      "evidenceLevel": "L2",
-      "stabilityScore": 73,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "Grok Imagine",
-          "verdict": "degraded",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 73.2
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "Grok Imagine"
-        ],
-        "latest": {
-          "model": "Grok Imagine",
-          "verdict": "degraded",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-live-action-urban-chase-thriller-set-in-623df1759979/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 73.2
-        }
-      }
-    },
-    {
       "slug": "seedance-create-a-17-18-second-cinematic-fantasy-martial-arts-action-sequence-in-a-vast-53814d0d83b4",
       "title": "银发剑客沙海御风决战",
       "summary": "This looks straight out of a Hollywood production The crazy part? You don’t need a massive budget or an entire VFX studio anymore just a powerful idea, the righ…",
@@ -36887,54 +36915,6 @@
       }
     },
     {
-      "slug": "iamahmedfaraz66-seedance-ai-c5e754c28fb7",
-      "title": "Seedance 2.5 十五秒五镜头人物短片",
-      "summary": "Seedance 2.5 Prompt 15-sec Seedance prompt — 5 shots Character/style: Young Korean woman, 24, naturally attractive, real",
-      "titleEn": "Seedance 2.5 Fifteen-Second Five-Shot Character Short",
-      "summaryEn": "Seedance 2.5 Prompt 15-sec Seedance prompt — 5 shots Character/style: Young Korean woman, 24, naturally attractive, real",
-      "promptFull": "Seedance 2.5 \n\nPrompt\n15-sec Seedance prompt — 5 shots\n\nCharacter/style: Young Korean woman, 24, naturally attractive, realistic skin, long dark hair loosely tied back, minimal makeup. Loose cream cardigan, white T-shirt, blue jeans, and silver necklace. Cozy Seoul apartment, warm natural light. Preserve exact identity, outfit, hairstyle, and facial features across all shots. Authentic early-2000s MiniDV: 4:3, handheld shake, slight autofocus hunting, tape grain/compression, imperfect exposure, natural motion. No cinematic polish.\n\nSHOT 1 — 0:00–0:03\nWide MiniDV shot. She walks into frame, notices the camera, fixes her hair and cardigan, then looks into the lens with a shy smile and prepares to pose.\nSHOT 2 — 0:03–0:06\nCut closer. She poses deliberately for a photo, tilting her head and smiling sweetly. After a moment, she struggles to keep a straight face and looks away.\n\nSHOT 3 — 0:06–0:09\nDifferent handheld angle. She tries to compose herself, presses her lips together, then accidentally lets out a tiny laugh. She looks down, embarrassed.\nSHOT 4 — 0:09–0:12\nCut back wider. She makes one final serious pose, holds it for half a second, then completely bursts out laughing. She covers her mouth and bends forward slightly.\n\nSHOT 5 — 0:12–0:15\nCloser shot. Still laughing, she shakes her head and gives up posing. She smiles directly at the camera, walks toward it, and reaches for the lens. Her hand covers the camera.\nCUT TO BLACK at 15 seconds. Keep the laughter spontaneous and natural, with consistent character appearance throughout.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@iamahmedfaraz66",
-      "sourceUrl": "https://x.com/iamahmedfaraz66/status/2089683226696577531",
-      "sourcePublishedAt": "2026-08-18T11:58:00+00:00",
-      "heatScore": 32,
-      "weightedInteractions": 275,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/5ae4c40a6b8e.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/b122548113a6.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/iamahmedfaraz66-seedance-ai-c5e754c28fb7",
-      "evidenceLevel": "L2",
-      "stabilityScore": 81,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/iamahmedfaraz66-seedance-ai-c5e754c28fb7/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 80.9
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/iamahmedfaraz66-seedance-ai-c5e754c28fb7/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 80.9
-        }
-      }
-    },
-    {
       "slug": "seedance-made-with-seedance-2-5-46446d7eafc4",
       "title": "晨光卧室里的母子拥抱",
       "summary": "Made with seedance 2.5 Prompt 👇 Create a heartwarming cinematic 3D animated video of a young mother and her adorable toddler boy resting together on a cozy bed…",
@@ -37251,6 +37231,34 @@
       }
     },
     {
+      "slug": "seedance-create-a-hyper-realistic-cinematic-action-sequence-on-a-bright-urban-road-in-da-7d6b917b4327",
+      "title": "未来载具变形垃圾车躲过追捕",
+      "summary": "Ideas hit different when AI brings them to life. Created with Seedance 2.5 for @WizstarAI Cinematic visuals, smooth motion, limitless creativity. Try your's and…",
+      "titleEn": "Futuristic Vehicle Transforms into a Garbage Truck to Evade Police",
+      "summaryEn": "Ideas hit different when AI brings them to life. Created with Seedance 2.5 for @WizstarAI Cinematic visuals, smooth motion, limitless creativity. Try your's and…",
+      "promptFull": "Create a hyper-realistic cinematic action sequence on a bright urban road in daytime. Clean streets, light traffic, realistic buildings, natural daylight.\n\nIMPORTANT: Use Reference Image 1 ONLY for the male character. Preserve his exact face, eyes, nose, lips, jawline, hairstyle and skin tone throughout. No face morphing or identity drift.\n\nOpen with a tight close-up of a sleek angular metallic futuristic vehicle speeding forward. Sudden gunfire erupts from off-screen; NO SHOOTERS are visible. Bullets hit the body and ricochet with sharp sparks.\n\nCamera rapidly pulls back to reveal the full vehicle. Police sirens grow louder.\n\nWITHOUT slowing down, the vehicle begins a realistic mechanical transformation while moving. Metallic panels slide, split, fold and reconfigure. Smooth surfaces become dirty, dented, scratched, rusted and uneven. The aerodynamic body becomes rough and boxy. No magic or teleportation. Within seconds it transforms into a grimy dumpster-style garbage truck blending naturally into the street.\n\nThe truck hard-brakes and performs a sharp 180-degree skid turn. Tires screech; dust kicks up. It settles into roadside parking.\n\nCUT TO: Police vehicles rush past at high speed with sirens and lights, completely missing the disguised truck.\n\nIn the foreground, the SAME MALE CHARACTER FROM REFERENCE IMAGE 1 casually loads garbage into the truck. Dress him as a garbage-truck worker while keeping his exact identity and face. He pauses, watches the police pass, turns toward camera and gives a subtle confident wink.\n\nCamera gently pushes in. Sirens fade into city ambience.\n\nFINAL: Hold after the wink, then smoothly FADE TO BLACK. On the fully black screen, centered clean white text slowly fades in: “Wizstar AI”. Hold, then end.\n\nSTYLE: Photorealistic, premium Hollywood action, realistic VFX, natural physics.\n\nNEGATIVE: No shooters, extra characters, identity change, face distortion, cartoon/anime, random cuts, subtitles, watermark, logos.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@Xaroon_x",
+      "sourceUrl": "https://x.com/Xaroon_x/status/2099012948232483096",
+      "sourcePublishedAt": "2026-09-13T05:50:59+00:00",
+      "heatScore": 31,
+      "weightedInteractions": 313,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/b2e32764ed8f.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/1b3a14cc3b8b.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-hyper-realistic-cinematic-action-sequence-on-a-bright-urban-road-in-da-7d6b917b4327",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-15-second-ultra-realistic-live-water-game-show-scene-ad357b3bb052",
       "title": "水上闯关决胜前意外落水",
       "summary": "She was one step away from victory… then the water had other plans.... 😭 I created this with Seedance 2.5 on @budgetpixel Prompt : 15-Second Ultra-Realistic Li…",
@@ -37420,6 +37428,54 @@
           "testedAt": "2026-10-02T16:36:53.734+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/seedance-magic-pen-beach-boardwalk-vlog-15-seconds-vertical-9-16-ea4714e1706f/video-grok-imagine-20261002-phase1/generated.mp4",
           "finalScore": 78.2
+        }
+      }
+    },
+    {
+      "slug": "iamahmedfaraz66-seedance-ai-c5e754c28fb7",
+      "title": "Seedance 2.5 十五秒五镜头人物短片",
+      "summary": "Seedance 2.5 Prompt 15-sec Seedance prompt — 5 shots Character/style: Young Korean woman, 24, naturally attractive, real",
+      "titleEn": "Seedance 2.5 Fifteen-Second Five-Shot Character Short",
+      "summaryEn": "Seedance 2.5 Prompt 15-sec Seedance prompt — 5 shots Character/style: Young Korean woman, 24, naturally attractive, real",
+      "promptFull": "Seedance 2.5 \n\nPrompt\n15-sec Seedance prompt — 5 shots\n\nCharacter/style: Young Korean woman, 24, naturally attractive, realistic skin, long dark hair loosely tied back, minimal makeup. Loose cream cardigan, white T-shirt, blue jeans, and silver necklace. Cozy Seoul apartment, warm natural light. Preserve exact identity, outfit, hairstyle, and facial features across all shots. Authentic early-2000s MiniDV: 4:3, handheld shake, slight autofocus hunting, tape grain/compression, imperfect exposure, natural motion. No cinematic polish.\n\nSHOT 1 — 0:00–0:03\nWide MiniDV shot. She walks into frame, notices the camera, fixes her hair and cardigan, then looks into the lens with a shy smile and prepares to pose.\nSHOT 2 — 0:03–0:06\nCut closer. She poses deliberately for a photo, tilting her head and smiling sweetly. After a moment, she struggles to keep a straight face and looks away.\n\nSHOT 3 — 0:06–0:09\nDifferent handheld angle. She tries to compose herself, presses her lips together, then accidentally lets out a tiny laugh. She looks down, embarrassed.\nSHOT 4 — 0:09–0:12\nCut back wider. She makes one final serious pose, holds it for half a second, then completely bursts out laughing. She covers her mouth and bends forward slightly.\n\nSHOT 5 — 0:12–0:15\nCloser shot. Still laughing, she shakes her head and gives up posing. She smiles directly at the camera, walks toward it, and reaches for the lens. Her hand covers the camera.\nCUT TO BLACK at 15 seconds. Keep the laughter spontaneous and natural, with consistent character appearance throughout.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@iamahmedfaraz66",
+      "sourceUrl": "https://x.com/iamahmedfaraz66/status/2089683226696577531",
+      "sourcePublishedAt": "2026-08-18T11:58:00+00:00",
+      "heatScore": 31,
+      "weightedInteractions": 275,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/5ae4c40a6b8e.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/b122548113a6.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/iamahmedfaraz66-seedance-ai-c5e754c28fb7",
+      "evidenceLevel": "L2",
+      "stabilityScore": 81,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/iamahmedfaraz66-seedance-ai-c5e754c28fb7/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 80.9
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/iamahmedfaraz66-seedance-ai-c5e754c28fb7/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 80.9
         }
       }
     },
@@ -37761,34 +37817,6 @@
       }
     },
     {
-      "slug": "seedance-create-a-hyper-realistic-cinematic-action-sequence-on-a-bright-urban-road-in-da-7d6b917b4327",
-      "title": "未来载具变形垃圾车躲过追捕",
-      "summary": "Ideas hit different when AI brings them to life. Created with Seedance 2.5 for @WizstarAI Cinematic visuals, smooth motion, limitless creativity. Try your's and…",
-      "titleEn": "Futuristic Vehicle Transforms into a Garbage Truck to Evade Police",
-      "summaryEn": "Ideas hit different when AI brings them to life. Created with Seedance 2.5 for @WizstarAI Cinematic visuals, smooth motion, limitless creativity. Try your's and…",
-      "promptFull": "Create a hyper-realistic cinematic action sequence on a bright urban road in daytime. Clean streets, light traffic, realistic buildings, natural daylight.\n\nIMPORTANT: Use Reference Image 1 ONLY for the male character. Preserve his exact face, eyes, nose, lips, jawline, hairstyle and skin tone throughout. No face morphing or identity drift.\n\nOpen with a tight close-up of a sleek angular metallic futuristic vehicle speeding forward. Sudden gunfire erupts from off-screen; NO SHOOTERS are visible. Bullets hit the body and ricochet with sharp sparks.\n\nCamera rapidly pulls back to reveal the full vehicle. Police sirens grow louder.\n\nWITHOUT slowing down, the vehicle begins a realistic mechanical transformation while moving. Metallic panels slide, split, fold and reconfigure. Smooth surfaces become dirty, dented, scratched, rusted and uneven. The aerodynamic body becomes rough and boxy. No magic or teleportation. Within seconds it transforms into a grimy dumpster-style garbage truck blending naturally into the street.\n\nThe truck hard-brakes and performs a sharp 180-degree skid turn. Tires screech; dust kicks up. It settles into roadside parking.\n\nCUT TO: Police vehicles rush past at high speed with sirens and lights, completely missing the disguised truck.\n\nIn the foreground, the SAME MALE CHARACTER FROM REFERENCE IMAGE 1 casually loads garbage into the truck. Dress him as a garbage-truck worker while keeping his exact identity and face. He pauses, watches the police pass, turns toward camera and gives a subtle confident wink.\n\nCamera gently pushes in. Sirens fade into city ambience.\n\nFINAL: Hold after the wink, then smoothly FADE TO BLACK. On the fully black screen, centered clean white text slowly fades in: “Wizstar AI”. Hold, then end.\n\nSTYLE: Photorealistic, premium Hollywood action, realistic VFX, natural physics.\n\nNEGATIVE: No shooters, extra characters, identity change, face distortion, cartoon/anime, random cuts, subtitles, watermark, logos.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@Xaroon_x",
-      "sourceUrl": "https://x.com/Xaroon_x/status/2099012948232483096",
-      "sourcePublishedAt": "2026-09-13T05:50:59+00:00",
-      "heatScore": 30,
-      "weightedInteractions": 313,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/b2e32764ed8f.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/1b3a14cc3b8b.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-hyper-realistic-cinematic-action-sequence-on-a-bright-urban-road-in-da-7d6b917b4327",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
       "slug": "seedance-create-a-30-second-ultra-realistic-4k-cinematic-winter-travel-vlog-in-russia-a77fdcb20b8c",
       "title": "俄罗斯冰雪城市冬日旅行",
       "summary": "What if your imagination looked like a blockbuster? Seedance 2.5 on @WizstarAI is turning impossible ideas into stunning cinematic reality. You can try it too, …",
@@ -37843,6 +37871,54 @@
       "provenanceVerified": true,
       "retests": [],
       "retestSummary": null
+    },
+    {
+      "slug": "seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e",
+      "title": "牧场女孩从清晨劳作到黄昏骑行",
+      "summary": "Sunrise, saddle, and hard work beneath the Western sky. Created on seedance 2.5 Prompt: Create a 30-second ultra-photorealistic American ranch lifestyle vlog fo…",
+      "titleEn": "A Ranch Woman's Working Day from Sunrise to Sunset",
+      "summaryEn": "Sunrise, saddle, and hard work beneath the Western sky. Created on seedance 2.5 Prompt: Create a 30-second ultra-photorealistic American ranch lifestyle vlog fo…",
+      "promptFull": "Create a 30-second ultra-photorealistic American ranch lifestyle vlog following the same young ranch woman through one authentic working day, from sunrise to sunset. Begin with her opening the barn and feeding horses, then repairing a wooden fence before saddling a horse and riding across open Western fields.\n\nShow a genuine working ranch with weathered barns, horse paddocks, hay, dirt paths, wooden fences, pickup trucks, green fields and distant hills. Keep the character, horse, clothing and ranch environment perfectly consistent.\n\nCapture realistic horse behavior, riding biomechanics, hoof impacts, dust, grass movement, leather tack, feed, wood, hammer strikes and natural sunlight. Use handheld 2026 documentary-vlog cinematography with close-ups, wide ranch views, realistic autofocus, subtle camera shake and a smooth golden-hour ride.\n\nNatural diegetic audio only: horses, birds, wind, barn sounds, hoofbeats, tools, leather and insects. Short synchronized American English dialogue. No music, narration, subtitles, CGI, artificial movement, impossible physics, logos or watermark.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@aiwithaly",
+      "sourceUrl": "https://x.com/aiwithaly/status/2097917075176178101",
+      "sourcePublishedAt": "2026-09-10T05:16:22+00:00",
+      "heatScore": 30,
+      "weightedInteractions": 319,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/4dda16f89715.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/4a1707106d38.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e",
+      "evidenceLevel": "L2",
+      "stabilityScore": 83,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 83.3
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "Grok Imagine"
+        ],
+        "latest": {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 83.3
+        }
+      }
     },
     {
       "slug": "seedance-14-77-9-16-576-1024-30fps-de6ac984ad6a",
@@ -38325,54 +38401,6 @@
           "testedAt": "2026-10-03T13:11:19.983+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-live-action-travel-vlog-about-a-young-w-9b919e31ef80/video-grok-imagine-20261003-phase1/generated.mp4",
           "finalScore": 79.5
-        }
-      }
-    },
-    {
-      "slug": "seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e",
-      "title": "牧场女孩从清晨劳作到黄昏骑行",
-      "summary": "Sunrise, saddle, and hard work beneath the Western sky. Created on seedance 2.5 Prompt: Create a 30-second ultra-photorealistic American ranch lifestyle vlog fo…",
-      "titleEn": "A Ranch Woman's Working Day from Sunrise to Sunset",
-      "summaryEn": "Sunrise, saddle, and hard work beneath the Western sky. Created on seedance 2.5 Prompt: Create a 30-second ultra-photorealistic American ranch lifestyle vlog fo…",
-      "promptFull": "Create a 30-second ultra-photorealistic American ranch lifestyle vlog following the same young ranch woman through one authentic working day, from sunrise to sunset. Begin with her opening the barn and feeding horses, then repairing a wooden fence before saddling a horse and riding across open Western fields.\n\nShow a genuine working ranch with weathered barns, horse paddocks, hay, dirt paths, wooden fences, pickup trucks, green fields and distant hills. Keep the character, horse, clothing and ranch environment perfectly consistent.\n\nCapture realistic horse behavior, riding biomechanics, hoof impacts, dust, grass movement, leather tack, feed, wood, hammer strikes and natural sunlight. Use handheld 2026 documentary-vlog cinematography with close-ups, wide ranch views, realistic autofocus, subtle camera shake and a smooth golden-hour ride.\n\nNatural diegetic audio only: horses, birds, wind, barn sounds, hoofbeats, tools, leather and insects. Short synchronized American English dialogue. No music, narration, subtitles, CGI, artificial movement, impossible physics, logos or watermark.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@aiwithaly",
-      "sourceUrl": "https://x.com/aiwithaly/status/2097917075176178101",
-      "sourcePublishedAt": "2026-09-10T05:16:22+00:00",
-      "heatScore": 29,
-      "weightedInteractions": 319,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/4dda16f89715.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/4a1707106d38.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e",
-      "evidenceLevel": "L2",
-      "stabilityScore": 83,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 83.3
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "Grok Imagine"
-        ],
-        "latest": {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-american-ranch-lifestyle-vlog-following-8c714f97866e/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 83.3
         }
       }
     },
@@ -40999,34 +41027,6 @@
       "retestSummary": null
     },
     {
-      "slug": "seedance-is-the-only-reference-for-the-main-character-1c1e9dd8e18b",
-      "title": "辣妹叼着吐司慌乱飞行通勤",
-      "summary": "The superwoman Made with Seedance 2.5 on ImagineArt Prompt: @image1 is the ONLY reference for the main character. It defines her identity — preserve her exact f…",
-      "titleEn": "Gyaru's Chaotic Flying Commute with Toast",
-      "summaryEn": "The superwoman Made with Seedance 2.5 on ImagineArt Prompt: @image1 is the ONLY reference for the main character. It defines her identity — preserve her exact f…",
-      "promptFull": "@image1  is the ONLY reference for the main character. It defines her identity — preserve her exact face, makeup, and voluminous dark-brown spiral-curl hair in every shot — and it defines the design of her outfit: sheer light-blue off-shoulder top, long light-blue scarf, silver star necklace, white lace ruffled miniskirt, white lace tights, dalmatian-print leg warmers with blue bows, chunky black-and-white platform shoes. WHEN she wears this outfit is set only by the wardrobe timeline below. Do not use the sheet's white studio background, panel layout, or neutral standing poses. The same single woman appears throughout — no identity drift, no second copy of her.\n\nWARDROBE TIMELINE: 0–2 sec — rumpled plain pajamas, curls extra messy from sleep, no accessories. 2–6 sec — she dresses during the mirror timelapse described below. From 6 sec to the end — the exact complete outfit from @Image 1, unchanged.\n\nCreate a chaotic 30-second Japanese live-action comedy video. Fast and physical, no dead time, rapid cuts and dynamic camera movement. All dialogue is Japanese only, and only she speaks — no other on-screen mouth ever syncs to any voice. Her voice is cute, high-pitched and bright.\n\nSTYLE: Warm faded early-digital handheld footage with low-saturation color, soft focus, mild noise, slightly blown highlights and candid movement. No timestamp, date stamp or UI overlays. Not modern crisp digital. Speed changes exist ONLY in the two designated timelapse segments (2–6 sec and 20–23 sec); no slow motion anywhere, no speed ramps anywhere else.\n\nFLIGHT RULES: Her flight is played as physical and live-action. Every takeoff has a visible crouch, recoil and downdraft that shoves nearby objects; wind constantly drags her scarf, skirt and curls; landings carry real impact through her legs. She flies clumsily, like a new driver. No glowing aura, no energy effects, no cape, no superhero costume, no named superhero reference.\n\nSOUND: Playful upbeat Japanese gyaru dance-pop begins at the first frame and continues throughout. Sync cuts, the alarm clock, wardrobe snaps, the takeoff downdraft, whipping wind, flapping laundry, crow caws, train rumble, drone buzz, rain patter, landing impact and her footsteps to the beat. No silent sections.\n\nSETTING: A small messy Japanese bedroom with a bed, an alarm clock, a full-length mirror and clothes piled around; a slice of toast on a plate by the door. Outside: a Japanese residential street with laundry lines hung with white sheets, power lines, then a downtown district of office buildings, an elevated commuter train line, one small delivery drone, one crow, one small grey rain cloud, and a station square with ordinary Japanese pedestrians whose faces and outfits all differ. Japanese signage stays in the background.\n\n00:00–00:02 — WAKE-UP\nExtreme close-up of her eye snapping open under messy curls. She bolts upright in bed, grabs the alarm clock, stares at it and gasps. She kicks the blanket off. 00:02–00:06 — DRESSING TIMELAPSE\nLocked-off camera facing the full-length mirror. The room and the mirror frame stay pin-sharp and completely motionless — nothing in the background moves. Only she moves, in fast-forward with slight motion trails: pajamas off, top on, skirt on, scarf thrown, leg warmers yanked up, shoes buckled, necklace on, bag slung across. At 5.5 seconds the speed snaps back to normal with no ramp: she stands fully dressed in the exact @Image 1 outfit, jams the slice of toast in her mouth and strikes a quick check pose.\n\n00:06–00:08 — TAKEOFF\nOn the front step she crouches deep, then launches vertically like a rocket, toast still in her mouth, mumbling through it: 「いってきま〜す！」 The downdraft knocks over a potted plant and sets the laundry flapping.\n\n00:08–00:11 — LOW-ALTITUDE OBSTACLES",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@im_shahid7",
-      "sourceUrl": "https://x.com/im_shahid7/status/2096105857402699891",
-      "sourcePublishedAt": "2026-09-05T05:19:14+00:00",
-      "heatScore": 21,
-      "weightedInteractions": 218,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/c2674c674857.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/15ff3e55b62d.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-is-the-only-reference-for-the-main-character-1c1e9dd8e18b",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
       "slug": "seedance-cinematic-19-second-commercial-ad-for-a-luxury-perfume-142bf48ed0d2",
       "title": "暗蓝香水瓶雾光广告",
       "summary": "Luxury in every detail A cinematic fragrance experience crafted to leave a lasting impression. Made With Seedance 2.5 Prompt: Cinematic 19-second commercial ad …",
@@ -41121,6 +41121,34 @@
           "finalScore": 78
         }
       }
+    },
+    {
+      "slug": "seedance-is-the-only-reference-for-the-main-character-1c1e9dd8e18b",
+      "title": "辣妹叼着吐司慌乱飞行通勤",
+      "summary": "The superwoman Made with Seedance 2.5 on ImagineArt Prompt: @image1 is the ONLY reference for the main character. It defines her identity — preserve her exact f…",
+      "titleEn": "Gyaru's Chaotic Flying Commute with Toast",
+      "summaryEn": "The superwoman Made with Seedance 2.5 on ImagineArt Prompt: @image1 is the ONLY reference for the main character. It defines her identity — preserve her exact f…",
+      "promptFull": "@image1  is the ONLY reference for the main character. It defines her identity — preserve her exact face, makeup, and voluminous dark-brown spiral-curl hair in every shot — and it defines the design of her outfit: sheer light-blue off-shoulder top, long light-blue scarf, silver star necklace, white lace ruffled miniskirt, white lace tights, dalmatian-print leg warmers with blue bows, chunky black-and-white platform shoes. WHEN she wears this outfit is set only by the wardrobe timeline below. Do not use the sheet's white studio background, panel layout, or neutral standing poses. The same single woman appears throughout — no identity drift, no second copy of her.\n\nWARDROBE TIMELINE: 0–2 sec — rumpled plain pajamas, curls extra messy from sleep, no accessories. 2–6 sec — she dresses during the mirror timelapse described below. From 6 sec to the end — the exact complete outfit from @Image 1, unchanged.\n\nCreate a chaotic 30-second Japanese live-action comedy video. Fast and physical, no dead time, rapid cuts and dynamic camera movement. All dialogue is Japanese only, and only she speaks — no other on-screen mouth ever syncs to any voice. Her voice is cute, high-pitched and bright.\n\nSTYLE: Warm faded early-digital handheld footage with low-saturation color, soft focus, mild noise, slightly blown highlights and candid movement. No timestamp, date stamp or UI overlays. Not modern crisp digital. Speed changes exist ONLY in the two designated timelapse segments (2–6 sec and 20–23 sec); no slow motion anywhere, no speed ramps anywhere else.\n\nFLIGHT RULES: Her flight is played as physical and live-action. Every takeoff has a visible crouch, recoil and downdraft that shoves nearby objects; wind constantly drags her scarf, skirt and curls; landings carry real impact through her legs. She flies clumsily, like a new driver. No glowing aura, no energy effects, no cape, no superhero costume, no named superhero reference.\n\nSOUND: Playful upbeat Japanese gyaru dance-pop begins at the first frame and continues throughout. Sync cuts, the alarm clock, wardrobe snaps, the takeoff downdraft, whipping wind, flapping laundry, crow caws, train rumble, drone buzz, rain patter, landing impact and her footsteps to the beat. No silent sections.\n\nSETTING: A small messy Japanese bedroom with a bed, an alarm clock, a full-length mirror and clothes piled around; a slice of toast on a plate by the door. Outside: a Japanese residential street with laundry lines hung with white sheets, power lines, then a downtown district of office buildings, an elevated commuter train line, one small delivery drone, one crow, one small grey rain cloud, and a station square with ordinary Japanese pedestrians whose faces and outfits all differ. Japanese signage stays in the background.\n\n00:00–00:02 — WAKE-UP\nExtreme close-up of her eye snapping open under messy curls. She bolts upright in bed, grabs the alarm clock, stares at it and gasps. She kicks the blanket off. 00:02–00:06 — DRESSING TIMELAPSE\nLocked-off camera facing the full-length mirror. The room and the mirror frame stay pin-sharp and completely motionless — nothing in the background moves. Only she moves, in fast-forward with slight motion trails: pajamas off, top on, skirt on, scarf thrown, leg warmers yanked up, shoes buckled, necklace on, bag slung across. At 5.5 seconds the speed snaps back to normal with no ramp: she stands fully dressed in the exact @Image 1 outfit, jams the slice of toast in her mouth and strikes a quick check pose.\n\n00:06–00:08 — TAKEOFF\nOn the front step she crouches deep, then launches vertically like a rocket, toast still in her mouth, mumbling through it: 「いってきま〜す！」 The downdraft knocks over a potted plant and sets the laundry flapping.\n\n00:08–00:11 — LOW-ALTITUDE OBSTACLES",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@im_shahid7",
+      "sourceUrl": "https://x.com/im_shahid7/status/2096105857402699891",
+      "sourcePublishedAt": "2026-09-05T05:19:14+00:00",
+      "heatScore": 20,
+      "weightedInteractions": 218,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/c2674c674857.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/15ff3e55b62d.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-is-the-only-reference-for-the-main-character-1c1e9dd8e18b",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
     },
     {
       "slug": "mrdejie-seedance-ai-79dd031828c7",
@@ -41692,7 +41720,7 @@
       "creator": "@johnAGI168",
       "sourceUrl": "https://x.com/johnAGI168/status/2091182791467684197",
       "sourcePublishedAt": "2026-08-22T15:16:44+00:00",
-      "heatScore": 12,
+      "heatScore": 11,
       "weightedInteractions": 81,
       "mediaType": "video",
       "mediaUrl": "https://media.goodcase.ai/cases/8476e6827a3f.mp4",
