@@ -1,6 +1,6 @@
 # Case evidence · Pets and animals as the lead
 
-27 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
+29 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
 
 Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
@@ -60,7 +60,19 @@ He stands up, waves one paw at the camera with a gentle smile, and says:
 The camera naturally lowers a little as he walks further along the path beside the stream.
 ```
 
-## E3 · A Cat's Cozy Day Filmed as a Selfie Vlog
+## E3 · A small rooster leaves giant tracks on wet concrete
+
+- Seedance 2.5 · creator: @Ambani_Wessley · heat: 87
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-small-rooster-walks-on-wet-concrete-leaving-giant-chicken-tracks-25b16f13a3fb) · [finished media](https://media.goodcase.ai/cases/4f0fa1f89cf3.mp4) · [poster](https://media.goodcase.ai/cases/6f8b5d0e802a.jpg) · [original source](https://x.com/Ambani_Wessley/status/2120560736804245591)
+- Summary: A rooster walked across my fresh cement and left the biggest chicken tracks I've ever seen 💀 Made this with Pika" "Seedance 2.5 4K. Look at the cement texture …
+
+```text
+"a small rooster walks on wet concrete leaving giant chicken tracks"
+
+Try it here 👉 https://t.co/JoRJCS9cUz
+```
+
+## E4 · A Cat's Cozy Day Filmed as a Selfie Vlog
 
 - Seedance 2.5 · creator: @ZaraIrahh · heat: 85 · stability: 70
 - Evidence: [GoodCase](https://goodcase.ai/cases/zarairahh-seedance-ai-f89372941867) · [finished media](https://media.goodcase.ai/media/video/zarairahh-seedance-ai-f89372941867.mp4) · [poster](https://media.goodcase.ai/media/poster/zarairahh-seedance-ai-f89372941867.jpg) · [original source](https://x.com/ZaraIrahh/status/2091385137133219971)
@@ -171,7 +183,7 @@ Abso
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E4 · Cats Chasing via Red Mini Motorcycle
+## E5 · Cats Chasing via Red Mini Motorcycle
 
 - Seedance 2.0 · creator: @Just_sharon7 · heat: 78 · stability: 89
 - Evidence: [GoodCase](https://goodcase.ai/cases/cats-chasing-via-red-mini-motorcycle) · [finished media](https://media.goodcase.ai/cases/4131aa7f425e.mp4) · [poster](https://media.goodcase.ai/cases/80df57bc40f6.jpg) · [original source](https://x.com/Just_sharon7/status/2084901309988425731)
@@ -181,7 +193,7 @@ Abso
 A highly realistic cinematic shot filmed from inside a moving car looking out the side window, capturing two cats riding a small red mini motorcycle on a suburban road. An orange tabby cat is driving, gripping the handlebars with both front paws, mouth open in a surprised or determined expression, ears slightly back from the wind. Behind it, a fluffy pure white cat is perched as a passenger, holding up a shiny empty metal food bowl with one paw while the other rests for balance, mouth wide open as if meowing or yelling. The motorcycle is a compact red mini bike with a visible headlight, black tires, and a small license plate area. Background shows a typical American suburban street with houses, trees, power lines, a concrete barrier, other cars passing, and a partly cloudy sky. Dynamic motion blur on the background to convey speed, natural daylight, humorous and absurd vibe.
 ```
 
-## E5 · Underwater Animal Orchestra
+## E6 · Underwater Animal Orchestra
 
 - Seedance 2.5 · creator: @thisismariaa25 · heat: 73 · stability: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/underwater-animal-orchestra) · [finished media](https://media.goodcase.ai/media/video/underwater-animal-orchestra.mp4) · [poster](https://media.goodcase.ai/cases/650742381d92.jpg) · [original source](https://x.com/thisismariaa25/status/2087112692809060493)
@@ -191,7 +203,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
 ```
 
-## E6 · A Husky Meets Two Rabbits in Snowy Mountains at Sunset
+## E7 · A Husky Meets Two Rabbits in Snowy Mountains at Sunset
 
 - Seedance 2.5 · creator: @RizwanAly07 · heat: 71
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-the-most-unexpected-friendship-in-the-snow-fc70546ac916) · [finished media](https://media.goodcase.ai/cases/cbe8aa2d79b8.mp4) · [poster](https://media.goodcase.ai/cases/0d95cc091f2c.jpg) · [original source](https://x.com/RizwanAly07/status/2110654938472952253)
@@ -241,7 +253,7 @@ No cartoon appearance, artificial CGI look, distorted anatomy, duplicated animal
 Maintain consistent animal appearances throughout the entire video.
 ```
 
-## E7 · Woman rescues a rain-soaked kitten, then they share spaghetti
+## E8 · Woman rescues a rain-soaked kitten, then they share spaghetti
 
 - Seedance 2.5 · creator: @Aiwithmaha · heat: 69
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-emotional-short-film-in-vertical-9-020b16110b31) · [finished media](https://media.goodcase.ai/cases/184bd993e72a.mp4) · [poster](https://media.goodcase.ai/cases/9568bce8bc64.jpg) · [original source](https://x.com/Aiwithmaha/status/2118903281280020855)
@@ -249,14 +261,4 @@ Maintain consistent animal appearances throughout the entire video.
 
 ```text
 Create a 30-second ultra-realistic cinematic emotional short film in vertical 9:16 format. A young woman wearing a black outfit is cooking delicious spaghetti in her modern kitchen, gently stirring the pasta in a pan over a blue flame. Suddenly, she notices heavy rain falling outside her window and sees a tiny orange-and-white kitten sitting alone in the cold rain. She immediately leaves her cooking, grabs an umbrella, and rushes outside to rescue the helpless kitten. She carefully picks up the frightened, wet kitten and brings it safely inside her warm home. She gently wraps the little kitten in a soft pink towel and lovingly dries its wet fur. Next, she prepares a small pink food bowl filled with delicious cat food and places it in front of the hungry kitten. The kitten happily eats while the woman watches with a warm, emotional smile. Finally, she sits in her cozy kitchen enjoying her spaghetti while the adorable kitten rests peacefully beside her. Use realistic facial expressions, natural movements, beautiful cinematic lighting, emotional storytelling, detailed environments, and heartwarming background music throughout the entire 30-second video.
-```
-
-## E8 · Tabby Cat Sings to Cat and Dog Companions in a Convertible at Night
-
-- Seedance 2.5 · creator: @MahiraEhan · heat: 65
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-high-definition-4k-cinematic-video-of-a-white-and-orange-tabby-cat-sitting-in-1d06290d933c) · [finished media](https://media.goodcase.ai/cases/24f4c2455c1d.mp4) · [poster](https://media.goodcase.ai/cases/e12da6fb5033.jpg) · [original source](https://x.com/MahiraEhan/status/2109875307675017668)
-- Summary: Midnight drives hit different when your passengers are this adorable🐾 Made with Seedance 2.5 Prompt: A high-definition 4K cinematic video of a white and orange…
-
-```text
-A high-definition 4K cinematic video of a white and orange tabby cat sitting in the driver's seat of a classic convertible car at night, looking expressively toward the passenger side while "singing" with natural lip-sync movement. In the passenger seat, a fluffy blue-gray British Shorthair cat and a tiny white Pomeranian dog sit close together, watching with wide, emotional eyes. The background features soft, blurred bokeh city lights of a downtown street. Moody, cinematic lighting reflecting off the polished black car hood. Shot with a shallow depth of field, playful yet dramatic tone, seamless character consistency across cuts.
 ```

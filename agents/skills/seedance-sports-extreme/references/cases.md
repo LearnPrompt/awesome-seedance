@@ -1,6 +1,6 @@
 # Case evidence · Sports and extreme stunts
 
-15 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
+17 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
 
 Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
@@ -156,7 +156,78 @@ She then hits a large snow jump, launching into a high aerial with a stylish mid
 High-energy, professional ski-film aesthetic, smooth camera movement, crisp details, vibrant colors, 15-second duration.
 ```
 
-## E3 · Blonde Woman Scores a Spectacular Goal in High Heels
+## E3 · Sports-ad montage of sprint, boxing, basketball, and surfing
+
+- Seedance 2.5 · creator: @iam_mian7 · heat: 75
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755) · [finished media](https://media.goodcase.ai/cases/301e359ed019.mp4) · [poster](https://media.goodcase.ai/cases/734b08194857.jpg) · [original source](https://x.com/iam_mian7/status/2125519396420432258)
+- Summary: Put 3 AI models to the same prompt test. Now I'm curious to know which one nailed it. What's your pick ?? 1- Seedance 2.5 2- Minimax 3- Gemini Omni Flash Made w…
+
+```text
+0–2s:
+Explosive sprint start on professional track stadium, close-up of spikes pushing off ground, slow-motion dust burst, low-angle tracking shot.
+2–3s:
+Basketball arena dunk, powerful vertical jump, rim shake in slow motion, dramatic upward camera tilt.
+3–4s:
+Push-ups on wet concrete surface, water droplets suspended mid-air, extreme close-up face determination.
+4–5s:
+Pull-ups on industrial steel bar, muscles flexing under cinematic side lighting, sweat texture visible.
+5–6s:
+Boxing combination punches in dark training arena, motion blur trails, dramatic spotlight.
+6–7s:
+Hurdle sprint jump, mid-air freeze frame effect, stadium background blur.
+7–8s:
+Parkour wall flip in urban sports facility, smooth gimbal follow shot.
+8–9s:
+Rope climb ascent, upward crane shot emphasizing strength and endurance.
+9–10s:
+Soccer freestyle control, precise juggling under stadium floodlights.
+10–11s:
+Basketball crossover dribble, fast orbit camera movement, crowd energy implied.
+11–12s:
+Sprint acceleration burst, rear tracking shot with dust trail and motion blur.
+12–13s:
+Swimming dive into crystal-clear pool, cinematic splash slow motion, underwater transition.
+13–14s:
+Surfing massive ocean wave, wide drone cinematic shot, golden sunlight reflection.
+14–15s:
+Hero shot: standing on stadium rooftop at sunset, wind blowing, city skyline behind, slow zoom out, inspirational pose.
+🎧 Audio Direction:
+High-energy sports commercial soundtrack — orchestral rise + modern trap percussion + stadium crowd build + final cinematic hit.
+Brand Keywords:
+premium sports commercial, Nike-style ad, athletic performance, cinematic realism, motivational branding, elite athlete, dynamic transitions, slow motion impact, stadium energy, luxury sports advertising
+```
+
+## E4 · A camper on a foggy stone pillar leaps and opens a parachute
+
+- Seedance 2.5 · creator: @noorlewisx · heat: 70
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff) · [finished media](https://media.goodcase.ai/cases/3638ea80961e.mp4) · [poster](https://media.goodcase.ai/cases/b2e1b50231f2.jpg) · [original source](https://x.com/noorlewisx/status/2122179957447438525)
+- Summary: Epic Mountain Adventure From Camping to Parachute Escape. Made with seedance 2.5 Prompt: STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIO…
+
+```text
+STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIONS, BACKGROUND MUSIC, AND TIMING FROM [video]! ONLY REPLACE THE MOUNTAIN ENVIRONMENT, CHARACTERS, COSTUMES, CAMPING EQUIPMENT, AND PROPS!
+
+OVERALL SETTINGS
+
+15 seconds, 16:9 horizontal format, cinematic photorealistic cinematography. The camera rapidly pushes forward from a tourist observation platform toward a campsite on the opposite mountain summit, follows the man as he picks up his backpack, runs, and jumps off the cliff, then returns to a distant observation-platform viewpoint to capture the parachute opening. The shot sequence, camera movement speed, and character actions must strictly follow [video]. Do not introduce separate close-ups or unrelated shots. 35mm film texture, low saturation, low brightness, reduced sharpness, and fine film grain. Overall color grading strictly references the mountain [image]: overcast weather, heavy gray-white cloud cover, cool gray-blue tones, muted dark blue-green mountain vegetation, and gray-brown rock faces. Dense mist permeates the mountain landscape. Nearby rocks remain clearly visible, while distant mountains gradually disappear into thick fog. The campfire and campsite lighting retain small accents of warm orange. No direct sunlight and no sunset lighting. Maintain physically realistic movement, consistent human proportions, and continuous spatial relationships. No mesh intersections, teleportation, or object deformation.
+
+SCENE SETTINGS
+
+1. Mountain Landscape and Canyon | Reference Mountain [image]
+
+The overall mountain formations, rock shapes, vegetation, waterfall, canyon, and color palette must strictly follow the mountain [image], completely replacing the mountain environment in the original video. At the center stands an enormous isolated stone pillar mountain rising almost vertically from a deep canyon. Near the waterfall side of its summit, a natural rock platform extends outward, serving as the campsite. The platform is relatively flat, preserving natural rock fissures and sparse vegetation. Its outer edge connects directly to a sheer vertical cliff, without any guardrails. A waterfall plunges vertically from the summit and continues downward along the rock face, disappearing into the fog deep inside the canyon. Surrounding the central mountain are numerous stone pillars of varying heights, while distant mountains fade into successive layers of dense mist. The sky is heavily overcast. Large volumes of gray-white fog drift between the mountains and throughout the canyon. The fog immediately in front of the campsite is thinner, allowing the rock platform, waterfall, and seemingly bottomless canyon to remain visible.
+
+2. Foreground Tourist Observation Platform
+
+The observation platform is located along the edge of a mountain opposite the central stone pillar, separated from the campsite by a wide canyon. The platform has a stone-paved surface and gray stone railings along the cliff edge. Replace the four original tourists with two young Asian women and two young Asian men. All four stand near the railing, with some holding smartphones to photograph the distant mountain. Their positions, actions, and composition must follow the original video.
+
+3. Summit Campsite | Spatial Layout
+
+The campsite occupies the natural rock platform at the summit. The spatial layout must remain consistent: Left side of the frame: a large campfire, a golden roasted suckling pig, and two vertically stacked black outdoor loudspeakers behi
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E5 · Blonde Woman Scores a Spectacular Goal in High Heels
 
 - Seedance 2.0 · creator: @Alexneyef · heat: 68
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-ultra-realistic-viral-smartphone-video-in-one-continuous-handheld-shot-4702582e360c) · [finished media](https://media.goodcase.ai/cases/708b5580c270.mp4) · [poster](https://media.goodcase.ai/cases/0f6e8055f9d7.jpg) · [original source](https://x.com/Alexneyef/status/2099607916789563863)
@@ -195,7 +266,7 @@ Audio: natural park ambience, distant voices, ball impact, footsteps
 #AIVideo
 ```
 
-## E4 · Bicycle Courier Racing Through the City
+## E6 · Bicycle Courier Racing Through the City
 
 - Seedance 2.5 · creator: @Elvorya · heat: 60 · stability: 81
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-15-second-photorealistic-cinematic-animated-urban-adventure-sequence-f-92f2a4a51ac5) · [finished media](https://media.goodcase.ai/cases/678ddbe216a4.mp4) · [poster](https://media.goodcase.ai/cases/d9e8d052ad57.jpg) · [original source](https://x.com/Elvorya/status/2102622012351131832)
@@ -215,7 +286,7 @@ Negative prompt: no subtitles, no text, no logos, no watermark, no distorted fac
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E5 · Elephant Launches Acrobat into Flips and a Horseback Landing
+## E7 · Elephant Launches Acrobat into Flips and a Horseback Landing
 
 - Seedance 2.5 · creator: @sipteaandcoffee · heat: 57
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-i-m-a-flexible-girl-0a4d9719d867) · [finished media](https://media.goodcase.ai/cases/9c865aa2ff52.mp4) · [poster](https://media.goodcase.ai/cases/ec4e8d1301a8.jpg) · [original source](https://x.com/sipteaandcoffee/status/2107060987157524524)
@@ -310,7 +381,7 @@ Audience members react enthusiasti
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E6 · Female Rider Wins Mountain Bike Final by a Wheel
+## E8 · Female Rider Wins Mountain Bike Final by a Wheel
 
 - Seedance 2.5 · creator: @nawalsehar · heat: 53 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/nawalsehar-seedance-ai-9cff7acb6229) · [finished media](https://media.goodcase.ai/media/video/nawalsehar-seedance-ai-9cff7acb6229.mp4) · [poster](https://media.goodcase.ai/media/poster/nawalsehar-seedance-ai-9cff7acb6229.jpg) · [original source](https://x.com/nawalsehar/status/2094294374381441152)
@@ -328,24 +399,4 @@ Premium Olympic sports cinematography, dynamic low tracking shots, fast side ang
 Bright natural daylight, realistic shadows, detailed mud and gravel textures, cinematic depth of field, crisp photorealistic details, high-energy professional sports-film aesthetic, authentic mountain-bike race audio, intense tire and chain sounds, 30-second duration.
 
 No CGI appearance, no extra racers, no spectators blocking the riders, no impossible jumps, no teleportation, no floating bikes, no unrealistic physics, no distorted anatomy, no changing riders or equipment, no excessive camera shake, no text, no logos, no watermark.
-```
-
-## E7 · White-Clad Acrobat Leaps Across Tall Poles Above a Mountain Lake
-
-- Seedance 2.0 · creator: @ayzalnooor24521 · heat: 53
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-0-create-it-30-second-video-featuring-a-breathtaking-cinematic-acrobatic-performa-d8c6b0e19d99) · [finished media](https://media.goodcase.ai/cases/e3e323cb5411.mp4) · [poster](https://media.goodcase.ai/cases/a396247022dc.jpg) · [original source](https://x.com/ayzalnooor24521/status/2113128549930729895)
-- Summary: Grace, balance, and breathtaking moves come together in this stunning acrobatic performance above the water. Created on seedance 2.0 Prompt: Create it 30-second…
-
-```text
-Create it 30-second video featuring a breathtaking cinematic acrobatic performance above a beautiful turquoise lake surrounded by lush green mountains, misty cliffs, and soft cloudy skies. A graceful female acrobat wearing a flowing white outfit performs incredible flips, handstands, aerial rotations, and perfectly controlled balancing moves on a series of tall, narrow wooden poles rising above the water. The camera captures her movements from wide cinematic angles and smooth tracking shots, highlighting her strength, flexibility, and balance against the stunning natural landscape. She leaps gracefully from one pole to another, spins through the air, and lands with precision on a wooden platform beside the lake, finishing with an elegant martial-arts-inspired pose with her arms extended. Use realistic human anatomy, natural body movements, accurate physics, fluid transitions, soft daylight, atmospheric mountain fog, crystal-clear water reflections, and ultra-realistic cinematic details. Keep the acrobat's face, hairstyle, outfit, and body proportions consistent throughout the video. The final result should look like a professionally filmed real-life acrobatic performance, with smooth camera movement, breathtaking scenery, and no text, logos, or visual distortions.
-```
-
-## E8 · Seedance Smooth Snowboard Run Through a Terrain Park
-
-- Seedance 2.5 · creator: @nawalsehar · heat: 52 · stability: 73
-- Evidence: [GoodCase](https://goodcase.ai/cases/nawalsehar-seedance-ai-e50de3d2896e) · [finished media](https://media.goodcase.ai/media/video/nawalsehar-seedance-ai-e50de3d2896e.mp4) · [poster](https://media.goodcase.ai/media/poster/nawalsehar-seedance-ai-e50de3d2896e.jpg) · [original source](https://x.com/nawalsehar/status/2088854230626865490)
-- Summary: Some runs are all about the flow. Seedance 2.5 keeps every carve, jump, and landing feeling naturally smooth with seamle
-
-```text
-A young snowboarder drops into an alpine terrain park, carves smoothly down the slope, performs a controlled 180° jump and freestyle butter, then finishes with a clean stop. Ultra-realistic winter sports documentary, physically accurate snowboard physics, authentic human movement, natural English lip-sync, bright winter daylight, immersive mountain ambience, and seamless story continuity throughout.
 ```

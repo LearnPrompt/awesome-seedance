@@ -1,10 +1,105 @@
 # Case evidence · 3D cartoon character short
 
-68 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
+78 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
 
 Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
-## E1 · Toddler Opens Doors to Learn Letters and Words
+## E1 · A pregnant woman tries a light-blue jumpsuit and embraces her husband
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 98
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-funny-and-heartwarming-3d-animated-comedy-featuring-a-beautiful-young-pregnan-e17face1bf16) · [finished media](https://media.goodcase.ai/cases/448a9cb4bbde.mp4) · [poster](https://media.goodcase.ai/cases/055d747efcc0.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123018092427292995)
+- Summary: Made with seedance 2.5 Prompt 👇 A funny and heartwarming 3D animated comedy featuring a beautiful young pregnant woman with long brown hair, big expressive blu…
+
+```text
+A funny and heartwarming 3D animated comedy featuring a beautiful young pregnant woman with long brown hair, big expressive blue eyes, wearing a black crop top and burgundy maternity pants. She proudly shows off her huge baby bump, then reacts with surprise and frustration as a series of humorous characters appear, including a tiny mustached cartoon man with an oversized round belly and a chubby green furry creature.
+
+The pregnant woman walks into her bedroom and searches through her wardrobe, looking for a comfortable outfit. She browses different clothes, picks out a beautiful light-blue maternity jumpsuit with a white T-shirt, and tries it on. She admires her new look in the mirror, gently holds her baby bump, and smiles happily. Finally, her handsome husband enters the room, smiles at her, and lovingly embraces her.
+
+Beautiful modern bedroom, elegant walk-in wardrobe, warm natural sunlight, expressive facial animations, funny reactions, smooth character movements, consistent character designs, cinematic camera angles, high-quality Pixar-style 3D animation, vibrant colors, detailed textures, vertical 9:16 format.
+```
+
+## E2 · Cartoon animals tumble off a wetland cliff and flee into the sea
+
+- Seedance 2.5 · creator: @Viniai_ · heat: 97
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-20450b673cf1) · [finished media](https://media.goodcase.ai/cases/3bc65c6fc3b0.mp4) · [poster](https://media.goodcase.ai/cases/36cf5c70e1f5.jpg) · [original source](https://x.com/Viniai_/status/2125068089830347155)
+- Summary: This AI video is an Absolute Masterpiece🔥 Opus 5.5 with Seedance 2.5 is unbelievablev Prompt below:
+
+```text
+Prompt:
+
+CHARACTER LOCK
+Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colours, sunny wetland valley with tall green reeds and brown cattails, crisp blue sky with fluffy clouds, 16:9, cinematic 24fps, dynamic but readable camera, fast slapstick timing, no text, no subtitles.
+Characters (keep identical in every shot):
+FROG – chubby bright-green frog, huge glossy red lips, bulging yellow eyes, dramatic over-the-top expressions.
+PIG – small round pink piglet, big ears, shiny pink skin, cute curly tail.
+HAMSTER – tiny orange-and-cream hamster, huge black eyes, round cheeks.
+WOLF – grumpy grey wolf with thick shaggy fur, light-grey belly, pale eyes, villain scowl, eyes pop out like ping-pong balls when shocked.
+HYENA – goofy spotted brown hyena with a messy hair bun on top of her head, buck-toothed grin, spiral-eyed when dizzy.
+Sound (always): loud, crisp, full-range cinematic cartoon mix — punchy whooshes, boings, splats, thuds, squeaks, cartoon voices (gasps, yells, giggles, screams, no words), bright orchestral comedy score, deep clean bass, no muffled audio.
+
+Clip 1 – Cliff & eagle (0:00–0:15)
+
+High on a mossy cliff edge above a wide wetland valley, a twig nest with big speckled eggs. FROG clings to the rock, stretching for the eggs with greedy eyes; PIG and HAMSTER peek over the ledge behind him. A huge bald eagle dives out of the clouds straight at camera, wings spread wide, and snatches PIG in its talons; PIG grabs FROG's leg, HAMSTER clings on top — a dangling chain of three swinging through the open sky. The chain slips loose: all three plunge down the vertical cliff face, bouncing off the rock wall in fast tumbling shots, then smash into the wall in a cartoon pile — HAMSTER on PIG on FROG — and peel off, flipping downward.
+Sound: eagle screech, wind rush, wing flaps, squeals and frog scream, fast rock bonks, comic slide-whistle fall.
+
+Clip 2 – Landing on the wolf (0:12–0:30)
+
+Top-down shot: a deep muddy crater at the cliff base; WOLF lies sprawled on his back in the mud like a snow angel. PIG lands belly-first on his stomach, HAMSTER lands on his nose, FROG flops into the grass beside him. WOLF's eyes pop out huge, jaw drops. Close-up: HAMSTER sitting on WOLF's black nose, blinking. The trio leaps off and sprints away down a muddy path through tall cattails, splashing puddles. WOLF sits up dizzy, then his face turns to a furious scowl; he pushes himself up, snarls and charges after them on all fours, low camera, mud flying — he runs straight through an old rubber tyre that gets stuck around his body.
+Sound: big squishy mud splat, boing, eye-pop sound, panting squeaks, puddle splashes, angry wolf growl, rubber tyre thunk.
+
+Clip 3 – Hyena kiss (0:30–0:48)
+
+Tall green reeds part: HYENA peeks out with a goofy toothy grin, hair bun wobbling. She steps onto the path as PIG scurries past. WOLF charges in and slams face-first into HYENA — extreme close-up of WOLF's giant shocked eyes — their mouths smash into an accidental kiss, both frozen, eyes wide. They pull apart, side-by-side profiles, both gagging in disgust, then both puke glittering rainbow streams onto the ground, rainbow puddles spreading.
+Sound: reed rustle, goofy hyena giggle, big cartoon smooch "mwah", record-scratch silence, gagging sounds, sparkly rainbow-vomit gush.
+
+Clip 4 – Chase to the edge (0:48–1:02)
+
+Ultra-low ground camera on a wet path between cattails: WOLF (tyre still around his waist) runs past camera
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E3 · A girl buys a Christmas snow globe and the seller's shop thrives
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 97
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vert…
+
+```text
+Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vertical 9:16 format.
+
+Scene 1 – A Little Girl's Discovery:
+A cute little toddler girl with enormous expressive brown eyes, rosy cheeks, dark brown hair styled in two small buns with pink bows, wearing a pink knitted cardigan, white blouse, pink shorts, white socks, brown shoes, and a tiny cream-colored handbag, walks with her stylish parents through a snowy European Christmas street. Her parents are elegantly dressed, and the little girl notices something interesting.
+
+Scene 2 – The Lonely Snow Globe Seller:
+Cut to a chubby, middle-aged snow globe seller sitting sadly beside a cardboard box outside his small shop. He has a bald head with a little tuft of gray hair, thick eyebrows, rosy cheeks, a large nose, a chunky cream knitted sweater, a blue scarf, brown trousers, and brown shoes. He looks lonely and disappointed because nobody is buying his snow globes.
+
+Scene 3 – A Magical Connection:
+The little girl approaches the seller with curiosity. He opens his box and reveals beautiful Christmas snow globes featuring tiny red houses covered in white snow, surrounded by sparkling floating snowflakes. The little girl becomes fascinated and points excitedly at one of them. Show emotional close-ups of her amazed facial expression and the seller's gentle reaction.
+
+Scene 4 – The Christmas Snow Globes:
+The seller carefully arranges several beautiful snow globes in front of the little girl. Her mother watches with a warm smile. The little girl holds one snow globe with both hands and looks at the tiny snowy house inside. The seller begins to smile as he sees her happiness.
+
+Scene 5 – A New Beginning:
+Transition to a cozy Christmas market stall at night. Warm golden lights illuminate the wooden shop, decorated with Christmas garlands, red ribbons, and glowing fairy lights. Rows of beautiful snow globes fill the shelves. The once-lonely seller now proudly displays his products as happy customers purchase them.
+
+Scene 6 – The Successful Shopkeeper:
+Show the seller inside a beautiful snow globe shop, wearing a light blue shirt. Many identical Christmas snow globes are displayed neatly on the counter and shelves. The little girl and her family return to visit him. The seller warmly welcomes the little girl and smiles at her.
+
+Scene 7 – A Heartwarming Purchase:
+The seller gently accepts money from the little girl and gives her a beautiful Christmas snow globe. She opens her tiny cream handbag, carefully takes out her money, and receives the snow globe with excitement. Show a close-up of their hands exchanging the money and the magical snow globe.
+
+Final Scene – Christmas Magic:
+End with an extreme close-up of the beautiful snow globe in the little girl's hands. Inside is a charming little red Christmas house with a snow-covered roof, tiny glowing windows, and magical white snowflakes gently swirling around it. Warm golden reflections sparkle across the glass.
+
+Visual Style: Premium 3D animated movie quality, adorable character designs, expressive facial animations, realistic knitted fabric textures, detailed environments, cinematic lighting, beautiful depth of field, smooth natural character movements, emotional storytelling, warm Christmas atmosphere, magical snowfall, and consistent character appearances throughout every scene.
+
+Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close-ups, detailed product
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E4 · Toddler Opens Doors to Learn Letters and Words
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 97
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-73b10f69e32a) · [finished media](https://media.goodcase.ai/cases/a5c7b401dc7a.mp4) · [poster](https://media.goodcase.ai/cases/88ca30c0568f.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2104764823091490851)
@@ -65,7 +160,39 @@ and a colorful
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E2 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
+## E5 · Baby animals morph into vehicles chasing across savanna, sky, and sea
+
+- Seedance 2.5 · creator: @Viniai_ · heat: 96
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) · [finished media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) · [poster](https://media.goodcase.ai/cases/5891f07bc6c3.jpg) · [original source](https://x.com/Viniai_/status/2124340476136525832)
+- Summary: This AI video is an Absolute Masterpiece🔥 Seedance 2.5 is unbelievable + Prompt below:
+
+```text
+Prompt:
+
+Style + characters
+
+Premium 3D animated comedy adventure, feature-film cartoon quality, soft global illumination, bright saturated colors, bouncy squash-and-stretch animation, 16:9, 24fps, cinematic camera moves. Setting: a sunny African savanna with golden grass, a dusty dirt road, acacia trees and a blue sky with fluffy white clouds. BERRY: a chubby baby purple-grey hippo with big buck teeth and huge expressive eyes. PIPI: a small cute green baby crocodile with a big toothy smile. RUSTY: a round brown baby warthog with a tuft of hair and small tusks. THE HYENAS: three sneaky spotted hyenas with glowing orange eyes. Everything transforms in a smooth, satisfying, mechanical "Transformers-style" way, with animal skin texture and colors carried onto the vehicles (the hero car is purple with green crocodile-skin panels and brown warthog parts; the villain vehicle is covered in spotted hyena fur).
+
+Sound (every clip): loud, crisp, full-range cinematic cartoon sound design, no dialogue (only screams, laughs and grunts), a fast fun action-comedy energy. Deep mechanical transformation clanks and servo whirs, punchy whooshes, roaring engines with sub-bass, rocket-booster blasts, tyre screeches, gravel spray, wind rush.
+
+CLIP 1 (0–9s): The trio turns into a car
+
+Shot 1: extreme close-up of Berry the baby hippo screaming in panic at the camera, three hyenas with glowing orange eyes racing toward him down the dirt road behind him. Shot 2: Rusty the warthog runs, leaps and flattens his body into a long smooth plank on the road. Shot 3: the plank unfolds, four chunky off-road wheels pop out and it becomes a car chassis with Rusty's face on the front. Shot 4: Berry jumps high in the air and lands on top, his body stretching into a sleek purple car shell. Shot 5: Pipi the crocodile dives on top and wraps over the roof, his green scales becoming the panels, a rear spoiler unfolds. Shot 6: the finished purple-green sports car revs, blue rocket flames burst from the exhausts, and it blasts off down the road, leaving tyre marks and dust.
+Sound: a panicked baby-hippo scream, the hyenas' cackling and pounding paws, a springy "boing" as Rusty jumps, metallic unfolding clanks and servo whirs, wheels locking in with heavy thunks, a body-panel "chunk-chunk", a deep engine start roar, then a rocket-booster blast and fading engine whine.
+
+CLIP 2 (9–19s): Hyena buggy and the train
+
+Shot 1: the empty dirt road with fresh tyre tracks and settling dust. Shot 2: two hyenas run side by side, their bodies fuse and wheels sprout under them. Shot 3: close-up of the chassis forming, huge knobby off-road tyres slamming down. Shot 4: the finished spotted-fur monster buggy, red tail-lights flaring, red flames blasting from its exhaust as it launches. Shot 5: aerial shot, a long old steam train races across the savanna, the purple car and the hyena buggy speeding alongside it. Shot 6: inside the train cab, a grumpy donkey engine driver in a blue conductor cap glances at them. Shot 7: low side shot, both cars race beside the steam train's wheels, sparks flying off the rails.
+Sound: rumbling engine, fur-and-metal transformation crunches, heavy tyre thuds, a growling V8 roar and fire bursts, a steam whistle blast, rhythmic chugging train wheels, the donkey's annoyed snort, screeching metal sparks, two engines roaring side by side.
+
+CLIP 3 (19–31s): Cliff jump and the car becomes a jet
+
+Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, blue b
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E6 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 95
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
@@ -92,7 +219,33 @@ Style: high-quality 3D animated family comedy, adorable toddler expressions, rea
 Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
 ```
 
-## E3 · A Stern Toddler Doctor and Her Nervous Adult Patient
+## E7 · Baby daughter styles her chubby dad with makeup and a bow
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 90
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83) · [finished media](https://media.goodcase.ai/cases/906412b61dfe.mp4) · [poster](https://media.goodcase.ai/cases/f99008d821ab.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2124820386949009778)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
+
+```text
+Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, expressive facial animations, realistic movements, cinematic lighting, and smooth camera transitions.
+
+Scene 1 (0–10 seconds): A funny, chubby father with thick dark hair and an orange shirt is trying to brush and style his adorable baby daughter's hair. The baby has big expressive eyes and a cute round face. She looks annoyed and makes hilarious facial expressions while her father struggles to make her look pretty.
+
+Scene 2 (10–22 seconds): The mischievous baby starts moving around the house, creating a funny situation. Show her playful movements, adorable reactions, and the father desperately trying to keep up with her.
+
+Scene 3 (22–32 seconds): A female doctor or nurse arrives and examines the baby while the father holds her. The baby looks curious and slightly confused. The father reacts with exaggerated, funny facial expressions.
+
+Scene 4 (32–43 seconds): Show the father and baby enjoying a cozy family moment, reading a colorful picture book together in a beautifully decorated living room. Warm lighting creates a heartwarming atmosphere.
+
+Scene 5 (43–55 seconds): Introduce a mysterious, serious-looking older girl with dark hair and a dramatic expression. Cut to the baby dressed in a beautiful pink outfit with a matching pink bow, confidently walking and posing like a little princess. The family reacts with surprise and laughter.
+
+Scene 6 (55–71 seconds): The whole family gathers together, laughing and celebrating. The father holds the baby proudly. End with a funny moment where the baby plays independently with a small pink suitcase while her father watches in surprise.
+
+Visual Style: Premium Pixar-inspired 3D animation, highly detailed characters, exaggerated comedic expressions, realistic skin and fabric textures, cinematic depth of field, vibrant colors, smooth character animation, expressive eyes, professional animated movie quality.
+
+Important: Maintain consistent character appearances, clothing, hairstyles, and proportions throughout the video. Use vertical 9:16 framing and make every scene visually engaging and entertaining.
+```
+
+## E8 · A Stern Toddler Doctor and Her Nervous Adult Patient
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 88
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-ab2f8c8eec6c) · [finished media](https://media.goodcase.ai/cases/366adc3963e9.mp4) · [poster](https://media.goodcase.ai/cases/7e3154d06ba2.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2113820262743646446)
@@ -119,173 +272,4 @@ Visual Style: Ultra-detailed 3D animated family-movie aesthetic, Pixar-inspired 
 Camera and Motion: Use smooth cinematic tracking shots, medium shots, facial close-ups, and reaction shots. Keep the toddler doctor's face, hairstyle, outfit, and body proportions consistent throughout every scene. Natural body movement, accurate hand gestures, expressive facial animation, and seamless scene transitions.
 
 Format: Vertical 9:16, 24 FPS, approximately 30 seconds, high-quality cinematic 3D animation, family-friendly comedy, no subtitles, no text overlays, no logos.
-```
-
-## E4 · Frog-hat baby sneaks out of the crib and startles Dad
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 86
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-824160459b18) · [finished media](https://media.goodcase.ai/cases/695f51585ca3.mp4) · [poster](https://media.goodcase.ai/cases/05e0d2cb4b37.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2117812036126257293)
-- Summary: Made with seedance 2.5 Prompt 👇 Style: High-quality 3D animated family comedy, adorable baby character, Pixar-inspired cinematic animation, ultra-detailed text…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Style: High-quality 3D animated family comedy, adorable baby character, Pixar-inspired cinematic animation, ultra-detailed textures, expressive facial animations, warm lighting, realistic movement, and professional cinematic storytelling.
-
-Character: An adorable chubby baby girl with big sparkling brown eyes, rosy cheeks, short dark brown hair, wearing a cute green knitted frog hat with big frog eyes and a white baby romper featuring a small green frog design.
-
-Scene 1 – Baby in the Crib:
-A cute baby girl stands inside a beautiful wooden baby crib in a cozy nursery. She holds the wooden bars with both hands, looking innocent and curious. Warm golden sunlight enters through the window, creating a peaceful atmosphere.
-
-Scene 2 – Funny Baby Expressions:
-Show a close-up of the baby making adorable funny facial expressions, squeezing her eyes, puffing her cheeks, and smiling playfully while wearing her oversized frog hat.
-
-Scene 3 – Baby Escapes:
-The baby cleverly crawls out of her crib and moves across the soft carpet. She explores the nursery with excitement, crawling behind furniture and hiding playfully.
-
-Scene 4 – Cute Hiding Moment:
-The baby hides behind a large cozy armchair. Only her little face and frog hat are visible. She peeks over the chair with a mischievous smile, then hides again.
-
-Scene 5 – Mischievous Adventure:
-The baby attempts to climb a nearby white dresser, reaching toward its drawers with her tiny hands. Show her funny and determined expressions.
-
-Scene 6 – Unexpected Daddy Reaction:
-Suddenly, her father appears in the nursery and is shocked to discover the baby's mischievous adventure. Show his exaggerated surprised facial expression, wide-open eyes, and funny reaction.
-
-Scene 7 – Emotional Funny Ending:
-The father discovers the adorable baby sitting safely in a little chair. He looks at her in disbelief while she smiles innocently. End with a cute close-up selfie-style shot of the father and baby together.
-
-Visual Quality: Ultra-detailed 3D animation, realistic knitted fabric, soft baby skin, expressive eyes, natural body movements, cinematic depth of field, warm golden-hour lighting, smooth camera transitions, professional animation, 4K quality, vertical 9:16 aspect ratio.
-
-Important: Maintain consistent baby character design, identical frog hat, clothing, facial features, and nursery environment throughout every scene. Make the story funny, heartwarming, adorable, and highly engaging.
-```
-
-## E5 · Playful Rabbit Couple Kissing and Cuddling on a Sofa
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 86 · stability: 90
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-27ee46690725) · [finished media](https://media.goodcase.ai/cases/23d1405ab2f8.mp4) · [poster](https://media.goodcase.ai/cases/270ba8ecea3b.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2099683790717325390)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a cute, heartwarming, ultra-realistic 3D animated video featuring two adorable fluffy rabbits sitting together on a cozy…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Create a cute, heartwarming, ultra-realistic 3D animated video featuring two adorable fluffy rabbits sitting together on a cozy beige sofa in a warm modern living room. One rabbit wears a blue shirt and a small golden bunny necklace, while the other is soft pink with a large pink bow and a heart-shaped necklace.
-
-The pink rabbit applies lipstick while making funny, confident expressions. She then playfully interacts with the other rabbit, who has pink lipstick kiss marks all over its face and ears. They cuddle, laugh, and playfully tumble together on the sofa. At one point, they hide under a soft beige blanket decorated with pink lipstick kiss marks, then pop back out laughing and hugging each other.
-
-Warm golden lighting, cozy home interior, soft cushions, wooden furniture, plants and framed artwork in the background, expressive faces, detailed fluffy fur, cinematic camera movement, shallow depth of field, adorable comedic atmosphere, polished Pixar-style 3D animation, highly detailed, smooth natural motion, 4K quality.
-```
-
-## E6 · 孕妇的梦幻橄榄球
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 85
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-dd9889bf2c2c) · [finished media](https://media.goodcase.ai/cases/8c17c23fdda4.mp4) · [poster](https://media.goodcase.ai/cases/573c7eaac41b.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2116718625474396498)
-- Summary: 一个用于生成 20 秒皮克斯风格 3D 动画短片的提示词，讲述一位孕妇想象宝宝踢橄榄球的场景，最后以一只搞笑猫咪的惊喜结尾。
-
-```text
-Create a 20-second cinematic 3D animated short film in a high-quality Pixar-inspired style.
-
-Scene 1 (0–4 seconds): A beautiful pregnant blonde woman wearing a yellow-and-white striped tank top is lying in bed at night. She gently places her hands on her baby bump, looking surprised and curious. The bedroom is illuminated by soft blue moonlight.
-
-Scene 2 (4–10 seconds): Transition into a magical fantasy football world inside the mother's imagination. A cute, chubby baby boy with blonde hair, big expressive blue eyes, and a tiny curl on his head appears wearing a white T-shirt with a blue star and blue shorts. He runs across a green football field, kicks a blue-and-white star-patterned soccer ball, and performs an adorable goalkeeper jump to catch it.
-
-Scene 3 (10–14 seconds): The baby celebrates his football skills with a joyful smile. He then falls asleep peacefully, hugging the soccer ball like his favorite toy.
-
-Scene 4 (14–20 seconds): Return to the blue moonlit bedroom. The pregnant woman is sleeping beside her husband. Suddenly, a small black-and-white cat jumps onto the bed and lands near her baby bump. She wakes up with a shocked expression, creating a funny and unexpected ending.
-
-Visual Style: Ultra-detailed 3D Pixar-inspired animation, adorable character design, expressive facial emotions, cinematic camera movements, realistic fabric textures, beautiful lighting, smooth transitions, magical atmosphere, professional animated movie quality, 4K resolution, vertical 9:16 aspect ratio.
-
-Audio: Soft magical background music, gentle nighttime ambience, cute baby sounds, playful football sound effects, and a funny surprise sound at the ending.
-```
-
-## E7 · Baby Copies Mom’s Morning Yoga and Ends with a Warm Hug
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 84
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-7b0d25662f25) · [finished media](https://media.goodcase.ai/cases/cd474162c3c0.mp4) · [poster](https://media.goodcase.ai/cases/9f5595620b50.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106347953711661482)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style. Scene: A beautif…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style.
-
-Scene: A beautiful, modern, cozy living room filled with warm morning sunlight. A young, beautiful mother with dark brown hair tied in a neat bun is wearing a fitted black yoga outfit. Her adorable baby has big expressive brown eyes, chubby cheeks, tiny brown hair tied in a little ponytail, and a white onesie.
-
-Action Sequence:
-
-The mother begins her morning yoga routine on a purple yoga mat. Her adorable baby watches her curiously while standing nearby with a blue pacifier.
-
-As the mother bends forward into a yoga pose, the baby crawls toward her and tries to imitate her movements.
-
-The mother performs different yoga exercises, including standing balance poses and an impressive handstand. The baby adorably attempts to copy every movement, creating funny and heartwarming moments.
-
-Show cinematic close-ups of the baby's innocent, surprised facial expressions and exaggerated cute reactions.
-
-Final Scene: The mother finishes her yoga routine, lovingly picks up her baby, and gives the baby a warm hug. Both smile and laugh together.
-
-Visual Style: Premium 3D animated family film, ultra-detailed character design, expressive facial animation, realistic fabric textures, soft natural sunlight, warm pastel colors, cinematic depth of field, smooth camera movements, realistic shadows, adorable comedy, emotional storytelling, and fluid character animation.
-
-Camera: Dynamic wide shots, smooth tracking shots, medium shots, and expressive close-ups.
-
-Duration: 20 seconds.
-
-Aspect Ratio: 16:9.
-
-Important: Maintain identical character appearances, clothing, facial features, room design, lighting, and yoga mat throughout the entire video. No dialogue, no subtitles, no text, and no watermarks.
-```
-
-## E8 · A Little Girl Learns Fruits and Their English Names at Preschool
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 82
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-5daf893fe041) · [finished media](https://media.goodcase.ai/cases/5a31f9968740.mp4) · [poster](https://media.goodcase.ai/cases/537cb34decad.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2108381024417993043)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a 20-second ultra-realistic, adorable 3D animated educational video for toddlers. A cute baby girl with big sparkling br…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Create a 20-second ultra-realistic, adorable 3D animated educational video for toddlers. A cute baby girl with big sparkling brown eyes, rosy cheeks, soft brown hair, and a white colorful kids' T-shirt sits at a small table in a beautiful preschool classroom. The classroom features pastel-colored walls, rainbow decorations, clouds, stars, colorful toys, pencils, and soft natural sunlight coming through the window.
-
-Scene 1 – Banana 🍌: A hand gently presents a fresh yellow banana to the baby. She looks at it with curiosity and smiles happily. Display the word “BANANA” in large, colorful, playful 3D letters at the top of the screen, with a banana emoji.
-
-Scene 2 – Apple 🍎: The hand presents a shiny red apple. The baby opens her mouth in excitement and reaches toward the fruit. Display “APPLE” in bright, multicolored 3D letters.
-
-Scene 3 – Orange 🍊: A fresh orange is presented. The baby makes a cute surprised expression with her lips forming an O. Display “ORANGE” in bold, colorful letters.
-
-Scene 4 – Grapes 🍇: Show a bunch of fresh purple grapes on the table. The baby looks down at the grapes and laughs joyfully. Display “GRAPES” in large purple 3D letters.
-
-Scene 5 – Watermelon 🍉: A hand presents a juicy red watermelon slice with black seeds and green rind. The baby smiles excitedly and points toward it. Display “WATERMELON” in bright, playful letters.
-
-Scene 6 – Mango 🥭: Present a ripe golden-yellow mango. The baby opens her mouth with excitement and smiles at the fruit. Display “MANGO” in colorful 3D letters.
-
-Scene 7 – Strawberry 🍓: Show a fresh, bright red strawberry with green leaves. The baby raises her finger happily and smiles. Display “STRAWBERRY” in large, attractive letters.
-
-Scene 8 – Pineapple 🍍: Present a beautiful golden pineapple with green spiky leaves. The baby claps her hands with delight. Display “PINEAPPLE” in colorful 3D letters.
-
-Final Scene: The baby looks directly at the camera, smiles warmly, and gives a cute thumbs-up gesture.
-
-🎨 Visual Style & Animation
-
-Ultra-cute, high-quality 3D animation with a Pixar-inspired aesthetic.
-
-Soft, realistic lighting and vibrant pastel colors.
-
-Adorable facial expressions, natural blinking, and smooth hand movements.
-
-Keep the same baby character, outfit, classroom, and camera angle throughout.
-
-Each fruit must be clearly visible and recognizable.
-
-Display each fruit's English name in large, bold, colorful 3D letters at the top.
-
-Gentle camera movements, smooth transitions, and cheerful children's background music.
-
-Add a friendly female voice pronouncing each fruit's English name clearly.
-
-Vertical 9:16 format, high resolution, suitable for YouTube Shorts and children's educational content.
-
-No scary elements, no distorted faces, no extra fingers, and no character changes.
 ```
