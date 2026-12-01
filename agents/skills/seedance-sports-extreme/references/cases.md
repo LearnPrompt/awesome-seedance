@@ -144,7 +144,7 @@ Negative:
 
 ## E2 · Woman Snowboarding and Catching Air at an Alpine Resort
 
-- Seedance 2.0 · creator: @ayzalnooor24521 · heat: 77 · stability: 79
+- Seedance 2.0 · creator: @ayzalnooor24521 · heat: 76 · stability: 79
 - Evidence: [GoodCase](https://goodcase.ai/cases/ayzalnooor24521-seedance-ai-db77eb406bfb) · [finished media](https://media.goodcase.ai/media/video/ayzalnooor24521-seedance-ai-db77eb406bfb.mp4) · [poster](https://media.goodcase.ai/media/poster/ayzalnooor24521-seedance-ai-db77eb406bfb.jpg) · [original source](https://x.com/ayzalnooor24521/status/2094243156225315270)
 - Summary: Chasing the rush where snow meets the sky. Big jumps, fresh powder, and endless mountain energy. Created on seedance 2.0
 
@@ -199,7 +199,7 @@ premium sports commercial, Nike-style ad, athletic performance, cinematic realis
 
 ## E4 · A camper on a foggy stone pillar leaps and opens a parachute
 
-- Seedance 2.5 · creator: @noorlewisx · heat: 70
+- Seedance 2.5 · creator: @noorlewisx · heat: 69
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff) · [finished media](https://media.goodcase.ai/cases/3638ea80961e.mp4) · [poster](https://media.goodcase.ai/cases/b2e1b50231f2.jpg) · [original source](https://x.com/noorlewisx/status/2122179957447438525)
 - Summary: Epic Mountain Adventure From Camping to Parachute Escape. Made with seedance 2.5 Prompt: STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIO…
 
@@ -268,7 +268,7 @@ Audio: natural park ambience, distant voices, ball impact, footsteps
 
 ## E6 · Bicycle Courier Racing Through the City
 
-- Seedance 2.5 · creator: @Elvorya · heat: 60 · stability: 81
+- Seedance 2.5 · creator: @Elvorya · heat: 59 · stability: 81
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-15-second-photorealistic-cinematic-animated-urban-adventure-sequence-f-92f2a4a51ac5) · [finished media](https://media.goodcase.ai/cases/678ddbe216a4.mp4) · [poster](https://media.goodcase.ai/cases/d9e8d052ad57.jpg) · [original source](https://x.com/Elvorya/status/2102622012351131832)
 - Summary: When a delivery ride turns into a cinematic city adventure. Created on seedance 2.5 Prompt:Create a 15-second photorealistic cinematic animated urban adventure …
 

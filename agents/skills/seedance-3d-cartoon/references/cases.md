@@ -59,47 +59,7 @@ Ultra-low ground camera on a wet path between cattails: WOLF (tyre still around 
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E3 · A girl buys a Christmas snow globe and the seller's shop thrives
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 97
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vert…
-
-```text
-Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vertical 9:16 format.
-
-Scene 1 – A Little Girl's Discovery:
-A cute little toddler girl with enormous expressive brown eyes, rosy cheeks, dark brown hair styled in two small buns with pink bows, wearing a pink knitted cardigan, white blouse, pink shorts, white socks, brown shoes, and a tiny cream-colored handbag, walks with her stylish parents through a snowy European Christmas street. Her parents are elegantly dressed, and the little girl notices something interesting.
-
-Scene 2 – The Lonely Snow Globe Seller:
-Cut to a chubby, middle-aged snow globe seller sitting sadly beside a cardboard box outside his small shop. He has a bald head with a little tuft of gray hair, thick eyebrows, rosy cheeks, a large nose, a chunky cream knitted sweater, a blue scarf, brown trousers, and brown shoes. He looks lonely and disappointed because nobody is buying his snow globes.
-
-Scene 3 – A Magical Connection:
-The little girl approaches the seller with curiosity. He opens his box and reveals beautiful Christmas snow globes featuring tiny red houses covered in white snow, surrounded by sparkling floating snowflakes. The little girl becomes fascinated and points excitedly at one of them. Show emotional close-ups of her amazed facial expression and the seller's gentle reaction.
-
-Scene 4 – The Christmas Snow Globes:
-The seller carefully arranges several beautiful snow globes in front of the little girl. Her mother watches with a warm smile. The little girl holds one snow globe with both hands and looks at the tiny snowy house inside. The seller begins to smile as he sees her happiness.
-
-Scene 5 – A New Beginning:
-Transition to a cozy Christmas market stall at night. Warm golden lights illuminate the wooden shop, decorated with Christmas garlands, red ribbons, and glowing fairy lights. Rows of beautiful snow globes fill the shelves. The once-lonely seller now proudly displays his products as happy customers purchase them.
-
-Scene 6 – The Successful Shopkeeper:
-Show the seller inside a beautiful snow globe shop, wearing a light blue shirt. Many identical Christmas snow globes are displayed neatly on the counter and shelves. The little girl and her family return to visit him. The seller warmly welcomes the little girl and smiles at her.
-
-Scene 7 – A Heartwarming Purchase:
-The seller gently accepts money from the little girl and gives her a beautiful Christmas snow globe. She opens her tiny cream handbag, carefully takes out her money, and receives the snow globe with excitement. Show a close-up of their hands exchanging the money and the magical snow globe.
-
-Final Scene – Christmas Magic:
-End with an extreme close-up of the beautiful snow globe in the little girl's hands. Inside is a charming little red Christmas house with a snow-covered roof, tiny glowing windows, and magical white snowflakes gently swirling around it. Warm golden reflections sparkle across the glass.
-
-Visual Style: Premium 3D animated movie quality, adorable character designs, expressive facial animations, realistic knitted fabric textures, detailed environments, cinematic lighting, beautiful depth of field, smooth natural character movements, emotional storytelling, warm Christmas atmosphere, magical snowfall, and consistent character appearances throughout every scene.
-
-Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close-ups, detailed product
-
-[… truncated, full prompt on the goodcase.ai page]
-```
-
-## E4 · Toddler Opens Doors to Learn Letters and Words
+## E3 · Toddler Opens Doors to Learn Letters and Words
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 97
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-73b10f69e32a) · [finished media](https://media.goodcase.ai/cases/a5c7b401dc7a.mp4) · [poster](https://media.goodcase.ai/cases/88ca30c0568f.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2104764823091490851)
@@ -160,9 +120,76 @@ and a colorful
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E5 · Baby animals morph into vehicles chasing across savanna, sky, and sea
+## E4 · A girl buys a Christmas snow globe and the seller's shop thrives
 
-- Seedance 2.5 · creator: @Viniai_ · heat: 96
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 96
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vert…
+
+```text
+Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vertical 9:16 format.
+
+Scene 1 – A Little Girl's Discovery:
+A cute little toddler girl with enormous expressive brown eyes, rosy cheeks, dark brown hair styled in two small buns with pink bows, wearing a pink knitted cardigan, white blouse, pink shorts, white socks, brown shoes, and a tiny cream-colored handbag, walks with her stylish parents through a snowy European Christmas street. Her parents are elegantly dressed, and the little girl notices something interesting.
+
+Scene 2 – The Lonely Snow Globe Seller:
+Cut to a chubby, middle-aged snow globe seller sitting sadly beside a cardboard box outside his small shop. He has a bald head with a little tuft of gray hair, thick eyebrows, rosy cheeks, a large nose, a chunky cream knitted sweater, a blue scarf, brown trousers, and brown shoes. He looks lonely and disappointed because nobody is buying his snow globes.
+
+Scene 3 – A Magical Connection:
+The little girl approaches the seller with curiosity. He opens his box and reveals beautiful Christmas snow globes featuring tiny red houses covered in white snow, surrounded by sparkling floating snowflakes. The little girl becomes fascinated and points excitedly at one of them. Show emotional close-ups of her amazed facial expression and the seller's gentle reaction.
+
+Scene 4 – The Christmas Snow Globes:
+The seller carefully arranges several beautiful snow globes in front of the little girl. Her mother watches with a warm smile. The little girl holds one snow globe with both hands and looks at the tiny snowy house inside. The seller begins to smile as he sees her happiness.
+
+Scene 5 – A New Beginning:
+Transition to a cozy Christmas market stall at night. Warm golden lights illuminate the wooden shop, decorated with Christmas garlands, red ribbons, and glowing fairy lights. Rows of beautiful snow globes fill the shelves. The once-lonely seller now proudly displays his products as happy customers purchase them.
+
+Scene 6 – The Successful Shopkeeper:
+Show the seller inside a beautiful snow globe shop, wearing a light blue shirt. Many identical Christmas snow globes are displayed neatly on the counter and shelves. The little girl and her family return to visit him. The seller warmly welcomes the little girl and smiles at her.
+
+Scene 7 – A Heartwarming Purchase:
+The seller gently accepts money from the little girl and gives her a beautiful Christmas snow globe. She opens her tiny cream handbag, carefully takes out her money, and receives the snow globe with excitement. Show a close-up of their hands exchanging the money and the magical snow globe.
+
+Final Scene – Christmas Magic:
+End with an extreme close-up of the beautiful snow globe in the little girl's hands. Inside is a charming little red Christmas house with a snow-covered roof, tiny glowing windows, and magical white snowflakes gently swirling around it. Warm golden reflections sparkle across the glass.
+
+Visual Style: Premium 3D animated movie quality, adorable character designs, expressive facial animations, realistic knitted fabric textures, detailed environments, cinematic lighting, beautiful depth of field, smooth natural character movements, emotional storytelling, warm Christmas atmosphere, magical snowfall, and consistent character appearances throughout every scene.
+
+Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close-ups, detailed product
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E5 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 95
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format. Scene: A cute little toddl…
+
+```text
+Made with seedance 2.5
+
+Prompt 👇 
+Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format.
+
+Scene: A cute little toddler boy is sitting on the bathroom floor in front of a dark blue liquid soap dispenser. His father is standing behind him in front of a large bathroom mirror, shaving his own face with a razor.
+
+The toddler curiously watches his father and decides to imitate him. He presses the soap dispenser and playfully covers his eyebrows, cheeks, upper lip, and chin with thick white shaving foam, creating a funny oversized Santa-style beard and eyebrows.
+
+The father notices what the child has done and looks surprised and amused. The toddler proudly stands up, grabs a wooden floor broom, and walks toward the bathroom doorway as if he is going to help clean.
+
+The mother appears at the doorway holding folded white towels. She looks at the toddler, realizes what happened, and starts laughing. The father also looks at his little son and bursts into laughter.
+
+End with the toddler standing proudly between his laughing parents, still covered in shaving foam, smiling innocently at the camera.
+
+Style: high-quality 3D animated family comedy, adorable toddler expressions, realistic body movement, detailed facial animation, warm bathroom lighting, cinematic depth of field, soft shadows, realistic textures, natural camera movement, expressive reactions, wholesome family humor.
+
+Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
+```
+
+## E6 · Baby animals morph into vehicles chasing across savanna, sky, and sea
+
+- Seedance 2.5 · creator: @Viniai_ · heat: 95
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) · [finished media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) · [poster](https://media.goodcase.ai/cases/5891f07bc6c3.jpg) · [original source](https://x.com/Viniai_/status/2124340476136525832)
 - Summary: This AI video is an Absolute Masterpiece🔥 Seedance 2.5 is unbelievable + Prompt below:
 
@@ -192,36 +219,9 @@ Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, 
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E6 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 95
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format. Scene: A cute little toddl…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format.
-
-Scene: A cute little toddler boy is sitting on the bathroom floor in front of a dark blue liquid soap dispenser. His father is standing behind him in front of a large bathroom mirror, shaving his own face with a razor.
-
-The toddler curiously watches his father and decides to imitate him. He presses the soap dispenser and playfully covers his eyebrows, cheeks, upper lip, and chin with thick white shaving foam, creating a funny oversized Santa-style beard and eyebrows.
-
-The father notices what the child has done and looks surprised and amused. The toddler proudly stands up, grabs a wooden floor broom, and walks toward the bathroom doorway as if he is going to help clean.
-
-The mother appears at the doorway holding folded white towels. She looks at the toddler, realizes what happened, and starts laughing. The father also looks at his little son and bursts into laughter.
-
-End with the toddler standing proudly between his laughing parents, still covered in shaving foam, smiling innocently at the camera.
-
-Style: high-quality 3D animated family comedy, adorable toddler expressions, realistic body movement, detailed facial animation, warm bathroom lighting, cinematic depth of field, soft shadows, realistic textures, natural camera movement, expressive reactions, wholesome family humor.
-
-Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
-```
-
 ## E7 · Baby daughter styles her chubby dad with makeup and a bow
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 90
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 89
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83) · [finished media](https://media.goodcase.ai/cases/906412b61dfe.mp4) · [poster](https://media.goodcase.ai/cases/f99008d821ab.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2124820386949009778)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
 

@@ -148,22 +148,7 @@ She continues walking past traditional houses. A small
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E3 · Restaurant Chef’s Flaming Wok Performance
-
-- Seedance 2.5 · creator: @AynahhX · heat: 54 · stability: 88
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-when-the-chef-turns-dinner-into-a-whole-performance-3e51a9b0793e) · [finished media](https://media.goodcase.ai/cases/5d8839944958.mp4) · [poster](https://media.goodcase.ai/cases/23cf7e177f01.jpg) · [original source](https://x.com/AynahhX/status/2102946546035945875)
-- Summary: When the chef turns dinner into a whole performance. 🔥👨‍🍳🥘 Created with Seedance 2.5 Prompt Create a 15-second cinematic 3D animated cooking sequence inside…
-
-```text
-When the chef turns dinner into a whole performance. 🔥👨‍🍳🥘
-
-Created with Seedance 2.5
-
-Prompt
-Create a 15-second cinematic 3D animated cooking sequence inside a professional modern restaurant kitchen. Show a young male chef wearing a white chef jacket and red apron confidently cooking with a large black wok. Start with a medium shot of the chef tossing the wok with a serious, focused expression → cut to a dramatic close-up as flames burst from the pan while he continues cooking → show colorful vegetables including carrots, red bell peppers and bok choy flying dynamically through the air as he flips the wok → camera moves around the chef as he skillfully catches the ingredients back into the pan → finish with a close-up of the chef plating the freshly cooked colorful vegetables onto a clean white plate with glossy sauce. Warm cinematic restaurant lighting, realistic fire and smoke, detailed food textures, smooth character animation, natural hand and body movement, dynamic camera angles, cinematic depth of field, vibrant colors, polished high-end 3D animation, expressive facial animation, satisfying cooking-action atmosphere. No text, subtitles, logos or watermark.
-```
-
-## E4 · Eating a homemade sandwich by a rainy morning kitchen window
+## E3 · Eating a homemade sandwich by a rainy morning kitchen window
 
 - Seedance 2.0 · creator: @iamahmedfaraz66 · heat: 53
 - Evidence: [GoodCase](https://goodcase.ai/cases/iamahmedfaraz66-seedance-2-0-ai-0d276e4db4c6) · [finished media](https://media.goodcase.ai/cases/46bd5bed3998.mp4) · [poster](https://media.goodcase.ai/cases/3fb10cd1ab1b.jpg) · [original source](https://x.com/iamahmedfaraz66/status/2124518482918486393)
@@ -184,9 +169,24 @@ She carries the sandwich to the window, sits comfortably with a steaming cup of 
 **Audio:** Immersive ASMR of rainfall, frying egg, knife chopping, bread crunching, coffee pouring and gentle eating sounds. No dialogue, no background music, no subtitles. Maintain consistent character appearance and cinematic continuity throughout.
 ```
 
+## E4 · Restaurant Chef’s Flaming Wok Performance
+
+- Seedance 2.5 · creator: @AynahhX · heat: 53 · stability: 88
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-when-the-chef-turns-dinner-into-a-whole-performance-3e51a9b0793e) · [finished media](https://media.goodcase.ai/cases/5d8839944958.mp4) · [poster](https://media.goodcase.ai/cases/23cf7e177f01.jpg) · [original source](https://x.com/AynahhX/status/2102946546035945875)
+- Summary: When the chef turns dinner into a whole performance. 🔥👨‍🍳🥘 Created with Seedance 2.5 Prompt Create a 15-second cinematic 3D animated cooking sequence inside…
+
+```text
+When the chef turns dinner into a whole performance. 🔥👨‍🍳🥘
+
+Created with Seedance 2.5
+
+Prompt
+Create a 15-second cinematic 3D animated cooking sequence inside a professional modern restaurant kitchen. Show a young male chef wearing a white chef jacket and red apron confidently cooking with a large black wok. Start with a medium shot of the chef tossing the wok with a serious, focused expression → cut to a dramatic close-up as flames burst from the pan while he continues cooking → show colorful vegetables including carrots, red bell peppers and bok choy flying dynamically through the air as he flips the wok → camera moves around the chef as he skillfully catches the ingredients back into the pan → finish with a close-up of the chef plating the freshly cooked colorful vegetables onto a clean white plate with glossy sauce. Warm cinematic restaurant lighting, realistic fire and smoke, detailed food textures, smooth character animation, natural hand and body movement, dynamic camera angles, cinematic depth of field, vibrant colors, polished high-end 3D animation, expressive facial animation, satisfying cooking-action atmosphere. No text, subtitles, logos or watermark.
+```
+
 ## E5 · Warm Coffee Moments in a Modern Café
 
-- Seedance 2.0 · creator: @Lianaalane · heat: 52
+- Seedance 2.0 · creator: @Lianaalane · heat: 51
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-created-this-cozy-cinematic-coffee-video-featuring-the-beautiful-atmosphere-of-14430e640031) · [finished media](https://media.goodcase.ai/cases/29b1140d0e36.mp4) · [poster](https://media.goodcase.ai/cases/a567712ff52d.jpg) · [original source](https://x.com/Lianaalane/status/2102330407404572896)
 - Summary: A little coffee magic, brought to life with AI. Cinematic visuals, cozy vibes, and the perfect coffee moment. Created on seedance 2.0 Prompt: Created this cozy …
 
@@ -196,7 +196,7 @@ Created this cozy cinematic coffee video, featuring the beautiful atmosphere of 
 
 ## E6 · Preparing Garlic Stir-Fried Greens in a Rustic Kitchen
 
-- Seedance 2.5 · creator: @aynellex · heat: 51
+- Seedance 2.5 · creator: @aynellex · heat: 50
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-cinematic-ultra-realistic-17-second-live-action-food-sequence-showing-6c9fa0508f22) · [finished media](https://media.goodcase.ai/cases/6f57966c625c.mp4) · [poster](https://media.goodcase.ai/cases/11f308ce415a.jpg) · [original source](https://x.com/aynellex/status/2105869869216342141)
 - Summary: A simple bunch of greens turns into a beautifully glossy, restaurant-style stir-fry. 🌿🔥 Created on Seedance 2.5 Prompt: Create a cinematic, ultra-realistic 17…
 
