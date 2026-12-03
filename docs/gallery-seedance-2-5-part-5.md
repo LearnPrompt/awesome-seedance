@@ -1,10 +1,74 @@
 # Seedance 2.5 — Full Gallery (Part 5/10)
 
-All 818 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 820 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 330–421 of 818.
+This page: cases 329–419 of 820.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · [Part 4](./gallery-seedance-2-5-part-4.md) · **Part 5** · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)
+
+### A Morning Walk Through a Rural Korean Village
+
+> A peaceful morning, a quiet village, and a fresh start. Sometimes the simplest walks become the sweetest memories. Created on seedance 2.5 Prompt: Create a 15-s…
+
+[<img src="https://media.goodcase.ai/cases/02b8ebcffe6f.jpg" width="600" alt="A Morning Walk Through a Rural Korean Village">](https://goodcase.ai/cases/seedance-create-a-15-second-vertical-9-16-cinematic-lifestyle-video-featuring-one-consis-be933c12e780?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @ayzalnooor24521 | **Source:** [Original](https://x.com/ayzalnooor24521/status/2101151635309564095) | **Published:** 2026-09-19 | **Heat:** 62
+
+**Stability:** 83/100
+
+**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 83) · [output](https://media.goodcase.ai/retests/seedance-create-a-15-second-vertical-9-16-cinematic-lifestyle-video-featuring-one-consis-be933c12e780/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (42 lines, click to expand)</b></summary>
+
+```
+Create a 15-second vertical 9:16 cinematic lifestyle video featuring one consistent young Korean woman living in a peaceful rural Korean village. The video should feel like a natural everyday moment captured for a Korean lifestyle/X social-media post — quiet, authentic, cozy, photorealistic, not commercial, not overly dramatic.
+
+Character consistency:
+A young Korean woman in her early 20s, natural Korean facial features, soft clear skin, long dark-brown/black hair tied loosely in a low ponytail, minimal natural makeup. She wears a cozy cream knit sweater, long dark plaid skirt, white sneakers, and a simple black backpack. Keep her face, hairstyle, body proportions, clothing and backpack 100% consistent throughout every shot.
+
+Environment:
+A traditional rural Korean village with a small rustic wooden-and-plaster house, warm wooden interior, simple furniture, handmade baskets, old windows, stone walls, narrow village paths, small gardens, traditional tiled rooftops, distant green mountains and a peaceful countryside atmosphere. Early morning sunlight, fresh air, subtle autumn colors.
+
+SHOT 1 — 0:00–0:02
+
+Close cinematic shot inside her cozy rustic bedroom. She slowly wakes up in a simple bed, opens her eyes and looks toward the warm sunlight coming through the wooden window. Soft curtains move gently from the morning breeze. Natural room ambience, subtle birds outside. Camera slowly pushes in toward her face.
+
+SHOT 2 — 0:02–0:04
+
+Medium shot. She sits up, casually fixes her slightly messy hair and ties it into a loose ponytail. She puts on her cream knit sweater and prepares to leave. Keep the movement natural and unhurried, like a real morning routine.
+
+SHOT 3 — 0:04–0:06
+
+She picks up her simple black backpack from beside the wooden chair, puts it over her shoulders, checks herself briefly in a small mirror, then walks toward the wooden front door. Warm sunlight enters the room behind her.
+
+SHOT 4 — 0:06–0:08
+
+Rear three-quarter shot. She opens the old wooden door and steps outside. Bright natural morning light gently floods the frame. The camera follows her from behind as she leaves the house. Slight realistic exposure adjustment as the camera moves from dark interior to bright exterior.
+
+SHOT 5 — 0:08–0:10
+
+Wide cinematic shot of the Korean countryside village. She walks slowly along a narrow stone-and-concrete village path surrounded by small gardens, stone walls and traditional houses. Mountains are visible in the background. Leaves move naturally in the breeze. Camera tracks smoothly behind her.
+
+SHOT 6 — 0:10–0:12
+
+Side-profile close-up while she walks. She briefly looks toward the mountains and takes a peaceful breath. A few strands of hair move naturally in the wind. Sunlight creates a soft glow around her hair. Genuine relaxed expression, no exaggerated acting.
+
+SHOT 7 — 0:12–0:14
+
+She continues walking down the peaceful village road. Camera slowly moves from behind toward her side. The background reveals rooftops, trees, distant mountains and morning sunlight. She casually touches one hand to her backpack strap.
+
+SHOT 8 — 0:14–0:15
+
+Final cinematic wide shot from behind. She becomes slightly smaller in the frame as she continues walking toward the distant village and mountains. Hold for a beautiful peaceful ending with warm sunlight and gentle wind.
+
+Camera & visual style:
+Photorealistic Korean lifestyle cinematography, cinematic 35mm look, natural skin texture, realistic facial movement, subtle film grain, soft depth of field, gentle handheld camera movement, smooth tracking shots, realistic motion blur, natural lens flare, warm morning sunlight, muted earthy colors, soft highlights, detailed rural textures.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-15-second-vertical-9-16-cinematic-lifestyle-video-featuring-one-consis-be933c12e780?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Dog Steals the Spotlight in a Mirror Selfie
 
@@ -460,6 +524,41 @@ Important Requirements:
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/navi-ai2-seedance-2-5-ai-3b447d219b5b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A Sinister Jack-o’-Lantern and a Frightened Man on a Rainy Porch
+
+> What if your Halloween pumpkin was actually alive? One innocent glance turns into a nightmare Made with Seedance 2.5 on @picsartai #picsartpartner #Picsartearn …
+
+[<img src="https://media.goodcase.ai/cases/54867ced2eaf.jpg" width="600" alt="A Sinister Jack-o’-Lantern and a Frightened Man on a Rainy Porch">](https://goodcase.ai/cases/seedance-2-5-a-terrifying-halloween-night-unfolds-on-a-rain-soaked-wooden-porch-where-a-rea-1d5d12feaa79?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @nawalsehar | **Source:** [Original](https://x.com/nawalsehar/status/2115022630004851185) | **Published:** 2026-10-27 | **Heat:** 61
+
+<details>
+<summary><b>Full prompt (17 lines, click to expand)</b></summary>
+
+```
+30 seconds | 16:9 | 4K Ultra HD | 30 FPS | Ultra-photorealistic live-action Halloween horror short.
+
+A terrifying Halloween night unfolds on a rain-soaked wooden porch, where a real adult man discovers that his carved jack-o'-lantern is behaving strangely. With realistic human actors, practical effects, cinematic lighting, and authentic horror atmosphere, an ordinary Halloween decoration becomes something truly sinister.
+
+0–5 seconds: A rain-soaked wooden porch glistens under dim nighttime lighting. A flickering jack-o'-lantern sits beside the front door. A man in a dark flannel shirt and jeans enters carrying Halloween decorations. Suddenly, he notices the pumpkin slowly expanding and contracting as if it were breathing.
+
+5–12 seconds: The camera slowly pushes toward the pumpkin. Its jagged carved smile subtly widens before returning to normal. The internal candle flickers in sync with the movement. The man kneels cautiously as a faint, wet breathing sound emerges from inside.
+
+12–21 seconds: The pumpkin's light abruptly goes out. Complete silence. The man switches on his phone flashlight, revealing two realistic human eyes deep inside the dark pumpkin, staring directly at him. Terrified, he recoils and drops his phone onto the wet wooden floor, leaving its flashlight beam tilted toward the pumpkin.
+
+21–27 seconds: The man slowly reaches toward the pumpkin again. Before he can touch it, the jack-o'-lantern rotates several inches toward him on its own. Its carved smile remains perfectly still. Frozen with disbelief, he slowly backs toward the door.
+
+27–30 seconds: Extreme close-up of the pumpkin. Its internal light suddenly switches back on. A tiny, fresh handprint gradually appears in condensation across its outer surface. Before the viewer can understand what has happened, the screen cuts instantly to black.
+
+Production: Photorealistic live-action visuals, real human actors, consistent character identity, practical pumpkin movement, realistic condensation, natural rain, believable shadows, subtle handheld cinematography, shallow depth of field, cinematic horror lighting, and restrained color grading. Sound design includes rainfall, distant wind, wooden footsteps, soft breathing, subtle fabric movement, a low suspenseful musical rise, and sudden silence before the final reveal.
+
+Negative prompt: No animation, cartoon visuals, CGI-looking characters, artificial environments, changing faces, inconsistent clothing, distorted anatomy, unrealistic pumpkin movement, exaggerated jump scares, gore, dialogue, narration, subtitles, text, logos, watermarks, black bars, or abrupt transitions before the final cut.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-a-terrifying-halloween-night-unfolds-on-a-rain-soaked-wooden-porch-where-a-rea-1d5d12feaa79?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Toddler Feeds Dad Cash as Mom Joins a Playful Toy Money Scheme
 
 > Made with seedance 2.5 Prompt 👇 Create a 22-second, high-quality 3D animated family comedy with a polished Pixar-inspired aesthetic. Set the scene in a luxurio…
@@ -903,51 +1002,6 @@ A tall, handsome man with sharp features and dark hair, wearing an elaborate dar
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-cinematic-20-second-luxury-fantasy-video-in-an-opulent-gold-and-crimson-palac-3c3a7212c358?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### White-Clad Shinobi Slashes Through a Celestial Smoke Dragon
-
-> The Dragon Awakens 🐉⚡ Created with Seedance 2.5 for @WizstarAI bringing cinematic AI storytelling, powerful action, and stunning fantasy visuals to life. #Wizs…
-
-[<img src="https://media.goodcase.ai/media/poster/seedance-white-dragon-ascension-10s-16-9-7b649210fd48.jpg" width="600" alt="White-Clad Shinobi Slashes Through a Celestial Smoke Dragon">](https://goodcase.ai/cases/seedance-white-dragon-ascension-10s-16-9-7b649210fd48?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2095458733136462234) | **Published:** 2026-09-03 | **Heat:** 61
-
-**Stability:** 81/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 81.3) · [output](https://media.goodcase.ai/retests/seedance-white-dragon-ascension-10s-16-9-7b649210fd48/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (23 lines, click to expand)</b></summary>
-
-```
-WHITE DRAGON ASCENSION | 10s | 16:9
-
-Use image1 as SANZO. Keep his exact face, hair, skin tone, physique, tattoos and outfit.
-
-Ultra-realistic live-action Hollywood action. Practical stunts, real katana combat, realistic physics, natural smoke and cinematic lighting. No CGI, anime, cartoon or game look.
-
-LOCATION: Infinite white cyclorama with glossy reflective floor, soft diffused light, no horizon or props.
-
-OUTFIT: All-white tactical shinobi outfit with hood, half-mask, layered robes, armor, belt, tabi boots and flowing fabric.
-
-WEAPON: ONE white-handled katana on LEFT WAIST, fully sheathed. SANZO draws it once. Blade and handle leave the saya together. Saya becomes EMPTY and remains visible. No duplicate weapon or handle. Katana never returns.
-
-CREATURE: Giant aggressive celestial dragon made of dense swirling white smoke, with horns, whiskers, mane and bright white eyes.
-
-0–2s: SANZO runs through the white void as the smoke dragon chases him. FPV and low tracking shots. Jaws snap behind him. He combat-slides beneath the jaws. Slow motion, eye close-up, 2-frame freeze.
-
-2–3.5s: During the slide, SANZO draws the katana. Empty saya stays visible. He performs cartwheel → butterfly twist → forward somersault and lands low.
-
-3.5–8.8s: SANZO unleashes KAGE RYUJIN GIRI — CELESTIAL EXECUTION. The dragon coils, dives, bites and tail-whips. SANZO counters with flash steps, flips, twists and aerial slashes. Each slash tears through the smoke; the dragon instantly reforms. Use fast camera moves, crash zooms, speed ramps and heavy impacts.
-
-8.8–10s: Final dive. SANZO performs an aerial corkscrew, somersault and butterfly motion, then delivers a powerful upward diagonal slash. 2-frame freeze. Dragon breaks into white smoke ribbons and disappears. SANZO lands in a strong ninja stance, katana in RIGHT hand, blade down. EMPTY saya visible on LEFT WAIST. Fade white.
-
-NEGATIVE: CGI, anime, cartoon, game graphics, glow, beams, duplicate katana, duplicate handle, sheathing, clipping, floating weapon, blur, plastic skin, watermark, logo, subtitles, text.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-white-dragon-ascension-10s-16-9-7b649210fd48?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### An Ordinary Summer Day in Seoul’s Rainy Alleys
 
@@ -1436,44 +1490,6 @@ No titles, subtitles, logos, split screens, or reference-sheet layouts.
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/zentrixhq-seedance-2-5-ai-169918cdd005?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A toddler misses her shot and falls asleep hugging the basketball
-
-> Made with seedance 2.5 Prompt 👇 20-second cinematic 3D animated comedy short film with high-quality Pixar-style visuals. Scene 1 (0–4 seconds): A beautiful pre…
-
-[<img src="https://media.goodcase.ai/cases/5dc798008fe9.jpg" width="600" alt="A toddler misses her shot and falls asleep hugging the basketball">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-1636548a9442?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2120839139713286294) | **Published:** 2026-11-12 | **Heat:** 60
-
-<details>
-<summary><b>Full prompt (20 lines, click to expand)</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-20-second cinematic 3D animated comedy short film with high-quality Pixar-style visuals.
-
-Scene 1 (0–4 seconds): A beautiful pregnant young woman with curly brown hair, wearing a lavender cardigan, white top, and blue jeans, stands inside a modern home. She gently holds her baby bump with a loving expression.
-
-Scene 2 (4–9 seconds): A cute little toddler girl wearing a pink outfit plays basketball inside a colorful indoor basketball court. She picks up a basketball, runs toward a miniature basketball hoop, and throws the ball toward the basket.
-
-Scene 3 (9–13 seconds): Show the basketball action from a dramatic low-angle camera perspective. The little girl misses the shot, and the ball bounces away. Cut to the pregnant woman looking shocked and surprised.
-
-Scene 4 (13–16 seconds): A handsome young father with curly dark hair, a short beard, and a green jacket appears beside the pregnant woman. Both look toward their little daughter with surprised expressions.
-
-Scene 5 (16–20 seconds): The little girl is now lying peacefully on the basketball court, hugging the basketball like a pillow and falling asleep. End with a funny, adorable cinematic moment.
-
-Visual Style: High-end Pixar-inspired 3D animation, adorable character designs, expressive facial emotions, realistic fabric textures, cinematic lighting, smooth character animation, vibrant colors, detailed environments, professional camera movements, consistent character appearance throughout the video.
-
-Aspect Ratio: 9:16 vertical.
-Duration: 20 seconds.
-Quality: Ultra-detailed 3D animated cinematic short film.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-1636548a9442?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Toddlers Stack Blocks as Mom Sneaks Snacks and Looks Around Nervously
 
 > Made with seedance 2.5 Prompt 👇 Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home. Two cute toddler girls with oversized e…
@@ -1679,20 +1695,6 @@ AUDIO: Gentle fantasy folk music with strings and flute, sudden comedic music st
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-pure-cinematic-chaos-created-with-seedance-2-5-on-6d2ba401d257?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Woman in White Leaves a Castle and Flies to Pink-Moon Floating Islands
-
-> A magical world beyond imagination Where every step leads to a new dream. Made With Seedance 2.5 on @Flovaai Prompt: Cinematic video of a young woman in an eleg…
-
-[<img src="https://media.goodcase.ai/cases/3b8cf445eb84.jpg" width="600" alt="Woman in White Leaves a Castle and Flies to Pink-Moon Floating Islands">](https://goodcase.ai/cases/seedance-2-5-cinematic-video-of-a-young-woman-in-an-elegant-white-medieval-dress-opening-lar-55d8ef9e6008?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @laviniavelle | **Source:** [Original](https://x.com/laviniavelle/status/2105889515948921057) | **Published:** 2026-10-02 | **Heat:** 60
-
-```
-Cinematic video of a young woman in an elegant white medieval dress opening large wooden doors from a dark castle interior to reveal a breathtaking sunny landscape with lush green fields a lake and distant mountains She runs out across the grassy field towards a large grand castle The camera follows her as she leaps into the air, gracefully floating into a magical fantasy sky filled with floating islands cascading waterfalls above clouds, and a large glowing pink moon in the surreal sky, 8k resolution, ultra detailed, cinematic lighting.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-cinematic-video-of-a-young-woman-in-an-elegant-white-medieval-dress-opening-lar-55d8ef9e6008?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Sci-Fi Mystery Message from 2100
 
@@ -1987,6 +1989,51 @@ No extra characters appearing or disappearing.
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-use-the-uploaded-image-as-the-exact-visual-reference-for-the-characters-wardro-9c0e5931cab5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### White-Clad Shinobi Slashes Through a Celestial Smoke Dragon
+
+> The Dragon Awakens 🐉⚡ Created with Seedance 2.5 for @WizstarAI bringing cinematic AI storytelling, powerful action, and stunning fantasy visuals to life. #Wizs…
+
+[<img src="https://media.goodcase.ai/media/poster/seedance-white-dragon-ascension-10s-16-9-7b649210fd48.jpg" width="600" alt="White-Clad Shinobi Slashes Through a Celestial Smoke Dragon">](https://goodcase.ai/cases/seedance-white-dragon-ascension-10s-16-9-7b649210fd48?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2095458733136462234) | **Published:** 2026-09-03 | **Heat:** 60
+
+**Stability:** 81/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 81.3) · [output](https://media.goodcase.ai/retests/seedance-white-dragon-ascension-10s-16-9-7b649210fd48/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (23 lines, click to expand)</b></summary>
+
+```
+WHITE DRAGON ASCENSION | 10s | 16:9
+
+Use image1 as SANZO. Keep his exact face, hair, skin tone, physique, tattoos and outfit.
+
+Ultra-realistic live-action Hollywood action. Practical stunts, real katana combat, realistic physics, natural smoke and cinematic lighting. No CGI, anime, cartoon or game look.
+
+LOCATION: Infinite white cyclorama with glossy reflective floor, soft diffused light, no horizon or props.
+
+OUTFIT: All-white tactical shinobi outfit with hood, half-mask, layered robes, armor, belt, tabi boots and flowing fabric.
+
+WEAPON: ONE white-handled katana on LEFT WAIST, fully sheathed. SANZO draws it once. Blade and handle leave the saya together. Saya becomes EMPTY and remains visible. No duplicate weapon or handle. Katana never returns.
+
+CREATURE: Giant aggressive celestial dragon made of dense swirling white smoke, with horns, whiskers, mane and bright white eyes.
+
+0–2s: SANZO runs through the white void as the smoke dragon chases him. FPV and low tracking shots. Jaws snap behind him. He combat-slides beneath the jaws. Slow motion, eye close-up, 2-frame freeze.
+
+2–3.5s: During the slide, SANZO draws the katana. Empty saya stays visible. He performs cartwheel → butterfly twist → forward somersault and lands low.
+
+3.5–8.8s: SANZO unleashes KAGE RYUJIN GIRI — CELESTIAL EXECUTION. The dragon coils, dives, bites and tail-whips. SANZO counters with flash steps, flips, twists and aerial slashes. Each slash tears through the smoke; the dragon instantly reforms. Use fast camera moves, crash zooms, speed ramps and heavy impacts.
+
+8.8–10s: Final dive. SANZO performs an aerial corkscrew, somersault and butterfly motion, then delivers a powerful upward diagonal slash. 2-frame freeze. Dragon breaks into white smoke ribbons and disappears. SANZO lands in a strong ninja stance, katana in RIGHT hand, blade down. EMPTY saya visible on LEFT WAIST. Fade white.
+
+NEGATIVE: CGI, anime, cartoon, game graphics, glow, beams, duplicate katana, duplicate handle, sheathing, clipping, floating weapon, blur, plastic skin, watermark, logo, subtitles, text.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-white-dragon-ascension-10s-16-9-7b649210fd48?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Alien Truth Behind Earth's Evacuation Signal
 
 > The greatest evacuation in human history had one terrifying secret. Created with Seedance 2.5 on @movoaiofficial Prompt: Create a 45-second ultra-photorealistic…
@@ -2117,236 +2164,43 @@ Goal: Cute, spontaneous and intimate, like a tiny everyday moment accidentally c
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/iamahmedfaraz66-seedance-ai-ce12dc209ee3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Woman in a color-block jacket walks a city of giant ZAZA letters
+### A toddler misses her shot and falls asleep hugging the basketball
 
-> Just vibing, looking good, and getting pranked by my own world. ZA-ZA! 😂💥 Created with Seedance 2.5 on @openart_ai Prompt: ZAZA! — THE REALITY PRANK | 30-SECO…
+> Made with seedance 2.5 Prompt 👇 20-second cinematic 3D animated comedy short film with high-quality Pixar-style visuals. Scene 1 (0–4 seconds): A beautiful pre…
 
-[<img src="https://media.goodcase.ai/cases/e5c2da51e0fa.jpg" width="600" alt="Woman in a color-block jacket walks a city of giant ZAZA letters">](https://goodcase.ai/cases/seedance-2-5-do-not-use-to-determine-her-wardrobe-ada1c2e8f78c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/5dc798008fe9.jpg" width="600" alt="A toddler misses her shot and falls asleep hugging the basketball">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-1636548a9442?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @ZaraIrahh | **Source:** [Original](https://x.com/ZaraIrahh/status/2125460637547409547) | **Published:** 2026-11-25 | **Heat:** 59
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2120839139713286294) | **Published:** 2026-11-12 | **Heat:** 59
 
 <details>
-<summary><b>Full prompt (213 lines, click to expand)</b></summary>
+<summary><b>Full prompt (20 lines, click to expand)</b></summary>
 
 ```
-ZAZA! — THE REALITY PRANK | 30-SECOND CINEMATIC MUSIC VIDEO
+Made with seedance 2.5
 
-CHARACTER REFERENCE & IDENTITY LOCK
+Prompt 👇 
+20-second cinematic 3D animated comedy short film with high-quality Pixar-style visuals.
 
-REFERENCE: <<<image_1>>> defines ONLY the female character's face and facial identity. Preserve her exact facial proportions, eyes, nose, lips, skin tone, and hairstyle. Her face must remain identical across ALL shots.
+Scene 1 (0–4 seconds): A beautiful pregnant young woman with curly brown hair, wearing a lavender cardigan, white top, and blue jeans, stands inside a modern home. She gently holds her baby bump with a loving expression.
 
-Do NOT use <<<image_1>>>  to determine her wardrobe.
+Scene 2 (4–9 seconds): A cute little toddler girl wearing a pink outfit plays basketball inside a colorful indoor basketball court. She picks up a basketball, runs toward a miniature basketball hoop, and throws the ball toward the basket.
 
-FEMALE CHARACTER — EXACT WARDROBE DESCRIPTION:
+Scene 3 (9–13 seconds): Show the basketball action from a dramatic low-angle camera perspective. The little girl misses the shot, and the ball bounces away. Cut to the pregnant woman looking shocked and surprised.
 
-She wears the following outfit throughout the entire video:
+Scene 4 (13–16 seconds): A handsome young father with curly dark hair, a short beard, and a green jacket appears beside the pregnant woman. Both look toward their little daughter with surprised expressions.
 
-1. JACKET: An oversized retro 80s color-block windbreaker with a distinctive geometric design. High bright hot-pink collar, deep purple shoulders and upper sleeves, vivid hot-pink upper chest panels, large mint/turquoise lower panels, bold sunshine-yellow horizontal stripes across the chest and sleeves, mint-green triangular collar accents, and a contrasting white front zipper. Elasticated cuffs and hem, lightweight sporty fabric, relaxed oversized fit. Reproduce the exact color placement and geometric pattern described here.
-2. INNERWEAR: Plain white T-shirt.
-3. PANTS: Oversized cobalt-blue cargo pants with a relaxed streetwear silhouette.
-4. SHOES: Colorful multicolor sneakers.
-5. BAG: Black crossbody shoulder bag.
+Scene 5 (16–20 seconds): The little girl is now lying peacefully on the basketball court, hugging the basketball like a pillow and falling asleep. End with a funny, adorable cinematic moment.
 
-CRITICAL WARDROBE LOCK: The pink, purple, turquoise, and yellow windbreaker must remain exactly the same in every scene. Never replace it with a teal/orange jacket. No redesign, no color changes, no missing stripes, no altered geometric panels, no wardrobe drift. Maintain the same clothing, hairstyle, face, and body proportions throughout the entire video.
+Visual Style: High-end Pixar-inspired 3D animation, adorable character designs, expressive facial emotions, realistic fabric textures, cinematic lighting, smooth character animation, vibrant colors, detailed environments, professional camera movements, consistent character appearance throughout the video.
 
----
-
-VISUAL STYLE
-
-Premium editorial cinematic film, surreal elastic architecture, giant glossy 3D letters spelling ZAZA!, kinetic graphic panels, bold hot pink, turquoise, electric lime, cobalt, orange, violet, sunshine yellow, and warm ivory.
-
-High-end commercial production quality. Beautiful cinematic lighting, realistic skin texture, natural facial expressions, realistic human movement, authentic fabric physics, and highly detailed CGI environments.
-
-Real human character, surreal CGI objects and architecture. One coherent city/studio world.
-
-MUSIC & VOCALS
-
-Original 132 BPM electro-funk / nu-disco, 4/4.
-
-Music includes slap bass, punchy drums, bright synth brass, rhythmic guitar, hand claps, playful elastic boings, and energetic electronic accents.
-
-Playful, youthful female singing voice with a confident, cheeky, expressive personality.
-
-English lyrics ONLY, except the signature exclamation "ZA-ZA!"
-
-The exact lyrics and their order must follow the timeline below. Do not add, remove, duplicate, or rearrange lyrics.
-
-Lip-sync only when the character visibly speaks. Otherwise, use the female singing voice as background vocals.
-
-The character reacts naturally to every musical accent, vocal trigger, and sound effect.
-
----
-
-SCENE-BY-SCENE STORYBOARD
-
-00:00–00:04 | EYE HOOK
-
-LYRIC: "Psst, look alive... ZA-ZA!"
-
-Extreme close-up of her eyes with a mischievous half-smile.
-
-Precisely ON the words "ZA-ZA!", the camera CRASH-PULLS BACK to reveal an entire city street folding upward like hinged pop-up architecture.
-
-Buildings transform AFTER the vocal trigger, never before.
-
-Smooth depth parallax, dramatic perspective, and elastic architectural movement.
-
-00:04–00:09 | PIANO STREET
-
-LYRIC: "One step left, watch the street unfold!"
-
-She confidently strides forward.
-
-The crosswalk stripes rise into colorful elastic piano keys ONLY where her sneakers land.
-
-Each step naturally depresses a key and triggers a musical note.
-
-Realistic foot contact, believable walking motion, and synchronized musical reactions.
-
-Foot-level tracking follows her steps, then a fast whip-tilt reveals the transformed street.
-
-00:09–00:14 | CHASE THE Z
-
-LYRIC: "Catch that Z — too fast to hold!"
-
-A huge glossy electric-lime 3D letter Z floats near her face.
-
-She reaches toward it with her right hand.
-
-The Z dodges to HER RIGHT and slips behind her shoulder.
-
-She turns in surprise and playfully chases it.
-
-Over-shoulder push-in → rapid lateral chase → camera passes through the open negative space around the Z for a motivated visual transition.
-
-Keep the object movement, character eyeline, and camera direction perfectly connected.
-
-00:14–00:20 | FASHION GROOVE
-
-LYRIC: "Blue and orange, watch me move! ZA-ZA! Hey, feel the groove!"
-
-She performs an energetic fashion runway walk with a confident shoulder roll, playful head tilt, stylish body movement, and a clean turn toward the camera.
-
-Her exact pink, purple, turquoise, and yellow jacket remains unchanged and clearly visible.
-
-Architectural panels switch colors with every footstep.
-
-Fast side tracking → low-angle push-in → rising overhead reveal → snap back to front on "ZA-ZA!"
-
-Giant glossy ZAZA! letters assemble in the distance behind her.
-
-00:20–00:24 | REVERSE PRANK
-
-LYRIC: "Oops! That bounce is coming through!"
-
-A giant orange 3D exclamation mark springs from screen-left toward her.
-
-She playfully reaches out to grab it but misses.
-
-It rebounds behind her shoulder and surprises her.
-
-She reacts with a funny, natural startled expression.
-
-Maintain realistic spring physics, connected object movement, and accurate eyeline.
-
-Camera follows its arc 120°, then dodges as the object wipes past the lens.
-
-00:24–00:27 | EMPTY WORLD
-
-LYRIC: "Wait... where did the whole world go?"
-
-The beat briefly thins to a soft bass pulse.
-
-Buildings, giant letters, and architectural panels collapse inward and vanish, leaving a completely clean warm-ivory space.
-
-She quickly glances left and right with a confused, funny expression.
-
-Fast pullback → short push-in.
-
-No prolonged silence. Keep the musical rhythm alive.
-
-00:27–00:30 | THE WORLD PRANKS BACK
-
-LYRIC: "ZA-ZA! Ha! You got me too!"
-
-A tiny floating ZAZA! suddenly appears behind her shoulder and chirps "ZA-ZA!"
-
-She spins around, flinches in surprise, then gives an embarrassed laugh.
-
-Camera snaps from close-up to wide, revealing a GIANT glossy 3D ZAZA! logo.
-
-The logo bounces ONCE on the final funk hit.
-
-End exactly at 30 seconds.
-
----
-
-CAMERA & MOTION DIRECTION
-
-Every camera movement must be motivated by the female character or a transforming object.
-
-Use:
-
-- Dramatic close-ups and extreme close-ups.
-- Fast tracking shots.
-- Dynamic push-ins and pullbacks.
-- Whip-pan transitions.
-- Foreground object occlusion.
-- Cinematic parallax and perspective.
-- Dramatic scale changes.
-- Smooth transitions between wide and close shots.
-- Natural character movement and expressive reactions.
-
-Maintain consistent motion direction and spatial continuity.
-
-No random camera orbits, no disconnected movements, no stationary montage.
-
-Musical edits must synchronize with character actions, object movements, and sound effects.
-
-No dead air.
-
----
-
-NEGATIVE PROMPT — STRICT RULES
-
-- No face or identity drift.
-- No hairstyle changes.
-- No wardrobe changes.
-- No replacement jacket.
-- No teal/orange/cobalt jacket.
-- No missing pink, purple, turquoise, or yellow jacket panels.
-- No altered jacket geometry.
-- No extra hero characters.
-- No distorted hands or fingers.
-- No incorrect Z dodge direction.
-- No disconnected footwork.
-- No teleporting camera.
-- No random transformations.
-- No misspelled ZAZA!
-- No unwanted text or subtitles.
-- No logo artifacts.
-- No watermarks.
-- No flat CGI human.
-- No unrelated props.
-- No duplicate lyrics.
-- No altered lyric order.
-- No missing final prank.
-- No fade to black.
-
-FINAL BRAND CONSISTENCY RULE
-
-The ONLY signature catchphrase is ZA-ZA!
-
-The giant final logo must spell ZAZA! exactly.
-
-The female character must retain the same face, hairstyle, body proportions, and complete pink/purple/turquoise/yellow windbreaker outfit throughout all seven scenes.
-
-FINAL RESULT: A premium, playful, visually spectacular 30-second female-led electro-funk fashion prank commercial with a memorable ZAZA! identity.
+Aspect Ratio: 9:16 vertical.
+Duration: 20 seconds.
+Quality: Ultra-detailed 3D animated cinematic short film.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-do-not-use-to-determine-her-wardrobe-ada1c2e8f78c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-1636548a9442?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Azure thunder hero defeats two foes in a sky temple
 
@@ -2484,24 +2338,6 @@ Create a cute 3D animated weekly video featuring adorable fluffy baby birds, one
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-a843b4058e78?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Young Woman Battles a Giant Octopus in Manhattan with Pink Lightning
-
-> When the city falls, she becomes the storm. ⚡ Made with Seedance 2.5 Prompt: Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-bro…
-
-[<img src="https://media.goodcase.ai/cases/546871e90256.jpg" width="600" alt="Young Woman Battles a Giant Octopus in Manhattan with Pink Lightning">](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @itsSaira_1 | **Source:** [Original](https://x.com/itsSaira_1/status/2107349100698259868) | **Published:** 2026-10-06 | **Heat:** 59
-
-```
-Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-brown octopus with red eyes bursts from a white box truck, throws cars, and smashes traffic as people run. A young blonde woman in a messy bun, white off-shoulder sweatshirt, black pleated skirt, backpack, and sneakers fights it with pink lightning from her fists. She punches tentacles, leaps onto its head, gets knocked into a car, rises with glowing pink eyes, and blasts it back. She lands in the intersection, breathing hard, shocked. Handheld chaos, low angles, slow-motion hits. Soft male vocal of “Time in a Bottle,” crashes, electric crackle, then “Stay there.”
-Negative prompt
-cartoon, anime, plastic skin, blurry, warped face, extra limbs, bad hands, morphing identity, text, watermark, deformed octopus, mushy tentacles, broken cars, sunshine, static camera, gore
-
-#AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #Ai #Aivideo #visualart
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### A Woman with Changing Hair Color Amid Giant Wasteland Hourglasses
 
 > Time is shifting, and she’s the only one who knows why.⏳ Created with Seedance 2.5 Prompt: Cinematic wide shot of a cracked, dry wasteland under a flat grey ove…
@@ -2550,6 +2386,20 @@ Vertical 9:16 composition, cinematic framing, consistent character appearance th
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-786c124b4181?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Woman in White Leaves a Castle and Flies to Pink-Moon Floating Islands
+
+> A magical world beyond imagination Where every step leads to a new dream. Made With Seedance 2.5 on @Flovaai Prompt: Cinematic video of a young woman in an eleg…
+
+[<img src="https://media.goodcase.ai/cases/3b8cf445eb84.jpg" width="600" alt="Woman in White Leaves a Castle and Flies to Pink-Moon Floating Islands">](https://goodcase.ai/cases/seedance-2-5-cinematic-video-of-a-young-woman-in-an-elegant-white-medieval-dress-opening-lar-55d8ef9e6008?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @laviniavelle | **Source:** [Original](https://x.com/laviniavelle/status/2105889515948921057) | **Published:** 2026-10-02 | **Heat:** 59
+
+```
+Cinematic video of a young woman in an elegant white medieval dress opening large wooden doors from a dark castle interior to reveal a breathtaking sunny landscape with lush green fields a lake and distant mountains She runs out across the grassy field towards a large grand castle The camera follows her as she leaps into the air, gracefully floating into a magical fantasy sky filled with floating islands cascading waterfalls above clouds, and a large glowing pink moon in the surreal sky, 8k resolution, ultra detailed, cinematic lighting.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-cinematic-video-of-a-young-woman-in-an-elegant-white-medieval-dress-opening-lar-55d8ef9e6008?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Emotionally Expressive Japanese-Dialogue Animation
 
@@ -2878,6 +2728,237 @@ Character accelerates around the enemy group in a hypersonic circular path. Five
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-image1-image-0442b9e3-3e54-49fa-95ab-1dd25868733f-hypersonic-soni-do-space-802acc820b62?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Woman in a color-block jacket walks a city of giant ZAZA letters
+
+> Just vibing, looking good, and getting pranked by my own world. ZA-ZA! 😂💥 Created with Seedance 2.5 on @openart_ai Prompt: ZAZA! — THE REALITY PRANK | 30-SECO…
+
+[<img src="https://media.goodcase.ai/cases/e5c2da51e0fa.jpg" width="600" alt="Woman in a color-block jacket walks a city of giant ZAZA letters">](https://goodcase.ai/cases/seedance-2-5-do-not-use-to-determine-her-wardrobe-ada1c2e8f78c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @ZaraIrahh | **Source:** [Original](https://x.com/ZaraIrahh/status/2125460637547409547) | **Published:** 2026-11-25 | **Heat:** 58
+
+<details>
+<summary><b>Full prompt (213 lines, click to expand)</b></summary>
+
+```
+ZAZA! — THE REALITY PRANK | 30-SECOND CINEMATIC MUSIC VIDEO
+
+CHARACTER REFERENCE & IDENTITY LOCK
+
+REFERENCE: <<<image_1>>> defines ONLY the female character's face and facial identity. Preserve her exact facial proportions, eyes, nose, lips, skin tone, and hairstyle. Her face must remain identical across ALL shots.
+
+Do NOT use <<<image_1>>>  to determine her wardrobe.
+
+FEMALE CHARACTER — EXACT WARDROBE DESCRIPTION:
+
+She wears the following outfit throughout the entire video:
+
+1. JACKET: An oversized retro 80s color-block windbreaker with a distinctive geometric design. High bright hot-pink collar, deep purple shoulders and upper sleeves, vivid hot-pink upper chest panels, large mint/turquoise lower panels, bold sunshine-yellow horizontal stripes across the chest and sleeves, mint-green triangular collar accents, and a contrasting white front zipper. Elasticated cuffs and hem, lightweight sporty fabric, relaxed oversized fit. Reproduce the exact color placement and geometric pattern described here.
+2. INNERWEAR: Plain white T-shirt.
+3. PANTS: Oversized cobalt-blue cargo pants with a relaxed streetwear silhouette.
+4. SHOES: Colorful multicolor sneakers.
+5. BAG: Black crossbody shoulder bag.
+
+CRITICAL WARDROBE LOCK: The pink, purple, turquoise, and yellow windbreaker must remain exactly the same in every scene. Never replace it with a teal/orange jacket. No redesign, no color changes, no missing stripes, no altered geometric panels, no wardrobe drift. Maintain the same clothing, hairstyle, face, and body proportions throughout the entire video.
+
+---
+
+VISUAL STYLE
+
+Premium editorial cinematic film, surreal elastic architecture, giant glossy 3D letters spelling ZAZA!, kinetic graphic panels, bold hot pink, turquoise, electric lime, cobalt, orange, violet, sunshine yellow, and warm ivory.
+
+High-end commercial production quality. Beautiful cinematic lighting, realistic skin texture, natural facial expressions, realistic human movement, authentic fabric physics, and highly detailed CGI environments.
+
+Real human character, surreal CGI objects and architecture. One coherent city/studio world.
+
+MUSIC & VOCALS
+
+Original 132 BPM electro-funk / nu-disco, 4/4.
+
+Music includes slap bass, punchy drums, bright synth brass, rhythmic guitar, hand claps, playful elastic boings, and energetic electronic accents.
+
+Playful, youthful female singing voice with a confident, cheeky, expressive personality.
+
+English lyrics ONLY, except the signature exclamation "ZA-ZA!"
+
+The exact lyrics and their order must follow the timeline below. Do not add, remove, duplicate, or rearrange lyrics.
+
+Lip-sync only when the character visibly speaks. Otherwise, use the female singing voice as background vocals.
+
+The character reacts naturally to every musical accent, vocal trigger, and sound effect.
+
+---
+
+SCENE-BY-SCENE STORYBOARD
+
+00:00–00:04 | EYE HOOK
+
+LYRIC: "Psst, look alive... ZA-ZA!"
+
+Extreme close-up of her eyes with a mischievous half-smile.
+
+Precisely ON the words "ZA-ZA!", the camera CRASH-PULLS BACK to reveal an entire city street folding upward like hinged pop-up architecture.
+
+Buildings transform AFTER the vocal trigger, never before.
+
+Smooth depth parallax, dramatic perspective, and elastic architectural movement.
+
+00:04–00:09 | PIANO STREET
+
+LYRIC: "One step left, watch the street unfold!"
+
+She confidently strides forward.
+
+The crosswalk stripes rise into colorful elastic piano keys ONLY where her sneakers land.
+
+Each step naturally depresses a key and triggers a musical note.
+
+Realistic foot contact, believable walking motion, and synchronized musical reactions.
+
+Foot-level tracking follows her steps, then a fast whip-tilt reveals the transformed street.
+
+00:09–00:14 | CHASE THE Z
+
+LYRIC: "Catch that Z — too fast to hold!"
+
+A huge glossy electric-lime 3D letter Z floats near her face.
+
+She reaches toward it with her right hand.
+
+The Z dodges to HER RIGHT and slips behind her shoulder.
+
+She turns in surprise and playfully chases it.
+
+Over-shoulder push-in → rapid lateral chase → camera passes through the open negative space around the Z for a motivated visual transition.
+
+Keep the object movement, character eyeline, and camera direction perfectly connected.
+
+00:14–00:20 | FASHION GROOVE
+
+LYRIC: "Blue and orange, watch me move! ZA-ZA! Hey, feel the groove!"
+
+She performs an energetic fashion runway walk with a confident shoulder roll, playful head tilt, stylish body movement, and a clean turn toward the camera.
+
+Her exact pink, purple, turquoise, and yellow jacket remains unchanged and clearly visible.
+
+Architectural panels switch colors with every footstep.
+
+Fast side tracking → low-angle push-in → rising overhead reveal → snap back to front on "ZA-ZA!"
+
+Giant glossy ZAZA! letters assemble in the distance behind her.
+
+00:20–00:24 | REVERSE PRANK
+
+LYRIC: "Oops! That bounce is coming through!"
+
+A giant orange 3D exclamation mark springs from screen-left toward her.
+
+She playfully reaches out to grab it but misses.
+
+It rebounds behind her shoulder and surprises her.
+
+She reacts with a funny, natural startled expression.
+
+Maintain realistic spring physics, connected object movement, and accurate eyeline.
+
+Camera follows its arc 120°, then dodges as the object wipes past the lens.
+
+00:24–00:27 | EMPTY WORLD
+
+LYRIC: "Wait... where did the whole world go?"
+
+The beat briefly thins to a soft bass pulse.
+
+Buildings, giant letters, and architectural panels collapse inward and vanish, leaving a completely clean warm-ivory space.
+
+She quickly glances left and right with a confused, funny expression.
+
+Fast pullback → short push-in.
+
+No prolonged silence. Keep the musical rhythm alive.
+
+00:27–00:30 | THE WORLD PRANKS BACK
+
+LYRIC: "ZA-ZA! Ha! You got me too!"
+
+A tiny floating ZAZA! suddenly appears behind her shoulder and chirps "ZA-ZA!"
+
+She spins around, flinches in surprise, then gives an embarrassed laugh.
+
+Camera snaps from close-up to wide, revealing a GIANT glossy 3D ZAZA! logo.
+
+The logo bounces ONCE on the final funk hit.
+
+End exactly at 30 seconds.
+
+---
+
+CAMERA & MOTION DIRECTION
+
+Every camera movement must be motivated by the female character or a transforming object.
+
+Use:
+
+- Dramatic close-ups and extreme close-ups.
+- Fast tracking shots.
+- Dynamic push-ins and pullbacks.
+- Whip-pan transitions.
+- Foreground object occlusion.
+- Cinematic parallax and perspective.
+- Dramatic scale changes.
+- Smooth transitions between wide and close shots.
+- Natural character movement and expressive reactions.
+
+Maintain consistent motion direction and spatial continuity.
+
+No random camera orbits, no disconnected movements, no stationary montage.
+
+Musical edits must synchronize with character actions, object movements, and sound effects.
+
+No dead air.
+
+---
+
+NEGATIVE PROMPT — STRICT RULES
+
+- No face or identity drift.
+- No hairstyle changes.
+- No wardrobe changes.
+- No replacement jacket.
+- No teal/orange/cobalt jacket.
+- No missing pink, purple, turquoise, or yellow jacket panels.
+- No altered jacket geometry.
+- No extra hero characters.
+- No distorted hands or fingers.
+- No incorrect Z dodge direction.
+- No disconnected footwork.
+- No teleporting camera.
+- No random transformations.
+- No misspelled ZAZA!
+- No unwanted text or subtitles.
+- No logo artifacts.
+- No watermarks.
+- No flat CGI human.
+- No unrelated props.
+- No duplicate lyrics.
+- No altered lyric order.
+- No missing final prank.
+- No fade to black.
+
+FINAL BRAND CONSISTENCY RULE
+
+The ONLY signature catchphrase is ZA-ZA!
+
+The giant final logo must spell ZAZA! exactly.
+
+The female character must retain the same face, hairstyle, body proportions, and complete pink/purple/turquoise/yellow windbreaker outfit throughout all seven scenes.
+
+FINAL RESULT: A premium, playful, visually spectacular 30-second female-led electro-funk fashion prank commercial with a memorable ZAZA! identity.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-do-not-use-to-determine-her-wardrobe-ada1c2e8f78c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Rainy pavilion duel of silver mirror-water and golden eclipse swords
 
 > Mirror Water vs. Lunar Eclipse ⚔️ A cinematic sword battle made with Seedance 2.5 on @WizstarAI . Epic visuals, intense clashes, and Hollywood-style action. #Wi…
@@ -2970,6 +3051,24 @@ FINAL WINNER: @image1 — THE PROTAGONIST.
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-live-action-hollywood-sword-battle-with-arri-alexa-cine-b796fdddd0e2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Young Woman Battles a Giant Octopus in Manhattan with Pink Lightning
+
+> When the city falls, she becomes the storm. ⚡ Made with Seedance 2.5 Prompt: Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-bro…
+
+[<img src="https://media.goodcase.ai/cases/546871e90256.jpg" width="600" alt="Young Woman Battles a Giant Octopus in Manhattan with Pink Lightning">](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @itsSaira_1 | **Source:** [Original](https://x.com/itsSaira_1/status/2107349100698259868) | **Published:** 2026-10-06 | **Heat:** 58
+
+```
+Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-brown octopus with red eyes bursts from a white box truck, throws cars, and smashes traffic as people run. A young blonde woman in a messy bun, white off-shoulder sweatshirt, black pleated skirt, backpack, and sneakers fights it with pink lightning from her fists. She punches tentacles, leaps onto its head, gets knocked into a car, rises with glowing pink eyes, and blasts it back. She lands in the intersection, breathing hard, shocked. Handheld chaos, low angles, slow-motion hits. Soft male vocal of “Time in a Bottle,” crashes, electric crackle, then “Stay there.”
+Negative prompt
+cartoon, anime, plastic skin, blurry, warped face, extra limbs, bad hands, morphing identity, text, watermark, deformed octopus, mushy tentacles, broken cars, sunshine, static camera, gore
+
+#AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #Ai #Aivideo #visualart
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Maglev Train Traveling Through History
 
@@ -3465,6 +3564,45 @@ No CGI look, no 3D rendering, no cartoon animals, no fantasy environment, no art
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-three-besties-documenting-a-very-unserious-safari-c9c22cdfc07b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### White-studio fashion editorial with a chair and red lollipop
+
+> Too classy to be ordinary. Made using Seedance 2.5 Prompt: FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Ale…
+
+[<img src="https://media.goodcase.ai/cases/30b98fc68f44.jpg" width="600" alt="White-studio fashion editorial with a chair and red lollipop">](https://goodcase.ai/cases/seedance-2-5-character-use-uploaded-reference-63019e1e0364?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @MissDelulu9 | **Source:** [Original](https://x.com/MissDelulu9/status/2127976693298352393) | **Published:** 2026-12-02 | **Heat:** 56
+
+<details>
+<summary><b>Full prompt (21 lines, click to expand)</b></summary>
+
+```
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle, skin tone and body proportions.
+
+ENVIRONMENT: Endless white infinity studio with glossy reflective floor and soft shadows. One wooden chair with black padded seat and backrest.
+
+CINEMATIC SEQUENCE:
+
+0–1.5s: Extreme close-up. Character lies face-down, head on bent arm, slides a finger across the floor. Red lollipop between lips. Playful eye contact with camera.
+
+1.5–3.3s: Low-angle runway tracking shot. Character walks confidently with elegant model-like steps, dragging the same chair upside down with one hand while holding the lollipop in the other.
+
+3.3–5s: Wide editorial shot. Character sits backward on the chair, one hand holding the lollipop, the other resting over the backrest. Confident direct gaze.
+
+5–6.4s: Medium close-up. Character stands beside the chair, leans against it, grips the backrest, playfully bites the red necktie and winks.
+
+6.4–8s: Low-angle shot. Character leans backward against the chair, arms resting on its backrest, legs crossed, lollipop between lips. Camera performs a cinematic orbit and push-in.
+
+8–10s: Extreme beauty close-up. Character pulls the lollipop away, winks, then gives an intense gaze and mischievous smirk. Finish with a dramatic push-in toward the eyes.
+
+CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic tracking, cinematic orbits and rapid push-ins. Use 35mm, 50mm and 85mm lens aesthetics.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-character-use-uploaded-reference-63019e1e0364?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Three masked robbers loot a diner and escape in a muscle car
 
@@ -4427,49 +4565,6 @@ Maintain exact character identities, masculine anatomy, outfits, weapons, and en
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-realistic-cinematic-3d-action-film-using-seedance-2-5-e8b0c750e9aa?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Full-body street dance on a nighttime city street
-
-> Feel the beat, own the street💃 Created using Seedance 2.5 Prompt: Duration: 19 seconds Aspect Ratio: 16:9 Style: Photorealistic, cinematic nighttime street pho…
-
-[<img src="https://media.goodcase.ai/cases/3c0a8eb53496.jpg" width="600" alt="Full-body street dance on a nighttime city street">](https://goodcase.ai/cases/seedance-2-5-use-image-1-as-the-only-character-reference-99f4b178234b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @MissDelulu9 | **Source:** [Original](https://x.com/MissDelulu9/status/2123258038459273373) | **Published:** 2026-11-19 | **Heat:** 54
-
-<details>
-<summary><b>Full prompt (25 lines, click to expand)</b></summary>
-
-```
-Duration: 19 seconds
-Aspect Ratio: 16:9
-Style: Photorealistic, cinematic nighttime street photography.
-
-Use IMAGE 1 as the only character reference. Preserve her exact face, identity, dark brown eyes, two long black braids, gray cropped hoodie, striped sleeves, beige baggy trousers, navy waist wrap, black wrist accessories, and black-and-white sneakers. No appearance or outfit changes.
-
-ENVIRONMENT: Realistic nighttime city street with illuminated buildings, storefronts, traffic lights, vehicles, and concrete pavement. One dancer only.
-
-DANCE CHOREOGRAPHY:
-
-- 00:00–00:02: Start facing camera, rhythmic steps, alternating legs and body bounce.
-- 00:02–00:04: Knee lift, wide stance, low side lunge.
-- 00:04–00:06: Hand beside head, other near waist, hip and shoulder movements.
-- 00:06–00:08: Quick arm gestures, knee bends and rhythmic bouncing.
-- 00:08–00:10: Hand across chest, weight shifts, sharp shoulder and hip accents.
-- 00:10–00:12: Slight body lowering, downward arm swing and rhythmic step.
-- 00:12–00:14: One arm diagonally upward, opposite arm downward, controlled bounce.
-- 00:14–00:16: Both arms at chest level, elbows outward, quick shoulder movements.
-- 00:16–00:19: Synchronized arm movements, knee bends, slight turn, finish with crossed arms and a confident final pose.
-
-MUSIC: Energetic upbeat street dance music, approximately 129 BPM. Synchronize every movement naturally with the beat.
-
-CAMERA: Vertical full-body shot, slight low angle, front-facing, entire body and shoes visible, stable framing, no cuts or excessive zoom.
-
-REALISM: Natural anatomy, realistic foot contact, balanced movements, natural braid and clothing motion, cinematic nighttime lighting.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-use-image-1-as-the-only-character-reference-99f4b178234b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Muay Thai Fighter Battles Armed Thugs in Rainy Bangkok Chinatown
 
 > Iron Elbows Of Yaowarat (ศอกเหล็กแห่งเยาวราช.) 🇹🇭⚡ @PixVerse Cornered in a cramped, neon-lit alleyway in Bangkok Chinatown, underdog fighter Kham relies on tr…
@@ -4729,35 +4824,6 @@ NEGATIVE PROMPT: No anime, cartoon effects, artificial-looking characters, magic
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-ultra-realistic-live-action-korean-action-thriller-with-cinematic-vfx-and-reali-4017607dfe55?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Woman Clutches Puppy on a Train as Zombies Overrun the City
-
-> She expected a routine trip, and had no idea it will be full of horror 😨 Created using Seedance 2.5 on Pollo AI Prompt: Create a 30-second, 1080p ultra-realist…
-
-[<img src="https://media.goodcase.ai/cases/8a0864eac0f8.jpg" width="600" alt="Woman Clutches Puppy on a Train as Zombies Overrun the City">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-live-action-zombie-apocalypse-video-8c4af4550666?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @john_my07 | **Source:** [Original](https://x.com/john_my07/status/2110365712560902198) | **Published:** 2026-10-14 | **Heat:** 54
-
-<details>
-<summary><b>Full prompt (11 lines, click to expand)</b></summary>
-
-```
-Create a 30-second, 1080p ultra-realistic live-action zombie apocalypse video, filmed like a scene from a real horror movie.
-
-Camera and composition: Use the same side-angle framing throughout: a wide panoramic train window fills the left two-thirds of the frame, while a young adult East Asian woman sits on a luxurious cream-colored bed on the right, holding a tiny, fluffy cream-colored Pomeranian puppy. Her face must remain clearly visible in a natural three-quarter profile. Warm cabin lights contrast with the cold, grey city outside.
-
-Action: The train moves through a city descending into zombie chaos. The girl initially relaxes with her puppy, then notices terrified crowds running outside. She gradually sits up, turns toward the window, widens her eyes in genuine fear, and instinctively hugs her puppy closer. Her expression and posture change naturally as the danger approaches. The puppy moves naturally in her arms, looks toward the window, shifts its paws, turns its head, and briefly nestles against her.
-
-Outside, show realistic infected people chasing commuters through a railway station, crowds fleeing between cars, a bloodied zombie stumbling past the window, and an infected person briefly running alongside the moving train. In the final moments, the train crosses an urban bridge as a huge crowd of zombies floods the streets below. The girl watches in alarm while protecting her puppy.
-
-Realism: Photorealistic human skin, natural facial expressions, believable dog anatomy and behavior, realistic zombie makeup, authentic city details, accurate window reflections, natural train movement, overcast daylight, subtle handheld camera motion, and cinematic live-action color grading.
-
-Keep both the girl and puppy visible while giving the outside chaos equal visual importance. One continuous moving-train perspective, with no random camera changes. No static posing, frozen expressions, cartoonish zombies, glossy CGI, exaggerated acting, or artificial-looking AI visuals.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-live-action-zombie-apocalypse-video-8c4af4550666?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Girl in Purple Visits Giant Robots and Soars into the Sky
 
 > A monster truck giant robots and one fearless girl A futuristic world where every moment feels like a scene from a Hollywood sci-fi adventure. Made With Seedanc…
@@ -5000,271 +5066,6 @@ Ultra-realistic human movement, authentic fight choreography, detailed facial ex
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-13-second-ultra-realistic-cinematic-action-sequence-set-inside-a-messy-410ee9fa190c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Young Woman Carrying a Letter Through Mirror Venice
-
-> Running through a world where reality has no limits A surreal cinematic journey through Venice. Made With Seedance 2.5 Prompt: A cinematic dynamic action video …
-
-[<img src="https://media.goodcase.ai/cases/542b969cc1f7.jpg" width="600" alt="Young Woman Carrying a Letter Through Mirror Venice">](https://goodcase.ai/cases/seedance-a-cinematic-dynamic-action-video-prompt-visual-surrealism-a-young-east-asian-wo-c6db1f2d25e4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @laviniavelle | **Source:** [Original](https://x.com/laviniavelle/status/2101881835290845251) | **Published:** 2026-09-21 | **Heat:** 54
-
-**Stability:** 83/100
-
-**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 83.1) · [output](https://media.goodcase.ai/retests/seedance-a-cinematic-dynamic-action-video-prompt-visual-surrealism-a-young-east-asian-wo-c6db1f2d25e4/video-grok-imagine-20261003-phase1/generated.mp4)
-
-```
-A cinematic dynamic action video prompt visual surrealism a young East Asian woman in a classic vintage teal dress holding a yellow envelope running fast through a dreamlike surreal Venice dynamic camera movement upside down reflection of Venice city hanging from the sky creating a mind bending mirror dimension illusion running across Venetian brick alleys climbing M.C Escher style twisting stone staircases leaping over a massive gap with a bright rainbow in the golden hour sky sprinting past a busy outdoor fruit market with red apples falling standing on classic red-tile rooftops at golden sunset, dynamic fast tracking shot cinematic lighting, 8k resolution, ultra-detailed photorealistic shot on 35mm lens, depth of field masterpiece.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-cinematic-dynamic-action-video-prompt-visual-surrealism-a-young-east-asian-wo-c6db1f2d25e4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Colored-Pencil Samurai Wreck the Desk and Return to the Page
-
-> Grandpa saw it. Finally. Just a random idea and a start image. Powered by Seedance 2.5 in @imagineart_creo. Prompt: reference image rules. @image1 is the starting frame of the film and must be strictly inherited..
-
-[<img src="https://media.goodcase.ai/cases/d7930f78d7cc.jpg" width="600" alt="Colored-Pencil Samurai Wreck the Desk and Return to the Page">](https://goodcase.ai/cases/seedance-grandpa-saw-it-25cbcf811a44?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @abulu8 | **Source:** [Original](https://x.com/abulu8/status/2101376938258624640) | **Published:** 2026-09-19 | **Heat:** 54
-
-<details>
-<summary><b>Full prompt (229 lines, click to expand)</b></summary>
-
-```
-Grandpa saw it.. Finally.. 🙄😬 
-
-Just a random idea and a start Image! 👐
-
-🎥 Powered by Seedance 2.5 in @imagineart_creo
-
-Prompt 👇
-
-【参考图使用规则】
-
-@image1 为本片的起始帧。严格继承其构图、机位、光照、色调与全部物件的空间关系。
-
-【起始帧的内容】一张深色木质书桌上摊开着一本厚厚的速写本，书页泛黄、纸面有细微的纤维质感。左页上是一个用蓝色彩铅以极其密集、潦草、反复叠加的线条画成的武士——侧身弓步，双手握着一把出鞘的长刀，刀尖向右延伸；人物周围布满杂乱的排线与涂抹痕迹，页面左侧写着蓝色的手写日文字迹，左上角画着一颗蓝色的星芒。右页上是一个用红色彩铅以同样风格画成的武士——与蓝色武士呈镜像的弓步对峙姿态，双手握刀，刀尖向左延伸，两把刀的刀尖在书页的中缝处几乎相接；页面右上角写着一个大大的红色"侍"字，左上角有红色的手写字迹。
-
-一支蓝色彩铅斜放在左页下方，一支红色彩铅斜放在右页下方，笔尖都朝向书页中央。
-
-【背景陈设】书桌后方的暗处依次摆着：一只米黄色的粗陶笔筒，筒身有黑色墨迹字样，底下垫着一块圆形木托；一尊深色的金属武士雕像，手持长枪，姿态威武；一幅装在深色木框里的书法挂轴，白纸上写着一个巨大的黑色"魂"字，下方盖着一枚红色印章；一只深棕色的皮质旧箱子，带黄铜搭扣；一只木质笔筒，里面插着一排毛笔与画笔，笔杆朝上；几本堆叠的旧书，书脊上有红白相间的标签；一副黑框眼镜随意搁在桌上；桌面散落着几件小物。
-
-【光】整个房间处于低照度中，一束温暖的侧光从画面左上方斜射进来，照亮摊开的书页与两支彩铅，背景的陈设沉入柔和的暗部。光线里漂浮着细小的尘埃。
-
-第 0 帧必须与 @image1 完全一致，动作从此处自然开始，严禁重新构图、变换机位、改变光照或倒退。
-
-【角色：@bluesamurai 与 @redsamurai】
-
-两名角色完全由彩铅线条构成，是从书页上活过来的素描。
-
-@bluesamurai：全身由密集、潦草、反复叠加的蓝色彩铅线条构成，没有实体的皮肤、布料或金属质感——他就是一团会动的线条。轮廓是一名日本武士：发髻高束、宽肩、和服上衣与袴、赤足，双手握一把蓝色线条构成的长刀。他的线条边缘毛糙、不连续，运动时线条会像被风吹动一样轻微抖动、重组、拖出残留的笔触。
-
-@redsamurai：结构与 @bluesamurai 完全相同，但全身由红色彩铅线条构成，握一把红色线条的长刀。
-
-【两者的体型·必须严格遵守】两人只有速写本上画着的那么大——大约一支彩铅的长度，相对于书桌、笔筒、书本、眼镜这些日常物件来说非常小。他们的头顶大约只到那支蓝色彩铅的粗细的几倍。
-
-他们绝对不得变大、不得变成真人尺寸、不得超过书桌上物件的比例。整场打斗中，周围的笔筒、书本、雕像、箱子对他们而言都像建筑物一样巨大。
-
-【破坏的逻辑·必须严格遵守】他们个头很小，所以房间的破坏绝不是靠蛮力造成的，而是靠速度与连锁反应：踩过、撞倒、割断、推落、掀翻、引发连环倒塌。
-
-刀锋可以割断绳结、划破纸面、切开笔杆；冲撞可以推倒笔筒、掀翻书堆、撞歪相框；落地可以震得桌面上的小物跳起。一件东西倒下会撞倒下一件。
-
-严禁他们像巨人一样把家具击碎。所有破坏必须符合"两个小小的东西在桌面上高速乱窜"的物理。
-
-【全局画风】
-
-混合渲染，两种质感必须同时存在且分明：
-
-@bluesamurai 与 @redsamurai 是纯粹的彩铅素描——二维的、线条的、有纸面颗粒感的笔触，绝不得变成写实的立体人物、绝不得长出皮肤或布料质感。即使离开纸面在空中飞跃，他们依然是一团会动的彩铅线条。
-
-书桌、房间与所有物件是极其写实的实景摄影质感：木纹的深浅、陶器的釉面、金属的反光、纸张的纤维、皮革的磨损、尘埃在光束中的漂浮，全部照片级真实。
-
-两者的融合必须自然：素描角色在真实的桌面上投下淡淡的影子，他们的线条在移动时会在纸面与桌面上留下短暂的彩铅痕迹。
-
-ARRI Alexa 35 电影质感，高动态范围，2.39:1 宽银幕，浅景深，轻微 35mm 胶片颗粒。
-
-【对白规则】
-
-本片没有任何台词。全片没有对白、没有旁白、没有内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
-
-声音只有：书页翻动的沙沙声、彩铅在纸上划过的沙沙声、细小的金属刀刃碰撞声、物件倾倒与滚落的声响、陶器碎裂声、纸张撕裂声、笔杆断裂声，以及最后的门轴吱呀声与脚步声。
-
-【运镜规格总纲】
-
-全程一镜到底，绝对禁止硬切、剪辑、黑屏转场与定格。
-
-微距镜头，机位始终保持在桌面的高度或略高，像一台在桌面上穿行的微型摄影机。大量使用贴着桌面的低角度跟拍、沿桌面的高速横移、绕物件的环绕、跟随角色跃上笔筒时的急速抬升。
-
-浅景深：跟随角色时背景的陈设保持柔和的虚化，只有角色与他们正在破坏的那件物品是清晰的。
-
-镜头只能穿过真实存在的空隙，不穿过物件、书页或桌面。
-
-【密度要求】
-
-6—24 秒之间，每秒必须呈现 4—6 次清晰的攻防状态变化。绝不允许一招一停、互相等待、轮流表演。速度快至巅峰，但不是快进，不用模糊残影掩盖动作——每一次挥刀都有明确的起手、轨迹与收势。
-
-【0.0—3.0 秒｜风】
-
-画面与 @image1 完全一致。一阵轻风从画面外吹来。
-
-摊开的书页边缘开始轻轻颤动、掀起、落下。光束中的尘埃被吹得斜向流动。那支红色彩铅在纸面上极轻微地滚动了几毫米。
-
-风停。一切安静了半秒。
-
-然后——@bluesamurai 的线条动了。构成他手臂的那一束蓝色排线轻轻地重新排列了一下。紧接着 @redsamurai 握刀的手指线条也动了。
-
-运镜：从 @image1 的机位极缓慢地向书页中缝推进，景深随之变浅。
-
-【3.0—6.0 秒｜活过来】
-
-两个素描同时从纸面上"剥离"出来——他们的线条从二维的页面上立起、卷曲、获得厚度，但依然是线条。纸面上留下他们原本躺着的位置：两块空白的、只剩下周围杂乱排线的纸页。
-
-@bluesamurai 站直了，肩膀的线条舒展开来。@redsamurai 甩了一下刀，红色的线条在空中拖出一道残留的笔触，随即消散。
-
-两人隔着书页中缝对视。
-
-然后同时冲了出去。他们脚下的纸面被踩出细小的褶皱与彩铅拖痕。
-
-运镜：贴着纸面的低角度，从中缝处仰拍两人立起的过程，在他们起步的瞬间沿中缝急速后退。
-
-【6.0—11.0 秒｜书页上的交锋】
-
-两把刀在书页正中相撞，发出细小而清脆的金属声，接触点炸开一小蓬彩铅的粉末——一半蓝一半红。
-
-他们在摊开的书页上高速交锋：突刺、格挡、下压、横斩、后跃、踏纸借力、翻滚。每一次落脚都在纸面上留下一小块颜色的污迹，每一次挥刀都在空中拖出短暂的彩色笔触残影。
-
-@redsamurai 一记横斩落空，刀锋划过纸面——书页上被割开一道长长的口子，纸边翻卷起来。
-
-@bluesamurai 踏着翻卷的纸边跃起，从上方劈下；@redsamurai 举刀横格，被压得单膝跪进纸面的褶皱里。
-
-那支蓝色彩铅被两人的动静震得滚了半圈。
-
-运镜：贴纸面跟随两人在书页上的移动，随跃起急速抬升，随劈落急速下降。
-
-【11.0—16.0 秒｜离开书本】
-
-@redsamurai 蹬开压下的刀，借力后翻跃出书页，落在旁边的木质桌面上。@bluesamurai 立刻追出。
-
-战场转移到桌面上。他们在一副黑框眼镜之间穿行——@redsamurai 踩上镜腿借力弹起，眼镜被踢得翻了个面滑出去半尺。
-
-@bluesamurai 沿桌面低姿冲刺，一记突刺；@redsamurai 侧身让过，刀尖扎进桌面的木纹里，拔出时带起一小片木屑。
-
-两人缠斗着撞向那堆旧书——最上面的一本被撞得滑落，砸在桌面上发出闷响，带得下面两本也散开,书页哗啦啦地翻动。
-
-运镜：从书本边缘跃出时镜头跟随翻越，随后贴桌面横移跟拍，撞倒书堆时被震得轻微后退。
-
-【16.0—21.0 秒｜连锁崩塌】
-
-@redsamurai 沿着散落的书脊奔跑，跃上那只米黄色的粗陶笔筒的边缘。@bluesamurai 蹬着圆形木托追上去。
-
-两人在笔筒的口沿上交手——极窄的圆形边缘上，刀影翻飞。@bluesamurai 一记扫击逼得 @redsamurai 后退，脚下打滑——他伸手抓住笔筒沿稳住身体，但整只笔筒被这股力量晃动起来。
-
-笔筒摇了两下，倒了。
-
-它从木托上滚落，撞上旁边装着毛笔的木筒，毛笔们哗啦一声全部倾倒散开，笔杆滚了满桌。其中一支毛笔滑下去，撞倒了那只皮质旧箱子的黄铜搭扣，箱盖弹开。
-
-@bluesamurai 在倾倒的笔杆之间跳跃，@redsamurai 在滚动的笔筒上保持平衡，两人的刀始终没有停。
-
-运镜：随两人跃上笔筒急速抬升，笔筒倾倒时镜头随之倾斜下坠，随后贴桌面跟随连锁倒塌的路径。
-
-【21.0—24.5 秒｜最高密度】
-
-密度提升到全片最高。
-
-两人在一片狼藉中高速缠斗：滚动的笔杆、散开的书页、翻倒的笔筒、弹开的皮箱。每秒五到七次的攻防转换——刺、格、拨、斩、卸、踏、翻、靠。
-
-@redsamurai 蹬着那尊金属武士雕像的底座弹起，雕像被震得歪向一侧；@bluesamurai 从空中劈下，刀锋擦过那幅"魂"字挂轴的画框——画框被撞得歪斜，从架子上滑下来靠在墙边。
-
-桌面上的一只小物被踢飞出去，在桌沿弹了一下，掉进了黑暗里。
-
-运镜：极小半径贴身环绕两人，刀刃接触点始终清晰，背景的混乱在浅景深中虚化成一片色块。
-
-【24.5—26.5 秒｜门声】
-
-远处传来一声木门被推开的吱呀声，接着是拖鞋踩在木地板上的脚步声，正在靠近。
-
-两人在半空中同时僵住——刀尖相抵，两双线条构成的眼睛同时转向门的方向。
-
-安静了半秒。
-
-然后他们同时撒手，朝书本狂奔。
-
-运镜：在门声响起的瞬间镜头完全停住，稳定锁定僵在半空的两人，随后急速跟随他们冲向书本的路线。
-
-【26.5—28.5 秒｜归位】
-
-两人跃回摊开的书页上。
-
-@bluesamurai 冲回左页，@redsamurai 冲回右页，各自滑进纸面上那两块空白的位置里——他们的线条重新塌平、摊开、融回纸张的纤维中，恢复成原来那个弓步握刀的对峙姿势。
-
-最后一根还在抖动的红色线条也静止了下来。
-
-书页上只剩下两幅画。只是那道被刀划开的口子还在，纸边还翻卷着。
-
-运镜：从他们奔跑的高度急速下降至贴纸面的角度，在他们塌回纸面的瞬间稳定锁定，随后缓缓上升。
-
-【28.5—30.0 秒｜爷爷】
-
-一个身影出现在画面的边缘——一位年迈的日本老人，穿着素色的和式居家服，花白的短发，脸上布满皱纹，手里还端着一只热气腾腾的茶杯。
-
-他停在门口，抬起头。
-
-镜头随他的视线扫过整个房间：翻倒的陶笔筒、滚了满桌的毛笔、散落的书本、歪斜的"魂"字挂轴、弹开的皮箱、翻了面的眼镜、满地的狼藉。
-
-老人的眼睛慢慢睁大了。他的嘴微微张开。茶杯在他手里停住，热气继续向上飘。
-
-他看向桌上摊开的那本速写本——上面只有两幅安安静静的彩铅素描。
-
-最后一帧：老人站在门口，端着茶杯，目瞪口呆地看着一屋子的狼藉；桌上那本速写本静静地摊着，左页是蓝色的武士，右页是红色的武士，两把刀的刀尖在中缝处相抵，一动不动。画面自然收束。
-
-运镜：从桌面缓缓摇向门口的老人，随他的视线扫过狼藉的房间，最后回到那本安静的速写本上，缓慢后拉至广角。不定格，不摆造型——茶杯的热气还在飘，被割破的纸边还在轻轻颤动。
-
-【全局约束与防崩条件】
-
-masterpiece, highest quality。混合渲染：纯彩铅线条的角色 + 照片级真实的房间。
-
-@bluesamurai 全程是蓝色彩铅线条，@redsamurai 全程是红色彩铅线条。两者的颜色绝不互换、绝不混色、绝不变成实体人物、绝不长出皮肤或布料质感。
-
-两人的体型全程保持在速写本上画着的那么小，绝不放大、绝不变成真人尺寸。
-
-全场只允许存在两把刀，都是线条构成的。严禁武器复制或尺寸漂移。
-
-破坏只能单向累积：倒下的笔筒、散落的毛笔、翻倒的书本、歪斜的挂轴、弹开的皮箱、被割破的纸页，全部永久保持损坏状态，绝不复原。
-
-破坏必须由实际接触触发。禁止物件无缘无故倒下，禁止破坏早于接触。
-
-房间的光照方向全程一致，绝不改变。
-
-老人只在 28.5 秒之后出现，此前绝对不得入画。他全程不说话、不进入房间、不触碰任何东西，只是站在门口看着。
-
-【负面提示词】
-
-角色变成实体人物，角色长出皮肤，角色长出布料质感，角色变成 3D 模型，角色变成真人，角色失去线条质感，线条变成实心色块，蓝色武士变红，红色武士变蓝，两人颜色混淆，颜色互换；
-
-角色变大，角色变成真人尺寸，角色比笔筒高，角色比书本大，体型漂移，角色站在地板上，角色离开桌面；
-
-角色用蛮力砸碎家具，角色徒手掀翻书桌，角色击碎墙壁，破坏不符合体型，物件凭空爆炸，物件无缘无故倒下，破坏早于接触；
-
-老人提前出现，老人在 28.5 秒之前入画，老人走进房间，老人说话，老人拿起速写本，老人碰倒东西，出现第二个人，出现其他角色，出现宠物；
-
-角色在老人出现时还在动，角色没有归位，角色归位姿势错误，角色归位到错误的页面，纸上的画消失，纸上出现第三幅画；
-
-出现台词，出现对白，旁白，内心独白，念出动作描述文字，念出运镜说明，字幕，Logo，UI，水印；
-
-一招一停，互相等待，轮流表演，摆 pose，长时间蓄力，全片慢动作，定格帧，快进感，跳帧加速，重复招式，原地乱挥，动作没有重量；
-
-彩色能量，发光特效，气功，火焰，雷电，激光，魔法光效，粒子特效，漫画速度线；
-
-房间恢复整洁，倒下的笔筒复位，毛笔回到笔筒，书本自动叠好，挂轴自动扶正，被割破的纸自动愈合；
-
-明亮的房间，白天，阳光直射，日光灯，现代办公室，空荡的桌面，室外场景，光照方向改变；
-
-硬切，多机位剪辑，黑屏转场，镜头瞬移，持续晃动，过量滚转，镜头穿过物件或桌面，低清晰度，卡顿，卡通渲染，电子游戏过场感，过曝，过度锐化。
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-grandpa-saw-it-25cbcf811a44?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · [Part 4](./gallery-seedance-2-5-part-4.md) · **Part 5** · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)

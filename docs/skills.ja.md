@@ -24,7 +24,7 @@
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 62 | 1 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 50 | 0 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 51 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
@@ -223,7 +223,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-39 人のクリエイターによる 50 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+39 人のクリエイターによる 51 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 19 件を再テスト、15 件が合格
 

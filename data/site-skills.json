@@ -6,7 +6,7 @@
     "creatorMethods": 51
   },
   "siteWide": {
-    "total": 119,
+    "total": 120,
     "stable": 51
   },
   "skills": [
@@ -1326,7 +1326,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 50,
+      "caseCount": 51,
       "creatorCount": 39,
       "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait",
       "url": "https://goodcase.ai/skills/fashion-lookbook-portrait",

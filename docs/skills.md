@@ -24,7 +24,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 62 | 1 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 50 | 0 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 51 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
@@ -223,7 +223,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-50 cases from 39 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+51 cases from 39 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 

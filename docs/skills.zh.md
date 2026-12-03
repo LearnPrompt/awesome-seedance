@@ -24,7 +24,7 @@
 | [宠物动物当主角](#pets-and-animals-lead) | 72 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 63 | 2 |
 | [体育与极限运动](#sports-extreme-stunts) | 62 | 1 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 50 | 0 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 51 | 0 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
@@ -223,7 +223,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-50 个案例，来自 39 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+51 个案例，来自 39 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 
