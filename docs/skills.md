@@ -22,21 +22,21 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 73 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 65 | 1 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 62 | 1 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 51 | 0 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 52 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 40 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
 | [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 32 | 1 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 18 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
+| [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
 | [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
-| [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 9 | 0 |
-| [Code-rendered explainer video](#code-rendered-explainer-video) | 6 | 0 |
+| [Code-rendered explainer video](#code-rendered-explainer-video) | 7 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -180,6 +180,24 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 | Zarnab_with_Ai | Pets and animals as the lead<br><sub>Stable · 12 tested, 12 passed</sub> | 16 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | ayzalnooor24521 | Pets and animals as the lead<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-1tmw5t` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-1tmw5t?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="sports-extreme-stunts"></a>
+
+### Sports and extreme stunts
+
+> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
+
+65 cases from 54 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+Stable · 17 tested, 14 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
+```
+
+| Creator | Method | Cases | Install | Page |
+| --- | --- | --- | --- | --- |
+| Viniai_ | Sports and extreme stunts<br><sub>Awaiting tests</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
 <a id="animation-style-consistency"></a>
 
 ### Animation style and character consistency
@@ -199,31 +217,13 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 | noorwithwifi | Ghibli ASMR Whimsy<br><sub>Stable · 3 tested, 3 passed</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1diwzmp` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1diwzmp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | yourPlugAI | Animation style and character consistency<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1lqimyw` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1lqimyw?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
-<a id="sports-extreme-stunts"></a>
-
-### Sports and extreme stunts
-
-> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
-
-62 cases from 52 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-Stable · 17 tested, 14 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
-```
-
-| Creator | Method | Cases | Install | Page |
-| --- | --- | --- | --- | --- |
-| Viniai_ | Sports and extreme stunts<br><sub>Awaiting tests</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
 <a id="fashion-lookbook-portrait"></a>
 
 ### Fashion lookbook and portrait film
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-51 cases from 39 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+52 cases from 39 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 
@@ -295,7 +295,7 @@ No creator methods yet.
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-40 cases from 29 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+41 cases from 30 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 22 tested, 19 passed
 
@@ -389,6 +389,22 @@ npx skills add LearnPrompt/goodcase --skill stage-dance-music-video
 
 No creator methods yet.
 
+<a id="game-ui-livestream"></a>
+
+### Gameplay capture with HUD and stream overlay
+
+> The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.
+
+10 cases from 9 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+5 tested, 3 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill game-ui-livestream
+```
+
+No creator methods yet.
+
 <a id="storyboard-grid-to-video"></a>
 
 ### Storyboard grid to video
@@ -405,29 +421,13 @@ npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 
 No creator methods yet.
 
-<a id="game-ui-livestream"></a>
-
-### Gameplay capture with HUD and stream overlay
-
-> The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.
-
-9 cases from 9 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-5 tested, 3 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill game-ui-livestream
-```
-
-No creator methods yet.
-
 <a id="code-rendered-explainer-video"></a>
 
 ### Code-rendered explainer video
 
 > Have an AI write recordable HTML, Three.js, or SVG animation for explainers, data motion, and product demos.
 
-6 cases from 6 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+7 cases from 7 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 3 tested, 0 passed
 

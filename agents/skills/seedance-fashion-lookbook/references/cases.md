@@ -51,7 +51,7 @@ Photoreal cinematic ~9 seconds, high-end fashion-film look. A young woman with l
 
 ## E3 · Cinematic Paris Fashion Campaign, Five Shots
 
-- Seedance 2.0 · creator: @Just_sharon7 · heat: 88 · stability: 82
+- Seedance 2.0 · creator: @Just_sharon7 · heat: 87 · stability: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/youmind-paris-fashion-campaign-streetwear) · [finished media](https://media.goodcase.ai/media/video/youmind-paris-fashion-campaign-streetwear.mp4) · [poster](https://media.goodcase.ai/media/poster/youmind-paris-fashion-campaign-streetwear.jpg) · [original source](https://x.com/Just_sharon7/status/2083793251132186998)
 - Summary: 15 秒五个场景的巴黎街拍广告，每个场景固定 3 秒并写死机位和背景地标，用同一只粉色手袋贯穿全片当身份锚点，靠真实人群和手持质感把广告片拍出街拍抓拍的偶然感。
 
@@ -80,7 +80,7 @@ AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, o
 
 ## E4 · Woman Playing Tennis on a Skateboard on a Pink Court at Night
 
-- Seedance 2.5 · creator: @AIwithNatalia · heat: 87
+- Seedance 2.5 · creator: @AIwithNatalia · heat: 86
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-cinematic-fashion-sports-video-set-on-a-pink-tennis-cou-b27f2c8361f5) · [finished media](https://media.goodcase.ai/cases/6d94ac862edd.mp4) · [poster](https://media.goodcase.ai/cases/322498c2ac13.jpg) · [original source](https://x.com/AIwithNatalia/status/2107056982163402833)
 - Summary: Too glam to play by the rules🖤🎾🛹 Created with Seedance 2.5 on @TapNow_AI PROMPT: Create a photorealistic cinematic fashion-sports video set on a pink tennis …
 

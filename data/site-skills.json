@@ -6,7 +6,7 @@
     "creatorMethods": 51
   },
   "siteWide": {
-    "total": 120,
+    "total": 121,
     "stable": 51
   },
   "skills": [
@@ -1185,6 +1185,56 @@
       }
     },
     {
+      "slug": "sports-extreme-stunts",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "shared",
+      "title": {
+        "en": "Sports and extreme stunts",
+        "zh": "体育与极限运动"
+      },
+      "description": {
+        "en": "It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.",
+        "zh": "全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 65,
+      "creatorCount": 54,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts",
+      "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 17,
+        "passed": 14
+      }
+    },
+    {
+      "slug": "sports-extreme-stunts-by-1h6taec",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "creator_method",
+      "title": {
+        "en": "Viniai_ · Sports and extreme stunts",
+        "zh": "Viniai_ · 体育与极限运动"
+      },
+      "description": {
+        "en": "A recurring sports and extreme stunts method derived from 4 published cases by Viniai_.",
+        "zh": "从 Viniai_ 的 4 个已发布 Case 中归纳出的「体育与极限运动」方法。"
+      },
+      "styleTag": null,
+      "creator": "Viniai_",
+      "caseCount": 4,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec",
+      "cover": "https://media.goodcase.ai/cases/e6054ee8b421.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 0,
+        "passed": 0
+      }
+    },
+    {
       "slug": "animation-style-consistency",
       "baseSlug": "animation-style-consistency",
       "kind": "shared",
@@ -1263,56 +1313,6 @@
       }
     },
     {
-      "slug": "sports-extreme-stunts",
-      "baseSlug": "sports-extreme-stunts",
-      "kind": "shared",
-      "title": {
-        "en": "Sports and extreme stunts",
-        "zh": "体育与极限运动"
-      },
-      "description": {
-        "en": "It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.",
-        "zh": "全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 62,
-      "creatorCount": 52,
-      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
-      "url": "https://goodcase.ai/skills/sports-extreme-stunts",
-      "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 17,
-        "passed": 14
-      }
-    },
-    {
-      "slug": "sports-extreme-stunts-by-1h6taec",
-      "baseSlug": "sports-extreme-stunts",
-      "kind": "creator_method",
-      "title": {
-        "en": "Viniai_ · Sports and extreme stunts",
-        "zh": "Viniai_ · 体育与极限运动"
-      },
-      "description": {
-        "en": "A recurring sports and extreme stunts method derived from 4 published cases by Viniai_.",
-        "zh": "从 Viniai_ 的 4 个已发布 Case 中归纳出的「体育与极限运动」方法。"
-      },
-      "styleTag": null,
-      "creator": "Viniai_",
-      "caseCount": 4,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec",
-      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec",
-      "cover": "https://media.goodcase.ai/cases/e6054ee8b421.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 0,
-        "passed": 0
-      }
-    },
-    {
       "slug": "fashion-lookbook-portrait",
       "baseSlug": "fashion-lookbook-portrait",
       "kind": "shared",
@@ -1326,7 +1326,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 51,
+      "caseCount": 52,
       "creatorCount": 39,
       "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait",
       "url": "https://goodcase.ai/skills/fashion-lookbook-portrait",
@@ -1576,8 +1576,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 40,
-      "creatorCount": 29,
+      "caseCount": 41,
+      "creatorCount": 30,
       "install": "npx skills add LearnPrompt/goodcase --skill twist-comedy-skit",
       "url": "https://goodcase.ai/skills/twist-comedy-skit",
       "cover": "https://media.goodcase.ai/media/poster/2d-sticker-capybara-kitchen-prank.jpg",
@@ -1763,6 +1763,31 @@
       }
     },
     {
+      "slug": "game-ui-livestream",
+      "baseSlug": "game-ui-livestream",
+      "kind": "shared",
+      "title": {
+        "en": "Gameplay capture with HUD and stream overlay",
+        "zh": "游戏实机录屏与直播叠层"
+      },
+      "description": {
+        "en": "The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.",
+        "zh": "屏幕本身就是画面，假装是一段游戏实机、直播或桌面录屏。成立的关键是叠层钉死在固定位置，上面的数字和横幅跟着剧情一格一格变。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 10,
+      "creatorCount": 9,
+      "install": "npx skills add LearnPrompt/goodcase --skill game-ui-livestream",
+      "url": "https://goodcase.ai/skills/game-ui-livestream",
+      "cover": "https://media.goodcase.ai/cases/636ba14674a9.jpg",
+      "gate": {
+        "status": "below",
+        "tested": 5,
+        "passed": 3
+      }
+    },
+    {
       "slug": "storyboard-grid-to-video",
       "baseSlug": "storyboard-grid-to-video",
       "kind": "shared",
@@ -1788,31 +1813,6 @@
       }
     },
     {
-      "slug": "game-ui-livestream",
-      "baseSlug": "game-ui-livestream",
-      "kind": "shared",
-      "title": {
-        "en": "Gameplay capture with HUD and stream overlay",
-        "zh": "游戏实机录屏与直播叠层"
-      },
-      "description": {
-        "en": "The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.",
-        "zh": "屏幕本身就是画面，假装是一段游戏实机、直播或桌面录屏。成立的关键是叠层钉死在固定位置，上面的数字和横幅跟着剧情一格一格变。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 9,
-      "creatorCount": 9,
-      "install": "npx skills add LearnPrompt/goodcase --skill game-ui-livestream",
-      "url": "https://goodcase.ai/skills/game-ui-livestream",
-      "cover": "https://media.goodcase.ai/cases/636ba14674a9.jpg",
-      "gate": {
-        "status": "below",
-        "tested": 5,
-        "passed": 3
-      }
-    },
-    {
       "slug": "code-rendered-explainer-video",
       "baseSlug": "code-rendered-explainer-video",
       "kind": "shared",
@@ -1826,8 +1826,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 6,
-      "creatorCount": 6,
+      "caseCount": 7,
+      "creatorCount": 7,
       "install": "npx skills add LearnPrompt/goodcase --skill code-rendered-explainer-video",
       "url": "https://goodcase.ai/skills/code-rendered-explainer-video",
       "cover": "https://media.goodcase.ai/cases/ee0c90a01626.jpg",

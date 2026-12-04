@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Seoul Summer Night Vlog
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 99 · stability: 76
+- Seedance 2.5 · creator: @AIwithkhan · heat: 98 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/vlog-c8171f712492) · [finished media](https://media.goodcase.ai/media/video/vlog-c8171f712492.mp4) · [poster](https://media.goodcase.ai/media/poster/vlog-c8171f712492.jpg) · [original source](https://x.com/AIwithkhan/status/2092971211169100048)
 - Summary: 一份详尽的脚本式提示词，用于创作一段展现首尔夏夜怀旧家庭录像风格的视频。
 
@@ -70,7 +70,7 @@ Natural neighborhood ambience only — footsteps, shop sounds, bicycle wheels, v
 
 ## E4 · A Korean Woman’s Morning Workout at a Neighborhood Gym
 
-- Seedance 2.5 · creator: @sipteaandcoffee · heat: 94
+- Seedance 2.5 · creator: @sipteaandcoffee · heat: 93
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-seedance-2-5-on-5de3fbc4f714) · [finished media](https://media.goodcase.ai/cases/c1c742ff910f.mp4) · [poster](https://media.goodcase.ai/cases/8394fd6c092a.jpg) · [original source](https://x.com/sipteaandcoffee/status/2104887547243774358)
 - Summary: Seedance 2.5 on @Flovaai @Flovaai_Japan My invite link https://t.co/4bi7Gg4te3 Skill used: script to video https://t.co/7uC3BJRHSL Prompt Create a **45-second u…
 
@@ -256,7 +256,7 @@ Negative prompt: No subtitles, text, logos, watermarks, identity changes, outfit
 
 ## E7 · A Girl’s Retro Selfie Diary on Seoul’s Shopping Streets
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 89
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 88
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-on-14a9d2540b85) · [finished media](https://media.goodcase.ai/cases/bd0828053242.mp4) · [poster](https://media.goodcase.ai/cases/40eec7295c01.jpg) · [original source](https://x.com/Just_sharon7/status/2109218767620444331)
 - Summary: Seedance 2.5 on @DomoAI_ Prompt CAMERA: Early-2010s smartphone front-camera selfie vlog, filmed on an old iPhone 4 or Samsung Galaxy S2. The girl holds the phon…
 

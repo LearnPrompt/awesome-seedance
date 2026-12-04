@@ -22,21 +22,21 @@
 | [电影感旅行漫游](#travel-city-walk) | 76 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 73 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 72 | 2 |
+| [体育与极限运动](#sports-extreme-stunts) | 65 | 1 |
 | [动画风格与角色一致性](#animation-style-consistency) | 63 | 2 |
-| [体育与极限运动](#sports-extreme-stunts) | 62 | 1 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 51 | 0 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 52 | 0 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
-| [反转搞笑短片](#twist-comedy-skit) | 40 | 1 |
+| [反转搞笑短片](#twist-comedy-skit) | 41 | 1 |
 | [美食特写与吃播 ASMR](#food-asmr) | 38 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 38 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 32 | 1 |
 | [电影感剧情短片](#cinematic-drama-scene) | 18 | 0 |
 | [舞台表演与舞蹈 MV](#stage-dance-music-video) | 11 | 0 |
+| [游戏实机录屏与直播叠层](#game-ui-livestream) | 10 | 0 |
 | [分镜网格转视频](#storyboard-grid-to-video) | 9 | 0 |
-| [游戏实机录屏与直播叠层](#game-ui-livestream) | 9 | 0 |
-| [代码渲染讲解动画](#code-rendered-explainer-video) | 6 | 0 |
+| [代码渲染讲解动画](#code-rendered-explainer-video) | 7 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -180,6 +180,24 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 | Zarnab_with_Ai | 宠物动物当主角<br><sub>稳定复现 · 12 条例证实测，12 条通过</sub> | 16 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | ayzalnooor24521 | 宠物动物当主角<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-1tmw5t` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-1tmw5t?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="sports-extreme-stunts"></a>
+
+### 体育与极限运动
+
+> 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
+
+65 个案例，来自 54 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 17 条例证实测，14 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
+```
+
+| 创作者 | 方法 | 案例 | 安装 | 页面 |
+| --- | --- | --- | --- | --- |
+| Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
 <a id="animation-style-consistency"></a>
 
 ### 动画风格与角色一致性
@@ -199,31 +217,13 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 | noorwithwifi | 吉卜力手作童趣<br><sub>稳定复现 · 3 条例证实测，3 条通过</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1diwzmp` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1diwzmp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | yourPlugAI | 动画风格与角色一致性<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1lqimyw` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1lqimyw?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
-<a id="sports-extreme-stunts"></a>
-
-### 体育与极限运动
-
-> 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
-
-62 个案例，来自 52 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 17 条例证实测，14 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
-```
-
-| 创作者 | 方法 | 案例 | 安装 | 页面 |
-| --- | --- | --- | --- | --- |
-| Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
 <a id="fashion-lookbook-portrait"></a>
 
 ### 时尚 lookbook 与人像写真片
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-51 个案例，来自 39 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+52 个案例，来自 39 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 
@@ -295,7 +295,7 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 > 所有节拍都为一个笑点服务，笑点落在看得见的东西上，荒诞设定配一本正经的镜头。
 
-40 个案例，来自 29 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+41 个案例，来自 30 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 22 条例证实测，19 条通过
 
@@ -389,6 +389,22 @@ npx skills add LearnPrompt/goodcase --skill stage-dance-music-video
 
 暂时还没有创作者方法。
 
+<a id="game-ui-livestream"></a>
+
+### 游戏实机录屏与直播叠层
+
+> 屏幕本身就是画面，假装是一段游戏实机、直播或桌面录屏。成立的关键是叠层钉死在固定位置，上面的数字和横幅跟着剧情一格一格变。
+
+10 个案例，来自 9 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+5 条例证实测，3 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill game-ui-livestream
+```
+
+暂时还没有创作者方法。
+
 <a id="storyboard-grid-to-video"></a>
 
 ### 分镜网格转视频
@@ -405,29 +421,13 @@ npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 
 暂时还没有创作者方法。
 
-<a id="game-ui-livestream"></a>
-
-### 游戏实机录屏与直播叠层
-
-> 屏幕本身就是画面，假装是一段游戏实机、直播或桌面录屏。成立的关键是叠层钉死在固定位置，上面的数字和横幅跟着剧情一格一格变。
-
-9 个案例，来自 9 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-5 条例证实测，3 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill game-ui-livestream
-```
-
-暂时还没有创作者方法。
-
 <a id="code-rendered-explainer-video"></a>
 
 ### 代码渲染讲解动画
 
 > 让 AI 用 HTML、Three.js 或 SVG 写出可录制的动画，做讲解片、数据动画和产品演示。
 
-6 个案例，来自 6 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+7 个案例，来自 7 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 3 条例证实测，0 条通过
 

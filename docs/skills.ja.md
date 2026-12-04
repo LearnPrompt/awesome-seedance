@@ -22,21 +22,21 @@
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 73 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 65 | 1 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 62 | 1 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 51 | 0 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 52 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 40 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
 | [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 32 | 1 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 18 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
+| [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
 | [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
-| [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 9 | 0 |
-| [Code-rendered explainer video](#code-rendered-explainer-video) | 6 | 0 |
+| [Code-rendered explainer video](#code-rendered-explainer-video) | 7 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -180,6 +180,24 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 | Zarnab_with_Ai | Pets and animals as the lead<br><sub>安定再現 · 実例 12 件を再テスト、12 件が合格</sub> | 16 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | ayzalnooor24521 | Pets and animals as the lead<br><sub>テスト待ち</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-1tmw5t` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-1tmw5t?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="sports-extreme-stunts"></a>
+
+### Sports and extreme stunts
+
+> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
+
+54 人のクリエイターによる 65 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+安定再現 · 実例 17 件を再テスト、14 件が合格
+
+```bash
+npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
+```
+
+| クリエイター | メソッド | ケース | インストール | ページ |
+| --- | --- | --- | --- | --- |
+| Viniai_ | Sports and extreme stunts<br><sub>テスト待ち</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
 <a id="animation-style-consistency"></a>
 
 ### Animation style and character consistency
@@ -199,31 +217,13 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 | noorwithwifi | Ghibli ASMR Whimsy<br><sub>安定再現 · 実例 3 件を再テスト、3 件が合格</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1diwzmp` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1diwzmp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | yourPlugAI | Animation style and character consistency<br><sub>テスト待ち</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill animation-style-consistency-by-1lqimyw` | [goodcase.ai](https://goodcase.ai/skills/animation-style-consistency-by-1lqimyw?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
-<a id="sports-extreme-stunts"></a>
-
-### Sports and extreme stunts
-
-> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
-
-52 人のクリエイターによる 62 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-安定再現 · 実例 17 件を再テスト、14 件が合格
-
-```bash
-npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
-```
-
-| クリエイター | メソッド | ケース | インストール | ページ |
-| --- | --- | --- | --- | --- |
-| Viniai_ | Sports and extreme stunts<br><sub>テスト待ち</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
 <a id="fashion-lookbook-portrait"></a>
 
 ### Fashion lookbook and portrait film
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-39 人のクリエイターによる 51 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+39 人のクリエイターによる 52 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 19 件を再テスト、15 件が合格
 
@@ -295,7 +295,7 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-29 人のクリエイターによる 40 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+30 人のクリエイターによる 41 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 22 件を再テスト、19 件が合格
 
@@ -389,6 +389,22 @@ npx skills add LearnPrompt/goodcase --skill stage-dance-music-video
 
 クリエイターメソッドはまだありません。
 
+<a id="game-ui-livestream"></a>
+
+### Gameplay capture with HUD and stream overlay
+
+> The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.
+
+9 人のクリエイターによる 10 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+実例 5 件を再テスト、3 件が合格
+
+```bash
+npx skills add LearnPrompt/goodcase --skill game-ui-livestream
+```
+
+クリエイターメソッドはまだありません。
+
 <a id="storyboard-grid-to-video"></a>
 
 ### Storyboard grid to video
@@ -405,29 +421,13 @@ npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 
 クリエイターメソッドはまだありません。
 
-<a id="game-ui-livestream"></a>
-
-### Gameplay capture with HUD and stream overlay
-
-> The screen itself is the shot: a fake gameplay capture, livestream or desktop recording. It holds up when the overlay layer is pinned to fixed positions and its numbers and banners change in step with the action.
-
-9 人のクリエイターによる 9 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/game-ui-livestream?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-実例 5 件を再テスト、3 件が合格
-
-```bash
-npx skills add LearnPrompt/goodcase --skill game-ui-livestream
-```
-
-クリエイターメソッドはまだありません。
-
 <a id="code-rendered-explainer-video"></a>
 
 ### Code-rendered explainer video
 
 > Have an AI write recordable HTML, Three.js, or SVG animation for explainers, data motion, and product demos.
 
-6 人のクリエイターによる 6 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+7 人のクリエイターによる 7 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 3 件を再テスト、0 件が合格
 
