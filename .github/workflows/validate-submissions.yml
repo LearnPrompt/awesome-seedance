@@ -19,7 +19,9 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      # 第一步看 codex-review 审查标记，没有就停在这里：审查在本机跑，通过后会自动重跑这次检查
+      # 第一步看 codex-review 审查标记，没有就停在这里：审查在本机跑，通过后会自动重跑这次检查。
+      # 这一步只让没审过的提交跑不了检查，不是合并门：仓库没开分支保护，合并由本机 review-gate 钩子直接查 GitHub 上的标记，
+      # 所以合并请求改掉这一步也绕不过合并。标记只有有写权限的协作者能挂，Claude 自己挂会被钩子拦。
       - name: Wait for codex-review mark
         if: github.event_name == 'pull_request'
         env:
