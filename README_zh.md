@@ -284,13 +284,13 @@ Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。模板 Skill 
 
 每次复测都是真金白银的推理费，结果好坏我们都照发。 想把可灵、Veo、海螺或 Seedance 2.5 API 加进复测矩阵？[赞助一批复测 →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor)，或直接写邮件到 [carl@goodcase.ai](mailto:carl@goodcase.ai)。
 
-**赞助 API 渠道**。想自己跑一遍这些提示语，可以从下面几家拿 API。链接带我们的邀请码，你通过它充值，我们会拿到一点返佣，这笔钱会用来复测更新、更强的模型和案例，再放回这份清单，也算大家一起出了一份力。上面的复测照旧只用各模型的官方渠道（官方 API 或官方订阅）。
+**赞助 API 渠道**。想自己跑一遍这些提示语，可以按用途从下面几家拿 API。链接带我们的邀请码，你通过它充值，我们会拿到一点返佣，这笔钱会用来复测更新、更强的模型和案例，再放回这份清单，也算大家一起出了一份力。上面的复测照旧只用各模型的官方渠道（官方 API 或官方订阅）。
 
-| 赞助                                                                                                                             | 提供什么                         |
-| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------- |
-| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)      | 一个接口调 500 多个模型，图片、视频、大语言模型都有 |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)              | 图片、视频生成模型的 API，也能在网页上直接做     |
-| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh) | 偏编程的大语言模型 API 中转             |
+| 赞助                                                                                                                             | 适合                  | 提供什么                         |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------- | ---------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)      | 出图、出视频 / 写代码、调大语言模型 | 一个接口调 500 多个模型，图片、视频、大语言模型都有 |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)              | 出图、出视频              | 图片、视频生成模型的 API，也能在网页上直接做     |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh) | 写代码、调大语言模型          | 偏编程的大语言模型 API 中转             |
 
 ## 🎬 全部案例
 

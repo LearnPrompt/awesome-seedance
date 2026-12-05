@@ -284,13 +284,13 @@ Verdicts across all 494 runs: ✅ 363 reproduced · ⚠️ 123 degraded · ❌ 8
 
 Every run costs real inference money, and we publish the result whether or not it flatters the prompt. Want Kling, Veo, Hailuo or the Seedance 2.5 API added to the retest matrix? [Sponsor a batch →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor) or write to [carl@goodcase.ai](mailto:carl@goodcase.ai).
 
-**Sponsored API channels.** Want to run these prompts yourself? The channels below can get you an API. Links carry our referral code: when you top up through one we get a small commission, which goes into retesting newer, stronger models and cases for this list. The retests above still use each model's official channels only (official API or subscription).
+**Sponsored API channels.** Want to run these prompts yourself? Pick a channel below by what you need. Links carry our referral code: when you top up through one we get a small commission, which goes into retesting newer, stronger models and cases for this list. The retests above still use each model's official channels only (official API or subscription).
 
-| Sponsor                                                                                                                        | What it offers                                       |
-| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)      | One API for 500+ models across image, video and LLMs |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)              | Image and video generation APIs, plus a web studio   |
-| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en) | LLM API relay geared toward coding                   |
+| Sponsor                                                                                                                        | Best for                       | What it offers                                       |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------ | ---------------------------------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)      | Images & video / Coding & LLMs | One API for 500+ models across image, video and LLMs |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)              | Images & video                 | Image and video generation APIs, plus a web studio   |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en) | Coding & LLMs                  | LLM API relay geared toward coding                   |
 
 ## 🎬 All Prompts
 
