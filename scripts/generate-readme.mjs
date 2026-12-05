@@ -487,7 +487,9 @@ function buildReadme(lang) {
   }
 
   // 复测聚焦区：meta.retests 缺失或 totalRuns 为 0 时返回 null，整节不渲染。
-  const spotlight = renderRetestSpotlight(cases, casesData.meta, lang, { retestPosterFor, campaign });
+  const sponsorsPath = path.join(ROOT, "data", "sponsors.json");
+  const sponsors = existsSync(sponsorsPath) ? JSON.parse(readFileSync(sponsorsPath, "utf8")).sponsors : [];
+  const spotlight = renderRetestSpotlight(cases, casesData.meta, lang, { retestPosterFor, campaign, sponsors });
   const spotlightSection = spotlight
     ? [{ heading: spotlight.split("\n")[0], body: spotlight.split("\n").slice(1).join("\n").trim().split("\n") }]
     : [];

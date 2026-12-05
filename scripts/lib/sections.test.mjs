@@ -12,6 +12,7 @@ import {
   pickRetestShowcase,
   SPONSOR_EMAIL,
   renderGalleryIndex,
+  renderApiSponsors,
 } from "./sections.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -248,4 +249,23 @@ test("renderStatsTable appends goodcase.ai site-wide rows when site is given, an
   assert.doesNotMatch(renderStatsTable(stats, "en"), /goodcase\.ai, all categories/);
   assert.match(renderStatsTable(stats, "zh", site), /goodcase\.ai 全站（含非 Seedance）\s+\| 1059 条 \/ 334 位创作者/);
   assert.match(renderStatsTable(stats, "ja", site), /goodcase\.ai 全カテゴリ/);
+});
+
+test("renderApiSponsors labels sponsors, keeps the referral code and tags utm", () => {
+  const sponsors = JSON.parse(readFileSync(path.resolve(__dirname, "../../data/sponsors.json"), "utf8")).sponsors;
+  assert.ok(sponsors.length > 0);
+  for (const lang of ["en", "zh", "ja"]) {
+    const md = renderApiSponsors(sponsors, lang).join("\n");
+    assert.match(md, /Sponsored|赞助|スポンサー/);
+    for (const s of sponsors) {
+      const href = md.match(new RegExp(`\\[${s.name} ↗\\]\\((.+?)\\)`))[1];
+      const u = new URL(href);
+      for (const [k, v] of new URL(s.url).searchParams) assert.equal(u.searchParams.get(k), v);
+      assert.equal(u.searchParams.get("utm_campaign"), `readme-${lang}`);
+    }
+  }
+  assert.deepEqual(renderApiSponsors([], "en"), []);
+  const md = renderRetestSpotlight(cases, casesData.meta, "en", { sponsors });
+  assert.match(md, /Sponsored API channels/);
+  assert.doesNotMatch(renderRetestSpotlight(cases, casesData.meta, "en"), /Sponsored API channels/);
 });
