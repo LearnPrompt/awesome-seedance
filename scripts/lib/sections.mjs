@@ -386,9 +386,9 @@ export function sponsorLink(url, lang) {
 export function renderApiSponsors(sponsors, lang) {
   if (!Array.isArray(sponsors) || sponsors.length === 0) return [];
   const intro = t(lang, {
-    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still run only through each model's official channels (official API or subscription), never through sponsors.",
-    zh: "**赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方渠道（官方 API 或官方订阅），不经过赞助渠道。",
-    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行い、スポンサー経由は使いません。",
+    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below can get you an API. Links carry our referral code: when you top up through one we get a small commission, which goes into retesting newer, stronger models and cases for this list. The retests above still use each model's official channels only (official API or subscription).",
+    zh: "**赞助 API 渠道**。想自己跑一遍这些提示语，可以从下面几家拿 API。链接带我们的邀请码，你通过它充值，我们会拿到一点返佣，这笔钱会用来复测更新、更强的模型和案例，再放回这份清单，也算大家一起出了一份力。上面的复测照旧只用各模型的官方渠道（官方 API 或官方订阅）。",
+    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のチャネルから API を入手できます。リンクには紹介コードが含まれ、チャージ額のごく一部が当プロジェクトに入ります。その分は、より新しく強力なモデルと事例の再テストに使い、このリストに還元します。上の再テストは引き続き各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行っています。",
   });
   const head = [
     t(lang, { en: "Sponsor", zh: "赞助", ja: "スポンサー" }),
