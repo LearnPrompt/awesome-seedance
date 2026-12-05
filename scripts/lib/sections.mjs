@@ -386,15 +386,25 @@ export function sponsorLink(url, lang) {
 export function renderApiSponsors(sponsors, lang) {
   if (!Array.isArray(sponsors) || sponsors.length === 0) return [];
   const intro = t(lang, {
-    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below can get you an API. Links carry our referral code: when you top up through one we get a small commission, which goes into retesting newer, stronger models and cases for this list. The retests above still use each model's official channels only (official API or subscription).",
-    zh: "**赞助 API 渠道**。想自己跑一遍这些提示语，可以从下面几家拿 API。链接带我们的邀请码，你通过它充值，我们会拿到一点返佣，这笔钱会用来复测更新、更强的模型和案例，再放回这份清单，也算大家一起出了一份力。上面的复测照旧只用各模型的官方渠道（官方 API 或官方订阅）。",
-    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のチャネルから API を入手できます。リンクには紹介コードが含まれ、チャージ額のごく一部が当プロジェクトに入ります。その分は、より新しく強力なモデルと事例の再テストに使い、このリストに還元します。上の再テストは引き続き各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行っています。",
+    en: "**Sponsored API channels.** Want to run these prompts yourself? Pick a channel below by what you need. Links carry our referral code: when you top up through one we get a small commission, which goes into retesting newer, stronger models and cases for this list. The retests above still use each model's official channels only (official API or subscription).",
+    zh: "**赞助 API 渠道**。想自己跑一遍这些提示语，可以按用途从下面几家拿 API。链接带我们的邀请码，你通过它充值，我们会拿到一点返佣，这笔钱会用来复测更新、更强的模型和案例，再放回这份清单，也算大家一起出了一份力。上面的复测照旧只用各模型的官方渠道（官方 API 或官方订阅）。",
+    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、用途に合わせて下のチャネルから API を入手できます。リンクには紹介コードが含まれ、チャージ額のごく一部が当プロジェクトに入ります。その分は、より新しく強力なモデルと事例の再テストに使い、このリストに還元します。上の再テストは引き続き各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行っています。",
   });
+  // 按用途标出来（12-05 卡尔：偏编程的 PackyAPI 和图视频渠道分开写）。
+  const useLabel = {
+    media: { en: "Images & video", zh: "出图、出视频", ja: "画像・動画" },
+    code: { en: "Coding & LLMs", zh: "写代码、调大语言模型", ja: "コーディング・LLM" },
+  };
   const head = [
     t(lang, { en: "Sponsor", zh: "赞助", ja: "スポンサー" }),
+    t(lang, { en: "Best for", zh: "适合", ja: "用途" }),
     t(lang, { en: "What it offers", zh: "提供什么", ja: "内容" }),
   ];
-  const rows = sponsors.map((s) => [`[${s.name} ↗](${sponsorLink(s.url, lang)})`, s.blurb[lang] || s.blurb.en]);
+  const rows = sponsors.map((s) => [
+    `[${s.name} ↗](${sponsorLink(s.url, lang)})`,
+    (s.uses || []).map((u) => t(lang, useLabel[u])).join(" / "),
+    s.blurb[lang] || s.blurb.en,
+  ]);
   return [intro, "", renderTable(head, rows)];
 }
 

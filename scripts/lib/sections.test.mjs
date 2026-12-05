@@ -265,6 +265,11 @@ test("renderApiSponsors labels sponsors, keeps the referral code and tags utm", 
     }
   }
   assert.deepEqual(renderApiSponsors([], "en"), []);
+  // PackyAPI 只标编程，APIXO 只标图视频，不混在一起。
+  const zh = renderApiSponsors(sponsors, "zh").join("\n");
+  assert.match(zh, /PackyAPI ↗\]\([^)]+\)\s*\|\s*写代码、调大语言模型\s*\|/);
+  assert.match(zh, /APIXO ↗\]\([^)]+\)\s*\|\s*出图、出视频\s*\|/);
+  for (const s of sponsors) assert.ok(s.uses?.length, `${s.id} needs uses`);
   const md = renderRetestSpotlight(cases, casesData.meta, "en", { sponsors });
   assert.match(md, /Sponsored API channels/);
   assert.doesNotMatch(renderRetestSpotlight(cases, casesData.meta, "en"), /Sponsored API channels/);

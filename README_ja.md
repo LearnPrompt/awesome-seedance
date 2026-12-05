@@ -284,13 +284,13 @@ AI 動画 Skill は合計 88 個です。goodcase.ai の 72 個（公式 21 個 
 
 再テストは毎回、実費の推論コストがかかります。結果が良くても悪くてもそのまま公開します。 Kling、Veo、Hailuo、Seedance 2.5 API を再テスト対象に加えたい方へ: [バッチをスポンサーする →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor)、または [carl@goodcase.ai](mailto:carl@goodcase.ai) までご連絡ください。
 
-**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のチャネルから API を入手できます。リンクには紹介コードが含まれ、チャージ額のごく一部が当プロジェクトに入ります。その分は、より新しく強力なモデルと事例の再テストに使い、このリストに還元します。上の再テストは引き続き各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行っています。
+**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、用途に合わせて下のチャネルから API を入手できます。リンクには紹介コードが含まれ、チャージ額のごく一部が当プロジェクトに入ります。その分は、より新しく強力なモデルと事例の再テストに使い、このリストに還元します。上の再テストは引き続き各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行っています。
 
-| スポンサー                                                                                                                          | 内容                                     |
-| ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
-| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)      | 1 つの API で画像・動画・LLM など 500 以上のモデルを利用可能 |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)              | 画像・動画生成モデルの API。Web 上で直接作ることもできます      |
-| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja) | コーディング向けの LLM API 中継                   |
+| スポンサー                                                                                                                          | 用途                 | 内容                                     |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------ | -------------------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)      | 画像・動画 / コーディング・LLM | 1 つの API で画像・動画・LLM など 500 以上のモデルを利用可能 |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)              | 画像・動画              | 画像・動画生成モデルの API。Web 上で直接作ることもできます      |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja) | コーディング・LLM         | コーディング向けの LLM API 中継                   |
 
 ## 🎬 全プロンプト
 
