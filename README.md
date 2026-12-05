@@ -286,9 +286,11 @@ Every run costs real inference money, and we publish the result whether or not i
 
 **Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still run only through each model's official channels (official API or subscription), never through sponsors.
 
-| Sponsor                                                                                                           | What it offers                                     |
-| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en) | Image and video generation APIs, plus a web studio |
+| Sponsor                                                                                                                        | What it offers                                       |
+| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)      | One API for 500+ models across image, video and LLMs |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en)              | Image and video generation APIs, plus a web studio   |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en) | LLM API relay geared toward coding                   |
 
 ## 🎬 All Prompts
 

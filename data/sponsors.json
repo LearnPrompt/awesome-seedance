@@ -2,6 +2,16 @@
   "_note": "API 赞助渠道。和 goodcaseai 的 src/lib/sponsors.ts 是同一份名单，改一处另一处跟着改。链接带邀请码，README 里必须标明赞助。",
   "sponsors": [
     {
+      "id": "apimart",
+      "name": "APIMart",
+      "url": "https://apimart.ai/register?aff=ZhhsVr",
+      "blurb": {
+        "en": "One API for 500+ models across image, video and LLMs",
+        "zh": "一个接口调 500 多个模型，图片、视频、大语言模型都有",
+        "ja": "1 つの API で画像・動画・LLM など 500 以上のモデルを利用可能"
+      }
+    },
+    {
       "id": "apixo",
       "name": "APIXO",
       "url": "https://apixo.ai/?api=4B8875CBE6",
@@ -9,6 +19,16 @@
         "en": "Image and video generation APIs, plus a web studio",
         "zh": "图片、视频生成模型的 API，也能在网页上直接做",
         "ja": "画像・動画生成モデルの API。Web 上で直接作ることもできます"
+      }
+    },
+    {
+      "id": "packyapi",
+      "name": "PackyAPI",
+      "url": "https://www.packyapi.com/register?aff=VDnA",
+      "blurb": {
+        "en": "LLM API relay geared toward coding",
+        "zh": "偏编程的大语言模型 API 中转",
+        "ja": "コーディング向けの LLM API 中継"
       }
     }
   ]

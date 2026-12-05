@@ -286,9 +286,11 @@ AI 動画 Skill は合計 88 個です。goodcase.ai の 72 個（公式 21 個 
 
 **スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行い、スポンサー経由は使いません。
 
-| スポンサー                                                                                                             | 内容                                |
-| ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja) | 画像・動画生成モデルの API。Web 上で直接作ることもできます |
+| スポンサー                                                                                                                          | 内容                                     |
+| ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)      | 1 つの API で画像・動画・LLM など 500 以上のモデルを利用可能 |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja)              | 画像・動画生成モデルの API。Web 上で直接作ることもできます      |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja) | コーディング向けの LLM API 中継                   |
 
 ## 🎬 全プロンプト
 

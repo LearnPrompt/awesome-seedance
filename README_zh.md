@@ -286,9 +286,11 @@ Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。模板 Skill 
 
 **赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方渠道（官方 API 或官方订阅），不经过赞助渠道。
 
-| 赞助                                                                                                                | 提供什么                     |
-| ----------------------------------------------------------------------------------------------------------------- | ------------------------ |
-| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh) | 图片、视频生成模型的 API，也能在网页上直接做 |
+| 赞助                                                                                                                             | 提供什么                         |
+| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------- |
+| [APIMart ↗](https://apimart.ai/register?aff=ZhhsVr&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)      | 一个接口调 500 多个模型，图片、视频、大语言模型都有 |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh)              | 图片、视频生成模型的 API，也能在网页上直接做     |
+| [PackyAPI ↗](https://www.packyapi.com/register?aff=VDnA&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh) | 偏编程的大语言模型 API 中转             |
 
 ## 🎬 全部案例
 
