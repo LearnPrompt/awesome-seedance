@@ -284,6 +284,12 @@ Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。模板 Skill 
 
 每次复测都是真金白银的推理费，结果好坏我们都照发。 想把可灵、Veo、海螺或 Seedance 2.5 API 加进复测矩阵？[赞助一批复测 →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor)，或直接写邮件到 [carl@goodcase.ai](mailto:carl@goodcase.ai)。
 
+**赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方接口。
+
+| 赞助                                                                                                                | 提供什么                     |
+| ----------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-zh) | 图片、视频生成模型的 API，也能在网页上直接做 |
+
 ## 🎬 全部案例
 
 全部 1134 条案例（含完整 prompt）都在 `docs/` 下的画廊里，按版本分文件、超长自动分页以保证 GitHub 能渲染。从[画廊总览](./docs/gallery.zh.md)进，或直接跳到某个版本：

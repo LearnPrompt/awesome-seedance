@@ -1,0 +1,15 @@
+{
+  "_note": "API 赞助渠道。和 goodcaseai 的 src/lib/sponsors.ts 是同一份名单，改一处另一处跟着改。链接带邀请码，README 里必须标明赞助。",
+  "sponsors": [
+    {
+      "id": "apixo",
+      "name": "APIXO",
+      "url": "https://apixo.ai/?api=4B8875CBE6",
+      "blurb": {
+        "en": "Image and video generation APIs, plus a web studio",
+        "zh": "图片、视频生成模型的 API，也能在网页上直接做",
+        "ja": "画像・動画生成モデルの API。Web 上で直接作ることもできます"
+      }
+    }
+  ]
+}

@@ -368,7 +368,34 @@ export function renderRetestSpotlight(cases, meta, lang, opts = {}) {
   });
   lines.push(`${renderSpendLine(spend, runs, lang)} ${cta}`);
   lines.push("");
+  const sponsorLines = renderApiSponsors(opts.sponsors, lang);
+  if (sponsorLines.length) lines.push(...sponsorLines, "");
   return lines.join("\n");
+}
+
+// 赞助 API 渠道表（goodcase 2.0 计划 I2）：每家一行，链接带邀请码，必须写明是赞助。
+// 名单来自 data/sponsors.json；空名单整块不出。
+export function sponsorLink(url, lang) {
+  const u = new URL(url);
+  u.searchParams.set("utm_source", "awesome-seedance");
+  u.searchParams.set("utm_medium", "sponsor");
+  u.searchParams.set("utm_campaign", `readme-${lang}`);
+  return u.toString();
+}
+
+export function renderApiSponsors(sponsors, lang) {
+  if (!Array.isArray(sponsors) || sponsors.length === 0) return [];
+  const intro = t(lang, {
+    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still use each model's official API only.",
+    zh: "**赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方接口。",
+    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式 API のみを使っています。",
+  });
+  const head = [
+    t(lang, { en: "Sponsor", zh: "赞助", ja: "スポンサー" }),
+    t(lang, { en: "What it offers", zh: "提供什么", ja: "内容" }),
+  ];
+  const rows = sponsors.map((s) => [`[${s.name} ↗](${sponsorLink(s.url, lang)})`, s.blurb[lang] || s.blurb.en]);
+  return [intro, "", renderTable(head, rows)];
 }
 
 // ---------------------------------------------------------------------------

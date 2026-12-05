@@ -284,6 +284,12 @@ Verdicts across all 494 runs: ✅ 363 reproduced · ⚠️ 123 degraded · ❌ 8
 
 Every run costs real inference money, and we publish the result whether or not it flatters the prompt. Want Kling, Veo, Hailuo or the Seedance 2.5 API added to the retest matrix? [Sponsor a batch →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor) or write to [carl@goodcase.ai](mailto:carl@goodcase.ai).
 
+**Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still use each model's official API only.
+
+| Sponsor                                                                                                           | What it offers                                     |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-en) | Image and video generation APIs, plus a web studio |
+
 ## 🎬 All Prompts
 
 All 1134 cases, with full prompts, live in the gallery under `docs/` (sharded so GitHub renders every page). Start from the [gallery index](./docs/gallery.md), or jump to a version:

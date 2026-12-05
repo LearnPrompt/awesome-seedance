@@ -284,6 +284,12 @@ AI 動画 Skill は合計 88 個です。goodcase.ai の 72 個（公式 21 個 
 
 再テストは毎回、実費の推論コストがかかります。結果が良くても悪くてもそのまま公開します。 Kling、Veo、Hailuo、Seedance 2.5 API を再テスト対象に加えたい方へ: [バッチをスポンサーする →](https://github.com/LearnPrompt/awesome-seedance/issues/new?title=Sponsor%20a%20retest%20batch&labels=sponsor)、または [carl@goodcase.ai](mailto:carl@goodcase.ai) までご連絡ください。
 
+**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式 API のみを使っています。
+
+| スポンサー                                                                                                             | 内容                                |
+| ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| [APIXO ↗](https://apixo.ai/?api=4B8875CBE6&utm_source=awesome-seedance&utm_medium=sponsor&utm_campaign=readme-ja) | 画像・動画生成モデルの API。Web 上で直接作ることもできます |
+
 ## 🎬 全プロンプト
 
 全 1134 ケースのプロンプト全文は `docs/` 配下のギャラリーにあります（GitHub が描画できるようページ分割）。[ギャラリー索引](./docs/gallery.ja.md)から入るか、バージョンへ直接ジャンプ:
