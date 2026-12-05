@@ -386,9 +386,9 @@ export function sponsorLink(url, lang) {
 export function renderApiSponsors(sponsors, lang) {
   if (!Array.isArray(sponsors) || sponsors.length === 0) return [];
   const intro = t(lang, {
-    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still use each model's official API only.",
-    zh: "**赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方接口。",
-    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式 API のみを使っています。",
+    en: "**Sponsored API channels.** Want to run these prompts yourself? The channels below are sponsors: links carry our referral code and we earn a commission on top-ups. The retests above still run only through each model's official channels (official API or subscription), never through sponsors.",
+    zh: "**赞助 API 渠道**。想自己跑这些提示语，可以从下面的赞助渠道拿 API。链接带邀请码，通过它充值我们会拿到返佣；上面的复测仍然只走各模型的官方渠道（官方 API 或官方订阅），不经过赞助渠道。",
+    ja: "**スポンサー API チャネル**。これらのプロンプトを自分で試したい方は、下のスポンサーから API を入手できます。リンクには紹介コードが含まれ、チャージ額の一部が当プロジェクトに入ります。上の再テストは各モデルの公式チャネル（公式 API またはサブスクリプション）のみで行い、スポンサー経由は使いません。",
   });
   const head = [
     t(lang, { en: "Sponsor", zh: "赞助", ja: "スポンサー" }),
