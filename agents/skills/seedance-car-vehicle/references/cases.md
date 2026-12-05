@@ -54,7 +54,7 @@ Create an original GTA-inspired cartoon car chase using this workflow: Design: D
 
 ## E3 · Seedance 2.5 Thirty-Second 1080p Hyperreal Fantasy Epic
 
-- Seedance 2.5 · creator: @RuzainaMeer · heat: 76 · stability: 76
+- Seedance 2.5 · creator: @RuzainaMeer · heat: 75 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/ruzainameer-seedance-ai-e6073ec318f1) · [finished media](https://media.goodcase.ai/media/video/ruzainameer-seedance-ai-e6073ec318f1.mp4) · [poster](https://media.goodcase.ai/media/poster/ruzainameer-seedance-ai-e6073ec318f1.jpg) · [original source](https://x.com/RuzainaMeer/status/2089595902818398461)
 - Summary: Seedance 2.5 1080P is now available on @itsPolloAI — and it’s 50% off right now. I tested it with this cinematic motorcy
 

@@ -11,8 +11,8 @@
 - [Seedance 2.5 · 第 3/10 页](./gallery-seedance-2-5-part-3.zh.md) - 第 165–240 条，共 823 条.
 - [Seedance 2.5 · 第 4/10 页](./gallery-seedance-2-5-part-4.zh.md) - 第 241–329 条，共 823 条.
 - [Seedance 2.5 · 第 5/10 页](./gallery-seedance-2-5-part-5.zh.md) - 第 330–418 条，共 823 条.
-- [Seedance 2.5 · 第 6/10 页](./gallery-seedance-2-5-part-6.zh.md) - 第 419–517 条，共 823 条.
-- [Seedance 2.5 · 第 7/10 页](./gallery-seedance-2-5-part-7.zh.md) - 第 518–614 条，共 823 条.
+- [Seedance 2.5 · 第 6/10 页](./gallery-seedance-2-5-part-6.zh.md) - 第 419–516 条，共 823 条.
+- [Seedance 2.5 · 第 7/10 页](./gallery-seedance-2-5-part-7.zh.md) - 第 517–614 条，共 823 条.
 - [Seedance 2.5 · 第 8/10 页](./gallery-seedance-2-5-part-8.zh.md) - 第 615–711 条，共 823 条.
 - [Seedance 2.5 · 第 9/10 页](./gallery-seedance-2-5-part-9.zh.md) - 第 712–788 条，共 823 条.
 - [Seedance 2.5 · 第 10/10 页](./gallery-seedance-2-5-part-10.zh.md) - 第 789–823 条，共 823 条.

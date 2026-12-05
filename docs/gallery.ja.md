@@ -12,8 +12,8 @@
 - [Seedance 2.5 · Part 4/10](./gallery-seedance-2-5-part-4.ja.md) - 823 件中 238–325 件目.
 - [Seedance 2.5 · Part 5/10](./gallery-seedance-2-5-part-5.ja.md) - 823 件中 326–414 件目.
 - [Seedance 2.5 · Part 6/10](./gallery-seedance-2-5-part-6.ja.md) - 823 件中 415–511 件目.
-- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.ja.md) - 823 件中 512–604 件目.
-- [Seedance 2.5 · Part 8/10](./gallery-seedance-2-5-part-8.ja.md) - 823 件中 605–702 件目.
+- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.ja.md) - 823 件中 512–606 件目.
+- [Seedance 2.5 · Part 8/10](./gallery-seedance-2-5-part-8.ja.md) - 823 件中 607–702 件目.
 - [Seedance 2.5 · Part 9/10](./gallery-seedance-2-5-part-9.ja.md) - 823 件中 703–778 件目.
 - [Seedance 2.5 · Part 10/10](./gallery-seedance-2-5-part-10.ja.md) - 823 件中 779–823 件目.
 - [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.ja.md) - 311 件中 1–90 件目.

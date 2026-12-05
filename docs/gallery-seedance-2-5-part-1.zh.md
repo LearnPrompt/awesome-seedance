@@ -2693,62 +2693,6 @@ The camera naturally lowers a little as he walks further along the path beside t
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 从文字描述到电影感成片的制作流程
-
-> From a text prompt to a cinematic AI video. In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text …
-
-[<img src="https://media.goodcase.ai/cases/4492c488460e.jpg" width="600" alt="从文字描述到电影感成片的制作流程">](https://goodcase.ai/cases/navi-ai2-seedance-2-5-ai-04de120c4211?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @navi_Ai2 | **来源:** [原帖](https://x.com/navi_Ai2/status/2127400802214187475) | **发布:** 2026-11-30 | **热度:** 89
-
-<details>
-<summary><b>完整 prompt（12 行，点开展开）</b></summary>
-
-```
-From a text prompt to a cinematic AI video.
-
-In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text to Video.
-
-Watch the creative workflow and final result 👇 
-
-Create your own AI videos: 
-https://www.pixmax.ai/offers/?utm_source=Twitter&utm_medium=KOLNavee&utm_campaign=aivideonov 
-
-@Pixmax_ai
-
-#Pixmax #Seedance25 #AIVideo #TextToVideo #AIFilmmaking
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/navi-ai2-seedance-2-5-ai-04de120c4211?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 银镖直穿温室花丛击中彩绘花窗
-
-> A little magic in every frame! Viral Dart & Arrow trend with Seedance 2.5 on @ElevenCreative #ElevenLabsAmbassador #trend Prompt Create an exactly 30-second, ve…
-
-[<img src="https://media.goodcase.ai/cases/7f6244d2e171.jpg" width="600" alt="银镖直穿温室花丛击中彩绘花窗">](https://goodcase.ai/cases/aqsahere-seedance-2-5-ai-963769c91eff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Aqsahere_ | **来源:** [原帖](https://x.com/Aqsahere_/status/2127386601680687114) | **发布:** 2026-11-30 | **热度:** 89
-
-<details>
-<summary><b>完整 prompt（8 行，点开展开）</b></summary>
-
-```
-A little magic in every frame!
-
-Viral Dart & Arrow trend with Seedance 2.5 on @ElevenCreative
-
- #ElevenLabsAmbassador #trend 
-
-Prompt 
-Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/aqsahere-seedance-2-5-ai-963769c91eff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 萌娃给胖爸爸涂妆扎蝴蝶结
 
 > Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
@@ -3145,6 +3089,62 @@ Negative prompt: blurry, low quality, distorted proportions, extra limbs, deform
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 从文字描述到电影感成片的制作流程
+
+> From a text prompt to a cinematic AI video. In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text …
+
+[<img src="https://media.goodcase.ai/cases/4492c488460e.jpg" width="600" alt="从文字描述到电影感成片的制作流程">](https://goodcase.ai/cases/navi-ai2-seedance-2-5-ai-04de120c4211?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @navi_Ai2 | **来源:** [原帖](https://x.com/navi_Ai2/status/2127400802214187475) | **发布:** 2026-11-30 | **热度:** 88
+
+<details>
+<summary><b>完整 prompt（12 行，点开展开）</b></summary>
+
+```
+From a text prompt to a cinematic AI video.
+
+In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text to Video.
+
+Watch the creative workflow and final result 👇 
+
+Create your own AI videos: 
+https://www.pixmax.ai/offers/?utm_source=Twitter&utm_medium=KOLNavee&utm_campaign=aivideonov 
+
+@Pixmax_ai
+
+#Pixmax #Seedance25 #AIVideo #TextToVideo #AIFilmmaking
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/navi-ai2-seedance-2-5-ai-04de120c4211?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 银镖直穿温室花丛击中彩绘花窗
+
+> A little magic in every frame! Viral Dart & Arrow trend with Seedance 2.5 on @ElevenCreative #ElevenLabsAmbassador #trend Prompt Create an exactly 30-second, ve…
+
+[<img src="https://media.goodcase.ai/cases/7f6244d2e171.jpg" width="600" alt="银镖直穿温室花丛击中彩绘花窗">](https://goodcase.ai/cases/aqsahere-seedance-2-5-ai-963769c91eff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Aqsahere_ | **来源:** [原帖](https://x.com/Aqsahere_/status/2127386601680687114) | **发布:** 2026-11-30 | **热度:** 88
+
+<details>
+<summary><b>完整 prompt（8 行，点开展开）</b></summary>
+
+```
+A little magic in every frame!
+
+Viral Dart & Arrow trend with Seedance 2.5 on @ElevenCreative
+
+ #ElevenLabsAmbassador #trend 
+
+Prompt 
+Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/aqsahere-seedance-2-5-ai-963769c91eff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 悉尼歌剧院、拆解机械表与巨龙攻城
 
 > Can language models make better videos than video models? LLMs now make motion graphics, edit video as code and drive Blender to build 3D scenes. Can LLMs compe…
@@ -3421,42 +3421,6 @@ NEGATIVE PROMPT: Different shot order, altered camera angles, random cuts, chang
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-0-3s-opening-shot-low-angle-wide-close-up-of-a-wounded-woman-lying-on-a-crac-da74981b52ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 负伤女子与哥特教堂中的魔法异象
-
-> From her pain, a dark power rises, unleashing a force that even the shadows fear. ⚡ Created with Seedance 2.5 Prompt: Sequence of shots for a dark fantasy cinem…
-
-[<img src="https://media.goodcase.ai/cases/9b53e907e410.jpg" width="600" alt="负伤女子与哥特教堂中的魔法异象">](https://goodcase.ai/cases/seedance-2-5-sequence-of-shots-for-a-dark-fantasy-cinematic-video-9b5d4cc42091?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2110223060066521421) | **发布:** 2026-10-14 | **热度:** 88
-
-<details>
-<summary><b>完整 prompt（18 行，点开展开）</b></summary>
-
-```
-Sequence of shots for a dark fantasy cinematic video:
-
-[Shot 1] 
-Close-up cinematic shot of a wounded woman with long dark hair, wearing a blood-stained white medieval gown, struggling and pushing herself up on the stone floor of a dark gothic cathedral, moody atmosphere, dramatic lighting, 8k resolution.
-
-[Shot 2] 
-Cinematic shot of a woman plunging a glowing magical sword into the stone floor, creating a bright red glowing fiery magical sigil circle expanding rapidly across the ground, dark fantasy style, smoke, epic visual effects.
-
-[Shot 3] 
-Cinematic wide shot inside a gothic cathedral, revealing a towering mystical entity in a dark hooded cloak framed by massive rotating concentric golden rings filled with glowing eyes, epic fantasy atmosphere, dramatic lighting, 8k.
-
-[Shot 4]
-Action-packed cinematic shot of terrifying demonic monsters roaring and moving aggressively in a dark gothic cathedral, surrounded by smoke, debris, and bursts of magical fire, dark fantasy film style.
-
-Negative prompt: 
-blurry, low quality, distorted, deformed, extra limbs, bad anatomy, modern clothing, bright cheerful colors, cartoon, 3d animation, low-poly.
-
-#Ai #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualart
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-sequence-of-shots-for-a-dark-fantasy-cinematic-video-9b5d4cc42091?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 女孩的首尔街头复古自拍日记
 
@@ -4586,6 +4550,42 @@ VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and locatio
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-ultra-realistic-live-action-revenge-comedy-scene-inside-a-seoul-subway-9029fc876a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 负伤女子与哥特教堂中的魔法异象
+
+> From her pain, a dark power rises, unleashing a force that even the shadows fear. ⚡ Created with Seedance 2.5 Prompt: Sequence of shots for a dark fantasy cinem…
+
+[<img src="https://media.goodcase.ai/cases/9b53e907e410.jpg" width="600" alt="负伤女子与哥特教堂中的魔法异象">](https://goodcase.ai/cases/seedance-2-5-sequence-of-shots-for-a-dark-fantasy-cinematic-video-9b5d4cc42091?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2110223060066521421) | **发布:** 2026-10-14 | **热度:** 87
+
+<details>
+<summary><b>完整 prompt（18 行，点开展开）</b></summary>
+
+```
+Sequence of shots for a dark fantasy cinematic video:
+
+[Shot 1] 
+Close-up cinematic shot of a wounded woman with long dark hair, wearing a blood-stained white medieval gown, struggling and pushing herself up on the stone floor of a dark gothic cathedral, moody atmosphere, dramatic lighting, 8k resolution.
+
+[Shot 2] 
+Cinematic shot of a woman plunging a glowing magical sword into the stone floor, creating a bright red glowing fiery magical sigil circle expanding rapidly across the ground, dark fantasy style, smoke, epic visual effects.
+
+[Shot 3] 
+Cinematic wide shot inside a gothic cathedral, revealing a towering mystical entity in a dark hooded cloak framed by massive rotating concentric golden rings filled with glowing eyes, epic fantasy atmosphere, dramatic lighting, 8k.
+
+[Shot 4]
+Action-packed cinematic shot of terrifying demonic monsters roaring and moving aggressively in a dark gothic cathedral, surrounded by smoke, debris, and bursts of magical fire, dark fantasy film style.
+
+Negative prompt: 
+blurry, low quality, distorted, deformed, extra limbs, bad anatomy, modern clothing, bright cheerful colors, cartoon, 3d animation, low-poly.
+
+#Ai #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualart
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-sequence-of-shots-for-a-dark-fantasy-cinematic-video-9b5d4cc42091?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 壮汉在大教堂变身月光守护者对峙巨魔
 

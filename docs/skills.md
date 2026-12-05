@@ -16,13 +16,13 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 121 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 122 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 114 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 73 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 65 | 1 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 66 | 1 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 52 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-121 cases from 83 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+122 cases from 83 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 59 tested, 55 passed
 
@@ -186,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-65 cases from 54 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+66 cases from 55 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 

@@ -11,8 +11,8 @@ All 1134 cases with full prompts, split per Seedance version and paged so GitHub
 - [Seedance 2.5 · Part 3/10](./gallery-seedance-2-5-part-3.md) - cases 164–239 of 823.
 - [Seedance 2.5 · Part 4/10](./gallery-seedance-2-5-part-4.md) - cases 240–328 of 823.
 - [Seedance 2.5 · Part 5/10](./gallery-seedance-2-5-part-5.md) - cases 329–418 of 823.
-- [Seedance 2.5 · Part 6/10](./gallery-seedance-2-5-part-6.md) - cases 419–516 of 823.
-- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.md) - cases 517–612 of 823.
+- [Seedance 2.5 · Part 6/10](./gallery-seedance-2-5-part-6.md) - cases 419–515 of 823.
+- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.md) - cases 516–612 of 823.
 - [Seedance 2.5 · Part 8/10](./gallery-seedance-2-5-part-8.md) - cases 613–709 of 823.
 - [Seedance 2.5 · Part 9/10](./gallery-seedance-2-5-part-9.md) - cases 710–785 of 823.
 - [Seedance 2.5 · Part 10/10](./gallery-seedance-2-5-part-10.md) - cases 786–823 of 823.

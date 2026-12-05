@@ -67,37 +67,6 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-cinematic-fashion-sports-video-set-on-a-pink-tennis-cou-b27f2c8361f5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Monday Morning’s Upside-Down Water Ritual
-
-> This is how it feels like to wake up on Monday to go to work. Seedance 2.5 on @FishCreativeHQ Prompt A cinematic indoor performance-art / fashion editorial vide…
-
-[<img src="https://media.goodcase.ai/cases/d86c8eb13364.jpg" width="600" alt="Monday Morning’s Upside-Down Water Ritual">](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2104544058471502330) | **公開日:** 2026-09-28 | **ヒート:** 86
-
-<details>
-<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
-
-```
-This is how it feels like to wake up on Monday to go to work.
-
-Seedance 2.5 on @FishCreativeHQ 
-
-Prompt
-
-A cinematic indoor performance-art / fashion editorial video, shot in a single continuous take inside a slightly worn historic room with cracked plaster walls, dark wood floors, a vintage wooden bed with rumpled beige linens, beige curtains over a tall window, and a soft abstract pink painting on the wall.
-
-A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick beams, metal bolts, industrial-craft aesthetic) spans the room. On the high end, a woman hangs completely upside-down, knees hooked over the beam, wearing a short beige-and-black horizontal-striped dress. She clutches a dripping beige robe or cloth against her body. Long dark curly hair hangs toward a matching mint-green metal barrel filled with water.
-
-An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
-
-Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### K-Pop Idol’s Playful Core Workout
 
 > made with Seedance 2.5 prompt: **CAMERA:** DV 16mm tape camcorder handheld feel. POV of CHASE holding the camera herself, occasionally propping it on the floor …
@@ -653,6 +622,37 @@ NEGATIVE: no blood, no gore, no distortion, no extra fingers, no face morphing, 
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-for-a-moment-everything-stopped-aec7d1f285c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Monday Morning’s Upside-Down Water Ritual
+
+> This is how it feels like to wake up on Monday to go to work. Seedance 2.5 on @FishCreativeHQ Prompt A cinematic indoor performance-art / fashion editorial vide…
+
+[<img src="https://media.goodcase.ai/cases/d86c8eb13364.jpg" width="600" alt="Monday Morning’s Upside-Down Water Ritual">](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2104544058471502330) | **公開日:** 2026-09-28 | **ヒート:** 85
+
+<details>
+<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
+
+```
+This is how it feels like to wake up on Monday to go to work.
+
+Seedance 2.5 on @FishCreativeHQ 
+
+Prompt
+
+A cinematic indoor performance-art / fashion editorial video, shot in a single continuous take inside a slightly worn historic room with cracked plaster walls, dark wood floors, a vintage wooden bed with rumpled beige linens, beige curtains over a tall window, and a soft abstract pink painting on the wall.
+
+A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick beams, metal bolts, industrial-craft aesthetic) spans the room. On the high end, a woman hangs completely upside-down, knees hooked over the beam, wearing a short beige-and-black horizontal-striped dress. She clutches a dripping beige robe or cloth against her body. Long dark curly hair hangs toward a matching mint-green metal barrel filled with water.
+
+An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
+
+Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Katen Kyokotsu: Karamatsu Shinju Showdown
 
 > This AI is just cooking it 🔥 Seedance 2.5 on @ImagineArt_X @imagineart_creo Prompt 👇🏻 SCENE — KATEN KYŌKOTSU: KARAMATSU SHINJŪ DURATION: exactly 10 seconds F…
@@ -719,66 +719,6 @@ VISUAL RULES
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-this-ai-is-just-cooking-it-755e0fc25962?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 【全局视觉、物理光效与合规总控】
-
-> 图片：Midjourney8.2 视频：Seedance2.5 1080P 提示词：【全局视觉、物理光效与合规总控】 16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶…
-
-[<img src="https://media.goodcase.ai/cases/55522a6c2335.jpg" width="600" alt="【全局视觉、物理光效与合规总控】">](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @iamzvai | **出典:** [元投稿](https://x.com/iamzvai/status/2126141464404971857) | **公開日:** 2026-11-27 | **ヒート:** 84
-
-<details>
-<summary><b>プロンプト全文（42 行、クリックで展開）</b></summary>
-
-```
-【全局视觉、物理光效与合规总控】
-16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
-
-【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
-[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
-[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
-[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
-
-【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
-
-【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
-[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
-[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
-[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
-
-【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
-
-【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
-[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
-[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
-[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
-
-【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
-
-【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
-[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
-[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
-[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
-
-【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
-
-【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
-[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
-[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
-[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
-
-【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
-
-【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
-[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
-[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
-[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Gym selfie vlog of jump-roping, then a water break
 
@@ -944,35 +884,6 @@ Use synchronized, exaggerated but realistic sound effects: shower valve click, t
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-photorealistic-live-action-miniature-person-vfx-comedy-vide-eb069c17b460?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Lavender-Haired Girl Leaps Through a Pool Wave
-
-> Made with seedance 2.5 Prompt: Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gra…
-
-[<img src="https://media.goodcase.ai/cases/5b534bd92cd2.jpg" width="600" alt="Lavender-Haired Girl Leaps Through a Pool Wave">](https://goodcase.ai/cases/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zoyavelle | **出典:** [元投稿](https://x.com/Zoyavelle/status/2100089287345951159) | **公開日:** 2026-09-16 | **ヒート:** 84
-
-**安定度:** 83/100
-
-**再テスト:** Grok Imagine · 2026-10-03 · ✅ 再現 (スコア 82.9) · [出力](https://media.goodcase.ai/retests/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>プロンプト全文（7 行、クリックで展開）</b></summary>
-
-```
-Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gray school-style blazer, white shirt with a blue bow tie, dark pleated skirt, white knee-high socks and black shoes, stands in the middle of a swimming pool surrounded by several young female swimmers wearing dark navy one-piece swimsuits.
-
-The scene begins with the lavender-haired girl standing face-to-face with a group of swimmers in a large indoor aquatic center, with tiled walls, industrial ceiling lights and a dramatic cool blue-gray color palette. Suddenly she moves through the shallow swimming pool as a massive wave of water crashes around her. She runs and jumps through the water with energetic, playful movement while the other swimmers react with surprise and excitement.
-
-Huge realistic water splashes, powerful waves, water droplets flying through the air, realistic wet surfaces, dynamic motion, cinematic slow-motion moments, natural human movement, detailed facial expressions, realistic skin and wet clothing, atmospheric mist and water spray.
-
-Wide-angle cinematic camera, low camera angle close to the water surface, smooth tracking shots, occasional slow motion, dramatic framing, shallow depth of field, realistic reflections on the pool water, volumetric indoor lighting, cool desaturated blue tones, high contrast, subtle film grain, professional movie cinematography, highly detailed, photorealistic, realistic physics, 4K, 24fps cinematic footage.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Hilarious Payback After the Subway Doors Close
 
@@ -1192,6 +1103,66 @@ End text:
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/aiwithnatalia-seedance-ai-7597faa7285f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 【全局视觉、物理光效与合规总控】
+
+> 图片：Midjourney8.2 视频：Seedance2.5 1080P 提示词：【全局视觉、物理光效与合规总控】 16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶…
+
+[<img src="https://media.goodcase.ai/cases/55522a6c2335.jpg" width="600" alt="【全局视觉、物理光效与合规总控】">](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @iamzvai | **出典:** [元投稿](https://x.com/iamzvai/status/2126141464404971857) | **公開日:** 2026-11-27 | **ヒート:** 83
+
+<details>
+<summary><b>プロンプト全文（42 行、クリックで展開）</b></summary>
+
+```
+【全局视觉、物理光效与合规总控】
+16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
+
+【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
+[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
+[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
+[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
+
+【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
+[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
+[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
+[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
+
+【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
+[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
+[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
+[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
+
+【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
+[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
+[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
+[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
+
+【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
+[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
+[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
+[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
+
+【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
+[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
+[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
+[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Schoolgirl falls while fleeing a wild boar on a wet highway
 
@@ -1769,6 +1740,35 @@ Negative: messy spills, broken tray, Western cafeteria, adult office clothes, ex
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Lavender-Haired Girl Leaps Through a Pool Wave
+
+> Made with seedance 2.5 Prompt: Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gra…
+
+[<img src="https://media.goodcase.ai/cases/5b534bd92cd2.jpg" width="600" alt="Lavender-Haired Girl Leaps Through a Pool Wave">](https://goodcase.ai/cases/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zoyavelle | **出典:** [元投稿](https://x.com/Zoyavelle/status/2100089287345951159) | **公開日:** 2026-09-16 | **ヒート:** 83
+
+**安定度:** 83/100
+
+**再テスト:** Grok Imagine · 2026-10-03 · ✅ 再現 (スコア 82.9) · [出力](https://media.goodcase.ai/retests/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>プロンプト全文（7 行、クリックで展開）</b></summary>
+
+```
+Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gray school-style blazer, white shirt with a blue bow tie, dark pleated skirt, white knee-high socks and black shoes, stands in the middle of a swimming pool surrounded by several young female swimmers wearing dark navy one-piece swimsuits.
+
+The scene begins with the lavender-haired girl standing face-to-face with a group of swimmers in a large indoor aquatic center, with tiled walls, industrial ceiling lights and a dramatic cool blue-gray color palette. Suddenly she moves through the shallow swimming pool as a massive wave of water crashes around her. She runs and jumps through the water with energetic, playful movement while the other swimmers react with surprise and excitement.
+
+Huge realistic water splashes, powerful waves, water droplets flying through the air, realistic wet surfaces, dynamic motion, cinematic slow-motion moments, natural human movement, detailed facial expressions, realistic skin and wet clothing, atmospheric mist and water spray.
+
+Wide-angle cinematic camera, low camera angle close to the water surface, smooth tracking shots, occasional slow motion, dramatic framing, shallow depth of field, realistic reflections on the pool water, volumetric indoor lighting, cool desaturated blue tones, high contrast, subtle film grain, professional movie cinematography, highly detailed, photorealistic, realistic physics, 4K, 24fps cinematic footage.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-cinematic-photorealistic-scene-inside-an-indoor-swimming-pool-206ad2eea8f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Thirty-Second Tropical Travel Vlog Montage in Bali
 
@@ -2416,255 +2416,6 @@ Create one coherent 20-second photorealistic zombie survival action sequence mat
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### An Elderly Woman’s Red Scarf and First Love Beneath a Maple Tree
-
-> MEET ME UNDER THE MAPLE TREE A beautiful Korean love story, a deep-red scarf, and a precious memory that lives on through the years. ✨ From a heartwarming autum…
-
-[<img src="https://media.goodcase.ai/cases/e1f01c1e6101.jpg" width="600" alt="An Elderly Woman’s Red Scarf and First Love Beneath a Maple Tree">](https://goodcase.ai/cases/seedance-2-5-a-beautiful-korean-love-story-a-deep-red-scarf-and-a-precious-memory-that-liv-3b5365d64b92?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @JuliaClarky | **出典:** [元投稿](https://x.com/JuliaClarky/status/2112763209836835000) | **公開日:** 2026-10-21 | **ヒート:** 82
-
-<details>
-<summary><b>プロンプト全文（231 行、クリックで展開）</b></summary>
-
-```
-MEET ME UNDER THE MAPLE TREE
-
-A beautiful Korean love story, a deep-red scarf, and a precious memory that lives on through the years. ✨ From a heartwarming autumn romance in 1998 to a nostalgic moment in the present, this animated cinematic story brings timeless love to life with Seedance 2.5 on @openart_ai.
-
-What memory would you keep forever? 
-
-Prompt
-
-Duration: 20 seconds | Cinematic 3D Animation | Korean Romance | Autumn Nostalgia | 16:9
-ANIMATION STYLE AND VISUAL DIRECTION
-Create a stunning, high-quality cinematic 3D animated short film set in South Korea. Use sophisticated character animation, beautifully detailed environments, realistic fabric textures, expressive faces, delicate lighting, and fluid natural movements.
-The visual style should combine the charm of a beautifully animated romantic film with the emotional depth and cinematic composition of a nostalgic Korean love story.
-Characters should have elegant, attractive facial features, expressive eyes, beautifully animated hair, and subtly stylized proportions while maintaining believable anatomy. Skin, knitted fabric, wood, falling leaves, and lighting should have rich, detailed textures.
-
-Use warm autumn colors, golden sunlight, burgundy-red accents, soft atmospheric depth, delicate depth of field, and subtle film grain.
-
-Important: This is a fully animated 3D film, not live-action. Avoid flat 2D animation, exaggerated cartoon proportions, childish character designs, anime styling, or plastic-looking 3D characters.
-
-CHARACTER DESIGN AND CONTINUITY
-
-THE ELDERLY WOMAN — PRESENT DAY
-
-A graceful, exceptionally beautiful 72-year-old Korean woman with delicate facial features, expressive dark eyes, elegant silver-black hair tied loosely at the back, and naturally detailed age lines.
-
-Her face should communicate kindness, wisdom, warmth, and a lifetime of beautiful memories. Her wrinkles should be delicately rendered rather than exaggerated. Give her a gentle smile and expressive eyes that can communicate happiness and nostalgia without dialogue.
-
-She wears a vintage cream knitted cardigan over a muted-brown dress.
-
-Her home is an old, cozy Korean wooden house featuring traditional wooden windows, faded curtains, aged furniture, a small wooden cabinet, an old analogue clock, and warm afternoon sunlight streaming inside.
-
-On a wooden table sits an old keepsake box containing a faded photograph and a carefully preserved deep-red knitted scarf.
-
-THE YOUNG WOMAN — 1998 FLASHBACK
-
-The exact same character at 23 years old.
-
-She is exceptionally beautiful, with delicate Korean facial features, large expressive dark eyes, smooth skin, long glossy black hair with soft bangs, and a naturally charming smile.
-
-Her character design should feel elegant, romantic, and timeless, with subtle stylization, detailed hair strands, expressive facial animation, and graceful movements.
-
-She wears a vintage cream wool coat, an ivory blouse, a dark pleated skirt, and a beautiful deep-red knitted scarf given to her by her first love.
-
-The scarf must have detailed wool fibers, visible knitted patterns, soft folds, and natural movement.
-
-THE BOYFRIEND — 1998 FLASHBACK
-
-An exceptionally handsome 25-year-old Korean man with expressive dark eyes, a naturally defined jawline, thick black hair styled in a classic late-1990s Korean fashion, and a warm, sincere smile.
-
-He wears a charcoal wool overcoat, a cream knitted sweater, dark trousers, and vintage leather shoes.
-
-His animated expressions should be subtle and believable. His smile should feel shy, affectionate, and genuine.
-
-Both characters must remain visually consistent throughout the flashback, with matching facial features, hairstyles, clothing, and proportions.
-
-SCENE 1 — THE KEEPSAKE
-
-TIME: 0–5 SECONDS
-
-Inside a cozy old Korean wooden house, golden autumn sunlight streams through faded curtains.
-
-Outside the window, red, amber, and golden maple leaves drift gently through the air.
-
-The elderly woman sits beside a wooden table and slowly opens an old wooden keepsake box.
-
-Inside is a faded photograph of her younger self standing beside a handsome young Korean man beneath a maple tree.
-
-A deep-red knitted scarf rests carefully beneath the photograph.
-
-She gently lifts the scarf with both hands. Her fingers softly move across its knitted texture.
-
-A small, affectionate smile appears on her face. Her eyes glisten with a subtle tear as she remembers her first love.
-
-Her expression is peaceful, happy, and filled with gratitude.
-
-CAMERA: Slow cinematic push-in, beginning with a medium shot of the woman before moving into detailed close-ups of her hands, the red scarf, and the faded photograph.
-
-ANIMATION DETAILS: Subtle hand movements, natural blinking, gentle breathing, delicate facial expressions, and softly moving curtains.
-
-LIGHTING: Warm amber sunlight, soft shadows, beautiful highlights on the knitted wool, and realistic light bouncing off the wooden furniture.
-
-SCENE 2 — A HAPPY MEMORY
-
-TIME: 5–10 SECONDS
-
-The camera slowly moves toward the old photograph.
-
-The photograph fills the screen, and its image gradually transforms into a living, animated memory.
-
-Suddenly, we are transported to autumn 1998.
-
-A beautiful young Korean woman stands beneath a magnificent maple tree in a peaceful university garden. Golden leaves float around her as a gentle breeze moves her long black hair.
-
-She wears her cream wool coat and the deep-red knitted scarf.
-
-Her exceptionally handsome boyfriend approaches, carrying a small paper bag from an old-fashioned Korean bakery.
-
-He smiles shyly and gently adjusts the scarf around her neck.
-
-She looks up at him and laughs softly.
-
-He brushes a loose strand of hair away from her face. They exchange a warm, affectionate smile.
-
-Their expressions should communicate the excitement and tenderness of young love.
-
-VISUAL EFFECT: A dreamy, softly glowing atmosphere with delicate floating leaves, gentle sunlight filtering through the maple canopy, subtle depth of field, and beautifully rendered autumn colors.
-
-The memory should feel warm, happy, and precious, as though the elderly woman is reliving her favorite moment.
-
-CAMERA: Gentle tracking movement, intimate close-ups, and graceful transitions between their expressions.
-
-SCENE 3 — THEIR LITTLE WORLD
-
-TIME: 10–15 SECONDS
-
-The young couple walks along an old stone pathway covered in colorful fallen maple leaves.
-
-The young man playfully steps on a dry leaf, making it crackle.
-
-The woman laughs and lightly taps his arm.
-
-He reaches for her hand. Their fingers gently interlock.
-
-She looks at him with a playful smile before resting her head briefly against his shoulder.
-
-They stop beneath the magnificent maple tree.
-
-He gently adjusts the deep-red scarf around her neck and looks into her eyes.
-
-BOYFRIEND — NATURAL KOREAN DIALOGUE:
-
-"너한테 잘 어울려."
-
-ENGLISH SUBTITLE:
-
-"It looks beautiful on you."
-
-The woman smiles shyly, lowers her eyes, and then looks back at him.
-
-GIRL — NATURAL KOREAN DIALOGUE:
-
-"정말?"
-
-ENGLISH SUBTITLE:
-
-"Really?"
-
-He nods and smiles warmly.
-
-She laughs softly.
-
-A few maple leaves float between them as they continue looking at each other.
-
-ANIMATION DETAILS: Fluid body movement, natural eye contact, subtle smiles, gentle hair movement, realistic scarf physics, and leaves responding naturally to the breeze.
-
-The scene should feel intimate, playful, innocent, and genuinely happy.
-
-SCENE 4 — THE MEMORY SHE KEPT
-
-TIME: 15–20 SECONDS
-
-A close-up of the young woman's joyful smile.
-
-The image softly dissolves back into the present day.
-
-The elderly woman sits beside the window in her wooden home, holding the same deep-red scarf against her chest.
-
-She smiles tenderly at the photograph.
-
-Her eyes glisten with nostalgic tears, but she does not look heartbroken. Instead, she looks peaceful and grateful to have experienced such beautiful love.
-
-She carefully places the scarf beside the photograph and gently smooths its folded edge.
-
-Outside the window, a golden maple leaf floats past.
-
-She looks toward the autumn trees and whispers in Korean:
-
-"행복했어… 정말."
-
-ENGLISH SUBTITLE:
-
-"I was happy… truly."
-
-FINAL SHOT
-
-A beautifully composed close-up of the faded photograph beside the preserved red scarf.
-
-Warm sunlight falls across the wooden table. Tiny dust particles drift through the light.
-
-The camera slowly pulls backward, revealing the peaceful room as golden leaves move beyond the window.
-
-Fade to black.
-
-FINAL TEXT:
-
-"Some memories never grow old."
-
-The text appears elegantly in the center of the screen, accompanied by a final gentle piano note.
-
-CINEMATIC ANIMATION AND LIGHTING
-
-High-end cinematic 3D animation with beautifully detailed character models, expressive facial animation, natural movement, realistic cloth simulation, detailed knitted fabric, individual hair strands, atmospheric lighting, and richly textured environments.
-
-Use a warm autumn palette of amber, muted gold, burgundy, cream, and soft brown.
-
-The present-day scenes should feel intimate, peaceful, and softly illuminated.
-
-The flashback should feel brighter, warmer, and slightly dreamy, with delicate glowing sunlight and floating maple leaves.
-
-Use smooth camera movement, cinematic composition, subtle depth of field, soft volumetric lighting, and gentle transitions.
-
-Maintain consistent character identities and preserve the exact same deep-red scarf throughout the entire film.
-
-AUDIO AND SUBTITLES
-
-Soft nostalgic piano blended with gentle acoustic guitar.
-
-Include delicate autumn ambience, rustling leaves, quiet footsteps, and subtle knitted-fabric sounds.
-
-The Korean dialogue must sound natural, softly spoken, and emotionally authentic.
-
-Display accurate English subtitles synchronized with the Korean dialogue. Use small, elegant white text with a subtle dark outline at the bottom of the frame.
-
-No English voice-over.
-
-NEGATIVE PROMPT
-
-Flat 2D animation, childish cartoon style, exaggerated anime eyes, chibi characters, overly exaggerated facial expressions, plastic-looking skin, uncanny faces, distorted anatomy, inconsistent character designs, changing hairstyles, changing clothing, changing scarf color, unrealistic scarf physics, poorly animated hands, extra fingers, stiff movements, unnatural walking, excessive crying, horror atmosphere, dark depressing lighting, oversaturated colors, excessive blur, modern objects in the 1998 flashback, incorrect Korean subtitles, random text, logos, and watermarks.
-
-FINAL OUTPUT
-
-20-second cinematic 3D animated short film, 16:9 aspect ratio, 24 fps, high-quality rendering, beautiful original Korean character designs, detailed environments, smooth character animation, realistic cloth simulation, warm autumn lighting, seamless flashback transitions, expressive storytelling, and a deeply nostalgic yet happy romantic atmosphere.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-beautiful-korean-love-story-a-deep-red-scarf-and-a-precious-memory-that-liv-3b5365d64b92?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### A Little Girl Learns Fruits and Their English Names at Preschool
 
 > Made with seedance 2.5 Prompt 👇 Create a 20-second ultra-realistic, adorable 3D animated educational video for toddlers. A cute baby girl with big sparkling br…
@@ -3251,6 +3002,255 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-5be984665a55?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### An Elderly Woman’s Red Scarf and First Love Beneath a Maple Tree
+
+> MEET ME UNDER THE MAPLE TREE A beautiful Korean love story, a deep-red scarf, and a precious memory that lives on through the years. ✨ From a heartwarming autum…
+
+[<img src="https://media.goodcase.ai/cases/e1f01c1e6101.jpg" width="600" alt="An Elderly Woman’s Red Scarf and First Love Beneath a Maple Tree">](https://goodcase.ai/cases/seedance-2-5-a-beautiful-korean-love-story-a-deep-red-scarf-and-a-precious-memory-that-liv-3b5365d64b92?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @JuliaClarky | **出典:** [元投稿](https://x.com/JuliaClarky/status/2112763209836835000) | **公開日:** 2026-10-21 | **ヒート:** 81
+
+<details>
+<summary><b>プロンプト全文（231 行、クリックで展開）</b></summary>
+
+```
+MEET ME UNDER THE MAPLE TREE
+
+A beautiful Korean love story, a deep-red scarf, and a precious memory that lives on through the years. ✨ From a heartwarming autumn romance in 1998 to a nostalgic moment in the present, this animated cinematic story brings timeless love to life with Seedance 2.5 on @openart_ai.
+
+What memory would you keep forever? 
+
+Prompt
+
+Duration: 20 seconds | Cinematic 3D Animation | Korean Romance | Autumn Nostalgia | 16:9
+ANIMATION STYLE AND VISUAL DIRECTION
+Create a stunning, high-quality cinematic 3D animated short film set in South Korea. Use sophisticated character animation, beautifully detailed environments, realistic fabric textures, expressive faces, delicate lighting, and fluid natural movements.
+The visual style should combine the charm of a beautifully animated romantic film with the emotional depth and cinematic composition of a nostalgic Korean love story.
+Characters should have elegant, attractive facial features, expressive eyes, beautifully animated hair, and subtly stylized proportions while maintaining believable anatomy. Skin, knitted fabric, wood, falling leaves, and lighting should have rich, detailed textures.
+
+Use warm autumn colors, golden sunlight, burgundy-red accents, soft atmospheric depth, delicate depth of field, and subtle film grain.
+
+Important: This is a fully animated 3D film, not live-action. Avoid flat 2D animation, exaggerated cartoon proportions, childish character designs, anime styling, or plastic-looking 3D characters.
+
+CHARACTER DESIGN AND CONTINUITY
+
+THE ELDERLY WOMAN — PRESENT DAY
+
+A graceful, exceptionally beautiful 72-year-old Korean woman with delicate facial features, expressive dark eyes, elegant silver-black hair tied loosely at the back, and naturally detailed age lines.
+
+Her face should communicate kindness, wisdom, warmth, and a lifetime of beautiful memories. Her wrinkles should be delicately rendered rather than exaggerated. Give her a gentle smile and expressive eyes that can communicate happiness and nostalgia without dialogue.
+
+She wears a vintage cream knitted cardigan over a muted-brown dress.
+
+Her home is an old, cozy Korean wooden house featuring traditional wooden windows, faded curtains, aged furniture, a small wooden cabinet, an old analogue clock, and warm afternoon sunlight streaming inside.
+
+On a wooden table sits an old keepsake box containing a faded photograph and a carefully preserved deep-red knitted scarf.
+
+THE YOUNG WOMAN — 1998 FLASHBACK
+
+The exact same character at 23 years old.
+
+She is exceptionally beautiful, with delicate Korean facial features, large expressive dark eyes, smooth skin, long glossy black hair with soft bangs, and a naturally charming smile.
+
+Her character design should feel elegant, romantic, and timeless, with subtle stylization, detailed hair strands, expressive facial animation, and graceful movements.
+
+She wears a vintage cream wool coat, an ivory blouse, a dark pleated skirt, and a beautiful deep-red knitted scarf given to her by her first love.
+
+The scarf must have detailed wool fibers, visible knitted patterns, soft folds, and natural movement.
+
+THE BOYFRIEND — 1998 FLASHBACK
+
+An exceptionally handsome 25-year-old Korean man with expressive dark eyes, a naturally defined jawline, thick black hair styled in a classic late-1990s Korean fashion, and a warm, sincere smile.
+
+He wears a charcoal wool overcoat, a cream knitted sweater, dark trousers, and vintage leather shoes.
+
+His animated expressions should be subtle and believable. His smile should feel shy, affectionate, and genuine.
+
+Both characters must remain visually consistent throughout the flashback, with matching facial features, hairstyles, clothing, and proportions.
+
+SCENE 1 — THE KEEPSAKE
+
+TIME: 0–5 SECONDS
+
+Inside a cozy old Korean wooden house, golden autumn sunlight streams through faded curtains.
+
+Outside the window, red, amber, and golden maple leaves drift gently through the air.
+
+The elderly woman sits beside a wooden table and slowly opens an old wooden keepsake box.
+
+Inside is a faded photograph of her younger self standing beside a handsome young Korean man beneath a maple tree.
+
+A deep-red knitted scarf rests carefully beneath the photograph.
+
+She gently lifts the scarf with both hands. Her fingers softly move across its knitted texture.
+
+A small, affectionate smile appears on her face. Her eyes glisten with a subtle tear as she remembers her first love.
+
+Her expression is peaceful, happy, and filled with gratitude.
+
+CAMERA: Slow cinematic push-in, beginning with a medium shot of the woman before moving into detailed close-ups of her hands, the red scarf, and the faded photograph.
+
+ANIMATION DETAILS: Subtle hand movements, natural blinking, gentle breathing, delicate facial expressions, and softly moving curtains.
+
+LIGHTING: Warm amber sunlight, soft shadows, beautiful highlights on the knitted wool, and realistic light bouncing off the wooden furniture.
+
+SCENE 2 — A HAPPY MEMORY
+
+TIME: 5–10 SECONDS
+
+The camera slowly moves toward the old photograph.
+
+The photograph fills the screen, and its image gradually transforms into a living, animated memory.
+
+Suddenly, we are transported to autumn 1998.
+
+A beautiful young Korean woman stands beneath a magnificent maple tree in a peaceful university garden. Golden leaves float around her as a gentle breeze moves her long black hair.
+
+She wears her cream wool coat and the deep-red knitted scarf.
+
+Her exceptionally handsome boyfriend approaches, carrying a small paper bag from an old-fashioned Korean bakery.
+
+He smiles shyly and gently adjusts the scarf around her neck.
+
+She looks up at him and laughs softly.
+
+He brushes a loose strand of hair away from her face. They exchange a warm, affectionate smile.
+
+Their expressions should communicate the excitement and tenderness of young love.
+
+VISUAL EFFECT: A dreamy, softly glowing atmosphere with delicate floating leaves, gentle sunlight filtering through the maple canopy, subtle depth of field, and beautifully rendered autumn colors.
+
+The memory should feel warm, happy, and precious, as though the elderly woman is reliving her favorite moment.
+
+CAMERA: Gentle tracking movement, intimate close-ups, and graceful transitions between their expressions.
+
+SCENE 3 — THEIR LITTLE WORLD
+
+TIME: 10–15 SECONDS
+
+The young couple walks along an old stone pathway covered in colorful fallen maple leaves.
+
+The young man playfully steps on a dry leaf, making it crackle.
+
+The woman laughs and lightly taps his arm.
+
+He reaches for her hand. Their fingers gently interlock.
+
+She looks at him with a playful smile before resting her head briefly against his shoulder.
+
+They stop beneath the magnificent maple tree.
+
+He gently adjusts the deep-red scarf around her neck and looks into her eyes.
+
+BOYFRIEND — NATURAL KOREAN DIALOGUE:
+
+"너한테 잘 어울려."
+
+ENGLISH SUBTITLE:
+
+"It looks beautiful on you."
+
+The woman smiles shyly, lowers her eyes, and then looks back at him.
+
+GIRL — NATURAL KOREAN DIALOGUE:
+
+"정말?"
+
+ENGLISH SUBTITLE:
+
+"Really?"
+
+He nods and smiles warmly.
+
+She laughs softly.
+
+A few maple leaves float between them as they continue looking at each other.
+
+ANIMATION DETAILS: Fluid body movement, natural eye contact, subtle smiles, gentle hair movement, realistic scarf physics, and leaves responding naturally to the breeze.
+
+The scene should feel intimate, playful, innocent, and genuinely happy.
+
+SCENE 4 — THE MEMORY SHE KEPT
+
+TIME: 15–20 SECONDS
+
+A close-up of the young woman's joyful smile.
+
+The image softly dissolves back into the present day.
+
+The elderly woman sits beside the window in her wooden home, holding the same deep-red scarf against her chest.
+
+She smiles tenderly at the photograph.
+
+Her eyes glisten with nostalgic tears, but she does not look heartbroken. Instead, she looks peaceful and grateful to have experienced such beautiful love.
+
+She carefully places the scarf beside the photograph and gently smooths its folded edge.
+
+Outside the window, a golden maple leaf floats past.
+
+She looks toward the autumn trees and whispers in Korean:
+
+"행복했어… 정말."
+
+ENGLISH SUBTITLE:
+
+"I was happy… truly."
+
+FINAL SHOT
+
+A beautifully composed close-up of the faded photograph beside the preserved red scarf.
+
+Warm sunlight falls across the wooden table. Tiny dust particles drift through the light.
+
+The camera slowly pulls backward, revealing the peaceful room as golden leaves move beyond the window.
+
+Fade to black.
+
+FINAL TEXT:
+
+"Some memories never grow old."
+
+The text appears elegantly in the center of the screen, accompanied by a final gentle piano note.
+
+CINEMATIC ANIMATION AND LIGHTING
+
+High-end cinematic 3D animation with beautifully detailed character models, expressive facial animation, natural movement, realistic cloth simulation, detailed knitted fabric, individual hair strands, atmospheric lighting, and richly textured environments.
+
+Use a warm autumn palette of amber, muted gold, burgundy, cream, and soft brown.
+
+The present-day scenes should feel intimate, peaceful, and softly illuminated.
+
+The flashback should feel brighter, warmer, and slightly dreamy, with delicate glowing sunlight and floating maple leaves.
+
+Use smooth camera movement, cinematic composition, subtle depth of field, soft volumetric lighting, and gentle transitions.
+
+Maintain consistent character identities and preserve the exact same deep-red scarf throughout the entire film.
+
+AUDIO AND SUBTITLES
+
+Soft nostalgic piano blended with gentle acoustic guitar.
+
+Include delicate autumn ambience, rustling leaves, quiet footsteps, and subtle knitted-fabric sounds.
+
+The Korean dialogue must sound natural, softly spoken, and emotionally authentic.
+
+Display accurate English subtitles synchronized with the Korean dialogue. Use small, elegant white text with a subtle dark outline at the bottom of the frame.
+
+No English voice-over.
+
+NEGATIVE PROMPT
+
+Flat 2D animation, childish cartoon style, exaggerated anime eyes, chibi characters, overly exaggerated facial expressions, plastic-looking skin, uncanny faces, distorted anatomy, inconsistent character designs, changing hairstyles, changing clothing, changing scarf color, unrealistic scarf physics, poorly animated hands, extra fingers, stiff movements, unnatural walking, excessive crying, horror atmosphere, dark depressing lighting, oversaturated colors, excessive blur, modern objects in the 1998 flashback, incorrect Korean subtitles, random text, logos, and watermarks.
+
+FINAL OUTPUT
+
+20-second cinematic 3D animated short film, 16:9 aspect ratio, 24 fps, high-quality rendering, beautiful original Korean character designs, detailed environments, smooth character animation, realistic cloth simulation, warm autumn lighting, seamless flashback transitions, expressive storytelling, and a deeply nostalgic yet happy romantic atmosphere.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-beautiful-korean-love-story-a-deep-red-scarf-and-a-precious-memory-that-liv-3b5365d64b92?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Woman Changes Outfits on a Persian Rug Beneath a Ceiling Fan
 
@@ -4729,30 +4729,6 @@ Sound: party chatter, crowd gasps and screams, bare feet slapping on the wet dec
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-amateur-vertical-iphone-video-9-16-filmed-at-2am-at-a-miami-hotel-pool-party-c6bf55067855?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Walking into a neon game-city shop to try on sunglasses
-
-> Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch. I just opened CapC…
-
-[<img src="https://media.goodcase.ai/cases/e6fce16e1c1e.jpg" width="600" alt="Walking into a neon game-city shop to try on sunglasses">](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @nijokestu | **出典:** [元投稿](https://x.com/nijokestu/status/2124944765581922734) | **公開日:** 2026-11-23 | **ヒート:** 79
-
-<details>
-<summary><b>プロンプト全文（6 行、クリックで展開）</b></summary>
-
-```
-Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch.
-I just opened CapCut Web, went to Video Editor, and clicked the plugin icon and copied the setup prompt into ChatGPT, then I used ChatGPT and the CapCut plugin to create this digital camera commercial. I simply described the scene I wanted and asked it to call Seedance 2.5 for video generation.
-Give GPT-6.2 Astra a go through the CapCut plugin and explore new creative directions. Get 90% off your first month of CapCut Pro this Black Friday!
-https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
-
-#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Pink-haired woman overpowers an armed robber in a night ATM lobby
 
 > The moment a robber met his worst nightmare. Seedance 2.5 on @FishCreativeHQ prompt CHARACTERS FEMALE LEAD — BO RA (25 Years Old) Reference: image_1 An exceptio…
@@ -5014,83 +4990,6 @@ AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on 
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-30-second-ultra-realistic-documentary-slice-of-life-video-early-2000s-consumer-c3a9eabe6881?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Eight Cute Animals and Their English Names in a Storybook Meadow
-
-> Made with seedance 2.5 Prompt 👇 Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation s…
-
-[<img src="https://media.goodcase.ai/cases/f8ef714634dd.jpg" width="600" alt="Eight Cute Animals and Their English Names in a Storybook Meadow">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2107293811714191628) | **公開日:** 2026-10-06 | **ヒート:** 79
-
-<details>
-<summary><b>プロンプト全文（59 行、クリックで展開）</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation style.
-
-SCENE & BACKGROUND:
-A beautiful cheerful meadow in a magical children's storybook world. Lush green grass, colorful wildflowers in the foreground, rounded green trees, a few pink and orange trees, distant rolling hills and mountains, bright blue sky with fluffy white clouds. Warm sunny daylight, soft shadows, vibrant colors, clean polished 3D rendering.
-
-STYLE:
-Cute premium 3D animated children's content, friendly and adorable animal designs, large expressive eyes, soft rounded shapes, colorful cinematic lighting, playful educational atmosphere, high detail but simple enough for young children.
-
-CAMERA:
-Vertical composition, mostly static front-facing camera at children's eye level. Medium/full-body framing of each animal. Smooth subtle camera movement only. Keep the environment consistent throughout the video.
-
-SEQUENCE:
-Start with an empty beautiful meadow for a moment.
-
-Then introduce animals one by one, each appearing clearly in the center of the frame:
-
-1. TIGER — a cute orange tiger with black stripes, big expressive eyes and a friendly smile.
-Display the word "TIGER" above the animal in large colorful playful children's typography.
-
-2. ELEPHANT — a cute friendly gray elephant with large ears, short trunk and adorable expressive eyes.
-Display "ELEPHANT" above it.
-
-3. RHINOCEROS — a cute gray baby rhinoceros with a small horn, big eyes and friendly expression.
-Display "RHINOCEROS" above it.
-
-4. HIPPOPOTAMUS — a cute chubby purple-gray hippopotamus with a big smile and playful expression.
-Display "HIPPOPOTAMUS" above it.
-
-5. LEOPARD — an adorable golden-yellow leopard covered with dark spots, big expressive eyes and a friendly smile.
-Display "LEOPARD" above it.
-
-6. WOLF — a cute fluffy gray-and-white wolf with large expressive eyes and a friendly appearance.
-Display "WOLF" above it.
-
-7. GIRAFFE — a cute tall giraffe with a warm orange-yellow coat and brown patches, smiling gently.
-Display "GIRAFFE" above it.
-
-8. CROCODILE — a cute green crocodile with a rounded friendly body, big eyes and a playful smile.
-Display "CROCODILE" above it.
-
-For every animal:
-The animal should enter or appear naturally, look toward the camera, make a small cute movement such as blinking, smiling, waving, walking a few steps or moving its head, then remain clearly visible for children to recognize.
-
-TEXT:
-Use large bold rounded children's lettering above each animal.
-Letters should be colorful, playful, highly readable and visually exciting.
-Add small colorful celebratory shapes such as stars or confetti when an animal appears.
-
-TRANSITIONS:
-Smooth playful transitions between animals while keeping the same meadow environment.
-No scary movements, no aggressive behavior, no dark scenes.
-
-FINAL SHOT:
-Return to the empty colorful meadow for a short moment.
-
-Overall feeling: cheerful, wholesome, educational, playful, colorful preschool animal-learning video, premium 3D cartoon quality.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Ketchup Mix-Up at an Italian Restaurant
 
@@ -5506,6 +5405,30 @@ Cut exactly on impact. Preserve across the cut: leg extension, torso rotation, b
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-bedroom-chaos-turns-into-midnight-confidence-with-a-seamless-transition-that-hi-641d5d0012fa?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Walking into a neon game-city shop to try on sunglasses
+
+> Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch. I just opened CapC…
+
+[<img src="https://media.goodcase.ai/cases/e6fce16e1c1e.jpg" width="600" alt="Walking into a neon game-city shop to try on sunglasses">](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @nijokestu | **出典:** [元投稿](https://x.com/nijokestu/status/2124944765581922734) | **公開日:** 2026-11-23 | **ヒート:** 78
+
+<details>
+<summary><b>プロンプト全文（6 行、クリックで展開）</b></summary>
+
+```
+Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch.
+I just opened CapCut Web, went to Video Editor, and clicked the plugin icon and copied the setup prompt into ChatGPT, then I used ChatGPT and the CapCut plugin to create this digital camera commercial. I simply described the scene I wanted and asked it to call Seedance 2.5 for video generation.
+Give GPT-6.2 Astra a go through the CapCut plugin and explore new creative directions. Get 90% off your first month of CapCut Pro this Black Friday!
+https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
+
+#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### White-robed goddess faces a purple-armored demon in temple ruins
 
 > A legendary battle unfolds where darkness meets divine power an epic fantasy spectacle of magic strength and destiny. Made with Seedance 2.5 Prompt: Cinematic f…
@@ -5695,6 +5618,83 @@ Important: No cartoon aesthetics, no animation look, no plastic skin, no charact
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-hyper-realistic-cinematic-halloween-video-in-vertical-9-16-format-ap-c8caca653282?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Eight Cute Animals and Their English Names in a Storybook Meadow
+
+> Made with seedance 2.5 Prompt 👇 Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation s…
+
+[<img src="https://media.goodcase.ai/cases/f8ef714634dd.jpg" width="600" alt="Eight Cute Animals and Their English Names in a Storybook Meadow">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2107293811714191628) | **公開日:** 2026-10-06 | **ヒート:** 78
+
+<details>
+<summary><b>プロンプト全文（59 行、クリックで展開）</b></summary>
+
+```
+Made with seedance 2.5
+
+Prompt 👇 
+Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation style.
+
+SCENE & BACKGROUND:
+A beautiful cheerful meadow in a magical children's storybook world. Lush green grass, colorful wildflowers in the foreground, rounded green trees, a few pink and orange trees, distant rolling hills and mountains, bright blue sky with fluffy white clouds. Warm sunny daylight, soft shadows, vibrant colors, clean polished 3D rendering.
+
+STYLE:
+Cute premium 3D animated children's content, friendly and adorable animal designs, large expressive eyes, soft rounded shapes, colorful cinematic lighting, playful educational atmosphere, high detail but simple enough for young children.
+
+CAMERA:
+Vertical composition, mostly static front-facing camera at children's eye level. Medium/full-body framing of each animal. Smooth subtle camera movement only. Keep the environment consistent throughout the video.
+
+SEQUENCE:
+Start with an empty beautiful meadow for a moment.
+
+Then introduce animals one by one, each appearing clearly in the center of the frame:
+
+1. TIGER — a cute orange tiger with black stripes, big expressive eyes and a friendly smile.
+Display the word "TIGER" above the animal in large colorful playful children's typography.
+
+2. ELEPHANT — a cute friendly gray elephant with large ears, short trunk and adorable expressive eyes.
+Display "ELEPHANT" above it.
+
+3. RHINOCEROS — a cute gray baby rhinoceros with a small horn, big eyes and friendly expression.
+Display "RHINOCEROS" above it.
+
+4. HIPPOPOTAMUS — a cute chubby purple-gray hippopotamus with a big smile and playful expression.
+Display "HIPPOPOTAMUS" above it.
+
+5. LEOPARD — an adorable golden-yellow leopard covered with dark spots, big expressive eyes and a friendly smile.
+Display "LEOPARD" above it.
+
+6. WOLF — a cute fluffy gray-and-white wolf with large expressive eyes and a friendly appearance.
+Display "WOLF" above it.
+
+7. GIRAFFE — a cute tall giraffe with a warm orange-yellow coat and brown patches, smiling gently.
+Display "GIRAFFE" above it.
+
+8. CROCODILE — a cute green crocodile with a rounded friendly body, big eyes and a playful smile.
+Display "CROCODILE" above it.
+
+For every animal:
+The animal should enter or appear naturally, look toward the camera, make a small cute movement such as blinking, smiling, waving, walking a few steps or moving its head, then remain clearly visible for children to recognize.
+
+TEXT:
+Use large bold rounded children's lettering above each animal.
+Letters should be colorful, playful, highly readable and visually exciting.
+Add small colorful celebratory shapes such as stars or confetti when an animal appears.
+
+TRANSITIONS:
+Smooth playful transitions between animals while keeping the same meadow environment.
+No scary movements, no aggressive behavior, no dark scenes.
+
+FINAL SHOT:
+Return to the empty colorful meadow for a short moment.
+
+Overall feeling: cheerful, wholesome, educational, playful, colorful preschool animal-learning video, premium 3D cartoon quality.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · [Part 1](./gallery-seedance-2-5-part-1.ja.md) · **Part 2** · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · [Part 4](./gallery-seedance-2-5-part-4.ja.md) · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md)

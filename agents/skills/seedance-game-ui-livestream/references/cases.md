@@ -200,7 +200,7 @@ Strict rules: HANEUL appears only in the bottom-right fixed facecam; exactly one
 
 ## E5 · Walking into a neon game-city shop to try on sunglasses
 
-- Seedance 2.5 · creator: @nijokestu · heat: 79
+- Seedance 2.5 · creator: @nijokestu · heat: 78
 - Evidence: [GoodCase](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827) · [finished media](https://media.goodcase.ai/cases/2c0a418ff0e9.mp4) · [poster](https://media.goodcase.ai/cases/e6fce16e1c1e.jpg) · [original source](https://x.com/nijokestu/status/2124944765581922734)
 - Summary: Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch. I just opened CapC…
 
