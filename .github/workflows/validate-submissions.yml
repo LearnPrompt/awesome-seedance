@@ -13,11 +13,23 @@ on:
 
 permissions:
   contents: read
+  statuses: read
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
+      # 第一步看 codex-review 审查标记，没有就停在这里：审查在本机跑，通过后会自动重跑这次检查
+      - name: Wait for codex-review mark
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          s="$(gh api "repos/${{ github.repository }}/commits/${{ github.event.pull_request.head.sha }}/status" -q '[.statuses[]|select(.context=="codex-review")][0].state // ""')"
+          if [ "$s" != success ]; then
+            echo "::error::这次提交还没有 codex-review 审查标记（现在：${s:-无}）。在本机跑 codex-review <仓库目录>，通过后这次检查会自动重跑。"
+            exit 1
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
