@@ -13,11 +13,26 @@ on:
 
 permissions:
   contents: read
+  statuses: read
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
+      # 第一步看 codex-review 审查标记，没有就停在这里：审查在本机跑，通过后会自动重跑这次检查。
+      # 这一步只让没审过的提交跑不了检查，不是合并门：仓库没开分支保护，合并由本机 review-gate 钩子直接查 GitHub 上的标记，
+      # 所以合并请求改掉这一步也绕不过经过钩子的合并（GitHub 网页上手点合并不受钩子管）。钩子还要求其余检查全部通过，Claude 自己挂标记会被钩子拦。
+      - name: Wait for codex-review mark
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 只认仓库主人账号挂的标记：合并请求改工作流、用 Actions 令牌挂的同名标记不算
+          s="$(gh api "repos/${{ github.repository }}/commits/${{ github.event.pull_request.head.sha }}/statuses?per_page=100" -q '[.[]|select(.context=="codex-review" and .creator.login=="${{ github.repository_owner }}")][0].state // ""')"
+          if [ "$s" != success ]; then
+            echo "::error::这次提交还没有 codex-review 审查标记（现在：${s:-无}）。在本机跑 codex-review <仓库目录>，通过后这次检查会自动重跑。"
+            exit 1
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
