@@ -28,7 +28,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # 只认仓库主人账号挂的标记：合并请求改工作流、用 Actions 令牌挂的同名标记不算
-          s="$(gh api "repos/${{ github.repository }}/commits/${{ github.event.pull_request.head.sha }}/statuses" -q '[.[]|select(.context=="codex-review")][0]|select(.creator.login=="${{ github.repository_owner }}")|.state')"
+          s="$(gh api "repos/${{ github.repository }}/commits/${{ github.event.pull_request.head.sha }}/statuses?per_page=100" -q '[.[]|select(.context=="codex-review" and .creator.login=="${{ github.repository_owner }}")][0].state // ""')"
           if [ "$s" != success ]; then
             echo "::error::这次提交还没有 codex-review 审查标记（现在：${s:-无}）。在本机跑 codex-review <仓库目录>，通过后这次检查会自动重跑。"
             exit 1
