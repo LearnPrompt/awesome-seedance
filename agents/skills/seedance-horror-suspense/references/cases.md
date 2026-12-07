@@ -299,7 +299,7 @@ Capture the girl performing a powerful running jump across the large opening in 
 
 ## E7 · 韩国惊悚片电梯恐怖续写提示词
 
-- Seedance 2.5 · creator: @navi_Ai2 · heat: 81
+- Seedance 2.5 · creator: @navi_Ai2 · heat: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-5be984665a55) · [finished media](https://media.goodcase.ai/cases/3740eeb93988.mp4) · [poster](https://media.goodcase.ai/cases/bd59842ddacc.jpg) · [original source](https://x.com/navi_Ai2/status/2115811148796678209)
 - Summary: 使用 Seedance 2.5 生成的悬疑续写提示词，讲述一名男子在电梯中通过手机屏幕看到自己分身（doppelganger）的韩国真人惊悚故事。
 
@@ -323,7 +323,7 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 
 ## E8 · Neighbors Fight Back Against an Infected Attack at Dusk
 
-- Seedance 2.5 · creator: @auqibhabib · heat: 81
+- Seedance 2.5 · creator: @auqibhabib · heat: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-horror-action-short-film-opens-with-an-instant-attack-no-slow-build-f8ebf859523e) · [finished media](https://media.goodcase.ai/cases/8f39846baced.mp4) · [poster](https://media.goodcase.ai/cases/c3e3f99fd4c6.jpg) · [original source](https://x.com/auqibhabib/status/2107346452494381298)
 - Summary: Sudden outbreak on quiet suburban street, residents fight back and contain the threat. Seedance 2.5 Prompt: Cinematic horror-action short film, opens with an in…
 

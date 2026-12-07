@@ -35,7 +35,7 @@ Photorealistic live-action quality, cinematic composition, natural human movemen
 
 ## E2 · Summer-Night Fashion Girl by a Speeding Metro
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 88
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 87
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-seedance-2-5-on-983204b66ae5) · [finished media](https://media.goodcase.ai/cases/92c1b19a1f3a.mp4) · [poster](https://media.goodcase.ai/cases/d6bbdc164e90.jpg) · [original source](https://x.com/Just_sharon7/status/2103032789910401038)
 - Summary: Seedance 2.5 on @Flovaai Use my referral link to join Flova https://t.co/l1lPYN3ENF Prompt Photoreal cinematic ~9 seconds, high-end fashion-film look. A young w…
 
@@ -101,7 +101,7 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 
 ## E5 · Pink-Haired Woman Wandering Through a Fading European City
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 83
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692) · [finished media](https://media.goodcase.ai/cases/0440b58f61c0.mp4) · [poster](https://media.goodcase.ai/cases/78da937a2c39.jpg) · [original source](https://x.com/Just_sharon7/status/2102013620066636225)
 - Summary: What if every beautiful moment disappears before we even realize it was happening? Seedance 2.5 on @TapNow_AI Prompt A cinematic fashion short film, ~20 seconds…
 
@@ -146,7 +146,7 @@ Cinematic fashion film, editorial movement, motion blur, anamorphic flares, gold
 
 ## E6 · A Woman Changes Outfits on a Persian Rug Beneath a Ceiling Fan
 
-- Seedance 2.5 · creator: @Zoyavelle · heat: 81
+- Seedance 2.5 · creator: @Zoyavelle · heat: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-cinematic-top-down-overhead-shot-of-a-young-asian-woman-lying-barefoot-on-an-279944014505) · [finished media](https://media.goodcase.ai/cases/6c0160709a73.mp4) · [poster](https://media.goodcase.ai/cases/8457e12426f4.jpg) · [original source](https://x.com/Zoyavelle/status/2108060187840180394)
 - Summary: Made with seedance 2.5 Prompt: A cinematic top-down overhead shot of a young Asian woman lying barefoot on an elegant vintage Persian rug in a warm, cozy living…
 

@@ -16,7 +16,7 @@ Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinar
 
 ## E2 · An Afternoon in a Hammock and Washing a Motorcycle
 
-- Seedance 2.5 · creator: @doctorwasif · heat: 96
+- Seedance 2.5 · creator: @doctorwasif · heat: 95
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-subject-preserve-exact-identity-face-skin-tone-body-proportions-hair-298f82f12f00) · [finished media](https://media.goodcase.ai/cases/5a19fec06723.mp4) · [poster](https://media.goodcase.ai/cases/d3f9b6377ec3.jpg) · [original source](https://x.com/doctorwasif/status/2099836703729172540)
 - Summary: Korean It-Girl — Seedance 2.5, Higgsfield Prompt: Subject: “<<<image_1>>>” — preserve exact identity, face, skin tone, body proportions, hair, and outfit. South…
 
@@ -46,7 +46,7 @@ Format: 16:9.
 
 ## E3 · A Day Buying Bread and Cotton Candy in Old Seoul
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 94
+- Seedance 2.5 · creator: @AIwithkhan · heat: 93
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-b2425539d28a) · [finished media](https://media.goodcase.ai/cases/60b9bcdc9e88.mp4) · [poster](https://media.goodcase.ai/cases/f73ca1c9ee91.jpg) · [original source](https://x.com/AIwithkhan/status/2104057858765791389)
 - Summary: Baddie with a different outfit today 🥵 Seedance 2.5 Prompt : Create a 30-second ultra-realistic personal home-video of a young Korean woman spending a simple, …
 
@@ -193,7 +193,7 @@ She looks toward
 
 ## E5 · A Korean Girl’s Early-2000s Birthday Celebration
 
-- Seedance 2.5 · creator: @saniaspeaks_ · heat: 92
+- Seedance 2.5 · creator: @saniaspeaks_ · heat: 91
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-a-birthday-worth-remembering-2f852147a691) · [finished media](https://media.goodcase.ai/cases/1ef7dd97de52.mp4) · [poster](https://media.goodcase.ai/cases/4f746779db27.jpg) · [original source](https://x.com/saniaspeaks_/status/2105146792681832481)
 - Summary: A birthday worth remembering 🎂 Generated with seedance 2.5 Prompt Create a 30-second ultra-realistic Korean birthday vlog set in South Korea in the early 2000s…
 
@@ -232,7 +232,7 @@ FINAL FEEL: A genuine Korean birthday memory from the early 2000s, with every sc
 
 ## E6 · POV: Korean Baddie Meets Her Boyfriend in the US
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 90
+- Seedance 2.5 · creator: @AIwithkhan · heat: 89
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf) · [finished media](https://media.goodcase.ai/media/video/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf.jpg) · [original source](https://x.com/AIwithkhan/status/2094997895187673489)
 - Summary: POV - Korean baddie met her boyfriend in US Seedance 2.5 realism 😳 Prompt : Use the uploaded reference image as the exa
 

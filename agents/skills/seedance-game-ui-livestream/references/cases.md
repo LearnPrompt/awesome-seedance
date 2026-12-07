@@ -215,7 +215,7 @@ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_c
 
 ## E6 · Schoolgirl Steals a Diamond Necklace and Escapes by Train
 
-- Seedance 2.5 · creator: @saniaspeaks_ · heat: 78
+- Seedance 2.5 · creator: @saniaspeaks_ · heat: 77
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da) · [finished media](https://media.goodcase.ai/cases/6384d52eb319.mp4) · [poster](https://media.goodcase.ai/cases/381369ef731a.jpg) · [original source](https://x.com/saniaspeaks_/status/2099700182388801793)
 - Summary: Mission: The Great Diamond Escape Seedance 2.5 on @openart_ai Prompt 16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious …
 
