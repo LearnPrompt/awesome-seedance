@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 1/10 页）
 
-Seedance 2.5 全部 824 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 829 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 1–83 条，共 824 条。
+本页：第 1–84 条，共 829 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md)
 
@@ -3107,6 +3107,44 @@ Negative prompt: No subtitles, text, logos, watermarks, identity changes, outfit
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 深夜空荡健身房的哑铃训练
+
+> Just her, the gym, and unstoppable energy 🔥 Created using Seedance 2.5 Prompt: Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adul…
+
+[<img src="https://media.goodcase.ai/cases/2e7efc63fdc2.jpg" width="600" alt="深夜空荡健身房的哑铃训练">](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @MissDelulu9 | **来源:** [原帖](https://x.com/MissDelulu9/status/2129550089215672533) | **发布:** 2026-12-06 | **热度:** 88
+
+<details>
+<summary><b>完整 prompt（20 行，点开展开）</b></summary>
+
+```
+Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adult European brunette fitness influencer in her mid-20s. She has long glossy dark-brown hair in a high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish fitted athletic crop top, matching high-waisted leggings and clean white sneakers.
+
+CAMERA & VISUAL STYLE: Handheld 16mm DV camcorder aesthetic, natural camera shake, imperfect framing, occasional zooms, slight motion blur, autofocus delays, subtle vintage tape grain and warm indoor lighting. Mix arm-length selfie footage, mirror shots and fixed external angles with smooth jump cuts. Never show the camera or its setup.
+
+SETTING: A quiet, modern gym late at night with mirror walls, dumbbell racks, workout bench, stretching mat and water bottle. No other people.
+
+- 0–3s: Walking selfie, smiling at the lens: “Okay… late-night gym vlog.”
+- 3–6s: Shows the empty gym and returns to her face: “It's basically empty in here.”
+- 6–9s: Mirror selfie, fixes her ponytail and smiles.
+- 9–12s: Fixed medium shot, picks up dumbbells.
+- 12–15s: Performs controlled shoulder presses: “That woke me up fast.”
+- 15–18s: Walking selfie with towel over shoulder: “Upper body done!”
+- 18–21s: Takes a water break: “Best part of the workout.”
+- 21–24s: Performs a playful stretch in front of the mirror.
+- 24–27s: Close-up selfie, smiling naturally: “Quick workout? Never!”
+- 27–30s: Walks toward the gym exit, waves: “Okay, good night!”
+
+CONTINUITY: Maintain identical facial features, hairstyle, outfit and appearance across every scene. Natural body movements, realistic breathing, believable workout form and consistent surroundings.
+
+FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confident playful personality, cinematic composition, authentic vintage DV texture, natural expressions and professional scene continuity.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 从文字描述到电影感成片的制作流程
 

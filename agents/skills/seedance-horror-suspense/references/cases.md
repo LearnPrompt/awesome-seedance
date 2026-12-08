@@ -242,7 +242,7 @@ STYLE: Photorealistic Korean horror, creepy laughter, milky-white eyes, realisti
 
 ## E6 · Seedance 2.5 机场僵尸逃生 20s
 
-- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 82
+- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 81
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a) · [finished media](https://media.goodcase.ai/cases/8a2acbf2be65.mp4) · [poster](https://media.goodcase.ai/cases/08e4a900c80f.jpg) · [original source](https://x.com/ElsaSofia__AI/status/2119023237220942281)
 - Summary: ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
 

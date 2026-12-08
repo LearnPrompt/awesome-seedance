@@ -16,11 +16,11 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 122 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 123 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 114 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
-| [Product ad shot design](#product-ad-shot-design) | 73 | 2 |
+| [Product ad shot design](#product-ad-shot-design) | 74 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 69 | 1 |
 | [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
@@ -32,7 +32,7 @@
 | [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 32 | 1 |
-| [Cinematic drama scene](#cinematic-drama-scene) | 18 | 0 |
+| [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
 | [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
@@ -44,7 +44,7 @@
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-83 人のクリエイターによる 122 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+84 人のクリエイターによる 123 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -148,7 +148,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > Turn a product benefit into an opening hook, usage scene, and branded closing shot.
 
-48 人のクリエイターによる 73 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+49 人のクリエイターによる 74 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 44 件を再テスト、43 件が合格
 
@@ -363,7 +363,7 @@ npx skills add LearnPrompt/goodcase --skill 3d-cartoon-character-short
 
 > Compress a dramatic beat into 15 to 30 seconds with character stakes, an emotional turn, and film grammar.
 
-16 人のクリエイターによる 18 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/cinematic-drama-scene?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+17 人のクリエイターによる 19 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/cinematic-drama-scene?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 10 件を再テスト、8 件が合格
 

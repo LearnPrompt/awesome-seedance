@@ -16,11 +16,11 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 122 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 123 | 10 |
 | [动作连续性编排](#action-continuity-choreography) | 114 | 9 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
 | [电影感旅行漫游](#travel-city-walk) | 76 | 5 |
-| [产品广告镜头](#product-ad-shot-design) | 73 | 2 |
+| [产品广告镜头](#product-ad-shot-design) | 74 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 72 | 2 |
 | [体育与极限运动](#sports-extreme-stunts) | 69 | 1 |
 | [动画风格与角色一致性](#animation-style-consistency) | 63 | 2 |
@@ -32,7 +32,7 @@
 | [美食特写与吃播 ASMR](#food-asmr) | 38 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 38 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 32 | 1 |
-| [电影感剧情短片](#cinematic-drama-scene) | 18 | 0 |
+| [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
 | [舞台表演与舞蹈 MV](#stage-dance-music-video) | 11 | 0 |
 | [游戏实机录屏与直播叠层](#game-ui-livestream) | 10 | 0 |
 | [分镜网格转视频](#storyboard-grid-to-video) | 9 | 0 |
@@ -44,7 +44,7 @@
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-122 个案例，来自 83 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+123 个案例，来自 84 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -148,7 +148,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > 从产品卖点出发，编排开场钩子、使用场景和品牌收束镜头。
 
-73 个案例，来自 48 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+74 个案例，来自 49 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 44 条例证实测，43 条通过
 
@@ -363,7 +363,7 @@ npx skills add LearnPrompt/goodcase --skill 3d-cartoon-character-short
 
 > 用人物关系、情绪转折和电影镜头语言，把一段剧情压进十几秒到半分钟。
 
-18 个案例，来自 16 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/cinematic-drama-scene?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+19 个案例，来自 17 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/cinematic-drama-scene?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 10 条例证实测，8 条通过
 

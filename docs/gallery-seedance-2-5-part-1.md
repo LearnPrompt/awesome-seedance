@@ -1,8 +1,8 @@
 # Seedance 2.5 — Full Gallery (Part 1/10)
 
-All 824 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 829 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 1–83 of 824.
+This page: cases 1–83 of 829.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)
 
@@ -3108,6 +3108,44 @@ Negative prompt: No subtitles, text, logos, watermarks, identity changes, outfit
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Late-night dumbbell workout in an empty gym
+
+> Just her, the gym, and unstoppable energy 🔥 Created using Seedance 2.5 Prompt: Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adul…
+
+[<img src="https://media.goodcase.ai/cases/2e7efc63fdc2.jpg" width="600" alt="Late-night dumbbell workout in an empty gym">](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @MissDelulu9 | **Source:** [Original](https://x.com/MissDelulu9/status/2129550089215672533) | **Published:** 2026-12-06 | **Heat:** 88
+
+<details>
+<summary><b>Full prompt (20 lines, click to expand)</b></summary>
+
+```
+Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adult European brunette fitness influencer in her mid-20s. She has long glossy dark-brown hair in a high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish fitted athletic crop top, matching high-waisted leggings and clean white sneakers.
+
+CAMERA & VISUAL STYLE: Handheld 16mm DV camcorder aesthetic, natural camera shake, imperfect framing, occasional zooms, slight motion blur, autofocus delays, subtle vintage tape grain and warm indoor lighting. Mix arm-length selfie footage, mirror shots and fixed external angles with smooth jump cuts. Never show the camera or its setup.
+
+SETTING: A quiet, modern gym late at night with mirror walls, dumbbell racks, workout bench, stretching mat and water bottle. No other people.
+
+- 0–3s: Walking selfie, smiling at the lens: “Okay… late-night gym vlog.”
+- 3–6s: Shows the empty gym and returns to her face: “It's basically empty in here.”
+- 6–9s: Mirror selfie, fixes her ponytail and smiles.
+- 9–12s: Fixed medium shot, picks up dumbbells.
+- 12–15s: Performs controlled shoulder presses: “That woke me up fast.”
+- 15–18s: Walking selfie with towel over shoulder: “Upper body done!”
+- 18–21s: Takes a water break: “Best part of the workout.”
+- 21–24s: Performs a playful stretch in front of the mirror.
+- 24–27s: Close-up selfie, smiling naturally: “Quick workout? Never!”
+- 27–30s: Walks toward the gym exit, waves: “Okay, good night!”
+
+CONTINUITY: Maintain identical facial features, hairstyle, outfit and appearance across every scene. Natural body movements, realistic breathing, believable workout form and consistent surroundings.
+
+FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confident playful personality, cinematic composition, authentic vintage DV texture, natural expressions and professional scene continuity.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Walkthrough turning a written scene into a cinematic video
 
 > From a text prompt to a cinematic AI video. In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text …
@@ -4703,49 +4741,6 @@ Extra attackers, cloned characters, incorrect eyelines, reversed geography, disa
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-30s-108892ecead9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Female Shinobi Summons a Black Dragon to Battle a Temple Demon
-
-> Say Hello to AI and Bye to Hollywood 🔥 🎬 Seedance 2.5 on Higgsfield 🧩 Prompt: The Shadow Dragon Awakens 🐉 Create an ultra-photorealistic Japanese dark fanta…
-
-[<img src="https://media.goodcase.ai/cases/47abc8c22df0.jpg" width="600" alt="Female Shinobi Summons a Black Dragon to Battle a Temple Demon">](https://goodcase.ai/cases/seedance-2-5-the-shadow-dragon-awakens-7717a96f1fd3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AiWithHani | **Source:** [Original](https://x.com/AiWithHani/status/2114920377491374508) | **Published:** 2026-10-27 | **Heat:** 86
-
-**Stability:** 73/100
-
-**Retest:** Grok Imagine · 2026-11-14 · ⚠️ degraded (score 73.4) · [output](https://media.goodcase.ai/retests/seedance-2-5-the-shadow-dragon-awakens-7717a96f1fd3/image-grok-imagine-20261114/generated.webp?v=fd67b73dc32845f6)
-
-<details>
-<summary><b>Full prompt (21 lines, click to expand)</b></summary>
-
-```
-The Shadow Dragon Awakens 🐉
-
-Create an ultra-photorealistic Japanese dark fantasy action scene with Hollywood-level VFX and realistic physics.
-
-A mysterious female shinobi with long black hair and a detailed black ninja outfit stands among the ruins of an ancient Japanese temple. Dark clouds, swirling dust, broken stone structures, and powerful winds create an intense atmosphere.
-
-THE AWAKENING: She performs rapid ninja hand seals and shouts, 「黒龍降臨！」 (KOKURYŪ KŌRIN!). The ground cracks as a gigantic black dragon emerges, spreading its enormous wings and revealing glowing crimson eyes.
-
-THE BATTLE: An armored demon charges toward her with a massive sword. The shinobi vanishes into black smoke as the dragon attacks, smashing ancient pillars with its powerful tail. Sparks fly when the dragon catches the demon's sword between its jaws.
-
-THE FINAL ATTACK: The dragon gathers dark energy in its mouth and unleashes a devastating blast. A massive shockwave tears through the battlefield, sending rocks, dust, and debris flying.
-
-THE ENDING: The defeated demon falls among the ruins. The dragon dissolves into black particles and merges with the woman's shadow. She calmly walks into the mist beneath a giant full moon as the camera pulls back for an epic cinematic ending.
-
-VISUALS: Photorealistic characters, realistic dragon scales, natural hair movement, cinematic lighting, volumetric fog, detailed destruction, dynamic camera movements, and premium Hollywood-quality VFX.
-
-AUDIO: No music, narration, or subtitles. Only wind, dragon roars, cracking earth, metallic impacts, and supernatural energy sounds.
-
-NEGATIVE PROMPT: Anime, cartoon, cheap CGI, plastic skin, distorted faces, extra limbs, unrealistic physics, flickering, excessive glow, blood, and gore.
-
-FORMAT: Vertical 9:16, consistent characters, smooth transitions, realistic motion, and maximum cinematic realism.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-the-shadow-dragon-awakens-7717a96f1fd3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)

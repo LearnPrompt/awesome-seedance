@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 2/10 页）
 
-Seedance 2.5 全部 824 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 829 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 84–164 条，共 824 条。
+本页：第 85–165 条，共 829 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · **Part 2** · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md)
 
@@ -1911,147 +1911,6 @@ Try GPT-6.2 Astra with the CapCut plugin and explore a new way to promote your p
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/atulkumarzz-seedance-2-5-ai-7366dd3fbedd?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Seedance 2.5 机场僵尸逃生 20s
-
-> ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
-
-[<img src="https://media.goodcase.ai/cases/08e4a900c80f.jpg" width="600" alt="Seedance 2.5 机场僵尸逃生 20s">](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ElsaSofia__AI | **来源:** [原帖](https://x.com/ElsaSofia__AI/status/2119023237220942281) | **发布:** 2026-11-07 | **热度:** 82
-
-<details>
-<summary><b>完整 prompt（123 行，点开展开）</b></summary>
-
-```
-AIRPORT ZOMBIE ESCAPE — THE LAST FLIGHT
-
-Duration: 20 seconds
-Aspect Ratio: 16:9
-
-Style: Ultra-photorealistic live-action zombie survival action film, cinematic Hollywood production.
-
-1. CHARACTER CONSISTENCY
-
-Female Lead: A young adult blonde schoolgirl with long light-blonde hair, wearing a navy-blue school blazer with white trim, a white collared shirt, a large dark red ribbon bow, a dark red-and-navy plaid pleated skirt, white knee-high socks, and black school shoes. She has a frightened but determined expression. Her hair moves naturally as she runs and jumps. Preserve her exact face, hairstyle, school uniform, and body proportions throughout the video.
-
-Zombies: Several terrifying adult human zombies with pale dirty skin, messy dark hair, damaged faces, and worn brown and gray clothing. They run aggressively after the girl with their arms reaching forward. Preserve their realistic human proportions and horror makeup.
-
-Military Personnel: Male military crew members wearing dark navy military uniforms with visible yellow insignia and patches. They are positioned inside the open rear cargo entrance of the aircraft and reach out to help the girl climb aboard.
-
-2. LOCATION AND ENVIRONMENT
-
-The sequence begins inside a large modern international airport terminal. The terminal features a high glass ceiling, large floor-to-ceiling windows, polished gray flooring, blue airport seating, luggage trolleys, glass partitions, and a large open atrium with a visible lower level.
-
-The sequence then moves outside through automatic sliding glass doors onto an airport runway and aircraft service area. A large gray military cargo aircraft is parked with its rear cargo ramp fully lowered. The aircraft interior is dark, illuminated by rows of overhead lights.
-
-Maintain realistic airport architecture, natural daylight, runway markings, aircraft positioning, and consistent character appearances.
-
-3. SHOT-BY-SHOT VIDEO SEQUENCE
-
-SHOT 1 — 0–2 SECONDS: RUNNING FROM THE ZOMBIES
-
-Begin with a frontal tracking shot of the blonde schoolgirl running directly toward the camera through a modern airport terminal. Her navy blazer moves with her running motion, her blonde hair flows behind her, and her expression is frightened.
-
-A large group of zombies is chasing her from behind across the airport terminal. The glass ceiling, blue seating, luggage carts, and polished floor remain visible. The camera moves backward smoothly as she runs toward it.
-
-SHOT 2 — 2–4 SECONDS: THE ZOMBIES GET CLOSER
-
-Continue the frontal running shot. The girl runs faster while several zombies close the distance behind her. One zombie comes dangerously close to her shoulder and reaches toward her from behind.
-
-She keeps running without stopping. Use a dynamic tracking camera, natural motion blur, and realistic foot contact with the airport floor.
-
-SHOT 3 — 4–6 SECONDS: APPROACHING THE LARGE OPENING
-
-The girl runs toward a large open atrium area inside the terminal. The floor ahead reveals a wide opening overlooking the lower airport level. A zombie follows closely behind her.
-
-Use a wide side-angle shot to reveal the large architectural gap, the lower floor, glass railings, and the height of the terminal. She prepares to jump across the opening.
-
-SHOT 4 — 6–8 SECONDS: THE BIG JUMP
-
-Capture the girl performing a powerful running jump across the large opening in the airport floor. Her body becomes fully airborne, both legs extended, arms raised for balance, and blonde hair flowing behind her.
-
-A zombie lunges toward her from the opposite side but fails to catch her. Use a wide cinematic side view showing the full jump and the open space below.
-
-SHOT 5 — 8–10 SECONDS: LANDING AND FALLING
-
-The girl reaches the other side but loses her balance during the landing. She falls onto the polished terminal floor and slides forward, ending in a seated or low position.
-
-Her hands touch the floor as she tries to stop herself. The zombie remains behind her in the distance. Use a medium-wide shot with realistic momentum, body weight, and floor contact.
-
-SHOT 6 — 10–12 SECONDS: ESCAPING THROUGH THE AIRPORT EXIT
-
-Cut to the exterior-facing airport entrance. The automatic glass sliding doors open as the girl runs through them toward the outside.
-
-She moves from the bright airport terminal onto the airport service area. Keep the glass entrance and building facade visible behind her. The camera follows her from the front as she exits.
-
-SHOT 7 — 12–15 SECONDS: ZOMBIES ON THE RUNWAY
-
-Cut to a wide outdoor tracking shot. The girl runs along the airport service road with a large gray military cargo aircraft visible ahead.
-
-Several zombies chase her across the runway behind her. The zombies move aggressively, reaching toward her as she runs. The aircraft and its large rear cargo opening become increasingly visible.
-
-Use realistic airport daylight, runway markings, and cinematic motion blur.
-
-SHOT 8 — 15–18 SECONDS: REACHING THE CARGO AIRCRAFT
-
-The girl approaches the large military cargo aircraft. Its rear cargo ramp is lowered, creating an open entrance into the aircraft.
-
-She runs directly toward the ramp, looking upward at the people inside. Several military crew members in dark navy uniforms stand inside the illuminated cargo compartment. One crew member leans forward and extends his hand toward her.
-
-The zombies continue chasing her from behind. Use a low-angle shot that emphasizes the aircraft's size and the urgency of her escape.
-
-SHOT 9 — 18–20 SECONDS: CLIMBING INTO SAFETY
-
-Cut to a low-angle close shot from behind the girl as she reaches the lowered aircraft ramp. She places both hands on the ramp edge and begins climbing upward into the cargo compartment.
-
-A male military crew member in a dark navy uniform reaches down and grabs her hand or forearm to help pull her inside. Her white socks, black shoes, plaid skirt, and navy blazer remain clearly consistent.
-
-The zombies are still visible running across the runway below and behind her. End with the girl being pulled upward toward the illuminated aircraft interior.
-
-4. CAMERA AND CINEMATOGRAPHY
-
-Use realistic live-action action cinematography:
-
-- Frontal backward-tracking camera during the airport chase.
-- Wide architectural shots showing the airport atrium and open floor gap.
-- Side-angle slow-motion emphasis during the jump.
-- Medium-wide shot during the landing and fall.
-- Smooth tracking through the automatic glass doors.
-- Wide runway shot showing the military aircraft and chasing zombies.
-- Dramatic low-angle view of the aircraft cargo ramp.
-- Close-up of the military crew member reaching down to help the girl.
-
-Maintain accurate spatial continuity between the terminal, glass exit, runway, and aircraft.
-
-5. AUDIO DESIGN
-
-- Airport terminal ambience and distant announcements.
-- Rapid footsteps on polished flooring.
-- Zombie growls, screams, and heavy running footsteps.
-- Clothing movement and the girl's frightened breathing.
-- A dramatic whoosh during the jump.
-- Realistic sliding impact during her landing.
-- Automatic glass door opening sounds.
-- Wind and distant aircraft engine ambience outside.
-- Military aircraft interior mechanical hum.
-- Metal cargo ramp sounds and footsteps.
-- A brief urgent sound as the military crew member grabs her hand.
-
-No unnecessary narration. Preserve the tense zombie survival atmosphere.
-
-6. STRICT NEGATIVE PROMPT
-
-No ATM, no bank, no school classroom, no rooftop, no underground warehouse, no survivor shelter, no bathroom, no purple energy, no blue magical powers, no fighting choreography, no guns in the girl's hands, no changing blonde hair, no changing school uniform, no different female face, no duplicated girl, no extra limbs, no distorted hands, no changing airport architecture, no changing aircraft type, no helicopter, no random vehicles, no cartoon, no anime, no excessive gore, no daytime-to-nighttime transition, no random subtitles, no watermark.
-
-FINAL OUTPUT
-
-Create one coherent 20-second photorealistic zombie survival action sequence matching the reference video in exact story progression: a blonde schoolgirl in a navy school uniform runs through a modern airport while a large zombie horde chases her, jumps across a huge opening inside the terminal, loses balance and falls, escapes through the automatic glass doors, runs across the airport runway toward a large military cargo aircraft, and climbs its lowered rear ramp as military crew members reach down to pull her aboard while zombies continue chasing her.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 韩国女孩的社区健身房日常
 
 > Baddie working her A** out in the gym 🥵 Made with Seedance 2.5 Prompt : Create a 30-second ultra-realistic personal home-video of a young Korean woman going to…
@@ -2961,6 +2820,147 @@ Overall Mood: Mysterious, haunting, supernatural, gothic, emotionally intense, v
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-030a28e5ff04?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Seedance 2.5 机场僵尸逃生 20s
+
+> ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
+
+[<img src="https://media.goodcase.ai/cases/08e4a900c80f.jpg" width="600" alt="Seedance 2.5 机场僵尸逃生 20s">](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ElsaSofia__AI | **来源:** [原帖](https://x.com/ElsaSofia__AI/status/2119023237220942281) | **发布:** 2026-11-07 | **热度:** 81
+
+<details>
+<summary><b>完整 prompt（123 行，点开展开）</b></summary>
+
+```
+AIRPORT ZOMBIE ESCAPE — THE LAST FLIGHT
+
+Duration: 20 seconds
+Aspect Ratio: 16:9
+
+Style: Ultra-photorealistic live-action zombie survival action film, cinematic Hollywood production.
+
+1. CHARACTER CONSISTENCY
+
+Female Lead: A young adult blonde schoolgirl with long light-blonde hair, wearing a navy-blue school blazer with white trim, a white collared shirt, a large dark red ribbon bow, a dark red-and-navy plaid pleated skirt, white knee-high socks, and black school shoes. She has a frightened but determined expression. Her hair moves naturally as she runs and jumps. Preserve her exact face, hairstyle, school uniform, and body proportions throughout the video.
+
+Zombies: Several terrifying adult human zombies with pale dirty skin, messy dark hair, damaged faces, and worn brown and gray clothing. They run aggressively after the girl with their arms reaching forward. Preserve their realistic human proportions and horror makeup.
+
+Military Personnel: Male military crew members wearing dark navy military uniforms with visible yellow insignia and patches. They are positioned inside the open rear cargo entrance of the aircraft and reach out to help the girl climb aboard.
+
+2. LOCATION AND ENVIRONMENT
+
+The sequence begins inside a large modern international airport terminal. The terminal features a high glass ceiling, large floor-to-ceiling windows, polished gray flooring, blue airport seating, luggage trolleys, glass partitions, and a large open atrium with a visible lower level.
+
+The sequence then moves outside through automatic sliding glass doors onto an airport runway and aircraft service area. A large gray military cargo aircraft is parked with its rear cargo ramp fully lowered. The aircraft interior is dark, illuminated by rows of overhead lights.
+
+Maintain realistic airport architecture, natural daylight, runway markings, aircraft positioning, and consistent character appearances.
+
+3. SHOT-BY-SHOT VIDEO SEQUENCE
+
+SHOT 1 — 0–2 SECONDS: RUNNING FROM THE ZOMBIES
+
+Begin with a frontal tracking shot of the blonde schoolgirl running directly toward the camera through a modern airport terminal. Her navy blazer moves with her running motion, her blonde hair flows behind her, and her expression is frightened.
+
+A large group of zombies is chasing her from behind across the airport terminal. The glass ceiling, blue seating, luggage carts, and polished floor remain visible. The camera moves backward smoothly as she runs toward it.
+
+SHOT 2 — 2–4 SECONDS: THE ZOMBIES GET CLOSER
+
+Continue the frontal running shot. The girl runs faster while several zombies close the distance behind her. One zombie comes dangerously close to her shoulder and reaches toward her from behind.
+
+She keeps running without stopping. Use a dynamic tracking camera, natural motion blur, and realistic foot contact with the airport floor.
+
+SHOT 3 — 4–6 SECONDS: APPROACHING THE LARGE OPENING
+
+The girl runs toward a large open atrium area inside the terminal. The floor ahead reveals a wide opening overlooking the lower airport level. A zombie follows closely behind her.
+
+Use a wide side-angle shot to reveal the large architectural gap, the lower floor, glass railings, and the height of the terminal. She prepares to jump across the opening.
+
+SHOT 4 — 6–8 SECONDS: THE BIG JUMP
+
+Capture the girl performing a powerful running jump across the large opening in the airport floor. Her body becomes fully airborne, both legs extended, arms raised for balance, and blonde hair flowing behind her.
+
+A zombie lunges toward her from the opposite side but fails to catch her. Use a wide cinematic side view showing the full jump and the open space below.
+
+SHOT 5 — 8–10 SECONDS: LANDING AND FALLING
+
+The girl reaches the other side but loses her balance during the landing. She falls onto the polished terminal floor and slides forward, ending in a seated or low position.
+
+Her hands touch the floor as she tries to stop herself. The zombie remains behind her in the distance. Use a medium-wide shot with realistic momentum, body weight, and floor contact.
+
+SHOT 6 — 10–12 SECONDS: ESCAPING THROUGH THE AIRPORT EXIT
+
+Cut to the exterior-facing airport entrance. The automatic glass sliding doors open as the girl runs through them toward the outside.
+
+She moves from the bright airport terminal onto the airport service area. Keep the glass entrance and building facade visible behind her. The camera follows her from the front as she exits.
+
+SHOT 7 — 12–15 SECONDS: ZOMBIES ON THE RUNWAY
+
+Cut to a wide outdoor tracking shot. The girl runs along the airport service road with a large gray military cargo aircraft visible ahead.
+
+Several zombies chase her across the runway behind her. The zombies move aggressively, reaching toward her as she runs. The aircraft and its large rear cargo opening become increasingly visible.
+
+Use realistic airport daylight, runway markings, and cinematic motion blur.
+
+SHOT 8 — 15–18 SECONDS: REACHING THE CARGO AIRCRAFT
+
+The girl approaches the large military cargo aircraft. Its rear cargo ramp is lowered, creating an open entrance into the aircraft.
+
+She runs directly toward the ramp, looking upward at the people inside. Several military crew members in dark navy uniforms stand inside the illuminated cargo compartment. One crew member leans forward and extends his hand toward her.
+
+The zombies continue chasing her from behind. Use a low-angle shot that emphasizes the aircraft's size and the urgency of her escape.
+
+SHOT 9 — 18–20 SECONDS: CLIMBING INTO SAFETY
+
+Cut to a low-angle close shot from behind the girl as she reaches the lowered aircraft ramp. She places both hands on the ramp edge and begins climbing upward into the cargo compartment.
+
+A male military crew member in a dark navy uniform reaches down and grabs her hand or forearm to help pull her inside. Her white socks, black shoes, plaid skirt, and navy blazer remain clearly consistent.
+
+The zombies are still visible running across the runway below and behind her. End with the girl being pulled upward toward the illuminated aircraft interior.
+
+4. CAMERA AND CINEMATOGRAPHY
+
+Use realistic live-action action cinematography:
+
+- Frontal backward-tracking camera during the airport chase.
+- Wide architectural shots showing the airport atrium and open floor gap.
+- Side-angle slow-motion emphasis during the jump.
+- Medium-wide shot during the landing and fall.
+- Smooth tracking through the automatic glass doors.
+- Wide runway shot showing the military aircraft and chasing zombies.
+- Dramatic low-angle view of the aircraft cargo ramp.
+- Close-up of the military crew member reaching down to help the girl.
+
+Maintain accurate spatial continuity between the terminal, glass exit, runway, and aircraft.
+
+5. AUDIO DESIGN
+
+- Airport terminal ambience and distant announcements.
+- Rapid footsteps on polished flooring.
+- Zombie growls, screams, and heavy running footsteps.
+- Clothing movement and the girl's frightened breathing.
+- A dramatic whoosh during the jump.
+- Realistic sliding impact during her landing.
+- Automatic glass door opening sounds.
+- Wind and distant aircraft engine ambience outside.
+- Military aircraft interior mechanical hum.
+- Metal cargo ramp sounds and footsteps.
+- A brief urgent sound as the military crew member grabs her hand.
+
+No unnecessary narration. Preserve the tense zombie survival atmosphere.
+
+6. STRICT NEGATIVE PROMPT
+
+No ATM, no bank, no school classroom, no rooftop, no underground warehouse, no survivor shelter, no bathroom, no purple energy, no blue magical powers, no fighting choreography, no guns in the girl's hands, no changing blonde hair, no changing school uniform, no different female face, no duplicated girl, no extra limbs, no distorted hands, no changing airport architecture, no changing aircraft type, no helicopter, no random vehicles, no cartoon, no anime, no excessive gore, no daytime-to-nighttime transition, no random subtitles, no watermark.
+
+FINAL OUTPUT
+
+Create one coherent 20-second photorealistic zombie survival action sequence matching the reference video in exact story progression: a blonde schoolgirl in a navy school uniform runs through a modern airport while a large zombie horde chases her, jumps across a huge opening inside the terminal, loses balance and falls, escapes through the automatic glass doors, runs across the airport runway toward a large military cargo aircraft, and climbs its lowered rear ramp as military crew members reach down to pull her aboard while zombies continue chasing her.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 老妇珍藏的红围巾与枫树下的初恋
 
 > MEET ME UNDER THE MAPLE TREE A beautiful Korean love story, a deep-red scarf, and a precious memory that lives on through the years. ✨ From a heartwarming autum…
@@ -3556,89 +3556,6 @@ CD表面产生真实彩虹衍射，像素星空和镀铬行星随节奏闪动。
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-25-kpop-mv-zero-to-pop?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 丛林神庙水御伏击战
-
-> This AI video is absolutely amazing 🔥 Created with Seedance 2.5 Prompt : SCENE — WATERBENDING AMBUSH DURATION: exactly 10 seconds FORMAT: 16:9 STYLE: ultra-pho…
-
-[<img src="https://media.goodcase.ai/cases/9191e59a045c.jpg" width="600" alt="丛林神庙水御伏击战">](https://goodcase.ai/cases/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @itxsarmadd | **来源:** [原帖](https://x.com/itxsarmadd/status/2103694941260222603) | **发布:** 2026-09-26 | **热度:** 81
-
-**稳定度：** 61/100
-
-**复测：** Grok Imagine · 2026-10-03 · ⚠️ 降级 (61.3 分) · [产物](https://media.goodcase.ai/retests/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（61 行，点开展开）</b></summary>
-
-```
-SCENE — WATERBENDING AMBUSH
-DURATION: exactly 10 seconds
-FORMAT: 16:9
-STYLE: ultra-photorealistic live-action fantasy action, grounded CGI, realistic water physics, Hollywood stunt choreography, practical jungle-temple location, handheld cinematography, seamless VFX integration, no digital-art appearance.
-PACE: extremely fast continuous combat, zero pauses, zero idle moments, action already in progress.
-
-REFERENCES
-
-IMAGE 1 — ARMAN
-Preserve facial identity, hairstyle, body proportions, costume, and appearance exactly.
-
-IMAGE 2 — MASTER ENVIRONMENT SHEET
-Preserve environment, architecture, vegetation, atmosphere, and location identity exactly.
-
-IMAGE 3 — ENEMY REFERENCE
-Preserve enemy armor, silhouette, proportions, and visual identity exactly.
-
-ACTION
-
-0.0–2.5 SECONDS — SURROUNDED
-Fight begins mid-combat. Five armored enemies attack from multiple directions. Arman pivots beneath a frontal strike while a large mass of water is already orbiting around him. He redirects the flow to deflect Enemy A. Several sections split from the moving water, instantly freeze into sharp ice shards, and fire toward attacking enemies. Camera performs fast handheld lateral tracking.
-
-2.5–5.0 SECONDS — ROTATING PRESSURE
-Enemy C closes from behind. Arman ducks beneath an attack and transitions into a continuous spinning movement. The main water mass whips around him with believable inertia, striking, deflecting, and creating openings. Multiple ice shards separate from the flowing water and launch toward different attackers, forcing evasions and interrupting attacks. Camera reacts with quick pans and target switching.
-
-5.0–7.5 SECONDS — WATER IMPACT
-Enemy A attacks again. Arman redirects the entire water mass into a powerful lateral strike. Water impact throws the enemy sideways onto wet stone. While the enemy falls, additional ice shards fire toward advancing attackers. Arman immediately turns toward the next threat without stopping.
-
-7.5–10.0 SECONDS — COMBO CONTINUES
-Enemies close from opposite directions. Arman performs rapid circular footwork while continuously controlling the moving water flow. Fresh ice shards split from the leading edge and fire toward multiple enemies. Enemy C charges directly into range. Arman pivots and accelerates the main water mass toward him.
-
-END BEFORE IMPACT.
-
-SMASH CUT. ACTION INTERRUPTED MID-COMBO. END.
-
-VISUAL RULES
-
-- Five active enemies remain engaged throughout.
-- No enemy stands and watches.
-- Combat never slows down.
-- Water remains a single continuous moving mass.
-- Ice shards separate from the moving water, instantly freeze, and launch as sharp translucent projectiles.
-- No glowing effects, energy beams, neon trails, or anime aura.
-- Grounded CGI integrated into live-action photography.
-- Every action directly causes the next event.
-- Continuous movement, zero pauses, zero dead frames.
-- Final frame preserves active combat momentum for Scene 02.
-
-CAMERA
-
-Reactive handheld Hollywood action camera. Fast but readable movement, medium-wide coverage, brief wider shots for major impacts, natural motion blur, occasional water spray crossing lens. No floating virtual camera.
-
-ENVIRONMENT
-
-Ancient jungle temple ruins. Wet stone, moss, roots, ferns, waterfalls, dense tropical vegetation, humid atmosphere, realistic live-action location photography.
-
-SOUND
-
-Raw action only. Footsteps, armor movement, weapons cutting air, rushing water, splashes, ice projectiles, impact sounds, bodies hitting wet ground, distant waterfalls and jungle ambience.
-
-NO MUSIC.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 废墟卧室中的白发女子与巨型黑猫
 
 > She thought she was in control until the darkness awakened. Made with seedance 2.5 Prompt: Create a 30-second ultra-cinematic supernatural fantasy sequence, pho…
@@ -3802,41 +3719,6 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/case-5be984665a55?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 石屋中少女秘密喂养粉色幼龙
-
-> She raised it in secret, fed it by hand... and now it trusts her completely Dark Fantasy • Forbidden Bond • Hidden Truth Made with Seedance 2.5 Prompt 👇 A cine…
-
-[<img src="https://media.goodcase.ai/cases/7d24caf7d8c6.jpg" width="600" alt="石屋中少女秘密喂养粉色幼龙">](https://goodcase.ai/cases/seedance-2-5-she-raised-it-in-secret-fed-it-by-hand-968c74bd7401?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @SadiaMalik182 | **来源:** [原帖](https://x.com/SadiaMalik182/status/2113908264387981758) | **发布:** 2026-10-24 | **热度:** 80
-
-<details>
-<summary><b>完整 prompt（17 行，点开展开）</b></summary>
-
-```
-She raised it in secret, fed it by hand... and now it trusts her completely 
-
-Dark Fantasy • Forbidden Bond • Hidden Truth 
-
-Made with Seedance 2.5
-
-Prompt 👇
-
-A cinematic dark-fantasy medieval scene inside a rustic stone cottage. A young woman with long, dark, tousled hair, wearing a cream lace-trimmed dress and dark woolen cloak, secretly cares for a tiny baby dragon with translucent pink skin, delicate frilled fins, glossy dark eyes, and tiny sharp claws.
-
-The baby dragon crouches on a rough wooden table, curiously sniffing a gleaming gold coin. Warm firelight flickers across its realistic, moist skin while cool daylight enters through a small stone window.
-
-The woman gently offers it a small piece of food. The dragon eagerly opens its mouth, revealing tiny sharp teeth, and flutters its delicate fins excitedly. She smiles affectionately as it leans toward her hand.
-
-End with an intimate close-up of the dragon playfully taking the food while the woman watches with a tender smile, their secret bond growing stronger.
-
-Photorealistic creature textures, realistic anatomy, natural human expressions, cinematic camera movement, shallow depth of field, warm amber firelight contrasted with cool grey daylight, muted earthy colors, subtle film grain, prestige television quality, 16:9 widescreen, 24fps, no cartoon appearance, consistent character design, believable creature movement, emotional storytelling.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-she-raised-it-in-secret-fed-it-by-hand-968c74bd7401?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 晨光厨房里的咖啡与早餐小插曲
 
@@ -4039,44 +3921,88 @@ Ending: The final geometric frame closes around her face, the holographic effect
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/cyberpunk-holographic-dance-performance?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 霓虹海岸城市枪战追车直播
+### 丛林神庙水御伏击战
 
-> GTA 6 Simulation Made with Seedance 2.5 on @Flovaai @Flovaai_Japan prompt Photorealistic fictional open-world coastal crime-action gameplay livestream, 16:9, on…
+> This AI video is absolutely amazing 🔥 Created with Seedance 2.5 Prompt : SCENE — WATERBENDING AMBUSH DURATION: exactly 10 seconds FORMAT: 16:9 STYLE: ultra-pho…
 
-[<img src="https://media.goodcase.ai/cases/f81388cc5f57.jpg" width="600" alt="霓虹海岸城市枪战追车直播">](https://goodcase.ai/cases/seedance-gta-6-simulation-414a3b385a58?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/9191e59a045c.jpg" width="600" alt="丛林神庙水御伏击战">](https://goodcase.ai/cases/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @QAiStudio | **来源:** [原帖](https://x.com/QAiStudio/status/2099363620325048805) | **发布:** 2026-09-14 | **热度:** 80
+**作者:** @itxsarmadd | **来源:** [原帖](https://x.com/itxsarmadd/status/2103694941260222603) | **发布:** 2026-09-26 | **热度:** 80
+
+**稳定度：** 61/100
+
+**复测：** Grok Imagine · 2026-10-03 · ⚠️ 降级 (61.3 分) · [产物](https://media.goodcase.ai/retests/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a/video-grok-imagine-20261003-phase1/generated.mp4)
 
 <details>
-<summary><b>完整 prompt（21 行，点开展开）</b></summary>
+<summary><b>完整 prompt（61 行，点开展开）</b></summary>
 
 ```
-GTA 6 Simulation
+SCENE — WATERBENDING AMBUSH
+DURATION: exactly 10 seconds
+FORMAT: 16:9
+STYLE: ultra-photorealistic live-action fantasy action, grounded CGI, realistic water physics, Hollywood stunt choreography, practical jungle-temple location, handheld cinematography, seamless VFX integration, no digital-art appearance.
+PACE: extremely fast continuous combat, zero pauses, zero idle moments, action already in progress.
 
-Made with Seedance 2.5 on @Flovaai @Flovaai_Japan 
+REFERENCES
 
-prompt 
-Photorealistic fictional open-world coastal crime-action gameplay livestream, 16:9, one continuous 45-second take split into a 30-second opening plus a seamless 15-second continuation. Fixed full-screen game HUD throughout: bottom-right square pink-blue neon facecam of HANEUL only, matching the supplied reference image exactly; fixed HUD, English-only scrolling live chat on the left, Korean streamer speech only with no subtitles, third-person chase camera, no cuts, no transitions, no scene changes, no duplicate characters.
+IMAGE 1 — ARMAN
+Preserve facial identity, hairstyle, body proportions, costume, and appearance exactly.
 
-0–8s: Player drives a dark muscle car through a neon coastal city at dusk toward a GPS destination; HANEUL is calm and focused in facecam, with engine, city ambience, faint radio, and keyboard/mouse sounds.
+IMAGE 2 — MASTER ENVIRONMENT SHEET
+Preserve environment, architecture, vegetation, atmosphere, and location identity exactly.
 
-8–15s: At a warehouse, exactly two dark-red-jacket gang enemies emerge from cover, draw pistols, and ambush the player. The player dives behind a car, is visibly grazed, health drops, and wanted level rises to two stars. HANEUL reacts in shocked Korean.
+IMAGE 3 — ENEMY REFERENCE
+Preserve enemy armor, silhouette, proportions, and visual identity exactly.
 
-15–24s: Intense reckless firefight. Player uses one compact SMG; enemies use pistols only. A flanking enemy shatters a nearby car window, bullets dent the car and pop a tire, ammo falls from 38/120 toward 24/120, wanted level reaches three stars, and distant police cruisers appear only in the background.
+ACTION
 
-24–30s: Player fires five deliberate SMG shots with visible sequential hit reactions; both enemies fall only after being hit. Ammo drops exactly from 24/120 to 14/120. HANEUL remains wide-eyed and tense; police sirens close in.
+0.0–2.5 SECONDS — SURROUNDED
+Fight begins mid-combat. Five armored enemies attack from multiple directions. Arman pivots beneath a frontal strike while a large mass of water is already orbiting around him. He redirects the flow to deflect Enemy A. Several sections split from the moving water, instantly freeze into sharp ice shards, and fire toward attacking enemies. Camera performs fast handheld lateral tracking.
 
-30–38s: With both enemies down, the player limps into the damaged muscle car with a shredded tire. Two police cruisers pursue in the background as the car lurches forward on its rim. Health remains critically low and flashing red; wanted level stays at three stars.
+2.5–5.0 SECONDS — ROTATING PRESSURE
+Enemy C closes from behind. Arman ducks beneath an attack and transitions into a continuous spinning movement. The main water mass whips around him with believable inertia, striking, deflecting, and creating openings. Multiple ice shards separate from the flowing water and launch toward different attackers, forcing evasions and interrupting attacks. Camera reacts with quick pans and target switching.
 
-38–45s: Player scrapes through a narrow alley, knocks off both mirrors, and reaches a side street where traffic briefly blocks the police. The wanted level remains flashing at three stars, police lights remain visible in the rearview, and the ending stays unresolved.
+5.0–7.5 SECONDS — WATER IMPACT
+Enemy A attacks again. Arman redirects the entire water mass into a powerful lateral strike. Water impact throws the enemy sideways onto wet stone. While the enemy falls, additional ice shards fire toward advancing attackers. Arman immediately turns toward the next threat without stopping.
 
-Strict rules: HANEUL appears only in the bottom-right fixed facecam; exactly one player and two gang enemies; no extra armed characters; no full-screen facecam; no subtitles; English-only HUD/chat text; no weapon swaps; no gore; no victory, clean escape, black screen, or end card.
-#flovacpp #flovaai
+7.5–10.0 SECONDS — COMBO CONTINUES
+Enemies close from opposite directions. Arman performs rapid circular footwork while continuously controlling the moving water flow. Fresh ice shards split from the leading edge and fire toward multiple enemies. Enemy C charges directly into range. Arman pivots and accelerates the main water mass toward him.
+
+END BEFORE IMPACT.
+
+SMASH CUT. ACTION INTERRUPTED MID-COMBO. END.
+
+VISUAL RULES
+
+- Five active enemies remain engaged throughout.
+- No enemy stands and watches.
+- Combat never slows down.
+- Water remains a single continuous moving mass.
+- Ice shards separate from the moving water, instantly freeze, and launch as sharp translucent projectiles.
+- No glowing effects, energy beams, neon trails, or anime aura.
+- Grounded CGI integrated into live-action photography.
+- Every action directly causes the next event.
+- Continuous movement, zero pauses, zero dead frames.
+- Final frame preserves active combat momentum for Scene 02.
+
+CAMERA
+
+Reactive handheld Hollywood action camera. Fast but readable movement, medium-wide coverage, brief wider shots for major impacts, natural motion blur, occasional water spray crossing lens. No floating virtual camera.
+
+ENVIRONMENT
+
+Ancient jungle temple ruins. Wet stone, moss, roots, ferns, waterfalls, dense tropical vegetation, humid atmosphere, realistic live-action location photography.
+
+SOUND
+
+Raw action only. Footsteps, armor movement, weapons cutting air, rushing water, splashes, ice projectiles, impact sounds, bodies hitting wet ground, distant waterfalls and jungle ambience.
+
+NO MUSIC.
 ```
 
 </details>
 
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-gta-6-simulation-414a3b385a58?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 首尔夏夜的树叶小插曲
 
@@ -4822,6 +4748,41 @@ FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-2144f966a4c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 石屋中少女秘密喂养粉色幼龙
+
+> She raised it in secret, fed it by hand... and now it trusts her completely Dark Fantasy • Forbidden Bond • Hidden Truth Made with Seedance 2.5 Prompt 👇 A cine…
+
+[<img src="https://media.goodcase.ai/cases/7d24caf7d8c6.jpg" width="600" alt="石屋中少女秘密喂养粉色幼龙">](https://goodcase.ai/cases/seedance-2-5-she-raised-it-in-secret-fed-it-by-hand-968c74bd7401?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @SadiaMalik182 | **来源:** [原帖](https://x.com/SadiaMalik182/status/2113908264387981758) | **发布:** 2026-10-24 | **热度:** 79
+
+<details>
+<summary><b>完整 prompt（17 行，点开展开）</b></summary>
+
+```
+She raised it in secret, fed it by hand... and now it trusts her completely 
+
+Dark Fantasy • Forbidden Bond • Hidden Truth 
+
+Made with Seedance 2.5
+
+Prompt 👇
+
+A cinematic dark-fantasy medieval scene inside a rustic stone cottage. A young woman with long, dark, tousled hair, wearing a cream lace-trimmed dress and dark woolen cloak, secretly cares for a tiny baby dragon with translucent pink skin, delicate frilled fins, glossy dark eyes, and tiny sharp claws.
+
+The baby dragon crouches on a rough wooden table, curiously sniffing a gleaming gold coin. Warm firelight flickers across its realistic, moist skin while cool daylight enters through a small stone window.
+
+The woman gently offers it a small piece of food. The dragon eagerly opens its mouth, revealing tiny sharp teeth, and flutters its delicate fins excitedly. She smiles affectionately as it leans toward her hand.
+
+End with an intimate close-up of the dragon playfully taking the food while the woman watches with a tender smile, their secret bond growing stronger.
+
+Photorealistic creature textures, realistic anatomy, natural human expressions, cinematic camera movement, shallow depth of field, warm amber firelight contrasted with cool grey daylight, muted earthy colors, subtle film grain, prestige television quality, 16:9 widescreen, 24fps, no cartoon appearance, consistent character design, believable creature movement, emotional storytelling.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-she-raised-it-in-secret-fed-it-by-hand-968c74bd7401?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 首尔女孩从晨间梳妆到街头漫步
 
 > A Day in the Life of a Korean Baddie 💋 Seedance 2.5 just got us amazed Prompt : STYLE: Hyper-realistic cinematic K-fashion editorial, Seoul street aesthetic, c…
@@ -5285,6 +5246,45 @@ Keep authentic gym ambience throughout: distant footsteps, machines, soft conver
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-why-did-i-think-this-workout-would-be-easier-dea31b0d7735?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 霓虹海岸城市枪战追车直播
+
+> GTA 6 Simulation Made with Seedance 2.5 on @Flovaai @Flovaai_Japan prompt Photorealistic fictional open-world coastal crime-action gameplay livestream, 16:9, on…
+
+[<img src="https://media.goodcase.ai/cases/f81388cc5f57.jpg" width="600" alt="霓虹海岸城市枪战追车直播">](https://goodcase.ai/cases/seedance-gta-6-simulation-414a3b385a58?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @QAiStudio | **来源:** [原帖](https://x.com/QAiStudio/status/2099363620325048805) | **发布:** 2026-09-14 | **热度:** 79
+
+<details>
+<summary><b>完整 prompt（21 行，点开展开）</b></summary>
+
+```
+GTA 6 Simulation
+
+Made with Seedance 2.5 on @Flovaai @Flovaai_Japan 
+
+prompt 
+Photorealistic fictional open-world coastal crime-action gameplay livestream, 16:9, one continuous 45-second take split into a 30-second opening plus a seamless 15-second continuation. Fixed full-screen game HUD throughout: bottom-right square pink-blue neon facecam of HANEUL only, matching the supplied reference image exactly; fixed HUD, English-only scrolling live chat on the left, Korean streamer speech only with no subtitles, third-person chase camera, no cuts, no transitions, no scene changes, no duplicate characters.
+
+0–8s: Player drives a dark muscle car through a neon coastal city at dusk toward a GPS destination; HANEUL is calm and focused in facecam, with engine, city ambience, faint radio, and keyboard/mouse sounds.
+
+8–15s: At a warehouse, exactly two dark-red-jacket gang enemies emerge from cover, draw pistols, and ambush the player. The player dives behind a car, is visibly grazed, health drops, and wanted level rises to two stars. HANEUL reacts in shocked Korean.
+
+15–24s: Intense reckless firefight. Player uses one compact SMG; enemies use pistols only. A flanking enemy shatters a nearby car window, bullets dent the car and pop a tire, ammo falls from 38/120 toward 24/120, wanted level reaches three stars, and distant police cruisers appear only in the background.
+
+24–30s: Player fires five deliberate SMG shots with visible sequential hit reactions; both enemies fall only after being hit. Ammo drops exactly from 24/120 to 14/120. HANEUL remains wide-eyed and tense; police sirens close in.
+
+30–38s: With both enemies down, the player limps into the damaged muscle car with a shredded tire. Two police cruisers pursue in the background as the car lurches forward on its rim. Health remains critically low and flashing red; wanted level stays at three stars.
+
+38–45s: Player scrapes through a narrow alley, knocks off both mirrors, and reaches a side street where traffic briefly blocks the police. The wanted level remains flashing at three stars, police lights remain visible in the rearview, and the ending stays unresolved.
+
+Strict rules: HANEUL appears only in the bottom-right fixed facecam; exactly one player and two gang enemies; no extra armed characters; no full-screen facecam; no subtitles; English-only HUD/chat text; no weapon swaps; no gore; no victory, clean escape, black screen, or end card.
+#flovacpp #flovaai
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-gta-6-simulation-414a3b385a58?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 飞踢转场奔向午夜机车
 

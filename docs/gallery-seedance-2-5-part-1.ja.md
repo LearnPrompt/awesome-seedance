@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全ケース（Part 1/10）
 
-Seedance 2.5 の全 824 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
+Seedance 2.5 の全 829 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
 
-このページ: 824 件中 1–82 件目。
+このページ: 829 件中 1–82 件目。
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.ja.md) · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · [Part 4](./gallery-seedance-2-5-part-4.ja.md) · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md)
 
@@ -3108,6 +3108,44 @@ Negative prompt: No subtitles, text, logos, watermarks, identity changes, outfit
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Late-night dumbbell workout in an empty gym
+
+> Just her, the gym, and unstoppable energy 🔥 Created using Seedance 2.5 Prompt: Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adul…
+
+[<img src="https://media.goodcase.ai/cases/2e7efc63fdc2.jpg" width="600" alt="Late-night dumbbell workout in an empty gym">](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @MissDelulu9 | **出典:** [元投稿](https://x.com/MissDelulu9/status/2129550089215672533) | **公開日:** 2026-12-06 | **ヒート:** 88
+
+<details>
+<summary><b>プロンプト全文（20 行、クリックで展開）</b></summary>
+
+```
+Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adult European brunette fitness influencer in her mid-20s. She has long glossy dark-brown hair in a high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish fitted athletic crop top, matching high-waisted leggings and clean white sneakers.
+
+CAMERA & VISUAL STYLE: Handheld 16mm DV camcorder aesthetic, natural camera shake, imperfect framing, occasional zooms, slight motion blur, autofocus delays, subtle vintage tape grain and warm indoor lighting. Mix arm-length selfie footage, mirror shots and fixed external angles with smooth jump cuts. Never show the camera or its setup.
+
+SETTING: A quiet, modern gym late at night with mirror walls, dumbbell racks, workout bench, stretching mat and water bottle. No other people.
+
+- 0–3s: Walking selfie, smiling at the lens: “Okay… late-night gym vlog.”
+- 3–6s: Shows the empty gym and returns to her face: “It's basically empty in here.”
+- 6–9s: Mirror selfie, fixes her ponytail and smiles.
+- 9–12s: Fixed medium shot, picks up dumbbells.
+- 12–15s: Performs controlled shoulder presses: “That woke me up fast.”
+- 15–18s: Walking selfie with towel over shoulder: “Upper body done!”
+- 18–21s: Takes a water break: “Best part of the workout.”
+- 21–24s: Performs a playful stretch in front of the mirror.
+- 24–27s: Close-up selfie, smiling naturally: “Quick workout? Never!”
+- 27–30s: Walks toward the gym exit, waves: “Okay, good night!”
+
+CONTINUITY: Maintain identical facial features, hairstyle, outfit and appearance across every scene. Natural body movements, realistic breathing, believable workout form and consistent surroundings.
+
+FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confident playful personality, cinematic composition, authentic vintage DV texture, natural expressions and professional scene continuity.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-highly-realistic-30-second-cinematic-gym-vlog-featuring-a-gorgeous-adu-3143ea4e4d3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Walkthrough turning a written scene into a cinematic video
 
 > From a text prompt to a cinematic AI video. In my first Pixmax creation, I selected Seedance 2.5, entered my prompt, and generated a cinematic scene using Text …
@@ -4505,204 +4543,6 @@ Try it here 👉 https://t.co/JoRJCS9cUz
 ```
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-small-rooster-walks-on-wet-concrete-leaving-giant-chicken-tracks-25b16f13a3fb?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seedance 2.5 地下停车场格斗 30s
-
-> ChillaiKalan__：地下停车场格斗 30s 完整 Prompt。
-
-[<img src="https://media.goodcase.ai/cases/07e0de2216e3.jpg" width="600" alt="Seedance 2.5 地下停车场格斗 30s">](https://goodcase.ai/cases/seedance-2-5-30s-108892ecead9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ChillaiKalan__ | **出典:** [元投稿](https://x.com/ChillaiKalan__/status/2119303534537822246) | **公開日:** 2026-11-08 | **ヒート:** 86
-
-<details>
-<summary><b>プロンプト全文（180 行、クリックで展開）</b></summary>
-
-```
-THE UNDERGROUND PARKING ENFORCER
-
-30 SECONDS | 9:16 | 4K | 60 FPS
-ULTRA-PHOTOREALISTIC KOREAN ACTION CINEMA
-COMBAT SAMBO × DIRTY BOXING × SAVATE
-6 SHOTS / EXACTLY 5 CUTS
-ONE 0.25S MICRO SLOW-MOTION MOMENT
-
-01 — ABSOLUTE CHARACTER & ENEMY LOCK
-
-Image 1  — BLACK ROSE:
-Preserve the exact reference face, pale natural skin, messy black updo, black fitted clothing, black floral embroidered outerwear, necklaces and heeled lace-up boots. Cold, rebellious tomboy attitude, relaxed half-lidded eyes and restrained arrogant smirk. No face, hair, body or outfit changes.
-
-VICTIM:
-Adult Japanese female motorcycle courier, approximately 26, short dark-brown hair, black riding jacket, dark jeans and motorcycle helmet held in one hand.
-
-EXACTLY THREE ATTACKERS:
-
-A — Tall muscular man, black leather jacket, aggressive leader.
-B — Stocky man, gray bomber jacket, heavy punching style.
-C — Lean man, olive-green jacket, fast grappler.
-
-All three remain individually recognizable. No additional attackers, clones or replacement characters.
-
-02 — FIXED GEOGRAPHY & ENVIRONMENT
-
-Location: Spacious underground parking garage in Tokyo at night.
-
-- SCREEN-LEFT: Black motorcycle and parked black sedan.
-- CENTER: Female courier standing beside her motorcycle.
-- SCREEN-RIGHT: Three attackers confronting her.
-- BACKGROUND: Concrete pillars, overhead fluorescent lights, painted parking lines and a distant exit ramp.
-
-Maintain the same 180-degree camera axis. Never mirror or reverse the geography.
-
-03 — SIX-SHOT ACTION SEQUENCE
-
-SHOT 1 | 0–5S — THE CONFRONTATION
-
-CAMERA: 35mm medium-wide tracking shot from beside the black sedan.
-
-The courier holds her helmet close to her chest. A blocks her path while B and C stand behind him.
-
-VICTIM:
-「通してください。」
-Please let me pass.
-
-A steps closer and knocks her helmet from her hand. It rolls across the concrete.
-
-At SCREEN-LEFT, Image 1 closes the door of the black sedan and looks toward the confrontation.
-
-CUT 1 — ON BLACK ROSE TURNING HER HEAD.
-
-SHOT 2 | 5–10S — THE WARNING
-
-CAMERA: 40mm low three-quarter tracking shot.
-
-Image 1 walks toward the group with a relaxed posture.
-
-BLACK ROSE:
-「三人で一人を囲むの？」
-Three against one?
-
-A turns toward her with an arrogant smile.
-
-A:
-「お前には関係ない。」
-None of your business.
-
-A moves toward her with an aggressive right-hand swing.
-
-BLACK ROSE slips outside his punch, redirects his arm and drives a compact body strike into his torso.
-
-A folds forward and stumbles toward SCREEN-RIGHT.
-
-CUT 2 — ON B CHARGING.
-
-SHOT 3 | 10–15S — THE BOXER
-
-CAMERA: 35mm lateral action tracking.
-
-B launches a committed left hook.
-
-Image 1 ducks underneath, pivots and delivers a sharp knee strike to his midsection, followed by a controlled shove that sends him stumbling backward.
-
-B loses his balance and falls onto the clear concrete.
-
-B IS DOWN — remains down.
-
-C circles toward her from SCREEN-RIGHT.
-
-CUT 3 — ON C REACHING FOR HER SHOULDERS.
-
-SHOT 4 | 15–20S — THE GRAPPLER
-
-CAMERA: 50mm medium close tracking shot.
-
-C attempts a two-handed grab.
-
-Image 1 pivots outside his arms, breaks his grip and uses a shoulder-control rotation to redirect his momentum.
-
-C stumbles into a concrete pillar, rebounds and falls onto the floor.
-
-C IS DOWN — remains down.
-
-A struggles back to his feet in the background.
-
-CUT 4 — ON A'S SECOND ATTACK.
-
-SHOT 5 | 20–25S — THE FINAL COUNTER
-
-CAMERA: 35mm low three-quarter frontal angle.
-
-A rushes toward @Image 1 with a desperate straight punch.
-
-She parries his arm outward, pivots and delivers one explosive spinning back kick into his torso.
-
-ONE 0.25-SECOND MICRO SLOW-MOTION AT CONTACT.
-
-Her boot compresses his jacket. His body moves backward in the direction of the kick.
-
-INSTANT RETURN TO REAL-TIME.
-
-A loses balance and falls onto the open concrete.
-
-A IS DOWN — remains down.
-
-CUT 5 — FOLLOW BLACK ROSE'S TURN TOWARD THE COURIER.
-
-SHOT 6 | 25–30S — THE QUIET ENDING
-
-CAMERA: 35mm slow reverse dolly.
-
-Image 1 adjusts her embroidered outerwear and calmly looks toward the courier.
-
-The courier retrieves her helmet and looks at BLACK ROSE with relief.
-
-VICTIM:
-「助けてくれて、ありがとう。」
-Thank you for helping me.
-
-BLACK ROSE gives a small sideways glance and replies:
-
-「気をつけて。」
-Be careful.
-
-She turns and walks toward the black sedan.
-
-Exactly three attackers remain down in their established positions.
-
-04 — ABSOLUTE CONTINUITY RULES
-
-ENEMY LEDGER:
-A: Stumbles in Shot 2, falls in Shot 5.
-B: Falls in Shot 3.
-C: Falls in Shot 4.
-
-FINAL COUNT: EXACTLY THREE ATTACKERS. All three remain down in Shot 6.
-
-POSITION LOCK:
-B lies near the center-right parking line.
-C lies beside the right-side concrete pillar.
-A lies farther toward the right-side exit lane.
-
-No teleportation, duplicate bodies, disappearing attackers or rearranged positions.
-
-CAMERA AXIS:
-Maintain screen-left / center / screen-right geography throughout. Camera never crosses the 180-degree axis.
-
-CONTACT PHYSICS:
-Every strike requires visible contact, force transfer, realistic recoil and directionally correct balance loss. No floating bodies, instant collapses or impossible movement.
-
-WORLD REACTIONS:
-The victim steps away from the fight and stays safe. The fallen helmet remains on the floor until she retrieves it. Background remains stable.
-
-AUDIO:
-Natural Japanese dialogue, underground ventilation, footsteps, helmet rolling, clothing movement and realistic non-graphic fight impacts. No music.
-
-NEGATIVE:
-Extra attackers, cloned characters, incorrect eyelines, reversed geography, disappearing objects, distorted anatomy, excessive slow motion, blood, gore, weapons, subtitles, text overlays, cartoon physics, abrupt cut
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-30s-108892ecead9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.ja.md) · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · [Part 4](./gallery-seedance-2-5-part-4.ja.md) · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md)
