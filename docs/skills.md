@@ -16,14 +16,14 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 123 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 114 | 9 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 124 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 116 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 74 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 69 | 1 |
-| [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 73 | 2 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 70 | 1 |
+| [Animation style and character consistency](#animation-style-consistency) | 64 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 52 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
@@ -31,7 +31,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
 | [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
-| [3D cartoon character short](#3d-cartoon-character-short) | 32 | 1 |
+| [3D cartoon character short](#3d-cartoon-character-short) | 33 | 1 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-123 cases from 84 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+124 cases from 85 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 59 tested, 55 passed
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-114 cases from 70 creators · 9 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+116 cases from 72 creators · 9 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 43 tested, 37 passed
 
@@ -167,7 +167,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-72 cases from 38 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+73 cases from 39 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 34 tested, 31 passed
 
@@ -186,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-69 cases from 58 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+70 cases from 59 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 
@@ -204,7 +204,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-63 cases from 50 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+64 cases from 51 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 38 tested, 34 passed
 
@@ -345,7 +345,7 @@ No creator methods yet.
 
 > One appealing character carries the clip: a parts-list design lock, a measurable render look, and one action goal per timeline block.
 
-32 cases from 20 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/3d-cartoon-character-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+33 cases from 21 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/3d-cartoon-character-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 21 tested, 19 passed
 

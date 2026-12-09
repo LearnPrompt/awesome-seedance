@@ -1,8 +1,8 @@
 # Seedance 2.5 — Full Gallery (Part 3/10)
 
-All 829 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 832 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 164–239 of 829.
+This page: cases 164–239 of 832.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · **Part 3** · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)
 
@@ -1055,119 +1055,6 @@ Create an emotionally engaging, photorealistic Hollywood romantic short film abo
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-high-budget-hollywood-romantic-film-sequence-fe-2dc6f96f01f6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Young Woman’s Summer Afternoon in an Old Seoul Neighborhood
-
-> Weekend morning with Baddie 😎 Say NO to Hollywood and YES to AI. Seedance 2.5 Prompt: Create a 30-second, 1080p ultra-realistic personal home-video showing an …
-
-[<img src="https://media.goodcase.ai/cases/19c4dac42b83.jpg" width="600" alt="A Young Woman’s Summer Afternoon in an Old Seoul Neighborhood">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-personal-home-video-showing-an-ordina-a87313182971?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2116387431289344020) | **Published:** 2026-10-31 | **Heat:** 76
-
-<details>
-<summary><b>Full prompt (95 lines, click to expand)</b></summary>
-
-```
-Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer afternoon in the life of a young Korean woman. 
-
-MAIN SUBJECT
-
-Young Korean woman in her early 20s, naturally pretty, realistic skin texture, minimal makeup, relaxed and confident personality.
-
-Long black hair loosely tied into a messy side ponytail with a few loose strands around her face. Wearing a fitted pastel-blue crop top, loose cream-colored jeans, black sneakers, and a simple silver necklace.
-
-Maintain the same face, hairstyle, clothing, body proportions, and overall appearance throughout the entire video.
-
-SETTING
-
-A quiet older Seoul residential neighborhood during a warm summer afternoon. Narrow concrete lanes, small houses, old walls, potted plants, parked bicycles, utility poles, overhead wires, laundry hanging outside homes, a small convenience store, and children playing football in the street.
-
-Everything should feel lived-in, ordinary, and peaceful.
-
-CAMERA / VISUAL AESTHETIC
-
-Raw personal footage casually recorded by a friend on an early-2000s consumer DV camcorder.
-
-Strong handheld shake, imperfect framing, autofocus hunting, exposure shifts, occasional motion blur, faded colors, soft digital detail, mild noise, accidental zooms, and natural camera imperfections.
-
-No stabilization, drone footage, gimbal movement, dramatic lighting, or polished commercial cinematography.
-
-— LEAVING HOME
-
-She steps outside her house, closes the door, and adjusts her messy side ponytail.
-
-A gentle summer breeze naturally moves her loose hair and a few strands fall across her face. She smiles at the camera, brushes the strands away, and starts walking down the narrow neighborhood lane.
-
-The camera casually follows her from a few steps behind.
-
-— STOPPING AT THE STORE
-
-She reaches a tiny neighborhood convenience store and walks inside.
-
-She casually browses the shelves, picks up a colorful pack of bubble gum, and pays at the counter.
-
-She opens the packet, takes one piece, puts it in her mouth, and slips the remaining gum into her pocket.
-
-She walks back outside, chewing happily and smiling at the camera.
-
-— THE BUBBLE GUM MOMENT
-
-While walking down the street, she starts blowing a bubble with her gum.
-
-The bubble slowly grows larger until it suddenly pops against her lips.
-
-She freezes for a second, looks at the camera, and bursts into genuine laughter.
-
-She wipes the little pieces of gum away, laughs again, and continues walking.
-
-Keep the bubble formation and popping physically realistic.
-
-— DRINKING WATER
-
-She reaches a small public water tap beside an old residential wall.
-
-She turns the tap, cups her hands beneath the flowing water, and drinks a little.
-
-She splashes some water onto her face, shakes the droplets from her fingers, fixes her loose hair, and smiles toward the camera.
-
-The water flows naturally from the tap and remains consistent.
-
-— THE FOOTBALL MOMENT
-
-A few meters ahead, several neighborhood children are playing football in the street.
-
-Suddenly, the football rolls toward her and stops directly beside her sneakers.
-
-She looks down at it, then toward the children.
-
-One child calls out:
-
-“Noona! Kick it!”
-
-She smiles, positions herself beside the ball, and gently kicks it back toward the children.
-
-The ball rolls naturally along the concrete. The children excitedly chase after it, cheering and laughing.
-
-She waves at them and continues walking.
-
-The football stays with the children and does not disappear, duplicate, or return to her.
-
-She reaches the corner of the neighborhood and pauses.
-
-The camera moves closer as she turns toward it with a cheerful smile. A gentle breeze moves her ponytail again.
-
-She raises one hand, gives a casual wave, and says clearly:
-
-“Happy weekend!”
-
-She laughs softly, turns around, and continues walking down the lane.
-
-The camera follows her for a few seconds before the recording abruptly cuts to Black
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-personal-home-video-showing-an-ordina-a87313182971?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Woman’s Nighttime Helicopter Tour of Tokyo Bay and Landmarks
 
@@ -2387,6 +2274,119 @@ Keep all characters, gear and locations consistent. Preserve @image1 identity ex
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-live-action-survival-action-fi-dcc5a41d6673?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A Young Woman’s Summer Afternoon in an Old Seoul Neighborhood
+
+> Weekend morning with Baddie 😎 Say NO to Hollywood and YES to AI. Seedance 2.5 Prompt: Create a 30-second, 1080p ultra-realistic personal home-video showing an …
+
+[<img src="https://media.goodcase.ai/cases/19c4dac42b83.jpg" width="600" alt="A Young Woman’s Summer Afternoon in an Old Seoul Neighborhood">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-personal-home-video-showing-an-ordina-a87313182971?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2116387431289344020) | **Published:** 2026-10-31 | **Heat:** 75
+
+<details>
+<summary><b>Full prompt (95 lines, click to expand)</b></summary>
+
+```
+Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer afternoon in the life of a young Korean woman. 
+
+MAIN SUBJECT
+
+Young Korean woman in her early 20s, naturally pretty, realistic skin texture, minimal makeup, relaxed and confident personality.
+
+Long black hair loosely tied into a messy side ponytail with a few loose strands around her face. Wearing a fitted pastel-blue crop top, loose cream-colored jeans, black sneakers, and a simple silver necklace.
+
+Maintain the same face, hairstyle, clothing, body proportions, and overall appearance throughout the entire video.
+
+SETTING
+
+A quiet older Seoul residential neighborhood during a warm summer afternoon. Narrow concrete lanes, small houses, old walls, potted plants, parked bicycles, utility poles, overhead wires, laundry hanging outside homes, a small convenience store, and children playing football in the street.
+
+Everything should feel lived-in, ordinary, and peaceful.
+
+CAMERA / VISUAL AESTHETIC
+
+Raw personal footage casually recorded by a friend on an early-2000s consumer DV camcorder.
+
+Strong handheld shake, imperfect framing, autofocus hunting, exposure shifts, occasional motion blur, faded colors, soft digital detail, mild noise, accidental zooms, and natural camera imperfections.
+
+No stabilization, drone footage, gimbal movement, dramatic lighting, or polished commercial cinematography.
+
+— LEAVING HOME
+
+She steps outside her house, closes the door, and adjusts her messy side ponytail.
+
+A gentle summer breeze naturally moves her loose hair and a few strands fall across her face. She smiles at the camera, brushes the strands away, and starts walking down the narrow neighborhood lane.
+
+The camera casually follows her from a few steps behind.
+
+— STOPPING AT THE STORE
+
+She reaches a tiny neighborhood convenience store and walks inside.
+
+She casually browses the shelves, picks up a colorful pack of bubble gum, and pays at the counter.
+
+She opens the packet, takes one piece, puts it in her mouth, and slips the remaining gum into her pocket.
+
+She walks back outside, chewing happily and smiling at the camera.
+
+— THE BUBBLE GUM MOMENT
+
+While walking down the street, she starts blowing a bubble with her gum.
+
+The bubble slowly grows larger until it suddenly pops against her lips.
+
+She freezes for a second, looks at the camera, and bursts into genuine laughter.
+
+She wipes the little pieces of gum away, laughs again, and continues walking.
+
+Keep the bubble formation and popping physically realistic.
+
+— DRINKING WATER
+
+She reaches a small public water tap beside an old residential wall.
+
+She turns the tap, cups her hands beneath the flowing water, and drinks a little.
+
+She splashes some water onto her face, shakes the droplets from her fingers, fixes her loose hair, and smiles toward the camera.
+
+The water flows naturally from the tap and remains consistent.
+
+— THE FOOTBALL MOMENT
+
+A few meters ahead, several neighborhood children are playing football in the street.
+
+Suddenly, the football rolls toward her and stops directly beside her sneakers.
+
+She looks down at it, then toward the children.
+
+One child calls out:
+
+“Noona! Kick it!”
+
+She smiles, positions herself beside the ball, and gently kicks it back toward the children.
+
+The ball rolls naturally along the concrete. The children excitedly chase after it, cheering and laughing.
+
+She waves at them and continues walking.
+
+The football stays with the children and does not disappear, duplicate, or return to her.
+
+She reaches the corner of the neighborhood and pauses.
+
+The camera moves closer as she turns toward it with a cheerful smile. A gentle breeze moves her ponytail again.
+
+She raises one hand, gives a casual wave, and says clearly:
+
+“Happy weekend!”
+
+She laughs softly, turns around, and continues walking down the lane.
+
+The camera follows her for a few seconds before the recording abruptly cuts to Black
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-personal-home-video-showing-an-ordina-a87313182971?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Girl Uses Telekinesis to Reclaim Her Necklace and Defy a Rooftop Bully
 
 > Never touch what's mine Seedance 2.5 on @TapNow_AI prompt CINEMATIC VIDEO GENERATION PROMPT TITLE: THE ROOFTOP QUEEN'S DOWNFALL GENRE: Korean supernatural actio…
@@ -2905,6 +2905,51 @@ Negative: No cartoon, anime, plastic CGI textures, rubbery movement, extra chara
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/ruzainameer-seedance-ai-e6073ec318f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A modest mother hugs her family while a glamorous woman sits alone
+
+> Made with seedance 2.5 Prompt 👇 Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16…
+
+[<img src="https://media.goodcase.ai/cases/fa636f5e6d5d.jpg" width="600" alt="A modest mother hugs her family while a glamorous woman sits alone">](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2130125401888547178) | **Published:** 2026-12-08 | **Heat:** 74
+
+<details>
+<summary><b>Full prompt (27 lines, click to expand)</b></summary>
+
+```
+Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
+
+Scene 1 – The Shopping Mall:
+Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
+
+Scene 2 – The Humble Mother's Happiness:
+Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
+
+Scene 3 – The Elegant Woman:
+Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
+
+Scene 4 – A Loving Family Reunion:
+The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
+
+Scene 5 – A Lonely Return Home:
+Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
+
+Scene 6 – The Emotional Ending:
+She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
+
+Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
+
+Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
+
+Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
+
+Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Transfer student defeats three bullies in a school hallway
 
 > Never Mess With the Quietest Guy in School! 🔥👊 One Student. Three Bullies. One Epic Fight. Created with Seedance 2.5 using @link_model_ai Want to create reali…
@@ -2955,77 +3000,6 @@ Duration: 30 Seconds.
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-korean-high-school-action-movie-scene-f1345e893cb3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A fighter in blue battles a giant in an underground salt ring
-
-> She threw the one fight she could have won. Nobody in that mine noticed what was missing until it was too late. Created by Seedance 2.5 on @Wivyai Keep your eye…
-
-[<img src="https://media.goodcase.ai/cases/c006da0de07f.jpg" width="600" alt="A fighter in blue battles a giant in an underground salt ring">](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Mavern_0x | **Source:** [Original](https://x.com/Mavern_0x/status/2126034759981699475) | **Published:** 2026-11-26 | **Heat:** 74
-
-<details>
-<summary><b>Full prompt (53 lines, click to expand)</b></summary>
-
-```
-FORMAT: 30 seconds, 9:16 vertical 1080x1920, photorealistic live-action underground fight heist thriller, one generation with sound.
-Exactly 8 shots with hard cuts only between them. Each shot is one continuous take: every action starts and finishes inside its own shot, never cut in the middle of an action, no extra shots. No title card, no black screen; the video ends on a picture.
-
-CINEMATIC QUALITY (mandatory, applies to every shot of this video):
-Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with sharp focus on the subject and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or texture shimmer.
-
-REFERENCE:
-Image 1 - Rin: use only for her face, hair, body and outfit, identical in every shot. Do not copy the photo's pose, framing or background. No other references: every other person and object is described in text and stays consistent.
-
-REALISM & MOTION:
-Real weight. The Bull is about 140 kg, slow to start and stop, each step sinks into the salt; belly and beard shake on impacts. Rin is light and quick but cannot move him with a normal punch. Weight transfer through hips and feet: knees bend before a lift, torso leans before a push, feet re-plant for balance. Micro-movements: breathing in chest and shoulders, blinking, working jaw muscles. Rin's ponytail and Sora's bob and dress hem swing and settle. Coarse white salt crunches, sticks as dry matte dust to skin, rises in a low cloud on body impacts and falls back within a second, never hanging or glowing. Thick hemp ropes bend under load, creak and spring back with a short damped wobble. The rusty chain is heavy: swings slowly, drops straight, clinks. Hands always have five fingers and clear grips. One action at a time: each action finishes before the next begins.
-
-CHARACTERS:
-RIN (Image 1): 18-year-old adult Japanese woman, clearly adult. Black straight hair in a high messy ponytail, expressive dark eyes, full lips, natural skin with pores, dry matte white salt dust on skin. Athletic curvy build. Deep cobalt-blue short sports top with thick straps and matching biker shorts, the only saturated color in the video. Barefoot, grey cloth wraps on both hands. Calm, cocky, smiles when hurt. No blood before SHOT 4, then one thin line on her lower lip only.
-SORA: 18-year-old adult Japanese woman, clearly different from Rin: short chestnut bob (never a ponytail, never black hair), light freckles, slimmer and shorter, plain grey knee-length linen dress with side slit, tight brown leather belt, rough brown boots.
-THE BULL: huge bald miner, about 2 m tall, twice Rin's width, thick dark beard, bare torso in salt dust, dark worn work trousers, suspenders, heavy work boots.
-THE BOOKMAKER: thin man about 50, grey vest over white shirt, pencil behind his ear, at the front-right corner of the ring, back to the betting table.
-THE CROWD: about 30 miners in dark dusty work clothes, half-circle behind the ropes, crumpled money in fists, all bet on the Bull, roaring and stamping.
-
-ENVIRONMENT:
-One underground salt mine chamber: rough white salt walls, wooden support beams, coarse salt floor. Square ring of thick hemp ropes on four wooden posts in the lower-center of the frame; ropes never break or vanish. Fixed scene map, camera always on the crowd's side, 180-degree rule: Rin always on the LEFT of the ring, the Bull on the RIGHT. Betting table against the far left back wall behind the crowd, 8 m from the ring, under its own dim lamp, paper slips on it, with the CASH BOX: small low iron box the size of a shoebox, chipped dark green paint, brass handle on top, not a chest or safe, chained to the table leg by a heavy rusty chain until SHOT 5. A short miner's PICKAXE with wooden handle leans against the table in SHOTS 1-4. Tunnel opening further left and deeper, 4 m from the table, black arch with one small lamp above. All escape movement goes right to left toward the tunnel. The bookmaker must turn his head over his left shoulder to see the table. Light: warm kerosene lamps over the ring from above, dim warm lamps over the table and the tunnel, muted contrast, deep shadows, nothing glows.
-She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots. Exception: in SHOT 3 she only glances over her shoulder and looks straight back at the Bull.
-
-SHOTS (inside each shot actions are listed in order; there are no cuts inside a shot):
-SHOT 1, 0-4s, THE HOOK: Rin lies flat on her stomach in the salt, center-left foreground about 1.5 m from the lens, right cheek in the salt, face toward camera, eyes open, ponytail spread over the salt, no blood. The Bull, seen from the waist down on the right, has his boot planted between her shoulder blades. Crowd blurred, money raised. Deep far left under the table lamp, Sora crouches by the table, a small grey figure. First, Rin breathes heavily, salt grains tremble at her lips on each exhale. Then the Bull shifts weight onto the boot, her shoulders sink into the salt, she exhales sharply. Then, never looking up at him, her eyes stay on the far table and her lips slowly rise into a calm, amused, cocky closed-mouth smile. The boot stays on her.
-SHOT 2, 4-8s, THE PRESSURE: wide shot, whole ring, crowd half-circle, bookmaker at the front-right corner smirking. Deep left, Sora tugs the green box with both hands; it does not move. First, the Bull lifts his boot off her back. Then he bends, grabs her by both shoulders and yanks her up onto her feet in one heavy pull, her feet scraping salt. Then he shoves her left with both palms; she stumbles back, her back hits the left ropes, they bend outward and spring back. She drops onto both knees by the left ropes, chest heaving. Finally the Bull steps back right, 3 m away, and raises both arms to the crowd.
-SHOT 3, 8-12s, SHE SWITCHES ON: medium shot, Rin kneeling on the left in three-quarter view, the Bull at the right edge of frame. Behind her, closer and larger than before, the betting table: Sora clearly visible from the waist up. First, Rin glances over her left shoulder at the table; focus racks with a lag to Sora, who worriedly lifts the rusty chain with both hands and shows it, the box chained to the table leg. Focus racks back to Rin; she exhales through her nose and wipes salt from her lips with the back of her wrapped right hand. Then she stands, plants her feet, raises her fists to her face, eyes back on the Bull, and with a cocky half-smile says her line. The Bull raises his eyebrows, lowers his arms and turns to her.
-SHOT 4, 12-16s, ESCALATION: medium side shot, both full body, crowd behind, Sora small and blurred at the far-left table. First, the Bull takes two heavy steps right to left toward her. Rin drives a right fist into his stomach; it lands, he only sways slightly. Then he wraps both arms around her in a clinch, bends his knees and lifts her to his chest height, her feet off the ground. Then he throws her down on her back onto the salt in front of him; a low salt cloud rises, her head jerks back. She lies on her back, head to the left, breathing through her mouth; a thin line of blood appears on her lower lip where she bit it. The crowd roars, the bookmaker shouts at the ring.
-SHOT 5, 16-20s, THE TURN AND THE DANGER: medium shot at the table, Sora large in the foreground on the left holding the pickaxe with both hands, the green box in front of her, the chain around the table leg. Soft background right: the ring, the backs of the crowd, the bookmaker's silhouette at the ropes. Nobody turns. First, Sora strikes the chain only as the crowd roars, two strikes on the beat. On the second strike one rusty link snaps and the chain drops to the floor. Then she drops the pickaxe, grabs the box by its brass handle with both hands and presses it to her chest. Then focus shifts: the bookmaker starts turning his head over his left shoulder toward the table. Sora freezes and looks toward the ring.
-SHOT 6, 20-25s, THE MAIN MOMENT: wide side shot, Rin on her back in the left half of the ring 1.5 m from the left ropes, the Bull standing on the right, the bookmaker at the front-right corner with head half-turned, the table blurred deep left. First, Rin rises onto one knee facing the Bull and shouts at him; furious, the Bull charges right to left, three heavy steps, arms forward, full weight; the sound drops to near silence, only her breathing. SLOW MOTION STARTS: at the last moment Rin drops low and moves left out of his line; both hands grab his right leg just below the knee and pull it forward in the direction of his own run. He loses footing, his own momentum carries him on; his chest hits the top left rope, it bends almost to the floor, he tips over it and falls out of the ring face first, landing on chest and shoulder; a salt cloud rises, the ropes spring back. SLOW MOTION ENDS on the landing. At real speed, Rin sits back by the left ropes, ponytail swinging. The crowd explodes; the bookmaker snaps his head back to the ring, mouth open.
-SHOT 7, 25-28s, THE SURRENDER: medium shot, Rin sitting in the ring on the left, focus on her. Just outside the left ropes, 1 m away, the Bull slowly gets up facing her. Behind Rin, larger and clear in the upper-left depth, the tunnel opening under its lamp: Sora, the green box in her arms, stops in the arch, looks back at Rin and nods. First, Rin sees the nod; Sora steps into the darkness and is gone. Then Rin smiles, slowly lies on her back and slaps the salt three times with her open palm: she surrenders. Finally the Bull, confused, raises his arms and two miners lift him onto their shoulders.
-SHOT 8, 28-30s, THE ENDING: medium shot at the betting table, empty except the snapped rusty chain and paper slips, pickaxe on the floor; the dark tunnel arch behind it is empty. First, the bookmaker walks in, lifts the broken chain and freezes. Then focus shifts to the right background: the Bull on the miners' shoulders slowly stops smiling and turns his head to stare straight into the camera. Final frame: the bookmaker with the chain, the empty tunnel, the Bull's stare.
-
-SLOW MOTION:
-Only once, in SHOT 6, only on the leg pull and the fall, about 25 percent speed, smooth short ramps in and out. True high-frame-rate look: crisp salt grains, trouser fabric stretching, rope fibers compressing, Rin's fingers tightening, his face distorting. Sound muffled and pitched down; real speed and sound return together on the landing.
-
-CAMERA:
-Handheld at eye level, slight sway, slight focus lag, wide and medium shots, everyone in the action inside the vertical frame; fighters in the lower and middle frame, table and tunnel visible in the upper-left depth. SHOT 1 almost at floor level at her face height, medium close-up. SHOT 4 small jolt on impact. SHOT 6 whole trajectory visible from start to finish. No orbiting, no 360, no FPV, no drone, no chaotic shake.
-
-AUDIO, VOICE & MUSIC:
-Layered sound with stone-chamber reverb, exact sync: salt crunch, breathing, cloth, rope creak, chain clink, steel on iron, crowd murmur and roar, distant drips in the tunnel.
-Rin, SHOT 3: "Not yet, big guy." low, cocky, slightly breathless, natural human voice, precise lip sync. SHOT 6: one short wordless shout. SHOT 8: two girls' breathy laughter echoing from inside the dark tunnel, off-screen.
-Music: industrial blues, 84 BPM; crowd stamping and pickaxe strikes as the drum, slide guitar, low bass drum, sub-bass impacts; Rin's motif is a 4-note cocky harmonica phrase, down then up. SHOT 1: no music, one low drone. SHOT 2: stamping at 84 BPM, first pulse. SHOT 3: harmonica enters quietly; on "guy" a heavy bass-drum hit and slide guitar enter. SHOT 4: build, the body hitting salt on the strongest hit so far. SHOT 5: pickaxe strikes hidden in the roar on the beat, chain snaps on an accent, riser begins. SHOT 6: near silence about one second, then the Bull hitting salt and a deep sub-bass impact as one hit, the loudest moment. SHOT 7: impact tail and echo, roar returns, music fades, three dry palm slaps. SHOT 8: no music, laughter from the tunnel, chain clink, then the harmonica once (one light note) and a low uneasy tone on the Bull's stare, ending on the last frame.
-Music cuts land on the shot changes and hits land exactly on the key events. Music ducks under every line of dialogue. No generic stock trailer music, no constant wall of sound, no music under the hook, no lyrics, no vocals.
-
-CONTINUITY:
-Salt dust on Rin's skin throughout; blood only on her lip from SHOT 4. Ponytail messier after SHOT 6. Sora: at the table in SHOTS 1-6, in the tunnel arch in SHOT 7, gone in SHOT 8. Box on the table until SHOT 5, then with Sora. Chain intact until SHOT 5, snapped on the table in SHOT 8. Pickaxe on the floor after SHOT 5. Bookmaker at the front-right corner until SHOT 8. Ropes always intact.
-
-ANTI-AI:
-No motion smoothing, no frame interpolation, no beauty filter, no retouching, no waxy, glossy or plastic skin, no airbrushed surfaces, no sharpening halos, no smeared or melting detail in fast motion, no floaty movement, no morphing faces or objects, no oversaturation, no fake glow or bloom, no game or CGI render look, no low resolution or compression blur. Slow motion must look like true high-frame-rate camera capture, never interpolated frames.
-
-NEGATIVE CONSTRAINTS:
-No cartoon look, no extra limbs or fingers, no stiff or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no synthetic TTS voices, no audio desync, no on-screen text or subtitles. Rin never flips, jumps, kicks high or throws the Bull over her head; she only pulls his leg. The Bull never flies through the air from a punch. Sora never crosses the ring, never fights, never becomes a copy of Rin. Rin keeps her black ponytail, cobalt outfit, bare feet. The box stays small and green. No duplicate people, sparks, lens flares or neon, no watermark, no black screen at the end.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Sports-ad montage of sprint, boxing, basketball, and surfing
 
@@ -3761,6 +3735,124 @@ Teleportation, clones, duplicates, extra/missing limbs, malformed anatomy, broke
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Santa opens a golden perfume and flies over a snowy night city
+
+> Santa's got a magical Christmas surprise 🎅✨ Watch the festive magic come alive with Seedance 2.5 on @WizstarAI Pure Christmas wonder 🎄 #WizstarChristmas #Wizs…
+
+[<img src="https://media.goodcase.ai/cases/5f6125f159eb.jpg" width="600" alt="Santa opens a golden perfume and flies over a snowy night city">](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2130312395847238038) | **Published:** 2026-12-08 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (29 lines, click to expand)</b></summary>
+
+```
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
+
+SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
+
+PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
+
+SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
+
+SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
+
+SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
+
+SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
+
+SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
+
+END CARD:
+AURORA ETERNAL CHRISTMAS
+ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
+
+VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
+
+AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
+
+STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
+
+Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A fighter in blue battles a giant in an underground salt ring
+
+> She threw the one fight she could have won. Nobody in that mine noticed what was missing until it was too late. Created by Seedance 2.5 on @Wivyai Keep your eye…
+
+[<img src="https://media.goodcase.ai/cases/c006da0de07f.jpg" width="600" alt="A fighter in blue battles a giant in an underground salt ring">](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Mavern_0x | **Source:** [Original](https://x.com/Mavern_0x/status/2126034759981699475) | **Published:** 2026-11-26 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (53 lines, click to expand)</b></summary>
+
+```
+FORMAT: 30 seconds, 9:16 vertical 1080x1920, photorealistic live-action underground fight heist thriller, one generation with sound.
+Exactly 8 shots with hard cuts only between them. Each shot is one continuous take: every action starts and finishes inside its own shot, never cut in the middle of an action, no extra shots. No title card, no black screen; the video ends on a picture.
+
+CINEMATIC QUALITY (mandatory, applies to every shot of this video):
+Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with sharp focus on the subject and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or texture shimmer.
+
+REFERENCE:
+Image 1 - Rin: use only for her face, hair, body and outfit, identical in every shot. Do not copy the photo's pose, framing or background. No other references: every other person and object is described in text and stays consistent.
+
+REALISM & MOTION:
+Real weight. The Bull is about 140 kg, slow to start and stop, each step sinks into the salt; belly and beard shake on impacts. Rin is light and quick but cannot move him with a normal punch. Weight transfer through hips and feet: knees bend before a lift, torso leans before a push, feet re-plant for balance. Micro-movements: breathing in chest and shoulders, blinking, working jaw muscles. Rin's ponytail and Sora's bob and dress hem swing and settle. Coarse white salt crunches, sticks as dry matte dust to skin, rises in a low cloud on body impacts and falls back within a second, never hanging or glowing. Thick hemp ropes bend under load, creak and spring back with a short damped wobble. The rusty chain is heavy: swings slowly, drops straight, clinks. Hands always have five fingers and clear grips. One action at a time: each action finishes before the next begins.
+
+CHARACTERS:
+RIN (Image 1): 18-year-old adult Japanese woman, clearly adult. Black straight hair in a high messy ponytail, expressive dark eyes, full lips, natural skin with pores, dry matte white salt dust on skin. Athletic curvy build. Deep cobalt-blue short sports top with thick straps and matching biker shorts, the only saturated color in the video. Barefoot, grey cloth wraps on both hands. Calm, cocky, smiles when hurt. No blood before SHOT 4, then one thin line on her lower lip only.
+SORA: 18-year-old adult Japanese woman, clearly different from Rin: short chestnut bob (never a ponytail, never black hair), light freckles, slimmer and shorter, plain grey knee-length linen dress with side slit, tight brown leather belt, rough brown boots.
+THE BULL: huge bald miner, about 2 m tall, twice Rin's width, thick dark beard, bare torso in salt dust, dark worn work trousers, suspenders, heavy work boots.
+THE BOOKMAKER: thin man about 50, grey vest over white shirt, pencil behind his ear, at the front-right corner of the ring, back to the betting table.
+THE CROWD: about 30 miners in dark dusty work clothes, half-circle behind the ropes, crumpled money in fists, all bet on the Bull, roaring and stamping.
+
+ENVIRONMENT:
+One underground salt mine chamber: rough white salt walls, wooden support beams, coarse salt floor. Square ring of thick hemp ropes on four wooden posts in the lower-center of the frame; ropes never break or vanish. Fixed scene map, camera always on the crowd's side, 180-degree rule: Rin always on the LEFT of the ring, the Bull on the RIGHT. Betting table against the far left back wall behind the crowd, 8 m from the ring, under its own dim lamp, paper slips on it, with the CASH BOX: small low iron box the size of a shoebox, chipped dark green paint, brass handle on top, not a chest or safe, chained to the table leg by a heavy rusty chain until SHOT 5. A short miner's PICKAXE with wooden handle leans against the table in SHOTS 1-4. Tunnel opening further left and deeper, 4 m from the table, black arch with one small lamp above. All escape movement goes right to left toward the tunnel. The bookmaker must turn his head over his left shoulder to see the table. Light: warm kerosene lamps over the ring from above, dim warm lamps over the table and the tunnel, muted contrast, deep shadows, nothing glows.
+She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots. Exception: in SHOT 3 she only glances over her shoulder and looks straight back at the Bull.
+
+SHOTS (inside each shot actions are listed in order; there are no cuts inside a shot):
+SHOT 1, 0-4s, THE HOOK: Rin lies flat on her stomach in the salt, center-left foreground about 1.5 m from the lens, right cheek in the salt, face toward camera, eyes open, ponytail spread over the salt, no blood. The Bull, seen from the waist down on the right, has his boot planted between her shoulder blades. Crowd blurred, money raised. Deep far left under the table lamp, Sora crouches by the table, a small grey figure. First, Rin breathes heavily, salt grains tremble at her lips on each exhale. Then the Bull shifts weight onto the boot, her shoulders sink into the salt, she exhales sharply. Then, never looking up at him, her eyes stay on the far table and her lips slowly rise into a calm, amused, cocky closed-mouth smile. The boot stays on her.
+SHOT 2, 4-8s, THE PRESSURE: wide shot, whole ring, crowd half-circle, bookmaker at the front-right corner smirking. Deep left, Sora tugs the green box with both hands; it does not move. First, the Bull lifts his boot off her back. Then he bends, grabs her by both shoulders and yanks her up onto her feet in one heavy pull, her feet scraping salt. Then he shoves her left with both palms; she stumbles back, her back hits the left ropes, they bend outward and spring back. She drops onto both knees by the left ropes, chest heaving. Finally the Bull steps back right, 3 m away, and raises both arms to the crowd.
+SHOT 3, 8-12s, SHE SWITCHES ON: medium shot, Rin kneeling on the left in three-quarter view, the Bull at the right edge of frame. Behind her, closer and larger than before, the betting table: Sora clearly visible from the waist up. First, Rin glances over her left shoulder at the table; focus racks with a lag to Sora, who worriedly lifts the rusty chain with both hands and shows it, the box chained to the table leg. Focus racks back to Rin; she exhales through her nose and wipes salt from her lips with the back of her wrapped right hand. Then she stands, plants her feet, raises her fists to her face, eyes back on the Bull, and with a cocky half-smile says her line. The Bull raises his eyebrows, lowers his arms and turns to her.
+SHOT 4, 12-16s, ESCALATION: medium side shot, both full body, crowd behind, Sora small and blurred at the far-left table. First, the Bull takes two heavy steps right to left toward her. Rin drives a right fist into his stomach; it lands, he only sways slightly. Then he wraps both arms around her in a clinch, bends his knees and lifts her to his chest height, her feet off the ground. Then he throws her down on her back onto the salt in front of him; a low salt cloud rises, her head jerks back. She lies on her back, head to the left, breathing through her mouth; a thin line of blood appears on her lower lip where she bit it. The crowd roars, the bookmaker shouts at the ring.
+SHOT 5, 16-20s, THE TURN AND THE DANGER: medium shot at the table, Sora large in the foreground on the left holding the pickaxe with both hands, the green box in front of her, the chain around the table leg. Soft background right: the ring, the backs of the crowd, the bookmaker's silhouette at the ropes. Nobody turns. First, Sora strikes the chain only as the crowd roars, two strikes on the beat. On the second strike one rusty link snaps and the chain drops to the floor. Then she drops the pickaxe, grabs the box by its brass handle with both hands and presses it to her chest. Then focus shifts: the bookmaker starts turning his head over his left shoulder toward the table. Sora freezes and looks toward the ring.
+SHOT 6, 20-25s, THE MAIN MOMENT: wide side shot, Rin on her back in the left half of the ring 1.5 m from the left ropes, the Bull standing on the right, the bookmaker at the front-right corner with head half-turned, the table blurred deep left. First, Rin rises onto one knee facing the Bull and shouts at him; furious, the Bull charges right to left, three heavy steps, arms forward, full weight; the sound drops to near silence, only her breathing. SLOW MOTION STARTS: at the last moment Rin drops low and moves left out of his line; both hands grab his right leg just below the knee and pull it forward in the direction of his own run. He loses footing, his own momentum carries him on; his chest hits the top left rope, it bends almost to the floor, he tips over it and falls out of the ring face first, landing on chest and shoulder; a salt cloud rises, the ropes spring back. SLOW MOTION ENDS on the landing. At real speed, Rin sits back by the left ropes, ponytail swinging. The crowd explodes; the bookmaker snaps his head back to the ring, mouth open.
+SHOT 7, 25-28s, THE SURRENDER: medium shot, Rin sitting in the ring on the left, focus on her. Just outside the left ropes, 1 m away, the Bull slowly gets up facing her. Behind Rin, larger and clear in the upper-left depth, the tunnel opening under its lamp: Sora, the green box in her arms, stops in the arch, looks back at Rin and nods. First, Rin sees the nod; Sora steps into the darkness and is gone. Then Rin smiles, slowly lies on her back and slaps the salt three times with her open palm: she surrenders. Finally the Bull, confused, raises his arms and two miners lift him onto their shoulders.
+SHOT 8, 28-30s, THE ENDING: medium shot at the betting table, empty except the snapped rusty chain and paper slips, pickaxe on the floor; the dark tunnel arch behind it is empty. First, the bookmaker walks in, lifts the broken chain and freezes. Then focus shifts to the right background: the Bull on the miners' shoulders slowly stops smiling and turns his head to stare straight into the camera. Final frame: the bookmaker with the chain, the empty tunnel, the Bull's stare.
+
+SLOW MOTION:
+Only once, in SHOT 6, only on the leg pull and the fall, about 25 percent speed, smooth short ramps in and out. True high-frame-rate look: crisp salt grains, trouser fabric stretching, rope fibers compressing, Rin's fingers tightening, his face distorting. Sound muffled and pitched down; real speed and sound return together on the landing.
+
+CAMERA:
+Handheld at eye level, slight sway, slight focus lag, wide and medium shots, everyone in the action inside the vertical frame; fighters in the lower and middle frame, table and tunnel visible in the upper-left depth. SHOT 1 almost at floor level at her face height, medium close-up. SHOT 4 small jolt on impact. SHOT 6 whole trajectory visible from start to finish. No orbiting, no 360, no FPV, no drone, no chaotic shake.
+
+AUDIO, VOICE & MUSIC:
+Layered sound with stone-chamber reverb, exact sync: salt crunch, breathing, cloth, rope creak, chain clink, steel on iron, crowd murmur and roar, distant drips in the tunnel.
+Rin, SHOT 3: "Not yet, big guy." low, cocky, slightly breathless, natural human voice, precise lip sync. SHOT 6: one short wordless shout. SHOT 8: two girls' breathy laughter echoing from inside the dark tunnel, off-screen.
+Music: industrial blues, 84 BPM; crowd stamping and pickaxe strikes as the drum, slide guitar, low bass drum, sub-bass impacts; Rin's motif is a 4-note cocky harmonica phrase, down then up. SHOT 1: no music, one low drone. SHOT 2: stamping at 84 BPM, first pulse. SHOT 3: harmonica enters quietly; on "guy" a heavy bass-drum hit and slide guitar enter. SHOT 4: build, the body hitting salt on the strongest hit so far. SHOT 5: pickaxe strikes hidden in the roar on the beat, chain snaps on an accent, riser begins. SHOT 6: near silence about one second, then the Bull hitting salt and a deep sub-bass impact as one hit, the loudest moment. SHOT 7: impact tail and echo, roar returns, music fades, three dry palm slaps. SHOT 8: no music, laughter from the tunnel, chain clink, then the harmonica once (one light note) and a low uneasy tone on the Bull's stare, ending on the last frame.
+Music cuts land on the shot changes and hits land exactly on the key events. Music ducks under every line of dialogue. No generic stock trailer music, no constant wall of sound, no music under the hook, no lyrics, no vocals.
+
+CONTINUITY:
+Salt dust on Rin's skin throughout; blood only on her lip from SHOT 4. Ponytail messier after SHOT 6. Sora: at the table in SHOTS 1-6, in the tunnel arch in SHOT 7, gone in SHOT 8. Box on the table until SHOT 5, then with Sora. Chain intact until SHOT 5, snapped on the table in SHOT 8. Pickaxe on the floor after SHOT 5. Bookmaker at the front-right corner until SHOT 8. Ropes always intact.
+
+ANTI-AI:
+No motion smoothing, no frame interpolation, no beauty filter, no retouching, no waxy, glossy or plastic skin, no airbrushed surfaces, no sharpening halos, no smeared or melting detail in fast motion, no floaty movement, no morphing faces or objects, no oversaturation, no fake glow or bloom, no game or CGI render look, no low resolution or compression blur. Slow motion must look like true high-frame-rate camera capture, never interpolated frames.
+
+NEGATIVE CONSTRAINTS:
+No cartoon look, no extra limbs or fingers, no stiff or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no synthetic TTS voices, no audio desync, no on-screen text or subtitles. Rin never flips, jumps, kicks high or throws the Bull over her head; she only pulls his leg. The Bull never flies through the air from a punch. Sora never crosses the ring, never fights, never becomes a copy of Rin. Rin keeps her black ponytail, cobalt outfit, bare feet. The box stays small and green. No duplicate people, sparks, lens flares or neon, no watermark, no black screen at the end.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Pink-haired schoolgirl and the shadow guardian behind her
 
 > My guardian is always behind me. Seedance 2.5 on @dreamina_ai prompt Create an extremely intense, photorealistic 30-second Korean supernatural action short film…
@@ -3935,146 +4027,6 @@ Negative prompt: distorted faces, changing faces, character morphing, extra limb
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-10-second-cinematic-action-sequence-set-inside-a-gritty-modern-subway-82a998c1a0e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Her Autumn Day in the City
-
-> city said fall in love with fall 🍂 not a bad day at all❤️ Created with Seedance 2.5 on @FishCreativeHQ Prompt: SCENE CONTEXT A 20-year-old East Asian woman spe…
-
-[<img src="https://media.goodcase.ai/cases/b3972f1a8b26.jpg" width="600" alt="Her Autumn Day in the City">](https://goodcase.ai/cases/seedance-a-20-year-old-east-asian-woman-spends-an-autumn-day-moving-through-a-big-city-b085b8a1bb11?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Chaemate_ | **Source:** [Original](https://x.com/Chaemate_/status/2100103235566797039) | **Published:** 2026-09-16 | **Heat:** 73
-
-<details>
-<summary><b>Full prompt (64 lines, click to expand)</b></summary>
-
-```
-SCENE CONTEXT
-A 20-year-old East Asian woman spends an autumn day moving through a big city — leaving her apartment, riding the subway, grabbing coffee from a cart, cutting through a park in falling leaves, browsing a bookstore, catching golden hour on a rooftop, and riding home at night — filmed as a candid, mixed-format day-in-the-city vlog, 30 seconds total.
-
-ACTIVE REFERENCES
-@image1: 20-year-old East Asian woman, soft round face, warm ivory skin, dark brown hair in a loose high bun with face-framing strands, natural dewy makeup, gentle expressive eyes, wearing a wine-burgundy ribbed knit off-shoulder sweater and a small silver flower pendant necklace. 100% matches the reference throughout every shot.
-
-FORMAT MODE
-Timed multishot. HARD CUTs only at the stated seconds; camera does not cut on its own between them. Mixed scene styles — not every shot has dialogue; some are silent candid b-roll.
-
-0.0s–4.0s — HARD CUT
-4.0s–8.0s — HARD CUT
-8.0s–12.0s — HARD CUT
-12.0s–17.0s — HARD CUT
-17.0s–21.0s — HARD CUT
-21.0s–26.0s — HARD CUT
-26.0s–30.0s — end
-
-OPTICS
-Shot 1: 63° wide, POV-adjacent handheld. Shot 2: 47° neutral, static-ish lean. Shot 3: 29° portrait-compression, quick transactional. Shot 4: 18° natural-portrait, slow-mo detail. Shot 5: 29° portrait-compression, candid unaware angle. Shot 6: 47° neutral, two-shot-adjacent solo toast. Shot 7: 18° natural-portrait, close reflective. No drift mid-segment.
-
-CAMERA
-Handheld throughout with natural 1–2cm tremor. Shot 1: phone-height POV-style, walking at 4 km/h. Shot 2: camera rests low against a pole, minimal movement, observational. Shot 3: quick whip from hand to face and back. Shot 4: slowed to half real-time, camera drifts sideways at 1 km/h following falling leaves. Shot 5: camera appears to catch her off-guard, slight delay before she notices it. Shot 6: static-ish, propped, she moves into frame. Shot 7: static through car window glass, reflections passing over her face.
-
-ACTION
-0.0s–4.0s: She steps out of an apartment building onto a leaf-scattered sidewalk, adjusting her bag strap, glancing at her phone, morning light low and warm through bare branches. She looks up at the camera briefly, half-smiles: "Okay — let's do this."
-
-4.0s–8.0s: Inside a subway car, she leans against a pole, earbuds in, watching the platform lights blur past the window, city sounds muffled and rhythmic. No dialogue — just her quiet, unbothered expression, occasional sway with the train's motion.
-
-8.0s–12.0s: At a small street coffee cart, steam rising from the machine, she hands over cash, receives a paper cup, wraps both hands around it immediately for warmth. Brief exchange, she says only: "Thanks, you're the best."
-
-12.0s–17.0s: Slow-motion through a park path thick with falling amber leaves, she tips her head back mid-step and turns once, leaves catching in her hair and sweater, genuine unguarded laugh, no spoken line — just breath and laughter audible.
-
-17.0s–21.0s: Inside a small bookstore, she runs a finger along a shelf, pulls a book halfway out, flips a few pages, unaware of the camera, soft window light across her face, ambient store quiet. No dialogue.
-
-21.0s–26.0s: On a rooftop at golden hour, city skyline hazy behind her, she raises a takeaway coffee cup slightly toward the lens like a small toast, warm low sun rim-lighting her hair, says only: "To days like this."
-
-26.0s–30.0s: Inside a taxi at night, warm amber streetlights sliding across the window glass and over her face in soft passing bands, she rests her head against the seat, tired contented smile, looks toward the lens and says: "Best day, hands down."
-
-PERFORMANCE
-Restrained, natural reactions — no performed excitement. Shots 2 and 5 specifically read as candid/unaware of the camera. Living eyes with catch-light in every close shot, visible breath in shot 1, natural skin and fabric texture throughout.
-
-PHYSICS
-Leaves fall and scatter with real weight and drift, catching briefly in hair and sweater fibers before falling away. Coffee steam rises and dissipates naturally. Streetlight bands move across her face and the window glass with correct parallax as the car moves. Train sway shifts her weight subtly and believably.
-
-LIGHTING
-Shot 1: low warm morning sun through bare branches, soft shadow lines. Shot 2: cool fluorescent subway light with warm practicals flickering past outside. Shot 3: overcast daylight, soft even key. Shot 4: dappled warm sun through park canopy, backlit leaf edges. Shot 5: soft window-diffused daylight, low contrast. Shot 6: warm low-angle golden hour key, strong rim light, soft haze. Shot 7: warm amber sodium streetlight passing bands only, otherwise dark interior.
-
-COLOR GRADE
-Warm autumn palette — amber, rust, and soft gold tones with muted city grays. Warm amber streetlight at night, never neon or saturated colored signage anywhere in frame. No cool-cyan or magenta tint.
-
-WARDROBE
-Wine-burgundy ribbed knit off-shoulder sweater and silver flower pendant necklace, unchanged and clearly visible in every shot. A loosely draped scarf or open coat may sit over it in the subway and taxi shots without covering it.
-
-AUDIO
-Shot 1: quiet street ambience, rustling leaves. Shot 2: muffled train rumble, distant announcement, no dialogue. Shot 3: espresso machine hiss, brief exchange. Shot 4: crunch of leaves, natural laughter, no line. Shot 5: quiet store ambience, page-turning, no dialogue. Shot 6: distant city hum, wind. Shot 7: engine hum, soft radio murmur under her line.
-
-STYLE
-Authentic day-in-the-life vlog cinematography, dreamy 35mm film aesthetic, fine natural grain, realistic autofocus hunting, mix of talking and silent candid shots for a lived-in, unscripted feel.
-
-OUTPUT SETTINGS
-4K, 24fps, 35mm grain, real-time except shot 4 (half real-time slow motion), realistic handheld motion, no neon or saturated signage in the color palette anywhere.
-
-POSITIVE LOCKS
-Same woman's face and build in every shot, matching @image1 exactly. Wine-burgundy sweater and silver necklace stay visible in every shot. Hair stays in the same loose high bun throughout. Cuts only at stated seconds, camera does not cut on its own. Shots 2 and 5 stay dialogue-free and candid. Warm amber tones hold throughout — no neon, no cool-cyan tint anywhere.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-20-year-old-east-asian-woman-spends-an-autumn-day-moving-through-a-big-city-b085b8a1bb11?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Adorable Bunnies Kiss and Hug on a Cozy Sofa
-
-> Made with seedance 2.5 Prompt 👇 Create a cute, heartwarming 9:16 vertical animated video featuring two adorable anthropomorphic baby bunnies sitting side by si…
-
-[<img src="https://media.goodcase.ai/cases/ae82336c097b.jpg" width="600" alt="Adorable Bunnies Kiss and Hug on a Cozy Sofa">](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-71bc731fe900?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2098728793703899603) | **Published:** 2026-09-12 | **Heat:** 73
-
-**Stability:** 89/100
-
-**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 88.5) · [output](https://media.goodcase.ai/retests/seedance-made-with-seedance-2-5-71bc731fe900/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (36 lines, click to expand)</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-Create a cute, heartwarming 9:16 vertical animated video featuring two adorable anthropomorphic baby bunnies sitting side by side on a cozy beige sofa in a warm, elegant living room.
-
-CHARACTERS:
-A fluffy cream-colored bunny wearing a simple blue T-shirt and a small gold necklace with a bunny-shaped pendant.
-A fluffy pastel-pink bunny wearing a delicate gold necklace and a cute pink bow on her head.
-Both bunnies have large expressive brown eyes, soft fluffy fur, tiny noses, chubby cheeks with a natural rosy blush, and charming childlike expressions.
-
-SCENE & ACTION:
-Start with both bunnies sitting on separate sofa cushions, facing each other and exchanging sweet, slightly shy glances. Their expressions gradually become playful and affectionate.
-
-The cream bunny leans closer toward the pink bunny. The pink bunny also moves closer until their noses gently touch, followed by a sweet little kiss. They briefly close their eyes and smile affectionately.
-
-Then show them becoming extra fluffy and excited, with their fur puffing up softly in a cute exaggerated animation. They remain close together, eyes closed, enjoying the affectionate moment.
-
-End with both bunnies happily hugging each other tightly on the sofa, laughing with their eyes closed and mouths open in pure joy. Their little paws wrap around each other naturally, creating a warm, adorable friendship/romantic moment.
-
-VISUAL STYLE:
-Ultra-cute high-end 3D animated film style, soft realistic fluffy fur, detailed facial expressions, expressive eyes, smooth natural character animation, soft rounded anatomy, cinematic depth of field, warm cozy interior, gentle golden lighting, premium Pixar-like quality without copying any specific existing character.
-
-CAMERA:
-Vertical 9:16 composition. Medium two-shot at first, followed by a gentle slow push-in as they move closer. Use subtle camera movement and close-up framing during the kiss and final hug. Keep both characters centered and clearly visible.
-
-LIGHTING & ATMOSPHERE:
-Warm, soft indoor lighting with cozy beige and wooden tones. Elegant home interior in the background with a wooden cabinet, plants, and soft decor. Shallow depth of field, creamy bokeh, soft shadows, polished cinematic rendering.
-
-MOTION:
-Smooth, natural, playful animation with believable bunny movements, subtle ear movements, blinking, facial expressions, gentle body movement, and realistic fluffy fur physics. No sudden camera cuts.
-
-MOOD:
-Sweet, innocent, playful, adorable, affectionate, wholesome and heartwarming.
-
-HIGH QUALITY:
-Photorealistic fur detail combined with stylized 3D animation, cinematic composition, high detail, soft textures, clean rendering, natural motion, professional animated-film quality.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-71bc731fe900?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seedance Thirty-Second Gym Day Vlog
 
@@ -4412,66 +4364,6 @@ An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, d
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Schoolgirl Destroys a Tank Assault with Supernatural Power
-
-> ⚡They came with an army. She came with something darker.💫 Created with Seedance 2.5 Prompt: GLOBAL CONTINUITY: Photorealistic cinematic 16:9. Keep the EXACT sa…
-
-[<img src="https://media.goodcase.ai/cases/e28bdc9038b1.jpg" width="600" alt="Schoolgirl Destroys a Tank Assault with Supernatural Power">](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @itsSaira_1 | **Source:** [Original](https://x.com/itsSaira_1/status/2101205826895827053) | **Published:** 2026-09-19 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (42 lines, click to expand)</b></summary>
-
-```
-GLOBAL CONTINUITY: Photorealistic cinematic 16:9. Keep the EXACT same schoolgirl, identical face, black bob haircut, navy school uniform, red ribbon, blue plaid skirt, same highway, mountains, skyline, lighting and visual style. Every scene must directly continue from the previous scene using the exact previous last frame as the next Start/Reference Frame. No changes in identity, clothing, environment, direction, scale or lighting.
-
-SCENE 1 — 0:00–0:02.5
-Girl stands exactly in the center of a huge highway, facing distant military tanks. Wide cinematic shot, mountains and city skyline behind them.
-
-SCENE 2 — 0:02.5–0:04.5
-The same tanks fire toward the girl. Powerful muzzle flashes, smoke and realistic military details. Camera moves slightly alongside the tanks.
-
-SCENE 3 — 0:04.5–0:07
-Cut to the exact same girl, standing calmly and facing the camera. Slow cinematic push-in toward her face.
-
-SCENE 4 — 0:07–0:09.5
-Multiple tank shells rapidly fly toward and around the girl. She remains completely still. Projectiles must keep their forward direction and never disappear or reverse.
-
-SCENE 5 — 0:09.5–0:11.5
-The girl's eyes glow neon green. She raises one hand and creates powerful green energy around her hand and body.
-
-SCENE 6 — 0:11.5–0:14
-A massive explosion erupts on the highway around the attacking forces. Huge fire, smoke, dust and debris.
-
-SCENE 7 — 0:14–0:16.5
-Low tracking shot of the same military tanks aggressively moving forward. Realistic tracks, armor, weight, dust and smoke.
-
-SCENE 8 — 0:16.5–0:19
-Multiple tanks suddenly rise and float above the highway under a powerful supernatural force. Same environment and daylight.
-
-SCENE 9 — 0:19–0:21.5
-The floating tanks violently explode in mid-air. Large fireballs, smoke, metal fragments and debris fall downward.
-
-SCENE 10 — 0:21.5–0:24
-A gigantic explosion completely fills the center of the highway with fire, smoke and debris. Wide cinematic shot.
-
-SCENE 11 — 0:24–0:26
-Cut back to the EXACT same girl, unchanged and unharmed, standing calmly in the center of the now-empty highway. Slow push-in.
-
-SCENE 12 — 0:26–0:27.5
-Camera moves behind the girl as she calmly walks forward down the highway. End with a wide cinematic shot of her walking toward the distant mountains.
-
-NEGATIVE: No character change, face change, hairstyle change, outfit change, age change, background change, lighting change, weather change, duplicated character, distorted face, deformed hands, extra fingers, disappearing objects, reversed movement, U-turns, camera flips, inconsistent tanks, unrealistic physics, text, subtitles, logos, watermark, UI or continuity errors.
-
-#Ai #darkfantisy #visaul #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualstorytelling #seedance25
-@Flovaai @itsPolloAI
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Synchronized Rotation of Model and Outfit Items
 
 > Korean outfit style board Using GPT Image 2 and Seedance 2.5 Prompt : Create a clean, premium 8-second fashion infographic animation based on the outfit-board l…
@@ -4489,6 +4381,88 @@ Create a clean, premium 8-second fashion infographic animation based on the outf
 ```
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Her Autumn Day in the City
+
+> city said fall in love with fall 🍂 not a bad day at all❤️ Created with Seedance 2.5 on @FishCreativeHQ Prompt: SCENE CONTEXT A 20-year-old East Asian woman spe…
+
+[<img src="https://media.goodcase.ai/cases/b3972f1a8b26.jpg" width="600" alt="Her Autumn Day in the City">](https://goodcase.ai/cases/seedance-a-20-year-old-east-asian-woman-spends-an-autumn-day-moving-through-a-big-city-b085b8a1bb11?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Chaemate_ | **Source:** [Original](https://x.com/Chaemate_/status/2100103235566797039) | **Published:** 2026-09-16 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (64 lines, click to expand)</b></summary>
+
+```
+SCENE CONTEXT
+A 20-year-old East Asian woman spends an autumn day moving through a big city — leaving her apartment, riding the subway, grabbing coffee from a cart, cutting through a park in falling leaves, browsing a bookstore, catching golden hour on a rooftop, and riding home at night — filmed as a candid, mixed-format day-in-the-city vlog, 30 seconds total.
+
+ACTIVE REFERENCES
+@image1: 20-year-old East Asian woman, soft round face, warm ivory skin, dark brown hair in a loose high bun with face-framing strands, natural dewy makeup, gentle expressive eyes, wearing a wine-burgundy ribbed knit off-shoulder sweater and a small silver flower pendant necklace. 100% matches the reference throughout every shot.
+
+FORMAT MODE
+Timed multishot. HARD CUTs only at the stated seconds; camera does not cut on its own between them. Mixed scene styles — not every shot has dialogue; some are silent candid b-roll.
+
+0.0s–4.0s — HARD CUT
+4.0s–8.0s — HARD CUT
+8.0s–12.0s — HARD CUT
+12.0s–17.0s — HARD CUT
+17.0s–21.0s — HARD CUT
+21.0s–26.0s — HARD CUT
+26.0s–30.0s — end
+
+OPTICS
+Shot 1: 63° wide, POV-adjacent handheld. Shot 2: 47° neutral, static-ish lean. Shot 3: 29° portrait-compression, quick transactional. Shot 4: 18° natural-portrait, slow-mo detail. Shot 5: 29° portrait-compression, candid unaware angle. Shot 6: 47° neutral, two-shot-adjacent solo toast. Shot 7: 18° natural-portrait, close reflective. No drift mid-segment.
+
+CAMERA
+Handheld throughout with natural 1–2cm tremor. Shot 1: phone-height POV-style, walking at 4 km/h. Shot 2: camera rests low against a pole, minimal movement, observational. Shot 3: quick whip from hand to face and back. Shot 4: slowed to half real-time, camera drifts sideways at 1 km/h following falling leaves. Shot 5: camera appears to catch her off-guard, slight delay before she notices it. Shot 6: static-ish, propped, she moves into frame. Shot 7: static through car window glass, reflections passing over her face.
+
+ACTION
+0.0s–4.0s: She steps out of an apartment building onto a leaf-scattered sidewalk, adjusting her bag strap, glancing at her phone, morning light low and warm through bare branches. She looks up at the camera briefly, half-smiles: "Okay — let's do this."
+
+4.0s–8.0s: Inside a subway car, she leans against a pole, earbuds in, watching the platform lights blur past the window, city sounds muffled and rhythmic. No dialogue — just her quiet, unbothered expression, occasional sway with the train's motion.
+
+8.0s–12.0s: At a small street coffee cart, steam rising from the machine, she hands over cash, receives a paper cup, wraps both hands around it immediately for warmth. Brief exchange, she says only: "Thanks, you're the best."
+
+12.0s–17.0s: Slow-motion through a park path thick with falling amber leaves, she tips her head back mid-step and turns once, leaves catching in her hair and sweater, genuine unguarded laugh, no spoken line — just breath and laughter audible.
+
+17.0s–21.0s: Inside a small bookstore, she runs a finger along a shelf, pulls a book halfway out, flips a few pages, unaware of the camera, soft window light across her face, ambient store quiet. No dialogue.
+
+21.0s–26.0s: On a rooftop at golden hour, city skyline hazy behind her, she raises a takeaway coffee cup slightly toward the lens like a small toast, warm low sun rim-lighting her hair, says only: "To days like this."
+
+26.0s–30.0s: Inside a taxi at night, warm amber streetlights sliding across the window glass and over her face in soft passing bands, she rests her head against the seat, tired contented smile, looks toward the lens and says: "Best day, hands down."
+
+PERFORMANCE
+Restrained, natural reactions — no performed excitement. Shots 2 and 5 specifically read as candid/unaware of the camera. Living eyes with catch-light in every close shot, visible breath in shot 1, natural skin and fabric texture throughout.
+
+PHYSICS
+Leaves fall and scatter with real weight and drift, catching briefly in hair and sweater fibers before falling away. Coffee steam rises and dissipates naturally. Streetlight bands move across her face and the window glass with correct parallax as the car moves. Train sway shifts her weight subtly and believably.
+
+LIGHTING
+Shot 1: low warm morning sun through bare branches, soft shadow lines. Shot 2: cool fluorescent subway light with warm practicals flickering past outside. Shot 3: overcast daylight, soft even key. Shot 4: dappled warm sun through park canopy, backlit leaf edges. Shot 5: soft window-diffused daylight, low contrast. Shot 6: warm low-angle golden hour key, strong rim light, soft haze. Shot 7: warm amber sodium streetlight passing bands only, otherwise dark interior.
+
+COLOR GRADE
+Warm autumn palette — amber, rust, and soft gold tones with muted city grays. Warm amber streetlight at night, never neon or saturated colored signage anywhere in frame. No cool-cyan or magenta tint.
+
+WARDROBE
+Wine-burgundy ribbed knit off-shoulder sweater and silver flower pendant necklace, unchanged and clearly visible in every shot. A loosely draped scarf or open coat may sit over it in the subway and taxi shots without covering it.
+
+AUDIO
+Shot 1: quiet street ambience, rustling leaves. Shot 2: muffled train rumble, distant announcement, no dialogue. Shot 3: espresso machine hiss, brief exchange. Shot 4: crunch of leaves, natural laughter, no line. Shot 5: quiet store ambience, page-turning, no dialogue. Shot 6: distant city hum, wind. Shot 7: engine hum, soft radio murmur under her line.
+
+STYLE
+Authentic day-in-the-life vlog cinematography, dreamy 35mm film aesthetic, fine natural grain, realistic autofocus hunting, mix of talking and silent candid shots for a lived-in, unscripted feel.
+
+OUTPUT SETTINGS
+4K, 24fps, 35mm grain, real-time except shot 4 (half real-time slow motion), realistic handheld motion, no neon or saturated signage in the color palette anywhere.
+
+POSITIVE LOCKS
+Same woman's face and build in every shot, matching @image1 exactly. Wine-burgundy sweater and silver necklace stay visible in every shot. Hair stays in the same loose high bun throughout. Cuts only at stated seconds, camera does not cut on its own. Shots 2 and 5 stay dialogue-free and candid. Warm amber tones hold throughout — no neon, no cool-cyan tint anywhere.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-20-year-old-east-asian-woman-spends-an-autumn-day-moving-through-a-big-city-b085b8a1bb11?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Slow Autumn Travel Vlog in Kyoto
 
@@ -4521,25 +4495,63 @@ The goal is simple: make it feel like an actual travel vlog someone happened to 
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-photorealistic-30-second-personal-travel-vlog-featuring-the-exact-same-d5ee016defda?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A Woman's Morning Farm Routine in the Korean Countryside
+### Adorable Bunnies Kiss and Hug on a Cozy Sofa
 
-> There’s something special about a morning spent close to nature. Created on Seedance 2.5 Prompt: Create a 30-second photorealistic Korean countryside lifestyle …
+> Made with seedance 2.5 Prompt 👇 Create a cute, heartwarming 9:16 vertical animated video featuring two adorable anthropomorphic baby bunnies sitting side by si…
 
-[<img src="https://media.goodcase.ai/cases/12a504af8dee.jpg" width="600" alt="A Woman's Morning Farm Routine in the Korean Countryside">](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/ae82336c097b.jpg" width="600" alt="Adorable Bunnies Kiss and Hug on a Cozy Sofa">](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-71bc731fe900?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @aiwithaly | **Source:** [Original](https://x.com/aiwithaly/status/2097556131623432569) | **Published:** 2026-09-09 | **Heat:** 72
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2098728793703899603) | **Published:** 2026-09-12 | **Heat:** 72
 
-**Stability:** 70/100
+**Stability:** 89/100
 
-**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 70) · [output](https://media.goodcase.ai/retests/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66/video-grok-imagine-20261003-phase1/generated.mp4)
+**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 88.5) · [output](https://media.goodcase.ai/retests/seedance-made-with-seedance-2-5-71bc731fe900/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (36 lines, click to expand)</b></summary>
 
 ```
-Create a 30-second photorealistic Korean countryside lifestyle vlog following a woman through her peaceful morning routine. Show her opening the chicken coop → feeding the chickens → collecting fresh eggs → cleaning the coop → preparing a homemade breakfast → sitting outside and enjoying the quiet farmhouse morning.
+Made with seedance 2.5
 
-Authentic 2026 Korean rural life, natural human movement, realistic chicken behavior, fresh farm-to-table details, morning mist, soft sunlight, natural wind and environmental sounds, and documentary-style handheld cinematography. No background music, subtitles, logos or watermark.
+Prompt 👇 
+Create a cute, heartwarming 9:16 vertical animated video featuring two adorable anthropomorphic baby bunnies sitting side by side on a cozy beige sofa in a warm, elegant living room.
+
+CHARACTERS:
+A fluffy cream-colored bunny wearing a simple blue T-shirt and a small gold necklace with a bunny-shaped pendant.
+A fluffy pastel-pink bunny wearing a delicate gold necklace and a cute pink bow on her head.
+Both bunnies have large expressive brown eyes, soft fluffy fur, tiny noses, chubby cheeks with a natural rosy blush, and charming childlike expressions.
+
+SCENE & ACTION:
+Start with both bunnies sitting on separate sofa cushions, facing each other and exchanging sweet, slightly shy glances. Their expressions gradually become playful and affectionate.
+
+The cream bunny leans closer toward the pink bunny. The pink bunny also moves closer until their noses gently touch, followed by a sweet little kiss. They briefly close their eyes and smile affectionately.
+
+Then show them becoming extra fluffy and excited, with their fur puffing up softly in a cute exaggerated animation. They remain close together, eyes closed, enjoying the affectionate moment.
+
+End with both bunnies happily hugging each other tightly on the sofa, laughing with their eyes closed and mouths open in pure joy. Their little paws wrap around each other naturally, creating a warm, adorable friendship/romantic moment.
+
+VISUAL STYLE:
+Ultra-cute high-end 3D animated film style, soft realistic fluffy fur, detailed facial expressions, expressive eyes, smooth natural character animation, soft rounded anatomy, cinematic depth of field, warm cozy interior, gentle golden lighting, premium Pixar-like quality without copying any specific existing character.
+
+CAMERA:
+Vertical 9:16 composition. Medium two-shot at first, followed by a gentle slow push-in as they move closer. Use subtle camera movement and close-up framing during the kiss and final hug. Keep both characters centered and clearly visible.
+
+LIGHTING & ATMOSPHERE:
+Warm, soft indoor lighting with cozy beige and wooden tones. Elegant home interior in the background with a wooden cabinet, plants, and soft decor. Shallow depth of field, creamy bokeh, soft shadows, polished cinematic rendering.
+
+MOTION:
+Smooth, natural, playful animation with believable bunny movements, subtle ear movements, blinking, facial expressions, gentle body movement, and realistic fluffy fur physics. No sudden camera cuts.
+
+MOOD:
+Sweet, innocent, playful, adorable, affectionate, wholesome and heartwarming.
+
+HIGH QUALITY:
+Photorealistic fur detail combined with stylized 3D animation, cinematic composition, high detail, soft textures, clean rendering, natural motion, professional animated-film quality.
 ```
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-71bc731fe900?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Survival Run Through a Collapsing Kuala Lumpur
 
@@ -4786,6 +4798,66 @@ Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set i
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Schoolgirl Destroys a Tank Assault with Supernatural Power
+
+> ⚡They came with an army. She came with something darker.💫 Created with Seedance 2.5 Prompt: GLOBAL CONTINUITY: Photorealistic cinematic 16:9. Keep the EXACT sa…
+
+[<img src="https://media.goodcase.ai/cases/e28bdc9038b1.jpg" width="600" alt="Schoolgirl Destroys a Tank Assault with Supernatural Power">](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @itsSaira_1 | **Source:** [Original](https://x.com/itsSaira_1/status/2101205826895827053) | **Published:** 2026-09-19 | **Heat:** 71
+
+<details>
+<summary><b>Full prompt (42 lines, click to expand)</b></summary>
+
+```
+GLOBAL CONTINUITY: Photorealistic cinematic 16:9. Keep the EXACT same schoolgirl, identical face, black bob haircut, navy school uniform, red ribbon, blue plaid skirt, same highway, mountains, skyline, lighting and visual style. Every scene must directly continue from the previous scene using the exact previous last frame as the next Start/Reference Frame. No changes in identity, clothing, environment, direction, scale or lighting.
+
+SCENE 1 — 0:00–0:02.5
+Girl stands exactly in the center of a huge highway, facing distant military tanks. Wide cinematic shot, mountains and city skyline behind them.
+
+SCENE 2 — 0:02.5–0:04.5
+The same tanks fire toward the girl. Powerful muzzle flashes, smoke and realistic military details. Camera moves slightly alongside the tanks.
+
+SCENE 3 — 0:04.5–0:07
+Cut to the exact same girl, standing calmly and facing the camera. Slow cinematic push-in toward her face.
+
+SCENE 4 — 0:07–0:09.5
+Multiple tank shells rapidly fly toward and around the girl. She remains completely still. Projectiles must keep their forward direction and never disappear or reverse.
+
+SCENE 5 — 0:09.5–0:11.5
+The girl's eyes glow neon green. She raises one hand and creates powerful green energy around her hand and body.
+
+SCENE 6 — 0:11.5–0:14
+A massive explosion erupts on the highway around the attacking forces. Huge fire, smoke, dust and debris.
+
+SCENE 7 — 0:14–0:16.5
+Low tracking shot of the same military tanks aggressively moving forward. Realistic tracks, armor, weight, dust and smoke.
+
+SCENE 8 — 0:16.5–0:19
+Multiple tanks suddenly rise and float above the highway under a powerful supernatural force. Same environment and daylight.
+
+SCENE 9 — 0:19–0:21.5
+The floating tanks violently explode in mid-air. Large fireballs, smoke, metal fragments and debris fall downward.
+
+SCENE 10 — 0:21.5–0:24
+A gigantic explosion completely fills the center of the highway with fire, smoke and debris. Wide cinematic shot.
+
+SCENE 11 — 0:24–0:26
+Cut back to the EXACT same girl, unchanged and unharmed, standing calmly in the center of the now-empty highway. Slow push-in.
+
+SCENE 12 — 0:26–0:27.5
+Camera moves behind the girl as she calmly walks forward down the highway. End with a wide cinematic shot of her walking toward the distant mountains.
+
+NEGATIVE: No character change, face change, hairstyle change, outfit change, age change, background change, lighting change, weather change, duplicated character, distorted face, deformed hands, extra fingers, disappearing objects, reversed movement, U-turns, camera flips, inconsistent tanks, unrealistic physics, text, subtitles, logos, watermark, UI or continuity errors.
+
+#Ai #darkfantisy #visaul #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualstorytelling #seedance25
+@Flovaai @itsPolloAI
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A Korean Woman’s 30-Second Taiwan Travel Vlog
 
 > Seedance 2.5 on @DomoAI_ Prompt AN EXCITING TAIWAN TRAVEL VLOG — 30 SEC MUSIC CUT SUBJECT: one fictional adult Korean woman in her early twenties, with large ro…
@@ -4853,6 +4925,26 @@ FINALLY: skin and movement should look like real travel footage, not AI-generate
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-seedance-2-5-on-95624dd6486e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A Woman's Morning Farm Routine in the Korean Countryside
+
+> There’s something special about a morning spent close to nature. Created on Seedance 2.5 Prompt: Create a 30-second photorealistic Korean countryside lifestyle …
+
+[<img src="https://media.goodcase.ai/cases/12a504af8dee.jpg" width="600" alt="A Woman's Morning Farm Routine in the Korean Countryside">](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @aiwithaly | **Source:** [Original](https://x.com/aiwithaly/status/2097556131623432569) | **Published:** 2026-09-09 | **Heat:** 71
+
+**Stability:** 70/100
+
+**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 70) · [output](https://media.goodcase.ai/retests/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66/video-grok-imagine-20261003-phase1/generated.mp4)
+
+```
+Create a 30-second photorealistic Korean countryside lifestyle vlog following a woman through her peaceful morning routine. Show her opening the chicken coop → feeding the chickens → collecting fresh eggs → cleaning the coop → preparing a homemade breakfast → sitting outside and enjoying the quiet farmhouse morning.
+
+Authentic 2026 Korean rural life, natural human movement, realistic chicken behavior, fresh farm-to-table details, morning mist, soft sunlight, natural wind and environmental sounds, and documentary-style handheld cinematography. No background music, subtitles, logos or watermark.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-korean-countryside-lifestyle-vlog-following-a-bfe06d409d66?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seaside Walk Turned Wholesome Korean Vlog
 
@@ -5169,96 +5261,6 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-winter-jacket-commercial-closely-following-the-or-580ff177e350?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A pregnant couple imagine their baby winning a Formula 1 race
-
-> Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated Pixar-style comedy short film in vertical 9:16 format. Scene 1: A beautiful pregnan…
-
-[<img src="https://media.goodcase.ai/cases/0b61db923e30.jpg" width="600" alt="A pregnant couple imagine their baby winning a Formula 1 race">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2ff9862a313d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2120119829294461389) | **Published:** 2026-11-10 | **Heat:** 70
-
-<details>
-<summary><b>Full prompt (18 lines, click to expand)</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-Create a high-quality cinematic 3D animated Pixar-style comedy short film in vertical 9:16 format.
-
-Scene 1: A beautiful pregnant woman with long, wavy dark brown hair, big expressive blue eyes, wearing a purple and white striped dress, sits comfortably in the passenger seat of a modern car. Her husband, a handsome young man with curly dark hair, wearing a white striped shirt, is driving. The woman gently rests both hands on her pregnant belly and smiles.
-
-Scene 2: Transition into a magical fantasy visualization inside the mother's womb. Reveal a spectacular miniature Formula 1 racing circuit surrounded by glowing orange and red organic tunnels, sparkling particles, dramatic lighting, and winding race tracks.
-
-Scene 3: A cute chubby baby with big blue eyes, wearing a professional red racing suit and a red racing helmet, drives a miniature red Formula 1 Ferrari-style go-kart numbered 1. Show exciting high-speed racing, sharp turns, realistic tire movement, cinematic camera tracking, and dynamic motion blur.
-
-Scene 4: The adorable baby crosses the finish line and wins the race. The baby happily raises a golden trophy while sitting in the red racing car. A checkered racing flag waves in the background, with celebratory lights and confetti.
-
-Scene 5: Cut back to the car interior. The pregnant woman and her husband look at each other and laugh joyfully, sharing a sweet romantic moment while gently touching her belly.
-
-Visual Style: Premium Pixar-inspired 3D animation, adorable character design, expressive facial emotions, ultra-detailed environments, cinematic lighting, smooth animation, vibrant colors, realistic fabric textures, consistent characters throughout all scenes, professional camera movements, high-quality rendering, funny and heartwarming storytelling.
-
-Format: 9:16 vertical, approximately 20–22 seconds, no dialogue, no subtitles, no watermark.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2ff9862a313d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Two Samurai Duel at a Floating Temple Beneath the Full Moon
-
-> From imagination to cinematic anime action. Explore stunning character animation, dynamic sword combat and spectacular VFX with Seedance 2.5 on @WizstarAI. #Wiz…
-
-[<img src="https://media.goodcase.ai/cases/360f933d9283.jpg" width="600" alt="Two Samurai Duel at a Floating Temple Beneath the Full Moon">](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2117623327179280408) | **Published:** 2026-11-03 | **Heat:** 70
-
-<details>
-<summary><b>Full prompt (36 lines, click to expand)</b></summary>
-
-```
-THE LAST BLADE — EPIC ANIME SWORD BATTLE
-
-Duration: Exactly 30 seconds | 16:9 | Premium cinematic anime | 60 FPS target.
-
-REFERENCES:
-@image1 = Protagonist. Preserve exact recognizable face, curly brown hair, beard and body proportions in anime style. Outfit: black samurai coat, silver dragon shoulder armor, charcoal kimono, crimson waist sash, black trousers and armored boots. Weapon: Kurogane, a silver katana with blue energy.
-
-@image2 = Akuma, the Void Emperor. Tall muscular supernatural samurai, pale grey skin, glowing violet eyes, long silver hair, black obsidian armor, crimson cape and purple-energy katana named Void Reaver.
-
-@image3 = Sky Temple of Eternal Moon. Floating Japanese temple, circular cracked stone battlefield, cherry blossoms, golden lanterns, waterfalls, floating mountains and enormous full moon.
-
-TIMELINE:
-
-00:00–00:03: Epic wide reveal of the moonlit temple. Both warriors face each other, swords ready. Camera slowly pushes forward.
-
-00:03–00:06: Both dash forward. Horizontal slash, diagonal counter and overhead block. Swords collide, releasing blue and purple energy explosions.
-
-00:06–00:09: Akuma performs five rapid sword attacks. Protagonist blocks, dodges and slides underneath the final strike. Sparks fly.
-
-00:09–00:12: Protagonist activates blue dragon energy and performs three spinning katana cuts, forcing Akuma backward.
-
-00:12–00:15: Akuma unleashes a massive purple crescent energy slash that tears through the stone battlefield. Protagonist blocks defensively.
-
-00:15–00:18: Intense multi-angle sword duel. Protagonist performs sliding attacks, spinning slashes and an aerial backflip while Akuma counters aggressively.
-
-00:18–00:21: Akuma delivers a devastating overhead strike. Protagonist blocks as the platform cracks and a purple shockwave spreads.
-
-00:21–00:24: Protagonist activates his ultimate blue dragon technique, deflects Akuma's sword and unleashes three lightning-fast strikes followed by a gigantic dragon-shaped energy wave.
-
-00:24–00:27: Akuma's sword flies away. His purple energy disappears and he falls defeated. Protagonist lands victoriously. No gore.
-
-00:27–00:30: Epic final wide shot. Protagonist sheathes his glowing katana beneath the full moon. Cherry blossoms swirl as the camera rises to reveal the floating temple.
-
-AUDIO: Epic Japanese orchestral music, shakuhachi flute, taiko drums, metallic sword clashes, blade whooshes, magical explosions and synchronized impact sounds.
-
-FINAL RULES: Exactly 30 seconds, continuous anime sequence, fluid sakuga animation, spectacular blue and violet VFX, dynamic cinematic camera angles, consistent character identity, costumes, weapons and location. Protagonist MUST win. No photorealism, dialogue, subtitles or watermarks.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · **Part 3** · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)

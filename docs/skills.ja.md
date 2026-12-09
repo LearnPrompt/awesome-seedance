@@ -16,14 +16,14 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 123 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 114 | 9 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 124 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 116 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 74 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 72 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 69 | 1 |
-| [Animation style and character consistency](#animation-style-consistency) | 63 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 73 | 2 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 70 | 1 |
+| [Animation style and character consistency](#animation-style-consistency) | 64 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 52 | 0 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
@@ -31,7 +31,7 @@
 | [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
 | [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
-| [3D cartoon character short](#3d-cartoon-character-short) | 32 | 1 |
+| [3D cartoon character short](#3d-cartoon-character-short) | 33 | 1 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
@@ -44,7 +44,7 @@
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-84 人のクリエイターによる 123 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+85 人のクリエイターによる 124 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-70 人のクリエイターによる 114 ケース · クリエイターメソッド 9 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+72 人のクリエイターによる 116 ケース · クリエイターメソッド 9 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
@@ -167,7 +167,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-38 人のクリエイターによる 72 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+39 人のクリエイターによる 73 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 34 件を再テスト、31 件が合格
 
@@ -186,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-58 人のクリエイターによる 69 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+59 人のクリエイターによる 70 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 17 件を再テスト、14 件が合格
 
@@ -204,7 +204,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-50 人のクリエイターによる 63 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+51 人のクリエイターによる 64 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 38 件を再テスト、34 件が合格
 
@@ -345,7 +345,7 @@ npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
 
 > One appealing character carries the clip: a parts-list design lock, a measurable render look, and one action goal per timeline block.
 
-20 人のクリエイターによる 32 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/3d-cartoon-character-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+21 人のクリエイターによる 33 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/3d-cartoon-character-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 21 件を再テスト、19 件が合格
 

@@ -196,7 +196,7 @@ One continuous helicopter perspective, strong amateur-news authenticity, same ri
 
 ## E7 · Black Sedan Chase and Gunfire at Sunset
 
-- Seedance 2.5 · creator: @Xaroon_x · heat: 65
+- Seedance 2.5 · creator: @Xaroon_x · heat: 64
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-hero-exact-character-from-same-face-hair-build-clothing-i-4fc9b091c2ab) · [finished media](https://media.goodcase.ai/cases/75e713901ea3.mp4) · [poster](https://media.goodcase.ai/cases/6170bf3f7274.jpg) · [original source](https://x.com/Xaroon_x/status/2107838928992489968)
 - Summary: Action 🔥 Fast cars, cinematic shots, and intense action. All brought to life with Seedance 2.5. Exploring the next level of AI video generation with @ImagineAr…
 
@@ -240,7 +240,7 @@ STYLE:** Hollywood blockbuster action. Photorealistic live-action, anamorphic AR
 
 ## E8 · Post-Apocalyptic Desert Buggy Air Battle
 
-- Seedance 2.0 · creator: @Zyrellix · heat: 64 · stability: 81
+- Seedance 2.0 · creator: @Zyrellix · heat: 63 · stability: 81
 - Evidence: [GoodCase](https://goodcase.ai/cases/zyrellix-seedance-ai-b7efa04a2c13) · [finished media](https://media.goodcase.ai/media/video/zyrellix-seedance-ai-b7efa04a2c13.mp4) · [poster](https://media.goodcase.ai/media/poster/zyrellix-seedance-ai-b7efa04a2c13.jpg) · [original source](https://x.com/Zyrellix/status/2092438692820295703)
 - Summary: Post apocalyptic chaos at full speed A rocket powered dune buggy explosive dogfights and insane cinematic action straigh
 

@@ -1,8 +1,8 @@
 # Seedance 2.0 — 全量案例（第 4/4 页）
 
-Seedance 2.0 全部 313 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.0 全部 315 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 291–313 条，共 313 条。
+本页：第 293–315 条，共 315 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-0-part-1.zh.md) · [Part 2](./gallery-seedance-2-0-part-2.zh.md) · [Part 3](./gallery-seedance-2-0-part-3.zh.md) · **Part 4**
 
