@@ -59,9 +59,49 @@ Ultra-low ground camera on a wet path between cattails: WOLF (tyre still around 
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E3 · Toddler Opens Doors to Learn Letters and Words
+## E3 · A girl buys a Christmas snow globe and the seller's shop thrives
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 97
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 96
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vert…
+
+```text
+Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vertical 9:16 format.
+
+Scene 1 – A Little Girl's Discovery:
+A cute little toddler girl with enormous expressive brown eyes, rosy cheeks, dark brown hair styled in two small buns with pink bows, wearing a pink knitted cardigan, white blouse, pink shorts, white socks, brown shoes, and a tiny cream-colored handbag, walks with her stylish parents through a snowy European Christmas street. Her parents are elegantly dressed, and the little girl notices something interesting.
+
+Scene 2 – The Lonely Snow Globe Seller:
+Cut to a chubby, middle-aged snow globe seller sitting sadly beside a cardboard box outside his small shop. He has a bald head with a little tuft of gray hair, thick eyebrows, rosy cheeks, a large nose, a chunky cream knitted sweater, a blue scarf, brown trousers, and brown shoes. He looks lonely and disappointed because nobody is buying his snow globes.
+
+Scene 3 – A Magical Connection:
+The little girl approaches the seller with curiosity. He opens his box and reveals beautiful Christmas snow globes featuring tiny red houses covered in white snow, surrounded by sparkling floating snowflakes. The little girl becomes fascinated and points excitedly at one of them. Show emotional close-ups of her amazed facial expression and the seller's gentle reaction.
+
+Scene 4 – The Christmas Snow Globes:
+The seller carefully arranges several beautiful snow globes in front of the little girl. Her mother watches with a warm smile. The little girl holds one snow globe with both hands and looks at the tiny snowy house inside. The seller begins to smile as he sees her happiness.
+
+Scene 5 – A New Beginning:
+Transition to a cozy Christmas market stall at night. Warm golden lights illuminate the wooden shop, decorated with Christmas garlands, red ribbons, and glowing fairy lights. Rows of beautiful snow globes fill the shelves. The once-lonely seller now proudly displays his products as happy customers purchase them.
+
+Scene 6 – The Successful Shopkeeper:
+Show the seller inside a beautiful snow globe shop, wearing a light blue shirt. Many identical Christmas snow globes are displayed neatly on the counter and shelves. The little girl and her family return to visit him. The seller warmly welcomes the little girl and smiles at her.
+
+Scene 7 – A Heartwarming Purchase:
+The seller gently accepts money from the little girl and gives her a beautiful Christmas snow globe. She opens her tiny cream handbag, carefully takes out her money, and receives the snow globe with excitement. Show a close-up of their hands exchanging the money and the magical snow globe.
+
+Final Scene – Christmas Magic:
+End with an extreme close-up of the beautiful snow globe in the little girl's hands. Inside is a charming little red Christmas house with a snow-covered roof, tiny glowing windows, and magical white snowflakes gently swirling around it. Warm golden reflections sparkle across the glass.
+
+Visual Style: Premium 3D animated movie quality, adorable character designs, expressive facial animations, realistic knitted fabric textures, detailed environments, cinematic lighting, beautiful depth of field, smooth natural character movements, emotional storytelling, warm Christmas atmosphere, magical snowfall, and consistent character appearances throughout every scene.
+
+Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close-ups, detailed product
+
+[… truncated, full prompt on the goodcase.ai page]
+```
+
+## E4 · Toddler Opens Doors to Learn Letters and Words
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 96
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-73b10f69e32a) · [finished media](https://media.goodcase.ai/cases/a5c7b401dc7a.mp4) · [poster](https://media.goodcase.ai/cases/88ca30c0568f.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2104764823091490851)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality vertical 9:16 3D animated educational kids video in a bright, colorful, cute nursery-rhyme style. Main ch…
 
@@ -116,46 +156,6 @@ Final scene:
 Show a cute fluffy hamster waving goodbye to the camera in a bright pastel background. Add cheerful text:
 “Bye-Bye 👋”
 and a colorful
-
-[… truncated, full prompt on the goodcase.ai page]
-```
-
-## E4 · A girl buys a Christmas snow globe and the seller's shop thrives
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 96
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vert…
-
-```text
-Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired cinematic style, vertical 9:16 format.
-
-Scene 1 – A Little Girl's Discovery:
-A cute little toddler girl with enormous expressive brown eyes, rosy cheeks, dark brown hair styled in two small buns with pink bows, wearing a pink knitted cardigan, white blouse, pink shorts, white socks, brown shoes, and a tiny cream-colored handbag, walks with her stylish parents through a snowy European Christmas street. Her parents are elegantly dressed, and the little girl notices something interesting.
-
-Scene 2 – The Lonely Snow Globe Seller:
-Cut to a chubby, middle-aged snow globe seller sitting sadly beside a cardboard box outside his small shop. He has a bald head with a little tuft of gray hair, thick eyebrows, rosy cheeks, a large nose, a chunky cream knitted sweater, a blue scarf, brown trousers, and brown shoes. He looks lonely and disappointed because nobody is buying his snow globes.
-
-Scene 3 – A Magical Connection:
-The little girl approaches the seller with curiosity. He opens his box and reveals beautiful Christmas snow globes featuring tiny red houses covered in white snow, surrounded by sparkling floating snowflakes. The little girl becomes fascinated and points excitedly at one of them. Show emotional close-ups of her amazed facial expression and the seller's gentle reaction.
-
-Scene 4 – The Christmas Snow Globes:
-The seller carefully arranges several beautiful snow globes in front of the little girl. Her mother watches with a warm smile. The little girl holds one snow globe with both hands and looks at the tiny snowy house inside. The seller begins to smile as he sees her happiness.
-
-Scene 5 – A New Beginning:
-Transition to a cozy Christmas market stall at night. Warm golden lights illuminate the wooden shop, decorated with Christmas garlands, red ribbons, and glowing fairy lights. Rows of beautiful snow globes fill the shelves. The once-lonely seller now proudly displays his products as happy customers purchase them.
-
-Scene 6 – The Successful Shopkeeper:
-Show the seller inside a beautiful snow globe shop, wearing a light blue shirt. Many identical Christmas snow globes are displayed neatly on the counter and shelves. The little girl and her family return to visit him. The seller warmly welcomes the little girl and smiles at her.
-
-Scene 7 – A Heartwarming Purchase:
-The seller gently accepts money from the little girl and gives her a beautiful Christmas snow globe. She opens her tiny cream handbag, carefully takes out her money, and receives the snow globe with excitement. Show a close-up of their hands exchanging the money and the magical snow globe.
-
-Final Scene – Christmas Magic:
-End with an extreme close-up of the beautiful snow globe in the little girl's hands. Inside is a charming little red Christmas house with a snow-covered roof, tiny glowing windows, and magical white snowflakes gently swirling around it. Warm golden reflections sparkle across the glass.
-
-Visual Style: Premium 3D animated movie quality, adorable character designs, expressive facial animations, realistic knitted fabric textures, detailed environments, cinematic lighting, beautiful depth of field, smooth natural character movements, emotional storytelling, warm Christmas atmosphere, magical snowfall, and consistent character appearances throughout every scene.
-
-Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close-ups, detailed product
 
 [… truncated, full prompt on the goodcase.ai page]
 ```

@@ -86,7 +86,7 @@ Negative: No cartoon, anime, plastic CGI textures, rubbery movement, extra chara
 
 ## E4 · Motorcycle Racing Through a Mountain Road
 
-- Seedance 2.0 · creator: @Just_sharon7 · heat: 71 · stability: 78
+- Seedance 2.0 · creator: @Just_sharon7 · heat: 70 · stability: 78
 - Evidence: [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-f5af358d1f88) · [finished media](https://media.goodcase.ai/cases/e74284637136.mp4) · [poster](https://media.goodcase.ai/cases/d2b34cc66de6.jpg) · [original source](https://x.com/Just_sharon7/status/2091546827212636576)
 - Summary: How cinematic can pure motorcycle speed actually become on-screen? GPT Image 2 + Seedance 2.0 on @FishCreativeHQ prompt
 
@@ -151,7 +151,7 @@ Camera pulls higher still, showing the bike as a small red shape on the winding 
 
 ## E5 · White Supercar Soars Across Seoul’s River and Lands on a Rooftop
 
-- Seedance 2.5 · creator: @aiwithaayat · heat: 70
+- Seedance 2.5 · creator: @aiwithaayat · heat: 69
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-created-a-video-30-second-featuring-a-futuristic-white-supercar-driving-throu-f4b0d3637ef0) · [finished media](https://media.goodcase.ai/cases/7dc3776da6dc.mp4) · [poster](https://media.goodcase.ai/cases/9c32b67ed90d.jpg) · [original source](https://x.com/aiwithaayat/status/2112025080335339907)
 - Summary: A futuristic supercar, a fearless driver, and an unbelievable ride through the city. When luxury meets imagination, anything becomes possible. Created on seedan…
 
@@ -161,7 +161,7 @@ Created a video, 30 second, featuring a futuristic white supercar driving throug
 
 ## E6 · Helicopter Tracks a Motocross Stunt Rider Through Los Angeles
 
-- Seedance 2.5 · creator: @CharaspowerAI · heat: 66
+- Seedance 2.5 · creator: @CharaspowerAI · heat: 65
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-perfect-ai-cinematography-is-overrated-26e640ef7c4f) · [finished media](https://media.goodcase.ai/cases/22fa18ce284e.mp4) · [poster](https://media.goodcase.ai/cases/68b308e11fb0.jpg) · [original source](https://x.com/CharaspowerAI/status/2111517673276240251)
 - Summary: Perfect AI cinematography is overrated. Sometimes you need shaky tracking, missed framing, ugly zooms and compression artifacts to make something feel REAL. 👀 …
 

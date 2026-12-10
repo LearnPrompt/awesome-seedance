@@ -3,11 +3,11 @@
   "category": "video",
   "counts": {
     "official": 21,
-    "creatorMethods": 51
+    "creatorMethods": 50
   },
   "siteWide": {
     "total": 121,
-    "stable": 51
+    "stable": 50
   },
   "skills": [
     {
@@ -24,7 +24,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 124,
+      "caseCount": 125,
       "creatorCount": 85,
       "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
       "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
@@ -1045,8 +1045,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 74,
-      "creatorCount": 49,
+      "caseCount": 75,
+      "creatorCount": 50,
       "install": "npx skills add LearnPrompt/goodcase --skill product-ad-shot-design",
       "url": "https://goodcase.ai/skills/product-ad-shot-design",
       "cover": "https://media.goodcase.ai/cases/bbddd507c773.jpg",
@@ -1198,8 +1198,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 70,
-      "creatorCount": 59,
+      "caseCount": 73,
+      "creatorCount": 61,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",
       "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
@@ -1248,8 +1248,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 64,
-      "creatorCount": 51,
+      "caseCount": 65,
+      "creatorCount": 52,
       "install": "npx skills add LearnPrompt/goodcase --skill animation-style-consistency",
       "url": "https://goodcase.ai/skills/animation-style-consistency",
       "cover": "https://media.goodcase.ai/cases/34deb8da196d.jpg",
@@ -1326,8 +1326,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 52,
-      "creatorCount": 39,
+      "caseCount": 53,
+      "creatorCount": 40,
       "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait",
       "url": "https://goodcase.ai/skills/fashion-lookbook-portrait",
       "cover": "https://media.goodcase.ai/media/poster/aiwithnatalia-seedance-ai-12c56e79550f.jpg",
@@ -1676,8 +1676,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 33,
-      "creatorCount": 21,
+      "caseCount": 34,
+      "creatorCount": 22,
       "install": "npx skills add LearnPrompt/goodcase --skill 3d-cartoon-character-short",
       "url": "https://goodcase.ai/skills/3d-cartoon-character-short",
       "cover": "https://media.goodcase.ai/media/poster/3d-5cb0f8fdaefb.jpg",
@@ -1685,31 +1685,6 @@
         "status": "stable",
         "tested": 21,
         "passed": 19
-      }
-    },
-    {
-      "slug": "3d-cartoon-character-short-by-18gc2qf",
-      "baseSlug": "3d-cartoon-character-short",
-      "kind": "creator_method",
-      "title": {
-        "en": "Zarnab_with_Ai · 3D cartoon character short",
-        "zh": "Zarnab_with_Ai · 3D 卡通角色短片"
-      },
-      "description": {
-        "en": "A recurring 3d cartoon character short method derived from 8 published cases by Zarnab_with_Ai.",
-        "zh": "从 Zarnab_with_Ai 的 8 个已发布 Case 中归纳出的「3D 卡通角色短片」方法。"
-      },
-      "styleTag": null,
-      "creator": "Zarnab_with_Ai",
-      "caseCount": 8,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill 3d-cartoon-character-short-by-18gc2qf",
-      "url": "https://goodcase.ai/skills/3d-cartoon-character-short-by-18gc2qf",
-      "cover": "https://media.goodcase.ai/media/poster/seedance-made-with-seedance-2-5-4baf2c6b5a8c.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 8,
-        "passed": 8
       }
     },
     {

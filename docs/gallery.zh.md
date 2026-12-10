@@ -1,21 +1,21 @@
 # Awesome Seedance — 画廊总览
 
-全部 1147 条案例（含完整 prompt），按 Seedance 版本分文件、超长分页以保证 GitHub 能渲染。由 data/cases.json 生成，请勿手改。
+全部 1152 条案例（含完整 prompt），按 Seedance 版本分文件、超长分页以保证 GitHub 能渲染。由 data/cases.json 生成，请勿手改。
 
 ← [返回 README](../README_zh.md)
 
 ## 分页
 
-- [Seedance 2.5 · 第 1/10 页](./gallery-seedance-2-5-part-1.zh.md) - 第 1–84 条，共 832 条.
-- [Seedance 2.5 · 第 2/10 页](./gallery-seedance-2-5-part-2.zh.md) - 第 85–165 条，共 832 条.
-- [Seedance 2.5 · 第 3/10 页](./gallery-seedance-2-5-part-3.zh.md) - 第 166–241 条，共 832 条.
-- [Seedance 2.5 · 第 4/10 页](./gallery-seedance-2-5-part-4.zh.md) - 第 242–330 条，共 832 条.
-- [Seedance 2.5 · 第 5/10 页](./gallery-seedance-2-5-part-5.zh.md) - 第 331–420 条，共 832 条.
-- [Seedance 2.5 · 第 6/10 页](./gallery-seedance-2-5-part-6.zh.md) - 第 421–520 条，共 832 条.
-- [Seedance 2.5 · 第 7/10 页](./gallery-seedance-2-5-part-7.zh.md) - 第 521–615 条，共 832 条.
-- [Seedance 2.5 · 第 8/10 页](./gallery-seedance-2-5-part-8.zh.md) - 第 616–715 条，共 832 条.
-- [Seedance 2.5 · 第 9/10 页](./gallery-seedance-2-5-part-9.zh.md) - 第 716–791 条，共 832 条.
-- [Seedance 2.5 · 第 10/10 页](./gallery-seedance-2-5-part-10.zh.md) - 第 792–832 条，共 832 条.
+- [Seedance 2.5 · 第 1/10 页](./gallery-seedance-2-5-part-1.zh.md) - 第 1–84 条，共 837 条.
+- [Seedance 2.5 · 第 2/10 页](./gallery-seedance-2-5-part-2.zh.md) - 第 85–166 条，共 837 条.
+- [Seedance 2.5 · 第 3/10 页](./gallery-seedance-2-5-part-3.zh.md) - 第 167–243 条，共 837 条.
+- [Seedance 2.5 · 第 4/10 页](./gallery-seedance-2-5-part-4.zh.md) - 第 244–332 条，共 837 条.
+- [Seedance 2.5 · 第 5/10 页](./gallery-seedance-2-5-part-5.zh.md) - 第 333–423 条，共 837 条.
+- [Seedance 2.5 · 第 6/10 页](./gallery-seedance-2-5-part-6.zh.md) - 第 424–522 条，共 837 条.
+- [Seedance 2.5 · 第 7/10 页](./gallery-seedance-2-5-part-7.zh.md) - 第 523–617 条，共 837 条.
+- [Seedance 2.5 · 第 8/10 页](./gallery-seedance-2-5-part-8.zh.md) - 第 618–716 条，共 837 条.
+- [Seedance 2.5 · 第 9/10 页](./gallery-seedance-2-5-part-9.zh.md) - 第 717–793 条，共 837 条.
+- [Seedance 2.5 · 第 10/10 页](./gallery-seedance-2-5-part-10.zh.md) - 第 794–837 条，共 837 条.
 - [Seedance 2.0 · 第 1/4 页](./gallery-seedance-2-0-part-1.zh.md) - 第 1–91 条，共 315 条.
 - [Seedance 2.0 · 第 2/4 页](./gallery-seedance-2-0-part-2.zh.md) - 第 92–202 条，共 315 条.
 - [Seedance 2.0 · 第 3/4 页](./gallery-seedance-2-0-part-3.zh.md) - 第 203–292 条，共 315 条.
@@ -33,6 +33,7 @@
 
 全部版本里热度最高的十条；每个链接直达画廊分页里的完整条目。
 
+- [母亲清晨照料幼女直至疲惫](./gallery-seedance-2-5-part-1.zh.md#母亲清晨照料幼女直至疲惫) - Made with seedance 2.5 Prompt 👇 Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter. The story begins…
 - [暴雨中霸王龙把蛋交给挪亚](./gallery-seedance-2-5-part-1.zh.md#暴雨中霸王龙把蛋交给挪亚) - This AI video is an Absolute Masterpiece🔥 Opus 5.5 with Seedance 2.5 is unbelievablev Prompt below:
 - [护肤品自拍口播 UGC 广告](./gallery-seedance-2-5-part-1.zh.md#护肤品自拍口播-ugc-广告) - 用 GPT Image 2 先定死人物形象，再配一张正面产品实拍，交给 Seedance 2.5 出 15 秒竖版自拍口播广告；提示语把四段节拍、口播台词、手持相机质感和标签文字锁死，所以整条片子人脸不漂移、瓶身文字不被模型改写。
 - [复古餐厅时间冻结与倒放](./gallery-seedance-2-5-part-1.zh.md#复古餐厅时间冻结与倒放) - 一份 30 秒的时间冻结加倒放脚本：咖啡打翻的瞬间被锁死，镜头绕悬浮液带走完整圈，再让所有人和物倒回原位，最后一个招手把事故消解掉。
@@ -42,6 +43,5 @@
 - [废墟浅海上女剑士大战骷髅怨灵](./gallery-seedance-2-5-part-1.zh.md#废墟浅海上女剑士大战骷髅怨灵) - This AI video is an Absolute Masterpiece🔥 Made by Fable 5.2 + Seedance 2.5 is unbelievable Prompt below:
 - [首尔地铁反击：女子将挑衅者扔进垃圾桶](./gallery-seedance-2-5-part-1.zh.md#首尔地铁反击女子将挑衅者扔进垃圾桶) - Don't F*** with her Made using Seedance 2.5 on @wavespeed_ai Prompt : Create a live-action cinematic revenge-comedy video set in a Seoul subway station. Use rea…
 - [首尔夏夜 Vlog](./gallery-seedance-2-5-part-1.zh.md#首尔夏夜-vlog) - 一份详尽的脚本式提示词，用于创作一段展现首尔夏夜怀旧家庭录像风格的视频。
-- [双人 K-pop MV 逐镜分镜](./gallery-seedance-2-5-part-1.zh.md#双人-k-pop-mv-逐镜分镜) - 把 30 秒切成十几段两到四秒的镜头，每段写死机位、景别、背景和动作，两个女生用粉发和黑发做外观锚点贯穿全片。值钱的是这套时间码排镜法。
 
 ← [返回 README](../README_zh.md)

@@ -1,21 +1,21 @@
 # Awesome Seedance — Gallery Index
 
-All 1147 cases with full prompts, split per Seedance version and paged so GitHub renders every file. Generated from data/cases.json — do not hand-edit.
+All 1152 cases with full prompts, split per Seedance version and paged so GitHub renders every file. Generated from data/cases.json — do not hand-edit.
 
 ← [Back to README](../README.md)
 
 ## Pages
 
-- [Seedance 2.5 · Part 1/10](./gallery-seedance-2-5-part-1.md) - cases 1–83 of 832.
-- [Seedance 2.5 · Part 2/10](./gallery-seedance-2-5-part-2.md) - cases 84–163 of 832.
-- [Seedance 2.5 · Part 3/10](./gallery-seedance-2-5-part-3.md) - cases 164–239 of 832.
-- [Seedance 2.5 · Part 4/10](./gallery-seedance-2-5-part-4.md) - cases 240–329 of 832.
-- [Seedance 2.5 · Part 5/10](./gallery-seedance-2-5-part-5.md) - cases 330–418 of 832.
-- [Seedance 2.5 · Part 6/10](./gallery-seedance-2-5-part-6.md) - cases 419–517 of 832.
-- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.md) - cases 518–612 of 832.
-- [Seedance 2.5 · Part 8/10](./gallery-seedance-2-5-part-8.md) - cases 613–709 of 832.
-- [Seedance 2.5 · Part 9/10](./gallery-seedance-2-5-part-9.md) - cases 710–787 of 832.
-- [Seedance 2.5 · Part 10/10](./gallery-seedance-2-5-part-10.md) - cases 788–832 of 832.
+- [Seedance 2.5 · Part 1/10](./gallery-seedance-2-5-part-1.md) - cases 1–83 of 837.
+- [Seedance 2.5 · Part 2/10](./gallery-seedance-2-5-part-2.md) - cases 84–165 of 837.
+- [Seedance 2.5 · Part 3/10](./gallery-seedance-2-5-part-3.md) - cases 166–241 of 837.
+- [Seedance 2.5 · Part 4/10](./gallery-seedance-2-5-part-4.md) - cases 242–328 of 837.
+- [Seedance 2.5 · Part 5/10](./gallery-seedance-2-5-part-5.md) - cases 329–418 of 837.
+- [Seedance 2.5 · Part 6/10](./gallery-seedance-2-5-part-6.md) - cases 419–516 of 837.
+- [Seedance 2.5 · Part 7/10](./gallery-seedance-2-5-part-7.md) - cases 517–611 of 837.
+- [Seedance 2.5 · Part 8/10](./gallery-seedance-2-5-part-8.md) - cases 612–711 of 837.
+- [Seedance 2.5 · Part 9/10](./gallery-seedance-2-5-part-9.md) - cases 712–786 of 837.
+- [Seedance 2.5 · Part 10/10](./gallery-seedance-2-5-part-10.md) - cases 787–837 of 837.
 - [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.md) - cases 1–91 of 315.
 - [Seedance 2.0 · Part 2/4](./gallery-seedance-2-0-part-2.md) - cases 92–201 of 315.
 - [Seedance 2.0 · Part 3/4](./gallery-seedance-2-0-part-3.md) - cases 202–288 of 315.
@@ -33,6 +33,7 @@ All 1147 cases with full prompts, split per Seedance version and paged so GitHub
 
 The ten hottest cases across all versions; each link opens the full entry on its gallery page.
 
+- [A mother tends her daughter through a tiring morning](./gallery-seedance-2-5-part-1.md#a-mother-tends-her-daughter-through-a-tiring-morning) - Made with seedance 2.5 Prompt 👇 Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter. The story begins…
 - [In the storm, a T. rex gives its egg to Noah](./gallery-seedance-2-5-part-1.md#in-the-storm-a-t-rex-gives-its-egg-to-noah) - This AI video is an Absolute Masterpiece🔥 Opus 5.5 with Seedance 2.5 is unbelievablev Prompt below:
 - [Selfie-Style Skincare UGC Ad](./gallery-seedance-2-5-part-1.md#selfie-style-skincare-ugc-ad) - GPT Image 2 first fixes the character, a front-facing product photo is added, and Seedance 2.5 then makes a 15-second vertical selfie voiceover ad. The prompt locks the four beats, spoken lines, handheld feel and label text, so the face does not drift and the bottle text stays intact.
 - [Frozen Time and Rewind in a 1950s Diner](./gallery-seedance-2-5-part-1.md#frozen-time-and-rewind-in-a-1950s-diner) - A 30-second Seedance 2.5 script that locks a diner spill at its peak, orbits the suspended coffee ribbons for a full circle, rewinds every person and droplet back to the exact starting positions, then erases the accident with a single casual wave.
@@ -42,6 +43,5 @@ The ten hottest cases across all versions; each link opens the full entry on its
 - [Swordswoman duels a skeletal wraith on a ruined shore](./gallery-seedance-2-5-part-1.md#swordswoman-duels-a-skeletal-wraith-on-a-ruined-shore) - This AI video is an Absolute Masterpiece🔥 Made by Fable 5.2 + Seedance 2.5 is unbelievable Prompt below:
 - [Seoul Subway Revenge: Woman Throws Her Tormentor into a Bin](./gallery-seedance-2-5-part-1.md#seoul-subway-revenge-woman-throws-her-tormentor-into-a-bin) - Don't F*** with her Made using Seedance 2.5 on @wavespeed_ai Prompt : Create a live-action cinematic revenge-comedy video set in a Seoul subway station. Use rea…
 - [Seoul Summer Night Vlog](./gallery-seedance-2-5-part-1.md#seoul-summer-night-vlog) - A thorough scripted prompt for a nostalgic home-video-style clip of a summer night in Seoul.
-- [Two-Idol K-pop MV, Shot by Shot](./gallery-seedance-2-5-part-1.md#two-idol-k-pop-mv-shot-by-shot) - A 30-second K-pop music video cut into a dozen two-to-four-second beats, each pinning down camera distance, backdrop and choreography, with pink hair and black hair used as identity anchors so the two performers stay consistent across every cut.
 
 ← [Back to README](../README.md)
