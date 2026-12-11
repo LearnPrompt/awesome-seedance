@@ -158,7 +158,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 
 ## E3 · Sports-ad montage of sprint, boxing, basketball, and surfing
 
-- Seedance 2.5 · creator: @iam_mian7 · heat: 74
+- Seedance 2.5 · creator: @iam_mian7 · heat: 73
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755) · [finished media](https://media.goodcase.ai/cases/301e359ed019.mp4) · [poster](https://media.goodcase.ai/cases/734b08194857.jpg) · [original source](https://x.com/iam_mian7/status/2125519396420432258)
 - Summary: Put 3 AI models to the same prompt test. Now I'm curious to know which one nailed it. What's your pick ?? 1- Seedance 2.5 2- Minimax 3- Gemini Omni Flash Made w…
 
@@ -288,7 +288,7 @@ Negative prompt: no subtitles, no text, no logos, no watermark, no distorted fac
 
 ## E7 · Elephant Launches Acrobat into Flips and a Horseback Landing
 
-- Seedance 2.5 · creator: @sipteaandcoffee · heat: 56
+- Seedance 2.5 · creator: @sipteaandcoffee · heat: 55
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-i-m-a-flexible-girl-0a4d9719d867) · [finished media](https://media.goodcase.ai/cases/9c865aa2ff52.mp4) · [poster](https://media.goodcase.ai/cases/ec4e8d1301a8.jpg) · [original source](https://x.com/sipteaandcoffee/status/2107060987157524524)
 - Summary: I'm a flexible girl Seedance 2.5 on @TapNow_AI Prompt Create a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience …
 
