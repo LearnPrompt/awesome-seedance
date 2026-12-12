@@ -1,11 +1,11 @@
 {
   "meta": {
-    "exportedAt": "2026-12-11T22:04:30.279Z",
-    "caseCount": 1155,
+    "exportedAt": "2026-12-12T22:02:22.812Z",
+    "caseCount": 1156,
     "sections": [
       {
         "model": "Seedance 2.5",
-        "count": 430
+        "count": 431
       },
       {
         "model": "Seedance 2.0",
@@ -66,8 +66,8 @@
     },
     "retestBatchNote": "Retest runs carry two MiniMax labels on purpose. The 2026-08 batches (runIds video-minimax-h3-768p-20260809-phase1 / -20260811-top-heat) ran on Flova's MiniMax H3 768p; the 2026-09 batches (video-minimax-h3-768p-20260906-phase1 / -20260907-phase1) ran on fal.ai's minimax/h3-max/text-to-video endpoint, which only existed from 2026-09-03. They are different model tiers on different platforms, so the labels are kept distinct rather than merged. The 2026-08 entries show finalScore: null because a later human-review pass overwrote their structured evidence notes with a prose verdict; those rows carry a human-reviewed verdict instead, and the original judge scores remain in the private eval evidence manifest.",
     "i18n": {
-      "titleEnCount": 1138,
-      "summaryEnCount": 1133,
+      "titleEnCount": 1139,
+      "summaryEnCount": 1134,
       "overlayEntries": 133
     }
   },
@@ -2683,6 +2683,34 @@
       }
     },
     {
+      "slug": "seedance-2-5-amateur-vertical-iphone-video-9-16-filmed-at-2am-at-a-miami-hotel-pool-party-c6bf55067855",
+      "title": "夜泳池巨美人鱼红唇当蹦床",
+      "summary": "The line for this ride was 40 minutes. Worth it? Tested Seedance 2.5 on @makeugc. Costs $1 to try it yourself, setup in the replies 👇 Every guy got a different…",
+      "titleEn": "Giant mermaid lips as a nighttime pool-party trampoline",
+      "summaryEn": "The line for this ride was 40 minutes. Worth it? Tested Seedance 2.5 on @makeugc. Costs $1 to try it yourself, setup in the replies 👇 Every guy got a different…",
+      "promptFull": "Amateur vertical iPhone video, 9:16, filmed at 2am at a Miami hotel pool party with the phone's harsh built-in flash, shaky handheld, grainy, slight motion blur, auto-exposure flicker, candid real home video look, not cinematic, no music. The person filming stands in the shallow water at the left edge of the pool, camera close to the giant face. Layout locked for the whole video: a giant mermaid's head and shoulders rise out of the water in the foreground, filling the lower half of the frame; her head is tilted back, face turned up to the night sky, her giant lips pointing upward like a target; only her head and shoulders are ever visible, no tail, no body below the water. Behind her head the lit pool deck where a crowd of real partygoers in swimsuits holding red cups and phones stands and films; behind them palm trees, white lounge chairs and the hotel building with balconies. The men always run and jump from the pool deck behind her head, landing on her upturned lips from above.\n\nRealism: everything looks like real phone footage, not CGI, not cartoon. The giant mermaid's head looks exactly like a real woman's head filmed up close, just enormous: natural human proportions, a real beautiful face, not a 3D model, not a doll, not a statue. Wet skin with real pores, tiny freckles and fine baby hairs at giant scale, water drops running down her face, wet hair stuck to her shoulders, her lips glossy and wet with real lip texture. The men are real people with real weight: they jump, fall and splash with real physics. Real water splashes, real wet footprints on the deck.\n\nThe giant mermaid: a stunningly beautiful glamorous blonde mermaid, her head as big as a small car, long wet platinum-blonde hair with darker roots spread on the water with a real orange starfish stuck in it, bright blue eyes, long fake lashes, a light tan, soft pearly glitter scales on her cheekbones and shoulders, big shell earrings, with hugely overfilled, giant, glossy cherry-red duck lips, so swollen and bouncy that they work like a trampoline. Her lips stay giant and glossy the whole video. Nobody is ever swallowed: no man ever goes inside her mouth beyond his waist.\n\nThe men: different real guys at the party, each clearly different: GUY 1 in plaid swim shorts holding a red cup; GUY 2 big guy in a tank top; GUY 3 skinny guy in neon trunks; then several others; FINAL GUY in a Hawaiian shirt.\n\nImportant: nobody laughs at any point, not the mermaid, not the crowd. The crowd behind reacts the whole time, never in sync: gasping, screaming, filming, pointing, holding their heads, grabbing each other. The giant mermaid is alive every second: blinking, glancing up to follow each jumper, rubbing her lips together, puckering, puffing her cheeks, raising an eyebrow, sighing.\n\n0-2s: first frame, the giant mermaid's upturned face close to the lens, her giant cherry-red lips fully visible, her eyes glancing up toward the deck behind her; GUY 1 with a red cup is already running along the deck toward her, the crowd shouting.\n2-4s: GUY 1 leaps off the deck and lands belly-first on her giant upturned lips; the lips squash down like a trampoline and launch him high into the air, he flies off to the right and lands with a huge splash in the middle of the pool, his red cup spinning through the air; she blinks, surprised, and rubs her lips together.\n4-6.5s: GUY 2 runs and cannonballs onto her lips; this time her lips close around his waist and he gets stuck: his legs and butt in swim shorts stick up out of her lips, legs kicking wildly in the air; her eyes go wide, her cheeks bulge.\n6.5-9s: two friends jump into the water next to her cheek, grab GUY 2's kicking legs and pull hard; with a loud wet POP he shoots out of her lips covered in shiny red lip gloss from the waist up, and all three fall backward into the water with a splash; she smacks her lips, unbothered.\n9-12s: GUY 3 does a backflip off the deck and lands in her lips; she puffs up her cheeks and spits him up and back like a champagne cork, he flies high over the deck and lands in a palm tree behind the crowd, hanging from the leaves; girls on the deck scream and film.\n12-15s: total chaos: several guys jump one after another from different spots on the deck, bouncing off her lips in different directions and splashing into the pool, one bounces off her nose, one lands on her forehead and slides down into the water; once they are all in the water she shakes her giant head like a wet dog and a huge wave of water flies off her hair and drenches the screaming crowd on the deck.\n15-18s: final: FINAL GUY in a Hawaiian shirt dives off the deck toward her; she puckers her giant lips and gives him a huge loud \"MWAH\" kiss in mid-air; he sticks to her lips; she slowly lowers her face toward the camera with him hanging from her lips, legs dangling, his whole face and shirt covered in a giant cherry-red lipstick print, stunned; she looks into the camera and winks, up to the last second.\n\nSound: party chatter, crowd gasps and screams, bare feet slapping on the wet deck, rubbery \"boing\" bounces off her lips, a muffled kicking struggle, a loud wet POP, a champagne-cork spit sound, rustling palm leaves, big splashes, a huge whoosh of water from her hair, a huge wet \"MWAH\" kiss, the filmer's stunned breathing. No laughter. No music. Faces stay sharp and lit by the flash the whole time.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@devgetsit",
+      "sourceUrl": "https://x.com/devgetsit/status/2127416878171562468",
+      "sourcePublishedAt": "2026-11-30T14:58:03+00:00",
+      "heatScore": 79,
+      "weightedInteractions": 581,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/2bcb622d40fc.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/52c01f3b990a.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-amateur-vertical-iphone-video-9-16-filmed-at-2am-at-a-miami-hotel-pool-party-c6bf55067855",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-she-raised-it-in-secret-fed-it-by-hand-968c74bd7401",
       "title": "石屋中少女秘密喂养粉色幼龙",
       "summary": "She raised it in secret, fed it by hand... and now it trusts her completely Dark Fantasy • Forbidden Bond • Hidden Truth Made with Seedance 2.5 Prompt 👇 A cine…",
@@ -2808,34 +2836,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/cb2e0ba38cb6.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/ad22df69d5f7.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/nusaiba0-seedance-2-5-ai-ff285cf3dfa5",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-amateur-vertical-iphone-video-9-16-filmed-at-2am-at-a-miami-hotel-pool-party-c6bf55067855",
-      "title": "夜泳池巨美人鱼红唇当蹦床",
-      "summary": "The line for this ride was 40 minutes. Worth it? Tested Seedance 2.5 on @makeugc. Costs $1 to try it yourself, setup in the replies 👇 Every guy got a different…",
-      "titleEn": "Giant mermaid lips as a nighttime pool-party trampoline",
-      "summaryEn": "The line for this ride was 40 minutes. Worth it? Tested Seedance 2.5 on @makeugc. Costs $1 to try it yourself, setup in the replies 👇 Every guy got a different…",
-      "promptFull": "Amateur vertical iPhone video, 9:16, filmed at 2am at a Miami hotel pool party with the phone's harsh built-in flash, shaky handheld, grainy, slight motion blur, auto-exposure flicker, candid real home video look, not cinematic, no music. The person filming stands in the shallow water at the left edge of the pool, camera close to the giant face. Layout locked for the whole video: a giant mermaid's head and shoulders rise out of the water in the foreground, filling the lower half of the frame; her head is tilted back, face turned up to the night sky, her giant lips pointing upward like a target; only her head and shoulders are ever visible, no tail, no body below the water. Behind her head the lit pool deck where a crowd of real partygoers in swimsuits holding red cups and phones stands and films; behind them palm trees, white lounge chairs and the hotel building with balconies. The men always run and jump from the pool deck behind her head, landing on her upturned lips from above.\n\nRealism: everything looks like real phone footage, not CGI, not cartoon. The giant mermaid's head looks exactly like a real woman's head filmed up close, just enormous: natural human proportions, a real beautiful face, not a 3D model, not a doll, not a statue. Wet skin with real pores, tiny freckles and fine baby hairs at giant scale, water drops running down her face, wet hair stuck to her shoulders, her lips glossy and wet with real lip texture. The men are real people with real weight: they jump, fall and splash with real physics. Real water splashes, real wet footprints on the deck.\n\nThe giant mermaid: a stunningly beautiful glamorous blonde mermaid, her head as big as a small car, long wet platinum-blonde hair with darker roots spread on the water with a real orange starfish stuck in it, bright blue eyes, long fake lashes, a light tan, soft pearly glitter scales on her cheekbones and shoulders, big shell earrings, with hugely overfilled, giant, glossy cherry-red duck lips, so swollen and bouncy that they work like a trampoline. Her lips stay giant and glossy the whole video. Nobody is ever swallowed: no man ever goes inside her mouth beyond his waist.\n\nThe men: different real guys at the party, each clearly different: GUY 1 in plaid swim shorts holding a red cup; GUY 2 big guy in a tank top; GUY 3 skinny guy in neon trunks; then several others; FINAL GUY in a Hawaiian shirt.\n\nImportant: nobody laughs at any point, not the mermaid, not the crowd. The crowd behind reacts the whole time, never in sync: gasping, screaming, filming, pointing, holding their heads, grabbing each other. The giant mermaid is alive every second: blinking, glancing up to follow each jumper, rubbing her lips together, puckering, puffing her cheeks, raising an eyebrow, sighing.\n\n0-2s: first frame, the giant mermaid's upturned face close to the lens, her giant cherry-red lips fully visible, her eyes glancing up toward the deck behind her; GUY 1 with a red cup is already running along the deck toward her, the crowd shouting.\n2-4s: GUY 1 leaps off the deck and lands belly-first on her giant upturned lips; the lips squash down like a trampoline and launch him high into the air, he flies off to the right and lands with a huge splash in the middle of the pool, his red cup spinning through the air; she blinks, surprised, and rubs her lips together.\n4-6.5s: GUY 2 runs and cannonballs onto her lips; this time her lips close around his waist and he gets stuck: his legs and butt in swim shorts stick up out of her lips, legs kicking wildly in the air; her eyes go wide, her cheeks bulge.\n6.5-9s: two friends jump into the water next to her cheek, grab GUY 2's kicking legs and pull hard; with a loud wet POP he shoots out of her lips covered in shiny red lip gloss from the waist up, and all three fall backward into the water with a splash; she smacks her lips, unbothered.\n9-12s: GUY 3 does a backflip off the deck and lands in her lips; she puffs up her cheeks and spits him up and back like a champagne cork, he flies high over the deck and lands in a palm tree behind the crowd, hanging from the leaves; girls on the deck scream and film.\n12-15s: total chaos: several guys jump one after another from different spots on the deck, bouncing off her lips in different directions and splashing into the pool, one bounces off her nose, one lands on her forehead and slides down into the water; once they are all in the water she shakes her giant head like a wet dog and a huge wave of water flies off her hair and drenches the screaming crowd on the deck.\n15-18s: final: FINAL GUY in a Hawaiian shirt dives off the deck toward her; she puckers her giant lips and gives him a huge loud \"MWAH\" kiss in mid-air; he sticks to her lips; she slowly lowers her face toward the camera with him hanging from her lips, legs dangling, his whole face and shirt covered in a giant cherry-red lipstick print, stunned; she looks into the camera and winks, up to the last second.\n\nSound: party chatter, crowd gasps and screams, bare feet slapping on the wet deck, rubbery \"boing\" bounces off her lips, a muffled kicking struggle, a loud wet POP, a champagne-cork spit sound, rustling palm leaves, big splashes, a huge whoosh of water from her hair, a huge wet \"MWAH\" kiss, the filmer's stunned breathing. No laughter. No music. Faces stay sharp and lit by the flash the whole time.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@devgetsit",
-      "sourceUrl": "https://x.com/devgetsit/status/2127416878171562468",
-      "sourcePublishedAt": "2026-11-30T14:58:03+00:00",
-      "heatScore": 78,
-      "weightedInteractions": 581,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/2bcb622d40fc.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/52c01f3b990a.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-amateur-vertical-iphone-video-9-16-filmed-at-2am-at-a-miami-hotel-pool-party-c6bf55067855",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -5357,6 +5357,56 @@
       "retestSummary": null
     },
     {
+      "slug": "first-person-pov-dragon-rider-cinematic",
+      "title": "First-Person POV Dragon Rider Cinematic",
+      "summary": "An epic, photorealistic 8K sequence of riding a crimson-obsidian dragon over emerald cliffs and diving into the ocean with cinematic sound design.",
+      "titleEn": "First-Person POV Dragon Rider Cinematic",
+      "summaryEn": "An epic, photorealistic 8K sequence of riding a crimson-obsidian dragon over emerald cliffs and diving into the ocean with cinematic sound design.",
+      "promptFull": "Create a 30-second vertical 9:16, 24fps, 8K-quality photorealistic live-action fantasy sequence from a first-person rider POV. A massive original obsidian-crimson dragon with individually detailed scales, subtle dark mottling, molten-gold eyes, volcanic-black swept-back horns, blade-like dorsal fins, burgundy-red translucent wings and faint ember-like fissures across its body. Rider wears black leather gloves, dark-green sleeves and weathered leather bracers, holding heavy chain reins from a worn brown studded saddle.\n\nBegin with the dragon calmly breathing on a wet emerald coastal cliff; it slowly turns toward camera and the rider gently pets its neck. Suddenly it lowers its body, launches across the grass and leaps from the cliff. Dive steeply toward the grey-green ocean, deploy huge wings with realistic membrane movement, then skim just above the water with spray hitting the lens. Perform a dramatic high-speed bank around a sea stack, then plunge directly underwater. Brief dark-teal underwater silence with bubbles and faint crimson glow, followed by a powerful eruption through the ocean. Finish with a calm glide above foggy water as the dragon slowly turns and looks toward the rider.\n\nUse physically accurate anatomy, weight, gravity, wing aerodynamics, water physics, scale deformation, wind and environmental interaction. Natural rider-mounted camera movement, realistic motion blur, lens droplets, focus breathing, subtle handheld vibration, cinematic depth of field, soft overcast lighting, HDR, restrained film grain and natural cinematic color grading.\n\nAudio: atmospheric drone → intimate cello → rising orchestral tension → massive launch/flight score → intense percussion during the bank → muffled underwater audio → epic orchestral return during emergence → soft cello/piano ending. Layer detailed ASMR/SFX: dragon breathing, scales, leather, reins, claws scraping soil, wind, wingbeats, water spray, bubbles, ocean impact and a deep natural dragon roar.\n\nMake it indistinguishable from expensive real live-action cinema. No AI look, cartoon, anime, game CGI, plastic textures, fake physics, neon glow, oversaturation, distorted anatomy, extra limbs, text or watermark.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@frametheory058",
+      "sourceUrl": "https://x.com/frametheory058/status/2087007818721423855",
+      "sourcePublishedAt": "2026-08-11T02:46:53+00:00",
+      "heatScore": 66,
+      "weightedInteractions": 509,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/79c3393a23c8.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/464939ccd5ab.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/first-person-pov-dragon-rider-cinematic",
+      "evidenceLevel": "L2",
+      "stabilityScore": 77,
+      "tags": [
+        "Seedance 2.5"
+      ],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/first-person-pov-dragon-rider-cinematic/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 76.9
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/first-person-pov-dragon-rider-cinematic/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 76.9
+        }
+      }
+    },
+    {
       "slug": "seedance-2-5-type-video-prompt-163c0d6987ca",
       "title": "怀表里的微缩城市随时间演化",
       "summary": "Centuries of civilization inside a single pocket watch. Time has never looked this unreal. Created with Seedance 2.5 @ImagineArt_X @imagineart_creo Prompt: { \"t…",
@@ -5543,56 +5593,6 @@
           "testedAt": "2026-09-07T14:53:00.148+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/case-f62d402ccdf6/video-minimax-h3-768p-20260907-phase1/generated.mp4",
           "finalScore": 66.7
-        }
-      }
-    },
-    {
-      "slug": "first-person-pov-dragon-rider-cinematic",
-      "title": "First-Person POV Dragon Rider Cinematic",
-      "summary": "An epic, photorealistic 8K sequence of riding a crimson-obsidian dragon over emerald cliffs and diving into the ocean with cinematic sound design.",
-      "titleEn": "First-Person POV Dragon Rider Cinematic",
-      "summaryEn": "An epic, photorealistic 8K sequence of riding a crimson-obsidian dragon over emerald cliffs and diving into the ocean with cinematic sound design.",
-      "promptFull": "Create a 30-second vertical 9:16, 24fps, 8K-quality photorealistic live-action fantasy sequence from a first-person rider POV. A massive original obsidian-crimson dragon with individually detailed scales, subtle dark mottling, molten-gold eyes, volcanic-black swept-back horns, blade-like dorsal fins, burgundy-red translucent wings and faint ember-like fissures across its body. Rider wears black leather gloves, dark-green sleeves and weathered leather bracers, holding heavy chain reins from a worn brown studded saddle.\n\nBegin with the dragon calmly breathing on a wet emerald coastal cliff; it slowly turns toward camera and the rider gently pets its neck. Suddenly it lowers its body, launches across the grass and leaps from the cliff. Dive steeply toward the grey-green ocean, deploy huge wings with realistic membrane movement, then skim just above the water with spray hitting the lens. Perform a dramatic high-speed bank around a sea stack, then plunge directly underwater. Brief dark-teal underwater silence with bubbles and faint crimson glow, followed by a powerful eruption through the ocean. Finish with a calm glide above foggy water as the dragon slowly turns and looks toward the rider.\n\nUse physically accurate anatomy, weight, gravity, wing aerodynamics, water physics, scale deformation, wind and environmental interaction. Natural rider-mounted camera movement, realistic motion blur, lens droplets, focus breathing, subtle handheld vibration, cinematic depth of field, soft overcast lighting, HDR, restrained film grain and natural cinematic color grading.\n\nAudio: atmospheric drone → intimate cello → rising orchestral tension → massive launch/flight score → intense percussion during the bank → muffled underwater audio → epic orchestral return during emergence → soft cello/piano ending. Layer detailed ASMR/SFX: dragon breathing, scales, leather, reins, claws scraping soil, wind, wingbeats, water spray, bubbles, ocean impact and a deep natural dragon roar.\n\nMake it indistinguishable from expensive real live-action cinema. No AI look, cartoon, anime, game CGI, plastic textures, fake physics, neon glow, oversaturation, distorted anatomy, extra limbs, text or watermark.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@frametheory058",
-      "sourceUrl": "https://x.com/frametheory058/status/2087007818721423855",
-      "sourcePublishedAt": "2026-08-11T02:46:53+00:00",
-      "heatScore": 65,
-      "weightedInteractions": 509,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/79c3393a23c8.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/464939ccd5ab.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/first-person-pov-dragon-rider-cinematic",
-      "evidenceLevel": "L2",
-      "stabilityScore": 77,
-      "tags": [
-        "Seedance 2.5"
-      ],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/first-person-pov-dragon-rider-cinematic/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 76.9
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/first-person-pov-dragon-rider-cinematic/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 76.9
         }
       }
     },
@@ -6069,6 +6069,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-create-a-10-second-ultra-realistic-4k-video-16-9-landscape-60-fps-a9119ed80745",
+      "title": "釜山海边街头的粉衣女孩与恋人互动",
+      "summary": "Cute little moment Create with Seedance 2.5 Prompt: Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark…",
+      "titleEn": "A Woman in Pink Shares Playful Moments with Her Boyfriend in Busan",
+      "summaryEn": "Cute little moment Create with Seedance 2.5 Prompt: Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark…",
+      "promptFull": "Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark-brown hair, soft bangs, almond-shaped brown eyes, and natural skin texture. She wears a pastel pink cardigan, white top, ivory pleated mini skirt, white sneakers, a cream shoulder bag, and a pink hair clip.\n\nScene 1 (0–2.5s): On a sloping coastal street in Busan, she smiles, points at the blue ocean, and invites her boyfriend to follow.\n\nScene 2 (2.5–5s): A yellow-green tourist tram passes behind her. She waves excitedly from the safe sidewalk.\n\nScene 3 (5–7.5s): With the turquoise ocean behind her, she makes a tiny finger heart, then giggles shyly as the camera approaches.\n\nScene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with a cute smile while pointing at the ocean.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@MissDelulu9",
+      "sourceUrl": "https://x.com/MissDelulu9/status/2113151262103621812",
+      "sourcePublishedAt": "2026-10-22T06:11:35+00:00",
+      "heatScore": 63,
+      "weightedInteractions": 435,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/b8a9c2bfbfbe.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/ee7a1d2c9d5b.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-10-second-ultra-realistic-4k-video-16-9-landscape-60-fps-a9119ed80745",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-create-a-beautiful-ultra-realistic-3d-animated-cinematic-video-in-a-warm-cozy-483414be2552",
       "title": "姐姐上学离开，宝宝从落泪到重逢相拥",
       "summary": "Made with seedance 2.5 Prompt 👇 Create a beautiful, ultra-realistic 3D animated cinematic video in a warm, cozy family living room. A cute little girl with big…",
@@ -6172,34 +6200,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/9b21e716e161.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/dc4c6a951e12.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-a-cinematic-fashion-editorial-still-of-a-striking-woman-standing-confidently-in-3cec3587e301",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-create-a-10-second-ultra-realistic-4k-video-16-9-landscape-60-fps-a9119ed80745",
-      "title": "釜山海边街头的粉衣女孩与恋人互动",
-      "summary": "Cute little moment Create with Seedance 2.5 Prompt: Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark…",
-      "titleEn": "A Woman in Pink Shares Playful Moments with Her Boyfriend in Busan",
-      "summaryEn": "Cute little moment Create with Seedance 2.5 Prompt: Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark…",
-      "promptFull": "Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark-brown hair, soft bangs, almond-shaped brown eyes, and natural skin texture. She wears a pastel pink cardigan, white top, ivory pleated mini skirt, white sneakers, a cream shoulder bag, and a pink hair clip.\n\nScene 1 (0–2.5s): On a sloping coastal street in Busan, she smiles, points at the blue ocean, and invites her boyfriend to follow.\n\nScene 2 (2.5–5s): A yellow-green tourist tram passes behind her. She waves excitedly from the safe sidewalk.\n\nScene 3 (5–7.5s): With the turquoise ocean behind her, she makes a tiny finger heart, then giggles shyly as the camera approaches.\n\nScene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with a cute smile while pointing at the ocean.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@MissDelulu9",
-      "sourceUrl": "https://x.com/MissDelulu9/status/2113151262103621812",
-      "sourcePublishedAt": "2026-10-22T06:11:35+00:00",
-      "heatScore": 62,
-      "weightedInteractions": 435,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/b8a9c2bfbfbe.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/ee7a1d2c9d5b.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-10-second-ultra-realistic-4k-video-16-9-landscape-60-fps-a9119ed80745",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -6659,6 +6659,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-made-with-seedance-2-5-5adc028b3ba2",
+      "title": "萌娃搭积木，妈妈偷吃零食心虚张望",
+      "summary": "Made with seedance 2.5 Prompt 👇 Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home. Two cute toddler girls with oversized e…",
+      "titleEn": "Toddlers Stack Blocks as Mom Sneaks Snacks and Looks Around Nervously",
+      "summaryEn": "Made with seedance 2.5 Prompt 👇 Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home. Two cute toddler girls with oversized e…",
+      "promptFull": "Made with seedance 2.5\n\nPrompt 👇 \nCreate a high-quality, adorable 3D animated family comedy scene in a warm, modern home.\n\nTwo cute toddler girls with oversized expressive eyes, chubby cheeks, soft skin, and beautifully detailed hairstyles are sitting on a cozy living-room rug, playing with a wooden stacking block tower. One toddler wears a purple outfit with a pink hair clip, while the other wears a cream-colored outfit with a knitted cardigan.\n\nIn the background, their young mother, wearing a cozy cream-colored outfit, secretly sneaks into the kitchen pantry and grabs a packet of crunchy snacks. She carefully opens the packet, trying not to make any noise because she doesn't want the toddlers to notice.\n\nShow cinematic close-up shots of her hands opening the shiny red snack packet, followed by an extreme close-up of her secretly eating a crunchy snack. Her cheeks puff up adorably as she chews, and her eyes look around nervously.\n\nSuddenly, she realizes someone might be watching her. Show a hilarious close-up of her wide-open eyes, surprised facial expression, and puffed cheeks.\n\nUse expressive facial animation, adorable character movements, realistic snack packaging details, smooth cinematic camera transitions, warm golden indoor lighting, soft shadows, detailed textures, and polished Pixar-inspired 3D animation.\n\nStyle: Cinematic 3D animated family comedy, adorable characters, humorous storytelling, ultra-detailed rendering, expressive facial emotions, professional animation.\n\nFormat: Vertical 9:16, 4K quality, smooth 24 FPS animation.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@Zarnab_with_Ai",
+      "sourceUrl": "https://x.com/Zarnab_with_Ai/status/2117442957347606909",
+      "sourcePublishedAt": "2026-11-03T02:25:15+00:00",
+      "heatScore": 59,
+      "weightedInteractions": 425,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/f09ac969c12a.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/ba8180d7380c.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-5adc028b3ba2",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-create-an-ultra-realistic-cinematic-korean-historical-fantasy-action-sequence-32068183536e",
       "title": "黑衣女巫在朝鲜王朝夜市击退持刀围攻",
       "summary": "A quiet night in Joseon, until she arrived. Created with Seedance 2.5 on @TapNow_AI PROMPT : Create an ultra-realistic, cinematic Korean historical fantasy acti…",
@@ -7005,34 +7033,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/c80b0ad36abb.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/07ff00a153ba.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-slow-fighting-weak-impacts-graceful-dancing-random-sword-waving-passive-opp-46139dba087e",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-made-with-seedance-2-5-5adc028b3ba2",
-      "title": "萌娃搭积木，妈妈偷吃零食心虚张望",
-      "summary": "Made with seedance 2.5 Prompt 👇 Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home. Two cute toddler girls with oversized e…",
-      "titleEn": "Toddlers Stack Blocks as Mom Sneaks Snacks and Looks Around Nervously",
-      "summaryEn": "Made with seedance 2.5 Prompt 👇 Create a high-quality, adorable 3D animated family comedy scene in a warm, modern home. Two cute toddler girls with oversized e…",
-      "promptFull": "Made with seedance 2.5\n\nPrompt 👇 \nCreate a high-quality, adorable 3D animated family comedy scene in a warm, modern home.\n\nTwo cute toddler girls with oversized expressive eyes, chubby cheeks, soft skin, and beautifully detailed hairstyles are sitting on a cozy living-room rug, playing with a wooden stacking block tower. One toddler wears a purple outfit with a pink hair clip, while the other wears a cream-colored outfit with a knitted cardigan.\n\nIn the background, their young mother, wearing a cozy cream-colored outfit, secretly sneaks into the kitchen pantry and grabs a packet of crunchy snacks. She carefully opens the packet, trying not to make any noise because she doesn't want the toddlers to notice.\n\nShow cinematic close-up shots of her hands opening the shiny red snack packet, followed by an extreme close-up of her secretly eating a crunchy snack. Her cheeks puff up adorably as she chews, and her eyes look around nervously.\n\nSuddenly, she realizes someone might be watching her. Show a hilarious close-up of her wide-open eyes, surprised facial expression, and puffed cheeks.\n\nUse expressive facial animation, adorable character movements, realistic snack packaging details, smooth cinematic camera transitions, warm golden indoor lighting, soft shadows, detailed textures, and polished Pixar-inspired 3D animation.\n\nStyle: Cinematic 3D animated family comedy, adorable characters, humorous storytelling, ultra-detailed rendering, expressive facial emotions, professional animation.\n\nFormat: Vertical 9:16, 4K quality, smooth 24 FPS animation.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@Zarnab_with_Ai",
-      "sourceUrl": "https://x.com/Zarnab_with_Ai/status/2117442957347606909",
-      "sourcePublishedAt": "2026-11-03T02:25:15+00:00",
-      "heatScore": 58,
-      "weightedInteractions": 425,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/f09ac969c12a.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/ba8180d7380c.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-5adc028b3ba2",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -7401,6 +7401,34 @@
       "retestSummary": null
     },
     {
+      "slug": "seedance-2-5-i-m-a-flexible-girl-0a4d9719d867",
+      "title": "大象抛起女杂技演员翻空落上马背",
+      "summary": "I'm a flexible girl Seedance 2.5 on @TapNow_AI Prompt Create a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience …",
+      "titleEn": "Elephant Launches Acrobat into Flips and a Horseback Landing",
+      "summaryEn": "I'm a flexible girl Seedance 2.5 on @TapNow_AI Prompt Create a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience …",
+      "promptFull": "I'm a flexible girl\n\nSeedance 2.5 on @TapNow_AI \n\nPrompt\n\nCreate a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience member from the seating area of a large traditional indoor circus arena.\n\nThe video should feel like a **real viral phone recording of an unbelievable live stunt**, not a polished commercial or cinematic production.\n\n### SETTING\n\nInside a huge traditional circus tent with a circular **light-tan sand performance ring**, dark audience seating packed with spectators, red barriers around the arena, tall structural poles, and a dark striped circus canopy overhead.\n\nWarm practical circus lights illuminate the center of the ring while the audience remains comparatively dark.\n\nThe bottom foreground occasionally contains **dark silhouettes of spectators’ heads and raised phones**, making it obvious that the footage is being recorded from the audience.\n\nIn the center of the arena is a **small circular trampoline with a bright blue padded rim and silver metal legs**.\n\n### CHARACTERS\n\n**Female Acrobat:**  \nA young blonde female circus performer with an athletic build. She wears a fitted **light-pink short-sleeve top, short green plaid performance skirt, white socks and white athletic shoes**. Her blonde hair moves naturally during the flips.\n\n**Elephant:**  \nA large realistic adult gray elephant with natural wrinkled skin, heavy body movement, large ears and a long expressive trunk.\n\n**Horse:**  \nA realistic dark-brown circus horse with a black mane and tail, walking calmly around the ring.\n\n### 0:00–0:03 — ELEPHANT LAUNCH\n\nBegin from the audience viewpoint.\n\nThe elephant stands beside the small blue trampoline.\n\nThe blonde acrobat runs toward the elephant and trampoline.\n\nThe elephant lowers and then powerfully raises its trunk, **launching the acrobat upward into the air**.\n\nShe immediately begins rotating backward.\n\nThe action must look spectacular but physically coherent, with believable momentum and body weight.\n\n### 0:03–0:07 — MASSIVE AERIAL FLIPS\n\nThe camera operator quickly tilts the phone upward to follow her.\n\nThe woman flies extraordinarily high above the circus ring while performing **multiple tight backward somersaults**.\n\nHer knees tuck toward her chest, arms control her rotation, skirt and hair react naturally to the movement, and her body maintains realistic anatomy.\n\nThe elephant remains visible far below beside the trampoline, emphasizing the incredible height.\n\nAllow slight handheld camera shake as the person filming struggles to keep her centered.\n\n### 0:07–0:10 — HORSE ENTERS\n\nWhile she continues flipping through the air, a **dark-brown horse calmly enters beneath her** and walks across the circus ring.\n\nThe acrobat gradually opens her body from the tucked rotation and prepares for landing.\n\nThe camera pans and tilts downward with her trajectory.\n\n### 0:10–0:12 — PERFECT LANDING\n\nShe completes the final rotation and lands **upright with both feet directly on the horse’s back** while the horse continues moving forward.\n\nThe landing is surprisingly smooth.\n\nHer knees bend naturally to absorb the impact before she straightens her body and regains perfect balance.\n\nNo cuts during the stunt.\n\n### 0:12–0:15 — TRIUMPHANT FINISH\n\nStanding confidently on the moving horse, she raises **both arms wide in a victorious circus pose**.\n\nThe horse continues calmly walking around the arena.\n\nThe elephant can still be seen moving in the background.\n\nAudience members react enthusiastically, with silhouettes and phones appearing along the bottom of the frame.\n\nNear the final moment, the performer gives a small respectful bow while remaining balanced on the horse.\n\n### CAMERA STYLE\n\nSingle continuous audience phone recording.\n\nVertical **9:16 framing**.\n\nCamera position stays within the spectator seating rather than entering the circus ring.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@sipteaandcoffee",
+      "sourceUrl": "https://x.com/sipteaandcoffee/status/2107060987157524524",
+      "sourcePublishedAt": "2026-10-05T10:51:01+00:00",
+      "heatScore": 56,
+      "weightedInteractions": 401,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/9c865aa2ff52.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/ec4e8d1301a8.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-i-m-a-flexible-girl-0a4d9719d867",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
       "slug": "seedance-2-5-a-quiet-moment-a-kind-heart-and-a-story-that-speaks-without-words-08090a4dca11",
       "title": "首尔巷弄里女子关切走近女学生",
       "summary": "A quiet moment, a kind heart, and a story that speaks without words. Sometimes, the simplest moments leave the biggest impact. Created on seedance 2.5 A beautif…",
@@ -7589,34 +7617,6 @@
       "mediaUrl": "https://media.goodcase.ai/cases/7b2cadaa094c.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/4e32f2f8334d.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-the-overall-mood-should-feel-editorial-feminine-playful-polished-and-effortl-bc281ebb66d8",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
-      "slug": "seedance-2-5-i-m-a-flexible-girl-0a4d9719d867",
-      "title": "大象抛起女杂技演员翻空落上马背",
-      "summary": "I'm a flexible girl Seedance 2.5 on @TapNow_AI Prompt Create a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience …",
-      "titleEn": "Elephant Launches Acrobat into Flips and a Horseback Landing",
-      "summaryEn": "I'm a flexible girl Seedance 2.5 on @TapNow_AI Prompt Create a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience …",
-      "promptFull": "I'm a flexible girl\n\nSeedance 2.5 on @TapNow_AI \n\nPrompt\n\nCreate a 15-second ultra-realistic vertical 9:16 circus performance video, filmed casually by an audience member from the seating area of a large traditional indoor circus arena.\n\nThe video should feel like a **real viral phone recording of an unbelievable live stunt**, not a polished commercial or cinematic production.\n\n### SETTING\n\nInside a huge traditional circus tent with a circular **light-tan sand performance ring**, dark audience seating packed with spectators, red barriers around the arena, tall structural poles, and a dark striped circus canopy overhead.\n\nWarm practical circus lights illuminate the center of the ring while the audience remains comparatively dark.\n\nThe bottom foreground occasionally contains **dark silhouettes of spectators’ heads and raised phones**, making it obvious that the footage is being recorded from the audience.\n\nIn the center of the arena is a **small circular trampoline with a bright blue padded rim and silver metal legs**.\n\n### CHARACTERS\n\n**Female Acrobat:**  \nA young blonde female circus performer with an athletic build. She wears a fitted **light-pink short-sleeve top, short green plaid performance skirt, white socks and white athletic shoes**. Her blonde hair moves naturally during the flips.\n\n**Elephant:**  \nA large realistic adult gray elephant with natural wrinkled skin, heavy body movement, large ears and a long expressive trunk.\n\n**Horse:**  \nA realistic dark-brown circus horse with a black mane and tail, walking calmly around the ring.\n\n### 0:00–0:03 — ELEPHANT LAUNCH\n\nBegin from the audience viewpoint.\n\nThe elephant stands beside the small blue trampoline.\n\nThe blonde acrobat runs toward the elephant and trampoline.\n\nThe elephant lowers and then powerfully raises its trunk, **launching the acrobat upward into the air**.\n\nShe immediately begins rotating backward.\n\nThe action must look spectacular but physically coherent, with believable momentum and body weight.\n\n### 0:03–0:07 — MASSIVE AERIAL FLIPS\n\nThe camera operator quickly tilts the phone upward to follow her.\n\nThe woman flies extraordinarily high above the circus ring while performing **multiple tight backward somersaults**.\n\nHer knees tuck toward her chest, arms control her rotation, skirt and hair react naturally to the movement, and her body maintains realistic anatomy.\n\nThe elephant remains visible far below beside the trampoline, emphasizing the incredible height.\n\nAllow slight handheld camera shake as the person filming struggles to keep her centered.\n\n### 0:07–0:10 — HORSE ENTERS\n\nWhile she continues flipping through the air, a **dark-brown horse calmly enters beneath her** and walks across the circus ring.\n\nThe acrobat gradually opens her body from the tucked rotation and prepares for landing.\n\nThe camera pans and tilts downward with her trajectory.\n\n### 0:10–0:12 — PERFECT LANDING\n\nShe completes the final rotation and lands **upright with both feet directly on the horse’s back** while the horse continues moving forward.\n\nThe landing is surprisingly smooth.\n\nHer knees bend naturally to absorb the impact before she straightens her body and regains perfect balance.\n\nNo cuts during the stunt.\n\n### 0:12–0:15 — TRIUMPHANT FINISH\n\nStanding confidently on the moving horse, she raises **both arms wide in a victorious circus pose**.\n\nThe horse continues calmly walking around the arena.\n\nThe elephant can still be seen moving in the background.\n\nAudience members react enthusiastically, with silhouettes and phones appearing along the bottom of the frame.\n\nNear the final moment, the performer gives a small respectful bow while remaining balanced on the horse.\n\n### CAMERA STYLE\n\nSingle continuous audience phone recording.\n\nVertical **9:16 framing**.\n\nCamera position stays within the spectator seating rather than entering the circus ring.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@sipteaandcoffee",
-      "sourceUrl": "https://x.com/sipteaandcoffee/status/2107060987157524524",
-      "sourcePublishedAt": "2026-10-05T10:51:01+00:00",
-      "heatScore": 55,
-      "weightedInteractions": 401,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/9c865aa2ff52.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/ec4e8d1301a8.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-i-m-a-flexible-girl-0a4d9719d867",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -8228,6 +8228,34 @@
       "mediaUrl": "https://media.goodcase.ai/cases/f7512c056812.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/8a0864eac0f8.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-live-action-zombie-apocalypse-video-8c4af4550666",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
+      "slug": "seedance-2-5-horizontal-16-9-video-20-seconds-a-series-of-handheld-close-up-shots-with-har-1fe916a85ade",
+      "title": "黄衣工人在草坪上清洗躺卧的巨型女子",
+      "summary": "POV: your first day at a very specific cleaning company Seedance 2.5 on @Wivyai at $0.04 a second. This one cost me 84 cents. Prompt 👇 Horizontal 16:9 video, 2…",
+      "titleEn": "Workers in yellow raincoats wash a giant woman lying on the lawn",
+      "summaryEn": "POV: your first day at a very specific cleaning company Seedance 2.5 on @Wivyai at $0.04 a second. This one cost me 84 cents. Prompt 👇 Horizontal 16:9 video, 2…",
+      "promptFull": "Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sharp, photorealistic, like real footage, not CGI, not a 3D render, not cartoon, not stylized, no music, only real sound: water hissing from hoses, foam spraying, squeaky brushes, workers shouting, birds.\n\nThe scene: a giant woman, a real living giantess as tall as a ten-story building, lies flat on her back on the huge green grass lawn of the park, relaxed, her whole body stretched out on the grass, her head resting on the grass, turned slightly to one side: her left cheek lies on the muddy wet grass and is hidden from view, her right cheek and her face point up at the sky. She wears a simple light summer tank top and denim shorts, barefoot. Her head alone is as big as a house. She is a gorgeous woman with hugely overfilled, giant, plump rosy-red lips, three times the size of normal lips, the most striking thing on her face, long lashes, light glam makeup, long hair spread out on the grass. Her mouth is sealed shut the entire video: her lips are pressed tightly together with no gap, her teeth are never visible, not even for a moment.\n\nHer face is fully alive in every single shot, never frozen for even a second: she blinks, her eyes move and follow the workers, her eyebrows move, her nostrils flare, her cheeks twitch, and she reacts to every touch instantly with a new facial expression.\n\nHer skin is real human skin in extreme close-up, not rubber, not plastic, not smooth: visible pores, fine lines, fine vertical lip creases, soft peach fuzz on her cheeks, slightly uneven natural skin tone, real water droplets beading and running down her skin. The soft skin dents under the workers' boots and tools and springs back.\n\nThe same giant woman with the same face in every shot. The workers: three real adult men over 25 with normal human proportions, in crinkled yellow raincoats and rubber boots, real people, not toy figurines. Three clearly different men: a tall bald guy with a black beard, a short stocky redhead, a skinny guy in a backwards cap. They use ladders, hoses, a foam cannon, push brooms, mops, a pressure washer and a window squeegee. The foam is light pink car wash suds, airy bubbles that pop and run off with the water.\n\nShot 1 (0-2.5s), low handheld shot from the grass right behind the running workers: the three tiny workers in yellow raincoats sprint along her giant bare shoulder and the strap of her tank top toward her face, dragging hoses and carrying ladders and a foam cannon, like a rescue crew rushing to help. Her shoulder in the foreground, her neck rising from it, her giant face above seen from the side; next to her the workers are no bigger than her eyelashes. Her eye turns toward them and she raises one eyebrow suspiciously, lips pressed closed.\n\nShot 2 (2.5-5s), over the shoulder of a worker, close-up of her forehead: the foam cannon covers her forehead in suds. She frowns, her eyebrows pull together, her forehead wrinkles into folds and the worker standing on it sways on the wrinkles. She rolls her eyes.\n\nShot 3 (5-7.5s), extreme macro close-up of one eye: a push broom sweeps through her long lashes. Her eye blinks fast and gets watery, her pupil darts after the broom, her lashes flap and push the worker back.\n\nShot 4 (7.5-10s), three-quarter side close-up of her nose: a pressure washer jet hits the tip of her nose. She wrinkles her nose, her nostrils flare, her whole face scrunches up like she is about to sneeze; instead she blows out hard through her nose and the worker's cap flies off.\n\nShot 5 (10-12s), side profile close-up of her lips: two workers scrub her lips with mops, the lip skin dents under the mops. Her lips twitch and the corners curl down in annoyance, her lips stay pressed flat together, never puckered; her eyes glance down at the workers.\n\nShot 6 (12-14.5s), close-up of her right cheek and eye: a worker drags a squeegee down her wet right cheek. It tickles: her eye squints with a held-back laugh, her cheek lifts into a smile while her lips stay pressed shut, and the worker slides down her rising cheek.\n\nShot 7 (14.5-20s), medium shot from above of her whole face: her face is clean and glistening, the workers next to her head high-five, proud. Then she slowly turns her head the other way, and the left side of her face that was lying on the ground comes into view: her left cheek, temple and jaw are covered in thick brown mud, dirt and stuck blades of grass, while her lips stay clean. The workers freeze and drop their mops. She looks straight into the camera and flutters her lashes innocently.\n\nRealistic physics: real water, real mud, real body weight, people slip and fall naturally. Never gross: no spitting, no drool, no snot, her mouth never opens, nobody goes into her mouth or nostrils.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@devgetsit",
+      "sourceUrl": "https://x.com/devgetsit/status/2131404233379353037",
+      "sourcePublishedAt": "2026-12-11T15:02:23+00:00",
+      "heatScore": 51,
+      "weightedInteractions": 390,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/c34bafb470f2.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/cc8f4aac5898.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-horizontal-16-9-video-20-seconds-a-series-of-handheld-close-up-shots-with-har-1fe916a85ade",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -9881,34 +9909,6 @@
       "retestSummary": null
     },
     {
-      "slug": "seedance-2-5-made-with-seedance-2-5-a35e39c9fee4",
-      "title": "姐姐从生气到抱着哄哭的弟弟",
-      "summary": "Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated livi…",
-      "titleEn": "A sister goes from anger to hugging her crying baby brother",
-      "summaryEn": "Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated livi…",
-      "promptFull": "Made with seedance 2.5\n\nPrompt 👇 \nCreate a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated living room.\n\nA little girl wearing a colorful floral dress with two cute ponytails is sitting on the floor, happily drawing pictures with crayons on a large white sheet of paper. A cute baby boy wearing blue pajamas crawls beside her and watches curiously.\n\nSuddenly, the baby boy playfully grabs her drawing paper and messes up her artwork. The little girl becomes surprised and angry, crossing her arms with an adorable frustrated expression. The baby boy starts crying dramatically.\n\nThe little girl notices his tears, gently picks him up, hugs him warmly, and comforts him. The baby gradually stops crying and smiles happily. Finally, both children laugh together while sharing a sweet hug.\n\nVisual Style: Ultra-detailed 3D Pixar-style animation, adorable toddler characters, expressive big eyes, realistic facial expressions, soft cinematic lighting, colorful cozy living room, beautiful textures, smooth natural movements, emotional storytelling, professional animation quality, 4K resolution, vertical 9:16 aspect ratio.\n\nCamera: Smooth cinematic camera movements, medium shots and close-ups to capture facial expressions and emotional reactions.\n\nImportant: Maintain consistent character faces, hairstyles, clothing, and body proportions throughout the entire video. No dialogue, no subtitles, no text, no watermark.",
-      "category": "video",
-      "models": [
-        "Seedance 2.5"
-      ],
-      "creator": "@Zarnab_with_Ai",
-      "sourceUrl": "https://x.com/Zarnab_with_Ai/status/2119258890642833684",
-      "sourcePublishedAt": "2026-11-08T02:41:08+00:00",
-      "heatScore": 42,
-      "weightedInteractions": 362,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/be200ad93cac.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/a58adcc9be42.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-a35e39c9fee4",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
       "slug": "seedance-2-5-create-ultra-cinematic-luxury-fashion-film-featuring-a-confident-sophisticated-6dcb5323ec0b",
       "title": "黄金时刻黑西装女子乘豪车抵达都市",
       "summary": "Not just an entrance, it's a whole moment. The city turns into her runway. A cinematic blend of luxury, attitude and effortless elegance. Created with Seedance …",
@@ -10126,6 +10126,34 @@
       "mediaUrl": "https://media.goodcase.ai/cases/f18d9c3c5d4d.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/db00309587ff.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-preserve-his-exact-facial-identity-hairstyle-physique-skin-tone-and-tattoos-adba306f8871",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
+      "slug": "seedance-2-5-made-with-seedance-2-5-a35e39c9fee4",
+      "title": "姐姐从生气到抱着哄哭的弟弟",
+      "summary": "Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated livi…",
+      "titleEn": "A sister goes from anger to hugging her crying baby brother",
+      "summaryEn": "Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated livi…",
+      "promptFull": "Made with seedance 2.5\n\nPrompt 👇 \nCreate a high-quality cinematic 3D animated cartoon video featuring two adorable toddlers in a cozy, beautifully decorated living room.\n\nA little girl wearing a colorful floral dress with two cute ponytails is sitting on the floor, happily drawing pictures with crayons on a large white sheet of paper. A cute baby boy wearing blue pajamas crawls beside her and watches curiously.\n\nSuddenly, the baby boy playfully grabs her drawing paper and messes up her artwork. The little girl becomes surprised and angry, crossing her arms with an adorable frustrated expression. The baby boy starts crying dramatically.\n\nThe little girl notices his tears, gently picks him up, hugs him warmly, and comforts him. The baby gradually stops crying and smiles happily. Finally, both children laugh together while sharing a sweet hug.\n\nVisual Style: Ultra-detailed 3D Pixar-style animation, adorable toddler characters, expressive big eyes, realistic facial expressions, soft cinematic lighting, colorful cozy living room, beautiful textures, smooth natural movements, emotional storytelling, professional animation quality, 4K resolution, vertical 9:16 aspect ratio.\n\nCamera: Smooth cinematic camera movements, medium shots and close-ups to capture facial expressions and emotional reactions.\n\nImportant: Maintain consistent character faces, hairstyles, clothing, and body proportions throughout the entire video. No dialogue, no subtitles, no text, no watermark.",
+      "category": "video",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "creator": "@Zarnab_with_Ai",
+      "sourceUrl": "https://x.com/Zarnab_with_Ai/status/2119258890642833684",
+      "sourcePublishedAt": "2026-11-08T02:41:08+00:00",
+      "heatScore": 41,
+      "weightedInteractions": 362,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/be200ad93cac.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/a58adcc9be42.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-a35e39c9fee4",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -16728,57 +16756,6 @@
       }
     },
     {
-      "slug": "case-fecae6e34928",
-      "title": "吉卜力工作室风格牛角面包烘焙坊",
-      "summary": "这是一个为 Seedance 2.0 设计的电影级动画风格视频提示词，旨在呈现吉卜力风格温暖烘焙坊中制作牛角面包的详细过程。",
-      "titleEn": "Studio Ghibli-Style Croissant Bakery",
-      "summaryEn": "This is a cinematic animated-style video prompt designed for Seedance 2.0, intended to present the detailed process of making croissants in a warm Ghibli-style bakery.",
-      "promptFull": "Anime visual reference sheet, Studio Ghibli art style, clean cream white background. Bold clean outlines, cel shading, pure 2D anime illustration. FOOD: Raw butter block, cold and pale yellow. Laminated dough with visible layered strata. Rolled out dough sheet, pale gold. Folded dough triangle, uncurled. Shaped croissant crescents on a tray, unbaked and pale. Egg wash brushed golden over dough. Finished croissant, deep golden brown, flaky shattered layers, steam rising, a torn piece showing honeycomb interior. TOOLS: Wooden rolling pin, bench scraper, pastry brush, proofing tray, oven interior glowing warm gold. COLOR PALETTE: Butter yellow #F4D58D, dough pale gold #EFDDB5, baked crust gold-brown #C68E3F, deep golden brown #8B5A2B, egg wash sheen #E8B84B, steam white #FAF8F3, shadow brown #4A2F1B. Bold anime outlines, cel shading, Ghibli bakery illustration style, multiple reference panels clearly labeled. Anime bakery short film, Ghibli pastry aesthetic, warm golden morning light, flour dust drifting in sunbeams, cozy bakery kitchen, 16:9. A series of rapid close-up macro shots: hands placing a cold butter block onto rolled dough, dough being folded over the butter and sealed at the edges, rolling pin pressing and elongating the dough in long even strokes, dough being folded into thirds in one smooth motion, rolling pin flattening the dough again into a long sheet, dough being rolled up tightly into a spiral, dough cut into triangles with a sharp knife, fingers rolling a triangle from base to tip into a crescent shape, shaped croissants being placed on a tray in a neat row, pastry brush sweeping golden egg wash across the surface, tray sliding into a warm glowing oven, close-up of croissants slowly puffing and browning under heat, layers visibly separating and flaking as they bake, croissants pulled from the oven golden and steaming, extreme close-up of a croissant being torn in half revealing airy honeycomb layers, steam curling up from the warm interior. Each shot lasts under one second, cinematic food film pacing, hyper-detailed anime illustration, warm amber and buttery gold tones throughout.",
-      "category": "video",
-      "models": [
-        "Seedance 2.0"
-      ],
-      "creator": "@Ciri_ai",
-      "sourceUrl": "https://x.com/Ciri_ai/status/2080302214640468225",
-      "sourcePublishedAt": "2026-07-23T14:41:12+00:00",
-      "heatScore": 14,
-      "weightedInteractions": 140,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/media/video/case-fecae6e34928.mp4",
-      "posterUrl": "https://media.goodcase.ai/media/poster/case-fecae6e34928.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/case-fecae6e34928",
-      "evidenceLevel": "L2",
-      "stabilityScore": 83,
-      "tags": [
-        "Seedance 2.0",
-        "human-reviewed"
-      ],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/case-fecae6e34928/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 83.2
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/case-fecae6e34928/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 83.2
-        }
-      }
-    },
-    {
       "slug": "case-887d0484c2ce",
       "title": "可口可乐时尚转场广告",
       "summary": "一份全面的视频生成提示词，用于制作多场景可口可乐商业广告，包含拼贴风格图形和富有节奏感的服装转场。",
@@ -16888,6 +16865,57 @@
           "testedAt": "2026-09-07T14:53:00.148+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/case-f5315418af5f/video-minimax-h3-768p-20260907-phase1/generated.mp4",
           "finalScore": 80.3
+        }
+      }
+    },
+    {
+      "slug": "case-fecae6e34928",
+      "title": "吉卜力工作室风格牛角面包烘焙坊",
+      "summary": "这是一个为 Seedance 2.0 设计的电影级动画风格视频提示词，旨在呈现吉卜力风格温暖烘焙坊中制作牛角面包的详细过程。",
+      "titleEn": "Studio Ghibli-Style Croissant Bakery",
+      "summaryEn": "This is a cinematic animated-style video prompt designed for Seedance 2.0, intended to present the detailed process of making croissants in a warm Ghibli-style bakery.",
+      "promptFull": "Anime visual reference sheet, Studio Ghibli art style, clean cream white background. Bold clean outlines, cel shading, pure 2D anime illustration. FOOD: Raw butter block, cold and pale yellow. Laminated dough with visible layered strata. Rolled out dough sheet, pale gold. Folded dough triangle, uncurled. Shaped croissant crescents on a tray, unbaked and pale. Egg wash brushed golden over dough. Finished croissant, deep golden brown, flaky shattered layers, steam rising, a torn piece showing honeycomb interior. TOOLS: Wooden rolling pin, bench scraper, pastry brush, proofing tray, oven interior glowing warm gold. COLOR PALETTE: Butter yellow #F4D58D, dough pale gold #EFDDB5, baked crust gold-brown #C68E3F, deep golden brown #8B5A2B, egg wash sheen #E8B84B, steam white #FAF8F3, shadow brown #4A2F1B. Bold anime outlines, cel shading, Ghibli bakery illustration style, multiple reference panels clearly labeled. Anime bakery short film, Ghibli pastry aesthetic, warm golden morning light, flour dust drifting in sunbeams, cozy bakery kitchen, 16:9. A series of rapid close-up macro shots: hands placing a cold butter block onto rolled dough, dough being folded over the butter and sealed at the edges, rolling pin pressing and elongating the dough in long even strokes, dough being folded into thirds in one smooth motion, rolling pin flattening the dough again into a long sheet, dough being rolled up tightly into a spiral, dough cut into triangles with a sharp knife, fingers rolling a triangle from base to tip into a crescent shape, shaped croissants being placed on a tray in a neat row, pastry brush sweeping golden egg wash across the surface, tray sliding into a warm glowing oven, close-up of croissants slowly puffing and browning under heat, layers visibly separating and flaking as they bake, croissants pulled from the oven golden and steaming, extreme close-up of a croissant being torn in half revealing airy honeycomb layers, steam curling up from the warm interior. Each shot lasts under one second, cinematic food film pacing, hyper-detailed anime illustration, warm amber and buttery gold tones throughout.",
+      "category": "video",
+      "models": [
+        "Seedance 2.0"
+      ],
+      "creator": "@Ciri_ai",
+      "sourceUrl": "https://x.com/Ciri_ai/status/2080302214640468225",
+      "sourcePublishedAt": "2026-07-23T14:41:12+00:00",
+      "heatScore": 13,
+      "weightedInteractions": 140,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/media/video/case-fecae6e34928.mp4",
+      "posterUrl": "https://media.goodcase.ai/media/poster/case-fecae6e34928.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/case-fecae6e34928",
+      "evidenceLevel": "L2",
+      "stabilityScore": 83,
+      "tags": [
+        "Seedance 2.0",
+        "human-reviewed"
+      ],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/case-fecae6e34928/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 83.2
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/case-fecae6e34928/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 83.2
         }
       }
     },
@@ -26027,6 +26055,54 @@
       }
     },
     {
+      "slug": "noorlewisx-seedance-ai-3a8b37309451",
+      "title": "地中海山景别墅内外巡游",
+      "summary": "A breathtaking Mediterranean villa nestled in the hills private pool, manicured gardens & timeless elegance Made with se",
+      "titleEn": "Mediterranean Hillside Villa Interior and Aerial Tour",
+      "summaryEn": "A breathtaking Mediterranean villa nestled in the hills private pool, manicured gardens & timeless elegance Made with se",
+      "promptFull": "Cinematic luxury real estate drone and interior tour of a stunning white Mediterranean-style villa with terracotta roof, set on a hillside surrounded by lush green trees, cypress trees, and manicured gardens. Smooth aerial shots circling the elegant multi-story mansion with a private swimming pool, formal gardens, stone fountain, and winding driveway leading to a grand black iron gate marked with the number 8.\nSoft natural sunlight filtering through large multi-pane windows, golden hour and sunset lighting with lens flares. Interiors feature high ceilings, dark navy blue paneled walls, white curved modern sofas, abstract art, crystal and metal chandeliers, a wooden pool table, ornate white fireplace, open-plan living rooms with large windows overlooking greenery, a bright white kitchen with marble island, pendant lights, and professional range, elegant dining room with long dark table and white chairs, spiral staircase with black iron railings.\nOutdoor scenes include a stone fountain, poolside lounge chairs at dusk, wooden pergola outdoor dining area with glass table, and the villa glowing with warm lights at twilight. Slow, fluid camera movements – aerial orbits, smooth tracking shots through rooms, close-ups of textures (sofa fabric, water cascading from fountain, sunlight on floors). Dreamy, luxurious, high-end real-estate style, 4K cinematic quality, shallow depth of field, warm and inviting atmosphere, no people.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@noorlewisx",
+      "sourceUrl": "https://x.com/noorlewisx/status/2092109145055150431",
+      "sourcePublishedAt": "2026-08-25T04:37:44+00:00",
+      "heatScore": 67,
+      "weightedInteractions": 447,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/media/video/noorlewisx-seedance-ai-3a8b37309451.mp4",
+      "posterUrl": "https://media.goodcase.ai/media/poster/noorlewisx-seedance-ai-3a8b37309451.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/noorlewisx-seedance-ai-3a8b37309451",
+      "evidenceLevel": "L2",
+      "stabilityScore": 86,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/noorlewisx-seedance-ai-3a8b37309451/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 86
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "reproduced",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/noorlewisx-seedance-ai-3a8b37309451/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 86
+        }
+      }
+    },
+    {
       "slug": "ayzalnooor24521-seedance-ai-a63ca8322fe6",
       "title": "海景阳台上的晨茶时光",
       "summary": "Serene morning moments on a seaside balcony. A graceful woman in cream embroidered attire sips tea, gazes at turquoise w",
@@ -26388,54 +26464,6 @@
           "testedAt": "2026-09-07T14:53:00.148+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/caden-flux-seedance-ai-40fe0c7229fc/video-minimax-h3-768p-20260907-phase1/generated.mp4",
           "finalScore": 70.8
-        }
-      }
-    },
-    {
-      "slug": "noorlewisx-seedance-ai-3a8b37309451",
-      "title": "地中海山景别墅内外巡游",
-      "summary": "A breathtaking Mediterranean villa nestled in the hills private pool, manicured gardens & timeless elegance Made with se",
-      "titleEn": "Mediterranean Hillside Villa Interior and Aerial Tour",
-      "summaryEn": "A breathtaking Mediterranean villa nestled in the hills private pool, manicured gardens & timeless elegance Made with se",
-      "promptFull": "Cinematic luxury real estate drone and interior tour of a stunning white Mediterranean-style villa with terracotta roof, set on a hillside surrounded by lush green trees, cypress trees, and manicured gardens. Smooth aerial shots circling the elegant multi-story mansion with a private swimming pool, formal gardens, stone fountain, and winding driveway leading to a grand black iron gate marked with the number 8.\nSoft natural sunlight filtering through large multi-pane windows, golden hour and sunset lighting with lens flares. Interiors feature high ceilings, dark navy blue paneled walls, white curved modern sofas, abstract art, crystal and metal chandeliers, a wooden pool table, ornate white fireplace, open-plan living rooms with large windows overlooking greenery, a bright white kitchen with marble island, pendant lights, and professional range, elegant dining room with long dark table and white chairs, spiral staircase with black iron railings.\nOutdoor scenes include a stone fountain, poolside lounge chairs at dusk, wooden pergola outdoor dining area with glass table, and the villa glowing with warm lights at twilight. Slow, fluid camera movements – aerial orbits, smooth tracking shots through rooms, close-ups of textures (sofa fabric, water cascading from fountain, sunlight on floors). Dreamy, luxurious, high-end real-estate style, 4K cinematic quality, shallow depth of field, warm and inviting atmosphere, no people.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@noorlewisx",
-      "sourceUrl": "https://x.com/noorlewisx/status/2092109145055150431",
-      "sourcePublishedAt": "2026-08-25T04:37:44+00:00",
-      "heatScore": 66,
-      "weightedInteractions": 447,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/media/video/noorlewisx-seedance-ai-3a8b37309451.mp4",
-      "posterUrl": "https://media.goodcase.ai/media/poster/noorlewisx-seedance-ai-3a8b37309451.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/noorlewisx-seedance-ai-3a8b37309451",
-      "evidenceLevel": "L2",
-      "stabilityScore": 86,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/noorlewisx-seedance-ai-3a8b37309451/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 86
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "reproduced",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/noorlewisx-seedance-ai-3a8b37309451/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 86
         }
       }
     },
@@ -32163,34 +32191,6 @@
       }
     },
     {
-      "slug": "seedance-create-a-high-energy-15-second-commercial-using-the-provided-image-as-the-exact-4036c7836b02",
-      "title": "复古饮品女孩快节奏广告",
-      "summary": "Meet My new favorite drink. Fresh look. Fresh sip. Fish Creative🐟✨ Created with Seedance 2.5 on @FishCreativeHQ PROMPT: Create a high-energy 15-second commerci…",
-      "titleEn": "Fast-Paced Retro Drink Commercial with a Playful Girl",
-      "summaryEn": "Meet My new favorite drink. Fresh look. Fresh sip. Fish Creative🐟✨ Created with Seedance 2.5 on @FishCreativeHQ PROMPT: Create a high-energy 15-second commerci…",
-      "promptFull": "Create a high-energy 15-second commercial using the provided image as the exact visual reference. Keep the same girl, outfit, sunglasses, turquoise tiled booth, Fish Creative branding, and drink.\n\nThe video should feel very fast, playful, trendy, and energetic, with constant movement and quick cuts.\n\n0–3 sec: Start with a rapid camera push-in toward the girl. She grabs the Fish Creative drink and immediately brings it toward the camera.\n\n3–6 sec: Quick close-up of the drink → whip-pan to her face → she gives a confident playful look and takes a quick sip.\n\n6–9 sec: Fast camera movement around her as she presents the drink with energetic hand gestures. She moves naturally and confidently, keeping the product visible.\n\n9–12 sec: Rapid product shots: drink close-up → Fish Creative logo → whipped cream → her smiling face. Use quick snap transitions between each shot.\n\n12–15 sec: Camera quickly pulls back. She raises the drink toward the camera in a bold advertising pose, ending with the drink prominently in the foreground.\n\nVisual direction: extremely fast-paced, energetic commercial, dynamic handheld camera, rapid push-ins, whip pans, quick zooms, snap transitions, lively body movement, punchy timing, vibrant retro aesthetic, cinematic lighting, subtle film grain.\n\nImportant: No slow movements, no slow motion, no static shots, no long pauses. Keep the girl actively moving and interacting with the drink throughout the entire 15 seconds.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@soulful__ai",
-      "sourceUrl": "https://x.com/soulful__ai/status/2103844376120340877",
-      "sourcePublishedAt": "2026-09-26T13:49:21+00:00",
-      "heatScore": 45,
-      "weightedInteractions": 352,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/58a436eaa17d.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/9284a7f764ee.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-high-energy-15-second-commercial-using-the-provided-image-as-the-exact-4036c7836b02",
-      "evidenceLevel": "L1",
-      "stabilityScore": 0,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [],
-      "retestSummary": null
-    },
-    {
       "slug": "seedance-a-girl-enters-a-small-late-night-medical-drug-store-holding-a-prescription-tir-dc48c521bdae",
       "title": "深夜药店的扭曲异变",
       "summary": "Imagine you experiencing this thing 🥺 Seedance 2.5 on Higgsfield Prompt : A girl enters a small late-night medical drug store holding a prescription, tired and…",
@@ -32430,6 +32430,34 @@
       "mediaUrl": "https://media.goodcase.ai/cases/3dd82078b4b8.mp4",
       "posterUrl": "https://media.goodcase.ai/cases/f756f122401b.jpg",
       "goodcaseUrl": "https://goodcase.ai/cases/seedance-made-with-seedance-2-5-9fb55ff34947",
+      "evidenceLevel": "L1",
+      "stabilityScore": 0,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [],
+      "retestSummary": null
+    },
+    {
+      "slug": "seedance-create-a-high-energy-15-second-commercial-using-the-provided-image-as-the-exact-4036c7836b02",
+      "title": "复古饮品女孩快节奏广告",
+      "summary": "Meet My new favorite drink. Fresh look. Fresh sip. Fish Creative🐟✨ Created with Seedance 2.5 on @FishCreativeHQ PROMPT: Create a high-energy 15-second commerci…",
+      "titleEn": "Fast-Paced Retro Drink Commercial with a Playful Girl",
+      "summaryEn": "Meet My new favorite drink. Fresh look. Fresh sip. Fish Creative🐟✨ Created with Seedance 2.5 on @FishCreativeHQ PROMPT: Create a high-energy 15-second commerci…",
+      "promptFull": "Create a high-energy 15-second commercial using the provided image as the exact visual reference. Keep the same girl, outfit, sunglasses, turquoise tiled booth, Fish Creative branding, and drink.\n\nThe video should feel very fast, playful, trendy, and energetic, with constant movement and quick cuts.\n\n0–3 sec: Start with a rapid camera push-in toward the girl. She grabs the Fish Creative drink and immediately brings it toward the camera.\n\n3–6 sec: Quick close-up of the drink → whip-pan to her face → she gives a confident playful look and takes a quick sip.\n\n6–9 sec: Fast camera movement around her as she presents the drink with energetic hand gestures. She moves naturally and confidently, keeping the product visible.\n\n9–12 sec: Rapid product shots: drink close-up → Fish Creative logo → whipped cream → her smiling face. Use quick snap transitions between each shot.\n\n12–15 sec: Camera quickly pulls back. She raises the drink toward the camera in a bold advertising pose, ending with the drink prominently in the foreground.\n\nVisual direction: extremely fast-paced, energetic commercial, dynamic handheld camera, rapid push-ins, whip pans, quick zooms, snap transitions, lively body movement, punchy timing, vibrant retro aesthetic, cinematic lighting, subtle film grain.\n\nImportant: No slow movements, no slow motion, no static shots, no long pauses. Keep the girl actively moving and interacting with the drink throughout the entire 15 seconds.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@soulful__ai",
+      "sourceUrl": "https://x.com/soulful__ai/status/2103844376120340877",
+      "sourcePublishedAt": "2026-09-26T13:49:21+00:00",
+      "heatScore": 44,
+      "weightedInteractions": 352,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/58a436eaa17d.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/9284a7f764ee.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-create-a-high-energy-15-second-commercial-using-the-provided-image-as-the-exact-4036c7836b02",
       "evidenceLevel": "L1",
       "stabilityScore": 0,
       "tags": [],
@@ -33494,54 +33522,6 @@
       "retestSummary": null
     },
     {
-      "slug": "seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e",
-      "title": "雨中檐下吃苹果的女孩",
-      "summary": "Rain drips from her cap as she leans into the quiet. An apple, earphones, and the forest waiting in the mist. Made with seedance 2.0 Prompt: A cinematic close-t…",
-      "titleEn": "Girl Eating an Apple Beneath a Rainy Porch",
-      "summaryEn": "Rain drips from her cap as she leans into the quiet. An apple, earphones, and the forest waiting in the mist. Made with seedance 2.0 Prompt: A cinematic close-t…",
-      "promptFull": "A cinematic close-to-medium shot of a young East Asian woman standing under a weathered wooden porch during heavy rain. She wears a wet black baseball cap, a slightly translucent wet white oversized t-shirt, and a beige tote bag strap over her shoulder. Her dark hair is tied in a messy bun with wet strands sticking to her face and neck. White wired earphones are in her ears.\n\nRain pours steadily from a rusty metal downpipe, dripping off the corrugated roof. Lush green forest and misty mountains fade into the background. Soft natural lighting, cool teal-green color grade, shallow depth of field, filmic grain, melancholic and quiet atmosphere.\n\nSequence:\n- She looks down, then slowly raises her hand to adjust her wet cap.\n- She takes out white earphones and inserts them one by one.\n- She leans against the wooden post and gazes out at the rain.\n- She extends her palm into the falling rain, watching droplets hit her hand.\n- Close-up: she wipes a shiny red apple with a white cloth.\n- She takes a large bite of the apple, juice dripping from her lips and chin.\n- She chews slowly, looking sideways with a calm, slightly distant expression while rain continues to fall.\n\nUltra-realistic, 35mm film look, natural skin texture with rain droplets on face and cap, wet fabric details, no makeup, quiet rainy-day mood.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@AiwithElisia",
-      "sourceUrl": "https://x.com/AiwithElisia/status/2102269278489903244",
-      "sourcePublishedAt": "2026-09-22T05:30:28+00:00",
-      "heatScore": 41,
-      "weightedInteractions": 352,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/db1227b1ceef.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/81f11eb7514d.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e",
-      "evidenceLevel": "L2",
-      "stabilityScore": 86,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 85.9
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "Grok Imagine"
-        ],
-        "latest": {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 85.9
-        }
-      }
-    },
-    {
       "slug": "seedance-cinematic-photorealistic-lifestyle-video-of-a-beautiful-young-korean-woman-with-cdc93272602d",
       "title": "首尔女子的优雅日常",
       "summary": "Made with seedance 2.5 Prompt: Cinematic photorealistic lifestyle video of a beautiful young Korean woman with long dark brown hair, natural makeup and delicate…",
@@ -33807,6 +33787,54 @@
           "testedAt": "2026-10-03T13:11:19.983+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/seedance-made-with-seedance-2-5-afd5597e849a/video-grok-imagine-20261003-phase1/generated.mp4",
           "finalScore": 78.3
+        }
+      }
+    },
+    {
+      "slug": "seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e",
+      "title": "雨中檐下吃苹果的女孩",
+      "summary": "Rain drips from her cap as she leans into the quiet. An apple, earphones, and the forest waiting in the mist. Made with seedance 2.0 Prompt: A cinematic close-t…",
+      "titleEn": "Girl Eating an Apple Beneath a Rainy Porch",
+      "summaryEn": "Rain drips from her cap as she leans into the quiet. An apple, earphones, and the forest waiting in the mist. Made with seedance 2.0 Prompt: A cinematic close-t…",
+      "promptFull": "A cinematic close-to-medium shot of a young East Asian woman standing under a weathered wooden porch during heavy rain. She wears a wet black baseball cap, a slightly translucent wet white oversized t-shirt, and a beige tote bag strap over her shoulder. Her dark hair is tied in a messy bun with wet strands sticking to her face and neck. White wired earphones are in her ears.\n\nRain pours steadily from a rusty metal downpipe, dripping off the corrugated roof. Lush green forest and misty mountains fade into the background. Soft natural lighting, cool teal-green color grade, shallow depth of field, filmic grain, melancholic and quiet atmosphere.\n\nSequence:\n- She looks down, then slowly raises her hand to adjust her wet cap.\n- She takes out white earphones and inserts them one by one.\n- She leans against the wooden post and gazes out at the rain.\n- She extends her palm into the falling rain, watching droplets hit her hand.\n- Close-up: she wipes a shiny red apple with a white cloth.\n- She takes a large bite of the apple, juice dripping from her lips and chin.\n- She chews slowly, looking sideways with a calm, slightly distant expression while rain continues to fall.\n\nUltra-realistic, 35mm film look, natural skin texture with rain droplets on face and cap, wet fabric details, no makeup, quiet rainy-day mood.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@AiwithElisia",
+      "sourceUrl": "https://x.com/AiwithElisia/status/2102269278489903244",
+      "sourcePublishedAt": "2026-09-22T05:30:28+00:00",
+      "heatScore": 40,
+      "weightedInteractions": 352,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/db1227b1ceef.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/81f11eb7514d.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e",
+      "evidenceLevel": "L2",
+      "stabilityScore": 86,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 85.9
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "Grok Imagine"
+        ],
+        "latest": {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-close-to-medium-shot-of-a-young-east-asian-woman-standing-under-a-w-e896c3026c7e/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 85.9
         }
       }
     },
@@ -37641,54 +37669,6 @@
       "retestSummary": null
     },
     {
-      "slug": "seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371",
-      "title": "霓虹楼顶双英雄封印时空裂隙",
-      "summary": "A futuristic city a mysterious portal and two heroes ready for whatever comes next. Made with seedance 2.5 Prompt: A cin",
-      "titleEn": "Two Heroes Seal a Temporal Rift Above a Neon City",
-      "summaryEn": "A futuristic city a mysterious portal and two heroes ready for whatever comes next. Made with seedance 2.5 Prompt: A cin",
-      "promptFull": "A cinematic sci-fi action scene set on a skyscraper rooftop overlooking a glowing futuristic night city reminiscent of Times Square. A blonde woman wearing a black leather crop jacket, black turtleneck, high-waisted shorts, and tactical combat boots stands alongside a man in a long dark leather trench coat. Cool-toned night lighting mixed with vibrant blue and warm orange neon backlighting from surrounding digital billboards.The sequence begins with a low-angle tracking shot focusing on combat boots walking forward, panning up to a sharp close-up of the woman's face. The camera quickly transitions to an ultra-wide aerial shot looking down at the illuminated, crowded city streets below, then cuts to an extreme macro close-up of her eye reflecting a glowing temporal portal.Dynamic visual effects feature glowing holographic wrist interfaces, shimmering glass-like time distortions, and glowing white energy particles emanating from her outstretched palm as she projects a spherical forcefield. A giant fracture anomaly in the night sky glimmers overhead. Fast-paced camera movement, 35mm anamorphic lens framing, shallow depth of field, dramatic motion blur, dynamic action stances, ending with a blinding flash of white light that seals the portal, leaving the two heroes standing triumphantly on the ledge. Cinematic, hyper-realistic, 8k resolution, photorealistic film grain.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@Zyrellix",
-      "sourceUrl": "https://x.com/Zyrellix/status/2095067315608158324",
-      "sourcePublishedAt": "2026-09-02T08:32:27+00:00",
-      "heatScore": 31,
-      "weightedInteractions": 311,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/c19c91262805.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/46f4c2c64145.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371",
-      "evidenceLevel": "L2",
-      "stabilityScore": 79,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 79
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "Grok Imagine"
-        ],
-        "latest": {
-          "model": "Grok Imagine",
-          "verdict": "reproduced",
-          "testedAt": "2026-10-03T13:11:19.983+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371/video-grok-imagine-20261003-phase1/generated.mp4",
-          "finalScore": 79
-        }
-      }
-    },
-    {
       "slug": "aiwithelisia-seedance-ai-4880539d8030",
       "title": "韩屋雨巷里的少女与猫",
       "summary": "Sunlit hanok alleys, a white tote, and one stray cat Just an ordinary day that already looked like a film Made with seed",
@@ -38421,6 +38401,54 @@
       }
     },
     {
+      "slug": "seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371",
+      "title": "霓虹楼顶双英雄封印时空裂隙",
+      "summary": "A futuristic city a mysterious portal and two heroes ready for whatever comes next. Made with seedance 2.5 Prompt: A cin",
+      "titleEn": "Two Heroes Seal a Temporal Rift Above a Neon City",
+      "summaryEn": "A futuristic city a mysterious portal and two heroes ready for whatever comes next. Made with seedance 2.5 Prompt: A cin",
+      "promptFull": "A cinematic sci-fi action scene set on a skyscraper rooftop overlooking a glowing futuristic night city reminiscent of Times Square. A blonde woman wearing a black leather crop jacket, black turtleneck, high-waisted shorts, and tactical combat boots stands alongside a man in a long dark leather trench coat. Cool-toned night lighting mixed with vibrant blue and warm orange neon backlighting from surrounding digital billboards.The sequence begins with a low-angle tracking shot focusing on combat boots walking forward, panning up to a sharp close-up of the woman's face. The camera quickly transitions to an ultra-wide aerial shot looking down at the illuminated, crowded city streets below, then cuts to an extreme macro close-up of her eye reflecting a glowing temporal portal.Dynamic visual effects feature glowing holographic wrist interfaces, shimmering glass-like time distortions, and glowing white energy particles emanating from her outstretched palm as she projects a spherical forcefield. A giant fracture anomaly in the night sky glimmers overhead. Fast-paced camera movement, 35mm anamorphic lens framing, shallow depth of field, dramatic motion blur, dynamic action stances, ending with a blinding flash of white light that seals the portal, leaving the two heroes standing triumphantly on the ledge. Cinematic, hyper-realistic, 8k resolution, photorealistic film grain.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@Zyrellix",
+      "sourceUrl": "https://x.com/Zyrellix/status/2095067315608158324",
+      "sourcePublishedAt": "2026-09-02T08:32:27+00:00",
+      "heatScore": 30,
+      "weightedInteractions": 311,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/c19c91262805.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/46f4c2c64145.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371",
+      "evidenceLevel": "L2",
+      "stabilityScore": 79,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 79
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "Grok Imagine"
+        ],
+        "latest": {
+          "model": "Grok Imagine",
+          "verdict": "reproduced",
+          "testedAt": "2026-10-03T13:11:19.983+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/seedance-a-cinematic-sci-fi-action-scene-set-on-a-skyscraper-rooftop-overlooking-a-glowi-e0c05ffcf371/video-grok-imagine-20261003-phase1/generated.mp4",
+          "finalScore": 79
+        }
+      }
+    },
+    {
       "slug": "iamahmedfaraz66-seedance-ai-c5e754c28fb7",
       "title": "Seedance 2.5 十五秒五镜头人物短片",
       "summary": "Seedance 2.5 Prompt 15-sec Seedance prompt — 5 shots Character/style: Young Korean woman, 24, naturally attractive, real",
@@ -39124,54 +39152,6 @@
       }
     },
     {
-      "slug": "ciri-ai-seedance-ai-5ce4a010eef9",
-      "title": "通勤列车直达地狱深处",
-      "summary": "Journey through Hell made with seedance 2.5 prompt :One continuous 30-second chaotic amateur first-person smartphone vid",
-      "titleEn": "Commuter Train Descends into the Depths of Hell",
-      "summaryEn": "Journey through Hell made with seedance 2.5 prompt :One continuous 30-second chaotic amateur first-person smartphone vid",
-      "promptFull": "One continuous 30-second chaotic amateur first-person smartphone video filmed by a standing passenger inside a completely packed magnetic-levitation commuter train. Single unbroken take with no cuts, jump cuts, dissolves, crossfades, double exposures, portals, morphing or artificial scene transitions. The train begins as an ordinary weekday commute on Earth and then physically travels downward on an impossible journey — through subway tunnels into bedrock, into a colossal void beneath the crust, past a soot-blackened waiting platform, through an immense eroded gate, out above a burning plain, down the terraced wall of a vast pit, and into the inhabited depths of Hell. Everything must feel physically connected, as though the same train is genuinely travelling down through each environment.\nThe tone is bureaucratic dread, not horror-movie shock. This is a scheduled service. The route is old, the infrastructure is worn, and the train runs it the way it runs any other line. The horror comes from how ordinary the journey is and how enormous the destination turns out to be.\nThe interior is a completely packed standing-room-only maglev commuter car. Passengers are pressed shoulder-to-shoulder, gripping overhead straps and vertical poles. Backpacks are squeezed between bodies, coats and loose clothing shift with acceleration, straps swing on their inertia, and the entire carriage constantly vibrates and rattles. The camera is a cheap smartphone held at chest height by one standing passenger who grips a pole with the other hand. The phone itself is NEVER visible because the phone is the camera. The framing is crooked, slightly off-centre, partially blocked by shoulders and arms, and imperfect like genuine accidental footage. The camera constantly shakes, rolls, yaws and gets thrown around by acceleration. Use realistic rolling-shutter distortion, autofocus hunting, exposure pumping, blown highlights, crushed noisy shadows, low-bitrate compression, macroblocking and smeared motion blur. It must look like genuine spontaneous smartphone footage, not professional cinematic footage.\nThe camera always looks through the LEFT-SIDE WINDOWS at approximately 90 degrees to the train's direction of travel. The train always travels forward and the outside world always streams past the windows from front-to-back. Never switch to a forward-facing train-nose view. Never show the front of the train. The same carriage, same passengers, same poles, same straps and same windows remain visually consistent throughout the entire journey. The interior is the constant realistic anchor while the outside world becomes increasingly impossible.\n0 to 3 seconds. Begin with an ordinary overcast weekday commute on an elevated urban line. Grey apartment blocks, rooftop water tanks, a scrapyard, overhead wires, a canal and traffic on a road below streak past the left windows at different distances with realistic parallax. The passengers are tired and mostly uninterested — some on phones, some staring out, some talking quietly. A calm public-address chime sounds and an announcer quietly says, \"Next stop: Hell.\" Nobody reacts. One passenger glances up briefly and goes back to their phone. The train accelerates and everyone instinctively tightens their grip as the carriage gives a hard lateral jolt.\n3 to 6 seconds. The line drops into a cutting and then into a tunnel. Tiled subway walls, cable runs, service lights and a passing platform strobe across the windows in hard bands of light and dark, throwing the carriage into stuttering illumination. The tunnel ages as the train descends: modern concrete becomes older brickwork, then rough-cut stone. The fittings become scorched and soot-caked — blackened signal lights, corroded brackets, cabling burnt down to bare metal. This route has been running a long time. The gradient steepens noticeably; passengers lean back against the pitch and the straps hang visibly off-vertical.\n6 to 9 seconds. The tunnel wall becomes raw geology and the train is now clearly descending through the crust at impossible speed. Through the left windows the rock face streaks past in visible strata — pale limestone, dark shale, red iron-stained bands, seams catching the carriage light. The air begins to heat and passengers loosen collars. Then, under the mechanical roar, a sound arrives before anything is visible: a vast, distant, continuous mass of human voices, far away and heavily reverberant, never resolving into individual words. It is not loud. It is simply there, and it does not stop. Two passengers look at each other. Nobody says anything.\n9 to 11.5 seconds. The rock wall falls away entirely and the train emerges into a void larger than a city, with no visible far side. It runs along a ledge on the wall; below the windows the space drops away into darkness. Stone columns kilometres tall stand in the void with strong parallax — near ones sweeping past, distant ones barely shifting. Far below and far ahead, a faint orange glow is already visible. It must already exist in the frame from this moment and grow continuously from here forward without ever popping or suddenly enlarging. The voices are louder here, spread across an enormous space. One passenger near the glass leans forward slightly. Another quietly says, \"Ohh.\"\n11.5 to 14 seconds. The train passes a station. A soot-blackened platform is cut into the rock wall — worn edge, dead lamps, faded markings unreadable under the grime — and figures are standing on it in an orderly queue, waiting, facing the track, completely motionless. They are seen for less than a second at speed, as dark shapes against the platform light, never close enough to read faces. The train does not slow. Nobody boards. The platform is gone behind the carriage. This is the moment the passengers understand. Several stop looking at their phones. Embers begin drifting upward past the windows from below.\n14 to 16 seconds. Ahead, a wall crosses the entire void — a single continuous barrier extending beyond sight in both directions and upward past the ceiling. The train passes through an immense gateway cut into it, an arch hundreds of metres tall, its stone eroded smooth by an unimaginable volume of traffic, its carved markings worn past legibility. For half a second the carriage is in the shadow of the arch and everything goes dark. Then it is through, and the light on the far side is completely different: warm, hard, and coming from below.\n16 to 19 seconds. The train races above a burning plain. Outside the left windows: a vast crusted expanse of dark solidified ground cracked into slow-moving plates with brilliant orange fissures running between them, distant fountains of molten material rising and falling in slow motion because of their true scale, and smoke columns standing kilometres high. Running across it are raised stone causeways, and on the causeways are crowds — dense, continuous, moving slowly, all in the same direction, extending to the limit of visibility. They are seen only as masses at distance, never in detail. The light entering the carriage is now dominant and hard, throwing sharp orange edges on faces, poles and straps with deep black shadows behind them. The interior air is visibly hazy. The voices are constant.\n19 to 21 seconds. The plain ends at the rim of a colossal pit — a shaft so wide the far wall is only a suggestion in the haze. The train races over the edge and begins descending along the interior wall. The wall is terraced: enormous concentric ledges receding downward, each deeper and darker than the last, disappearing into smoke layers. The descent acceleration pushes the passengers down and forward against the poles. Ash begins striking the windows and streaking backward.\n21 to 23 seconds. The terraces are populated. Endless slow processions move along every ledge, strings of figures following the curve of the wall down into the smoke and out of sight, lit from below by the fires beneath them. There is no chaos in it — it is orderly, patient and entirely without end, which is worse. Furnace mouths open in the rock face, glowing white at their throats, and long queues stand before them. Everything is at distance. Nothing is close enough to resolve. The light entering the carriage takes on a deeper red and the fluorescents are overwhelmed. Passengers nearest the window press slightly closer to the glass.\n23 to 25 seconds. Enormous shapes move among the terraces — figures many times the height of the crowds around them, walking slowly along the ledges, their scale established only by comparison. They do not look at the train. Distant winged forms cross beneath the carriage at low altitude with slow heavy wingbeats appropriate to their size and vanish into the smoke. Stone pens and barred openings are cut into the wall in their thousands, receding into the haze like housing. Ash accumulates in the corners of the windows. The carriage is hot enough that the glass fogs and clears in waves.\n25 to 27 seconds. The train reaches the deep layer and the full extent of Hell reveals itself. It is not a city on a human plan and it is not a cavern. It is a continuous inhabited geology extending in every direction — towers of black stone fused into cliff faces, vaults hollowed out of the rock at cathedral scale, rivers of molten material running in cut channels between districts and falling in slow luminous cataracts to levels further down, bridges spanning gaps kilometres across, and everywhere on all of it, crowds. Smoke columns rise for kilometres and flatten against unseen ceilings. Every level is lit by its own fires. The train races along a ridge line through the middle of it; arches and aqueduct spans pass overhead and terraces stream past below the window with violent parallax. It is impossible to see where any of it ends.\n27 to 29 seconds. The depths continue past the windows. The camera struggles badly with the contrast, blowing out the fires and crushing everything else into noise. Ash cakes the corners of the glass. Passengers are pressed against the windows in total silence, faces lit from below in hard orange, expressions stunned and completely still. One person quietly whispers, \"What is that?\" Nobody answers. Autofocus hunts between the ash on the glass and the world beyond it.\n29 to 30 seconds. The fires end. The train passes out of the smoke and the lowest region opens — and it is not burning. It is a vast frozen plain stretching beyond the visible horizon, an impossibly wide sheet of dark grey ice, absolutely still, lit by nothing but a faint pale glow from within itself. Shapes are visible held motionless within it, spaced far apart, receding to the horizon, never shown in detail. Every exterior sound stops at once — the voices, the fires, everything — leaving only the carriage. The heat drops out and frost blooms instantly across the outside of the windows. The scale feels planetary. The passengers stare in complete silence. At approximately 29.7 seconds the calm PA voice says quietly, \"Welcome to Hell.\" The train continues moving. The camera keeps shaking naturally as the frozen expanse extends endlessly beyond the left window.\nLighting\nThe lighting must evolve naturally throughout the journey. Begin with flat overcast daylight around 6500K. In the tunnels use harsh strobing bands from passing service lights against near-total dark, then let the sources become sparse until the carriage's own weak fluorescent tubes are the only illumination. In the void the interior lights fall off into nothing. Then introduce a growing warm orange from below — first a faint wash on the lower half of faces, then mixing with the cold interior white, then completely dominating it: hard, high-contrast, sharp-edged, with deep black shadows. Above the burning plain it should be strong enough to blow out the phone's sensor at the window. In the deep layer it becomes red-orange and omnidirectional from countless fires at every distance. In the final second all warm light vanishes and is replaced by a faint pale luminance from the ice, cold and almost sourceless. All exterior light must enter naturally through the LEFT-SIDE WINDOWS and fall across passengers' faces and clothing at every stage. Do not add artificial interior lighting to create the colours.\nPassengers\nKeep all passengers completely ordinary throughout the journey. Realistic skin texture, subtle capillary variation, natural blinking, breathing, eye movement and imperfect facial symmetry. Clothing has realistic folds and responds to acceleration. Passengers must continuously perform small independent movements: shifting weight, adjusting grip, loosening a collar in the heat, wiping fog from the glass, turning their heads, tightening their hands around poles. Do not make them freeze. Do not make everyone react at the same moment. Do not let them perform dramatic acting.\nTheir emotional progression is subtle: indifference at the announcement → mild confusion in the tunnels → unease when the voices arrive → the exact moment of understanding as the waiting platform passes → dread on the descent → complete stunned silence in the depths. No screaming. Only one soft \"Ohh\" at the first glow and one whispered \"What is that?\" near the end. The most powerful reaction is no reaction — just faces pressed against the glass, lit from below by something that should not exist.\nPhysics\nThe train always travels forward and always downward after the tunnel. Passengers sway according to acceleration and lean against the gradient; straps hang off-vertical on the descents. Loose clothing reacts to movement. Exterior objects have different velocities and distances with strong realistic parallax at every stage — near stone columns sweep past, mid-distance terraces move steadily, distant districts barely shift. Ash and embers must move independently of the train, drifting upward on thermal currents rather than streaming with the carriage. Heat must be expressed physically: window fogging and clearing, haze inside the carriage, frost at the very end. Enormous figures and flying forms must move slowly, because they are enormous. Nothing teleports, nothing freezes, nothing suddenly appears, and nothing changes position without physical cause.\nNo transitions\nThere are absolutely no visual transitions. No dissolves, crossfades, portals, morphing or ghosted overlays. Every environment change happens because the train physically travels into the next environment. The city becomes a cutting, the cutting becomes a tunnel, the tunnel becomes bedrock, the bedrock opens into the void, the void contains the waiting platform, the void ends at the wall, the gateway gives onto the burning plain, the plain ends at the pit rim, the rim becomes a terraced descent, the terraces fill with processions, the processions become the full inhabited depths, and the depths open onto the frozen plain. It must feel like one physically continuous impossible journey where every step is the inevitable consequence of the step before it.\nAudio\nAudio must be entirely diegetic with no music. Use cheap compressed smartphone microphone quality. The train produces a constant deep maglev roar, mechanical clatter, rattling poles, vibrating windows, swinging straps and low-frequency carriage rumble, plus passenger breathing and clothing movement. In the tunnels add hard reverberant slap-back and pressure changes as the train passes openings.\nThe defining sound of this video is the voices. They must arrive at 6 to 9 seconds, before anything is visible, as a distant continuous mass of human voices with enormous reverberation, never resolving into words and never rising to screaming. From that point they never stop. They grow with depth and spread across a wider stereo field as the spaces open up. Beneath them, a very low frequency resonance builds steadily, felt more than heard. Above the burning plain add a broad distant roar and irregular deep concussions at long intervals. Ash strikes the hull as fine irregular ticking. In the depths the voices are vast, layered at many distances, and mixed with immense indistinct industrial-scale sound that never resolves into detail.\nIn the final second every exterior sound stops at once — total silence outside, leaving only the carriage, the passengers' breathing, and ice creaking against the hull. At approximately 29.7 seconds the calm PA voice says quietly, \"Welcome to Hell.\"\nStyle and content limits\nThe overall style must remain dirty photorealistic amateur smartphone footage despite the spectacular environments. Vertical 9:16, real-time speed, no slow motion, no stabilisation, no cinematic camera, no perfect composition, no clean VFX presentation. Use heavy shadow noise, blown highlights, low-bitrate compression, rolling-shutter skew, autofocus hunting, auto-exposure pumping, smeared motion blur and crooked framing. The camera should occasionally be partially blocked by a shoulder, arm or nearby passenger, and should struggle badly with the extreme contrast between fire and darkness.\nHell is conveyed through scale, architecture, crowds at distance, fire, ash and sound. Do not show suffering, injury, bodies, blood, restraints or any graphic content. Every figure outside the train stays a distant silhouette or part of a mass — none is ever close enough for its face or condition to be read. Do not use recognisable religious iconography or legible text of any kind; all markings are eroded past legibility. Do not make it look like a game cinematic or a clean VFX render. The world outside should be overwhelming and physically impossible, but the recording itself must look raw, accidental and believable.\nThe most important rule\nONE SINGLE CONTINUOUS TAKE. No cuts, no jump cuts, no dissolves, no crossfades, no scene resets and no artificial transitions. The same train, same passengers and same camera remain present from beginning to end. The orange glow must be visible as a faint distant smudge from the first cavern and grow continuously and inevitably until it fills the window. The voices must arrive before the fire and never stop until the final second. The heat must build physically across the whole descent so that its total disappearance at the end lands as a shock. The population must emerge gradually — the waiting platform, then crowds on the causeways, then processions on the terraces, then the full inhabited depths — never appearing all at once. End while the train is still moving, the frozen plain extending endlessly beyond the left window, passengers silent, carriage still shaking, the PA announcement fading into the sound of ice.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@Ciri_ai",
-      "sourceUrl": "https://x.com/Ciri_ai/status/2089939087201558754",
-      "sourcePublishedAt": "2026-08-19T04:54:42+00:00",
-      "heatScore": 29,
-      "weightedInteractions": 293,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/cases/63c9af147d8b.mp4",
-      "posterUrl": "https://media.goodcase.ai/cases/4b0adb519318.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/ciri-ai-seedance-ai-5ce4a010eef9",
-      "evidenceLevel": "L2",
-      "stabilityScore": 64,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "degraded",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/ciri-ai-seedance-ai-5ce4a010eef9/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 63.6
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "degraded",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/ciri-ai-seedance-ai-5ce4a010eef9/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 63.6
-        }
-      }
-    },
-    {
       "slug": "nvtdanh-seedance-ai-52f635503525",
       "title": "躲进木桶一路滚下山的海盗逃亡",
       "summary": "15 秒动作喜剧：海盗躲进木桶被追兵撵着一路滚下港口小镇，从集市街、石板坡、长楼梯冲进海里追上开走的船。路线全程锁死单向下坡，Midjourney 手绘绘本风参考图定角色与场景。",
@@ -39785,6 +39765,54 @@
       "provenanceVerified": true,
       "retests": [],
       "retestSummary": null
+    },
+    {
+      "slug": "ciri-ai-seedance-ai-5ce4a010eef9",
+      "title": "通勤列车直达地狱深处",
+      "summary": "Journey through Hell made with seedance 2.5 prompt :One continuous 30-second chaotic amateur first-person smartphone vid",
+      "titleEn": "Commuter Train Descends into the Depths of Hell",
+      "summaryEn": "Journey through Hell made with seedance 2.5 prompt :One continuous 30-second chaotic amateur first-person smartphone vid",
+      "promptFull": "One continuous 30-second chaotic amateur first-person smartphone video filmed by a standing passenger inside a completely packed magnetic-levitation commuter train. Single unbroken take with no cuts, jump cuts, dissolves, crossfades, double exposures, portals, morphing or artificial scene transitions. The train begins as an ordinary weekday commute on Earth and then physically travels downward on an impossible journey — through subway tunnels into bedrock, into a colossal void beneath the crust, past a soot-blackened waiting platform, through an immense eroded gate, out above a burning plain, down the terraced wall of a vast pit, and into the inhabited depths of Hell. Everything must feel physically connected, as though the same train is genuinely travelling down through each environment.\nThe tone is bureaucratic dread, not horror-movie shock. This is a scheduled service. The route is old, the infrastructure is worn, and the train runs it the way it runs any other line. The horror comes from how ordinary the journey is and how enormous the destination turns out to be.\nThe interior is a completely packed standing-room-only maglev commuter car. Passengers are pressed shoulder-to-shoulder, gripping overhead straps and vertical poles. Backpacks are squeezed between bodies, coats and loose clothing shift with acceleration, straps swing on their inertia, and the entire carriage constantly vibrates and rattles. The camera is a cheap smartphone held at chest height by one standing passenger who grips a pole with the other hand. The phone itself is NEVER visible because the phone is the camera. The framing is crooked, slightly off-centre, partially blocked by shoulders and arms, and imperfect like genuine accidental footage. The camera constantly shakes, rolls, yaws and gets thrown around by acceleration. Use realistic rolling-shutter distortion, autofocus hunting, exposure pumping, blown highlights, crushed noisy shadows, low-bitrate compression, macroblocking and smeared motion blur. It must look like genuine spontaneous smartphone footage, not professional cinematic footage.\nThe camera always looks through the LEFT-SIDE WINDOWS at approximately 90 degrees to the train's direction of travel. The train always travels forward and the outside world always streams past the windows from front-to-back. Never switch to a forward-facing train-nose view. Never show the front of the train. The same carriage, same passengers, same poles, same straps and same windows remain visually consistent throughout the entire journey. The interior is the constant realistic anchor while the outside world becomes increasingly impossible.\n0 to 3 seconds. Begin with an ordinary overcast weekday commute on an elevated urban line. Grey apartment blocks, rooftop water tanks, a scrapyard, overhead wires, a canal and traffic on a road below streak past the left windows at different distances with realistic parallax. The passengers are tired and mostly uninterested — some on phones, some staring out, some talking quietly. A calm public-address chime sounds and an announcer quietly says, \"Next stop: Hell.\" Nobody reacts. One passenger glances up briefly and goes back to their phone. The train accelerates and everyone instinctively tightens their grip as the carriage gives a hard lateral jolt.\n3 to 6 seconds. The line drops into a cutting and then into a tunnel. Tiled subway walls, cable runs, service lights and a passing platform strobe across the windows in hard bands of light and dark, throwing the carriage into stuttering illumination. The tunnel ages as the train descends: modern concrete becomes older brickwork, then rough-cut stone. The fittings become scorched and soot-caked — blackened signal lights, corroded brackets, cabling burnt down to bare metal. This route has been running a long time. The gradient steepens noticeably; passengers lean back against the pitch and the straps hang visibly off-vertical.\n6 to 9 seconds. The tunnel wall becomes raw geology and the train is now clearly descending through the crust at impossible speed. Through the left windows the rock face streaks past in visible strata — pale limestone, dark shale, red iron-stained bands, seams catching the carriage light. The air begins to heat and passengers loosen collars. Then, under the mechanical roar, a sound arrives before anything is visible: a vast, distant, continuous mass of human voices, far away and heavily reverberant, never resolving into individual words. It is not loud. It is simply there, and it does not stop. Two passengers look at each other. Nobody says anything.\n9 to 11.5 seconds. The rock wall falls away entirely and the train emerges into a void larger than a city, with no visible far side. It runs along a ledge on the wall; below the windows the space drops away into darkness. Stone columns kilometres tall stand in the void with strong parallax — near ones sweeping past, distant ones barely shifting. Far below and far ahead, a faint orange glow is already visible. It must already exist in the frame from this moment and grow continuously from here forward without ever popping or suddenly enlarging. The voices are louder here, spread across an enormous space. One passenger near the glass leans forward slightly. Another quietly says, \"Ohh.\"\n11.5 to 14 seconds. The train passes a station. A soot-blackened platform is cut into the rock wall — worn edge, dead lamps, faded markings unreadable under the grime — and figures are standing on it in an orderly queue, waiting, facing the track, completely motionless. They are seen for less than a second at speed, as dark shapes against the platform light, never close enough to read faces. The train does not slow. Nobody boards. The platform is gone behind the carriage. This is the moment the passengers understand. Several stop looking at their phones. Embers begin drifting upward past the windows from below.\n14 to 16 seconds. Ahead, a wall crosses the entire void — a single continuous barrier extending beyond sight in both directions and upward past the ceiling. The train passes through an immense gateway cut into it, an arch hundreds of metres tall, its stone eroded smooth by an unimaginable volume of traffic, its carved markings worn past legibility. For half a second the carriage is in the shadow of the arch and everything goes dark. Then it is through, and the light on the far side is completely different: warm, hard, and coming from below.\n16 to 19 seconds. The train races above a burning plain. Outside the left windows: a vast crusted expanse of dark solidified ground cracked into slow-moving plates with brilliant orange fissures running between them, distant fountains of molten material rising and falling in slow motion because of their true scale, and smoke columns standing kilometres high. Running across it are raised stone causeways, and on the causeways are crowds — dense, continuous, moving slowly, all in the same direction, extending to the limit of visibility. They are seen only as masses at distance, never in detail. The light entering the carriage is now dominant and hard, throwing sharp orange edges on faces, poles and straps with deep black shadows behind them. The interior air is visibly hazy. The voices are constant.\n19 to 21 seconds. The plain ends at the rim of a colossal pit — a shaft so wide the far wall is only a suggestion in the haze. The train races over the edge and begins descending along the interior wall. The wall is terraced: enormous concentric ledges receding downward, each deeper and darker than the last, disappearing into smoke layers. The descent acceleration pushes the passengers down and forward against the poles. Ash begins striking the windows and streaking backward.\n21 to 23 seconds. The terraces are populated. Endless slow processions move along every ledge, strings of figures following the curve of the wall down into the smoke and out of sight, lit from below by the fires beneath them. There is no chaos in it — it is orderly, patient and entirely without end, which is worse. Furnace mouths open in the rock face, glowing white at their throats, and long queues stand before them. Everything is at distance. Nothing is close enough to resolve. The light entering the carriage takes on a deeper red and the fluorescents are overwhelmed. Passengers nearest the window press slightly closer to the glass.\n23 to 25 seconds. Enormous shapes move among the terraces — figures many times the height of the crowds around them, walking slowly along the ledges, their scale established only by comparison. They do not look at the train. Distant winged forms cross beneath the carriage at low altitude with slow heavy wingbeats appropriate to their size and vanish into the smoke. Stone pens and barred openings are cut into the wall in their thousands, receding into the haze like housing. Ash accumulates in the corners of the windows. The carriage is hot enough that the glass fogs and clears in waves.\n25 to 27 seconds. The train reaches the deep layer and the full extent of Hell reveals itself. It is not a city on a human plan and it is not a cavern. It is a continuous inhabited geology extending in every direction — towers of black stone fused into cliff faces, vaults hollowed out of the rock at cathedral scale, rivers of molten material running in cut channels between districts and falling in slow luminous cataracts to levels further down, bridges spanning gaps kilometres across, and everywhere on all of it, crowds. Smoke columns rise for kilometres and flatten against unseen ceilings. Every level is lit by its own fires. The train races along a ridge line through the middle of it; arches and aqueduct spans pass overhead and terraces stream past below the window with violent parallax. It is impossible to see where any of it ends.\n27 to 29 seconds. The depths continue past the windows. The camera struggles badly with the contrast, blowing out the fires and crushing everything else into noise. Ash cakes the corners of the glass. Passengers are pressed against the windows in total silence, faces lit from below in hard orange, expressions stunned and completely still. One person quietly whispers, \"What is that?\" Nobody answers. Autofocus hunts between the ash on the glass and the world beyond it.\n29 to 30 seconds. The fires end. The train passes out of the smoke and the lowest region opens — and it is not burning. It is a vast frozen plain stretching beyond the visible horizon, an impossibly wide sheet of dark grey ice, absolutely still, lit by nothing but a faint pale glow from within itself. Shapes are visible held motionless within it, spaced far apart, receding to the horizon, never shown in detail. Every exterior sound stops at once — the voices, the fires, everything — leaving only the carriage. The heat drops out and frost blooms instantly across the outside of the windows. The scale feels planetary. The passengers stare in complete silence. At approximately 29.7 seconds the calm PA voice says quietly, \"Welcome to Hell.\" The train continues moving. The camera keeps shaking naturally as the frozen expanse extends endlessly beyond the left window.\nLighting\nThe lighting must evolve naturally throughout the journey. Begin with flat overcast daylight around 6500K. In the tunnels use harsh strobing bands from passing service lights against near-total dark, then let the sources become sparse until the carriage's own weak fluorescent tubes are the only illumination. In the void the interior lights fall off into nothing. Then introduce a growing warm orange from below — first a faint wash on the lower half of faces, then mixing with the cold interior white, then completely dominating it: hard, high-contrast, sharp-edged, with deep black shadows. Above the burning plain it should be strong enough to blow out the phone's sensor at the window. In the deep layer it becomes red-orange and omnidirectional from countless fires at every distance. In the final second all warm light vanishes and is replaced by a faint pale luminance from the ice, cold and almost sourceless. All exterior light must enter naturally through the LEFT-SIDE WINDOWS and fall across passengers' faces and clothing at every stage. Do not add artificial interior lighting to create the colours.\nPassengers\nKeep all passengers completely ordinary throughout the journey. Realistic skin texture, subtle capillary variation, natural blinking, breathing, eye movement and imperfect facial symmetry. Clothing has realistic folds and responds to acceleration. Passengers must continuously perform small independent movements: shifting weight, adjusting grip, loosening a collar in the heat, wiping fog from the glass, turning their heads, tightening their hands around poles. Do not make them freeze. Do not make everyone react at the same moment. Do not let them perform dramatic acting.\nTheir emotional progression is subtle: indifference at the announcement → mild confusion in the tunnels → unease when the voices arrive → the exact moment of understanding as the waiting platform passes → dread on the descent → complete stunned silence in the depths. No screaming. Only one soft \"Ohh\" at the first glow and one whispered \"What is that?\" near the end. The most powerful reaction is no reaction — just faces pressed against the glass, lit from below by something that should not exist.\nPhysics\nThe train always travels forward and always downward after the tunnel. Passengers sway according to acceleration and lean against the gradient; straps hang off-vertical on the descents. Loose clothing reacts to movement. Exterior objects have different velocities and distances with strong realistic parallax at every stage — near stone columns sweep past, mid-distance terraces move steadily, distant districts barely shift. Ash and embers must move independently of the train, drifting upward on thermal currents rather than streaming with the carriage. Heat must be expressed physically: window fogging and clearing, haze inside the carriage, frost at the very end. Enormous figures and flying forms must move slowly, because they are enormous. Nothing teleports, nothing freezes, nothing suddenly appears, and nothing changes position without physical cause.\nNo transitions\nThere are absolutely no visual transitions. No dissolves, crossfades, portals, morphing or ghosted overlays. Every environment change happens because the train physically travels into the next environment. The city becomes a cutting, the cutting becomes a tunnel, the tunnel becomes bedrock, the bedrock opens into the void, the void contains the waiting platform, the void ends at the wall, the gateway gives onto the burning plain, the plain ends at the pit rim, the rim becomes a terraced descent, the terraces fill with processions, the processions become the full inhabited depths, and the depths open onto the frozen plain. It must feel like one physically continuous impossible journey where every step is the inevitable consequence of the step before it.\nAudio\nAudio must be entirely diegetic with no music. Use cheap compressed smartphone microphone quality. The train produces a constant deep maglev roar, mechanical clatter, rattling poles, vibrating windows, swinging straps and low-frequency carriage rumble, plus passenger breathing and clothing movement. In the tunnels add hard reverberant slap-back and pressure changes as the train passes openings.\nThe defining sound of this video is the voices. They must arrive at 6 to 9 seconds, before anything is visible, as a distant continuous mass of human voices with enormous reverberation, never resolving into words and never rising to screaming. From that point they never stop. They grow with depth and spread across a wider stereo field as the spaces open up. Beneath them, a very low frequency resonance builds steadily, felt more than heard. Above the burning plain add a broad distant roar and irregular deep concussions at long intervals. Ash strikes the hull as fine irregular ticking. In the depths the voices are vast, layered at many distances, and mixed with immense indistinct industrial-scale sound that never resolves into detail.\nIn the final second every exterior sound stops at once — total silence outside, leaving only the carriage, the passengers' breathing, and ice creaking against the hull. At approximately 29.7 seconds the calm PA voice says quietly, \"Welcome to Hell.\"\nStyle and content limits\nThe overall style must remain dirty photorealistic amateur smartphone footage despite the spectacular environments. Vertical 9:16, real-time speed, no slow motion, no stabilisation, no cinematic camera, no perfect composition, no clean VFX presentation. Use heavy shadow noise, blown highlights, low-bitrate compression, rolling-shutter skew, autofocus hunting, auto-exposure pumping, smeared motion blur and crooked framing. The camera should occasionally be partially blocked by a shoulder, arm or nearby passenger, and should struggle badly with the extreme contrast between fire and darkness.\nHell is conveyed through scale, architecture, crowds at distance, fire, ash and sound. Do not show suffering, injury, bodies, blood, restraints or any graphic content. Every figure outside the train stays a distant silhouette or part of a mass — none is ever close enough for its face or condition to be read. Do not use recognisable religious iconography or legible text of any kind; all markings are eroded past legibility. Do not make it look like a game cinematic or a clean VFX render. The world outside should be overwhelming and physically impossible, but the recording itself must look raw, accidental and believable.\nThe most important rule\nONE SINGLE CONTINUOUS TAKE. No cuts, no jump cuts, no dissolves, no crossfades, no scene resets and no artificial transitions. The same train, same passengers and same camera remain present from beginning to end. The orange glow must be visible as a faint distant smudge from the first cavern and grow continuously and inevitably until it fills the window. The voices must arrive before the fire and never stop until the final second. The heat must build physically across the whole descent so that its total disappearance at the end lands as a shock. The population must emerge gradually — the waiting platform, then crowds on the causeways, then processions on the terraces, then the full inhabited depths — never appearing all at once. End while the train is still moving, the frozen plain extending endlessly beyond the left window, passengers silent, carriage still shaking, the PA announcement fading into the sound of ice.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@Ciri_ai",
+      "sourceUrl": "https://x.com/Ciri_ai/status/2089939087201558754",
+      "sourcePublishedAt": "2026-08-19T04:54:42+00:00",
+      "heatScore": 28,
+      "weightedInteractions": 293,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/cases/63c9af147d8b.mp4",
+      "posterUrl": "https://media.goodcase.ai/cases/4b0adb519318.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/ciri-ai-seedance-ai-5ce4a010eef9",
+      "evidenceLevel": "L2",
+      "stabilityScore": 64,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "degraded",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/ciri-ai-seedance-ai-5ce4a010eef9/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 63.6
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "degraded",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/ciri-ai-seedance-ai-5ce4a010eef9/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 63.6
+        }
+      }
     },
     {
       "slug": "seedance-made-with-seedance-2-5-aa16a9b40268",
@@ -40592,54 +40620,6 @@
       }
     },
     {
-      "slug": "saniaspeaks-seedance-ai-575658372136",
-      "title": "午夜电梯里的镜像追猎",
-      "summary": "Made with seedance 2.5 Prompt: Create a highly realistic cinematic horror sequence set inside a quiet apartment building",
-      "titleEn": "Midnight Elevator Doppelgänger Pursuit",
-      "summaryEn": "Made with seedance 2.5 Prompt: Create a highly realistic cinematic horror sequence set inside a quiet apartment building",
-      "promptFull": "Create a highly realistic cinematic horror sequence set inside a quiet apartment building late at night. A young woman enters an empty elevator alone, wearing simple casual clothes, with natural realistic facial features and subtle nervous expressions. The elevator moves strangely, stopping at several floors. Every time the doors open, the exact same long, empty apartment corridor appears outside, dimly lit by flickering ceiling lights. She becomes increasingly confused and frightened, repeatedly pressing the elevator buttons and looking down the corridor.\nOn the final stop, the elevator doors slowly slide open. At the far end of the corridor stands another young woman who looks exactly identical to her, motionless and staring directly at her. The atmosphere becomes completely silent. The woman inside the elevator slowly steps forward, unable to understand what she is seeing. The identical woman suddenly tilts her head at an unnatural angle and takes one slow step toward her.\nWithout warning, the corridor woman violently charges toward her with extremely fast, unnatural movement. The original woman screams and tries to retreat into the elevator, but the other woman tackles her and both fall to the floor. The corridor woman grabs her and aggressively drags her backward across the floor while the original woman desperately tries to hold onto the elevator doorway. The elevator lights flicker rapidly, casting harsh moving shadows across both faces.\nThe original woman manages to reach one hand toward the elevator control panel, desperately trying to press the door-close button. The corridor woman suddenly grabs her wrist and pulls her away. The elevator doors begin closing by themselves, slowly separating the two women. The original woman reaches toward the narrowing gap in panic while the identical woman stares at her with an eerie, emotionless expression.\n\nThe doors finally slam shut.\n\nCut to a completely empty corridor. No one is visible. A smartphone lies on the floor where the struggle happened, its screen still glowing and displaying 2:13 AM. The hallway lights flicker once, then everything goes completely dark.\n\nUltra-photorealistic live-action horror, realistic human movement, believable apartment building textures, natural skin detail, subtle handheld camera movement, cinematic low-light exposure, practical fluorescent lighting, deep shadows, atmospheric tension, realistic motion blur, disturbing but non-gory horror, no supernatural visual effects, no text overlays, no subtitles, no cartoon appearance.",
-      "category": "video",
-      "models": [
-        "Seedance"
-      ],
-      "creator": "@saniaspeaks_",
-      "sourceUrl": "https://x.com/saniaspeaks_/status/2091483449815126134",
-      "sourcePublishedAt": "2026-08-23T11:11:26+00:00",
-      "heatScore": 26,
-      "weightedInteractions": 234,
-      "mediaType": "video",
-      "mediaUrl": "https://media.goodcase.ai/media/video/saniaspeaks-seedance-ai-575658372136.mp4",
-      "posterUrl": "https://media.goodcase.ai/media/poster/saniaspeaks-seedance-ai-575658372136.jpg",
-      "goodcaseUrl": "https://goodcase.ai/cases/saniaspeaks-seedance-ai-575658372136",
-      "evidenceLevel": "L2",
-      "stabilityScore": 63,
-      "tags": [],
-      "contentLocale": "en",
-      "provenanceVerified": true,
-      "retests": [
-        {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "degraded",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/saniaspeaks-seedance-ai-575658372136/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 62.9
-        }
-      ],
-      "retestSummary": {
-        "runs": 1,
-        "models": [
-          "MiniMax H3 Max 768p"
-        ],
-        "latest": {
-          "model": "MiniMax H3 Max 768p",
-          "verdict": "degraded",
-          "testedAt": "2026-09-07T14:53:00.148+00:00",
-          "artifactUrl": "https://media.goodcase.ai/retests/saniaspeaks-seedance-ai-575658372136/video-minimax-h3-768p-20260907-phase1/generated.mp4",
-          "finalScore": 62.9
-        }
-      }
-    },
-    {
       "slug": "migrok293703-seedance-ai-feecd249fd30",
       "title": "Seedance 中文 prompt 角色剧情：地牢中的薰衣草",
       "summary": "More Lavender. Generated with Seedance 2.5 Prompt: 场景1：薰衣草被囚禁在地牢牢房中，背靠着墙站着。沉重的锁链将他的双臂高高举过头顶，露出两个腋窝。薰衣草看起来愤怒而桀骜不驯，他用力拉扯着锁",
@@ -41036,6 +41016,54 @@
           "testedAt": "2026-09-07T14:53:00.148+00:00",
           "artifactUrl": "https://media.goodcase.ai/retests/qaistudio-seedance-ai-72dab559610b/video-minimax-h3-768p-20260907-phase1/generated.mp4",
           "finalScore": 74
+        }
+      }
+    },
+    {
+      "slug": "saniaspeaks-seedance-ai-575658372136",
+      "title": "午夜电梯里的镜像追猎",
+      "summary": "Made with seedance 2.5 Prompt: Create a highly realistic cinematic horror sequence set inside a quiet apartment building",
+      "titleEn": "Midnight Elevator Doppelgänger Pursuit",
+      "summaryEn": "Made with seedance 2.5 Prompt: Create a highly realistic cinematic horror sequence set inside a quiet apartment building",
+      "promptFull": "Create a highly realistic cinematic horror sequence set inside a quiet apartment building late at night. A young woman enters an empty elevator alone, wearing simple casual clothes, with natural realistic facial features and subtle nervous expressions. The elevator moves strangely, stopping at several floors. Every time the doors open, the exact same long, empty apartment corridor appears outside, dimly lit by flickering ceiling lights. She becomes increasingly confused and frightened, repeatedly pressing the elevator buttons and looking down the corridor.\nOn the final stop, the elevator doors slowly slide open. At the far end of the corridor stands another young woman who looks exactly identical to her, motionless and staring directly at her. The atmosphere becomes completely silent. The woman inside the elevator slowly steps forward, unable to understand what she is seeing. The identical woman suddenly tilts her head at an unnatural angle and takes one slow step toward her.\nWithout warning, the corridor woman violently charges toward her with extremely fast, unnatural movement. The original woman screams and tries to retreat into the elevator, but the other woman tackles her and both fall to the floor. The corridor woman grabs her and aggressively drags her backward across the floor while the original woman desperately tries to hold onto the elevator doorway. The elevator lights flicker rapidly, casting harsh moving shadows across both faces.\nThe original woman manages to reach one hand toward the elevator control panel, desperately trying to press the door-close button. The corridor woman suddenly grabs her wrist and pulls her away. The elevator doors begin closing by themselves, slowly separating the two women. The original woman reaches toward the narrowing gap in panic while the identical woman stares at her with an eerie, emotionless expression.\n\nThe doors finally slam shut.\n\nCut to a completely empty corridor. No one is visible. A smartphone lies on the floor where the struggle happened, its screen still glowing and displaying 2:13 AM. The hallway lights flicker once, then everything goes completely dark.\n\nUltra-photorealistic live-action horror, realistic human movement, believable apartment building textures, natural skin detail, subtle handheld camera movement, cinematic low-light exposure, practical fluorescent lighting, deep shadows, atmospheric tension, realistic motion blur, disturbing but non-gory horror, no supernatural visual effects, no text overlays, no subtitles, no cartoon appearance.",
+      "category": "video",
+      "models": [
+        "Seedance"
+      ],
+      "creator": "@saniaspeaks_",
+      "sourceUrl": "https://x.com/saniaspeaks_/status/2091483449815126134",
+      "sourcePublishedAt": "2026-08-23T11:11:26+00:00",
+      "heatScore": 25,
+      "weightedInteractions": 234,
+      "mediaType": "video",
+      "mediaUrl": "https://media.goodcase.ai/media/video/saniaspeaks-seedance-ai-575658372136.mp4",
+      "posterUrl": "https://media.goodcase.ai/media/poster/saniaspeaks-seedance-ai-575658372136.jpg",
+      "goodcaseUrl": "https://goodcase.ai/cases/saniaspeaks-seedance-ai-575658372136",
+      "evidenceLevel": "L2",
+      "stabilityScore": 63,
+      "tags": [],
+      "contentLocale": "en",
+      "provenanceVerified": true,
+      "retests": [
+        {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "degraded",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/saniaspeaks-seedance-ai-575658372136/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 62.9
+        }
+      ],
+      "retestSummary": {
+        "runs": 1,
+        "models": [
+          "MiniMax H3 Max 768p"
+        ],
+        "latest": {
+          "model": "MiniMax H3 Max 768p",
+          "verdict": "degraded",
+          "testedAt": "2026-09-07T14:53:00.148+00:00",
+          "artifactUrl": "https://media.goodcase.ai/retests/saniaspeaks-seedance-ai-575658372136/video-minimax-h3-768p-20260907-phase1/generated.mp4",
+          "finalScore": 62.9
         }
       }
     },

@@ -6,7 +6,7 @@
 
 <!-- 由 data/site-skills.json 生成，请勿手改；跑 npm run generate -->
 
-[goodcase.ai](https://goodcase.ai/skills?category=video&utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=intro) 上的全部视频 Skill：21 个官方 Skill，加 50 个创作者方法，共 71 个。Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。官方 Skill 从许多创作者的同类视频案例里提炼；创作者方法从某一位创作者反复使用的做法里提炼，带着这位创作者的风格。
+[goodcase.ai](https://goodcase.ai/skills?category=video&utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=intro) 上的全部视频 Skill：21 个官方 Skill，加 52 个创作者方法，共 73 个。Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。官方 Skill 从许多创作者的同类视频案例里提炼；创作者方法从某一位创作者反复使用的做法里提炼，带着这位创作者的风格。
 
 每个 Skill 都能用 [skills CLI](https://github.com/vercel-labs/skills) 一行命令装好，安装命令就在下面。标题和简介来自 goodcase.ai，这一页每天按站点目录刷新。
 
@@ -22,9 +22,9 @@
 | [电影感旅行漫游](#travel-city-walk) | 76 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 75 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 73 | 2 |
-| [体育与极限运动](#sports-extreme-stunts) | 73 | 1 |
+| [体育与极限运动](#sports-extreme-stunts) | 73 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 65 | 2 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 53 | 0 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 53 | 1 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
@@ -186,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-73 个案例，来自 61 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+73 个案例，来自 61 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -197,6 +197,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 | 创作者 | 方法 | 案例 | 安装 | 页面 |
 | --- | --- | --- | --- | --- |
 | Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| bobolv235824 | 体育与极限运动 | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="animation-style-consistency"></a>
 
@@ -223,7 +224,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-53 个案例，来自 40 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+53 个案例，来自 40 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 
@@ -231,7 +232,9 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait
 ```
 
-暂时还没有创作者方法。
+| 创作者 | 方法 | 案例 | 安装 | 页面 |
+| --- | --- | --- | --- | --- |
+| MissDelulu9 | 时尚 lookbook 与人像写真片 | 3 | `npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait-by-1rotam5` | [goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait-by-1rotam5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="retro-dv-home-video"></a>
 

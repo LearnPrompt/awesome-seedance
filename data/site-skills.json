@@ -3,7 +3,7 @@
   "category": "video",
   "counts": {
     "official": 21,
-    "creatorMethods": 50
+    "creatorMethods": 52
   },
   "siteWide": {
     "total": 122,
@@ -1235,6 +1235,31 @@
       }
     },
     {
+      "slug": "sports-extreme-stunts-by-fhv89v",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "creator_method",
+      "title": {
+        "en": "bobolv235824 · Sports and extreme stunts",
+        "zh": "bobolv235824 · 体育与极限运动"
+      },
+      "description": {
+        "en": "A recurring sports and extreme stunts method derived from 3 published cases by bobolv235824.",
+        "zh": "从 bobolv235824 的 3 个已发布 Case 中归纳出的「体育与极限运动」方法。"
+      },
+      "styleTag": null,
+      "creator": "bobolv235824",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v",
+      "cover": "https://media.goodcase.ai/cases/520f53cdb145.jpg",
+      "gate": {
+        "status": "untestable",
+        "tested": 0,
+        "passed": 0
+      }
+    },
+    {
       "slug": "animation-style-consistency",
       "baseSlug": "animation-style-consistency",
       "kind": "shared",
@@ -1335,6 +1360,31 @@
         "status": "below",
         "tested": 19,
         "passed": 15
+      }
+    },
+    {
+      "slug": "fashion-lookbook-portrait-by-1rotam5",
+      "baseSlug": "fashion-lookbook-portrait",
+      "kind": "creator_method",
+      "title": {
+        "en": "MissDelulu9 · Fashion lookbook and portrait film",
+        "zh": "MissDelulu9 · 时尚 lookbook 与人像写真片"
+      },
+      "description": {
+        "en": "A recurring fashion lookbook and portrait film method derived from 3 published cases by MissDelulu9.",
+        "zh": "从 MissDelulu9 的 3 个已发布 Case 中归纳出的「时尚 lookbook 与人像写真片」方法。"
+      },
+      "styleTag": null,
+      "creator": "MissDelulu9",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait-by-1rotam5",
+      "url": "https://goodcase.ai/skills/fashion-lookbook-portrait-by-1rotam5",
+      "cover": "https://media.goodcase.ai/media/poster/missdelulu9-seedance-ai-82f2bf793076.jpg",
+      "gate": {
+        "status": "untestable",
+        "tested": 0,
+        "passed": 0
       }
     },
     {
