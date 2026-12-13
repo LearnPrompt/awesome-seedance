@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Meilin-Element Kung Fu Performance
 
-- Seedance 2.0 · creator: @aimikoda · heat: 87 · stability: 86
+- Seedance 2.0 · creator: @aimikoda · heat: 86 · stability: 86
 - Evidence: [GoodCase](https://goodcase.ai/cases/real-case-06-aimikoda) · [finished media](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.mp4) · [poster](https://media.goodcase.ai/media/goodcase/aimikoda-2054460932068200517-01.jpg) · [original source](https://x.com/aimikoda/status/2054460932068200517)
 - Summary: 来自 X / 𝕏 的真实 视频 案例，由 @aimikoda 发布。适合观察 Prompt 结构、素材组织和可复用的创作模式。
 
@@ -202,7 +202,7 @@ Low tracking, front pursuit, side tracking, shoulder-mounted chase, whip-pans an
 
 ## E4 · Apartment Arrival Storyboard Animation
 
-- Seedance 2.0 · creator: @Just_sharon7 · heat: 58
+- Seedance 2.0 · creator: @Just_sharon7 · heat: 57
 - Evidence: [GoodCase](https://goodcase.ai/cases/apartment-arrival-storyboard-animation) · [finished media](https://media.goodcase.ai/media/video/apartment-arrival-storyboard-animation.mp4) · [poster](https://media.goodcase.ai/media/poster/apartment-arrival-storyboard-animation.jpg) · [original source](https://x.com/Just_sharon7/status/2083912532692001128)
 - Summary: A cinematic 3D character animation sequence based on a storyboard, depicting a woman returning home and interacting with her apartment.
 

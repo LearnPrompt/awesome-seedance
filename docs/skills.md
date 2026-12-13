@@ -19,11 +19,11 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 125 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 117 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
-| [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
+| [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 75 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 73 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 74 | 2 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 73 | 2 |
-| [Animation style and character consistency](#animation-style-consistency) | 65 | 2 |
+| [Animation style and character consistency](#animation-style-consistency) | 66 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 53 | 1 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
@@ -33,10 +33,10 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 34 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
-| [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
+| [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
 | [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
-| [Code-rendered explainer video](#code-rendered-explainer-video) | 7 | 0 |
+| [Code-rendered explainer video](#code-rendered-explainer-video) | 8 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -126,7 +126,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > One traveller moves through a place scene by scene, each with its own timecode, location and one short line; polish comes from film grain and golden-hour light.
 
-76 cases from 47 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+77 cases from 48 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 31 tested, 29 passed
 
@@ -167,7 +167,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-73 cases from 39 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+74 cases from 40 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 34 tested, 31 passed
 
@@ -205,7 +205,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-65 cases from 52 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+66 cases from 53 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 38 tested, 34 passed
 
@@ -380,7 +380,7 @@ No creator methods yet.
 
 > Choreograph stage, dance, and cut points to the beat for idol stages, dance covers, and music shorts.
 
-11 cases from 9 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+12 cases from 10 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 8 tested, 7 passed
 
@@ -428,7 +428,7 @@ No creator methods yet.
 
 > Have an AI write recordable HTML, Three.js, or SVG animation for explainers, data motion, and product demos.
 
-7 cases from 7 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+8 cases from 8 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 3 tested, 0 passed
 

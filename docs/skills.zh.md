@@ -19,11 +19,11 @@
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 125 | 10 |
 | [动作连续性编排](#action-continuity-choreography) | 117 | 9 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
-| [电影感旅行漫游](#travel-city-walk) | 76 | 5 |
+| [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 75 | 2 |
-| [宠物动物当主角](#pets-and-animals-lead) | 73 | 2 |
+| [宠物动物当主角](#pets-and-animals-lead) | 74 | 2 |
 | [体育与极限运动](#sports-extreme-stunts) | 73 | 2 |
-| [动画风格与角色一致性](#animation-style-consistency) | 65 | 2 |
+| [动画风格与角色一致性](#animation-style-consistency) | 66 | 2 |
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 53 | 1 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
@@ -33,10 +33,10 @@
 | [汽车与载具速度片](#vehicles-at-speed) | 38 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 34 | 0 |
 | [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
-| [舞台表演与舞蹈 MV](#stage-dance-music-video) | 11 | 0 |
+| [舞台表演与舞蹈 MV](#stage-dance-music-video) | 12 | 0 |
 | [游戏实机录屏与直播叠层](#game-ui-livestream) | 10 | 0 |
 | [分镜网格转视频](#storyboard-grid-to-video) | 9 | 0 |
-| [代码渲染讲解动画](#code-rendered-explainer-video) | 7 | 0 |
+| [代码渲染讲解动画](#code-rendered-explainer-video) | 8 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -126,7 +126,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 一个人按场次走过一个地方，每场有自己的时间码、地点和一句短台词，质感靠胶片颗粒和黄金时刻的光。
 
-76 个案例，来自 47 位创作者 · 5 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+77 个案例，来自 48 位创作者 · 5 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 31 条例证实测，29 条通过
 
@@ -167,7 +167,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > 动物是主角，镜头交给一台手机：数量锁死成一只，动物只做动物做的事，包袱留给它逼近镜头。
 
-73 个案例，来自 39 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+74 个案例，来自 40 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 34 条例证实测，31 条通过
 
@@ -205,7 +205,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > 在多镜头动画中固定角色造型、运动语言和材质画风。
 
-65 个案例，来自 52 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+66 个案例，来自 53 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 38 条例证实测，34 条通过
 
@@ -380,7 +380,7 @@ npx skills add LearnPrompt/goodcase --skill cinematic-drama-scene
 
 > 按节拍编排舞台、舞蹈和剪辑点，做出偶像舞台、翻跳或音乐短片。
 
-11 个案例，来自 9 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+12 个案例，来自 10 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 8 条例证实测，7 条通过
 
@@ -428,7 +428,7 @@ npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 
 > 让 AI 用 HTML、Three.js 或 SVG 写出可录制的动画，做讲解片、数据动画和产品演示。
 
-7 个案例，来自 7 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+8 个案例，来自 8 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 3 条例证实测，0 条通过
 

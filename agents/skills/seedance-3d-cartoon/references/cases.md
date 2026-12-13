@@ -221,7 +221,7 @@ Keep the characters consistent throughout the entire video. Preserve the toddler
 
 ## E7 · Baby daughter styles her chubby dad with makeup and a bow
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 89
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 88
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83) · [finished media](https://media.goodcase.ai/cases/906412b61dfe.mp4) · [poster](https://media.goodcase.ai/cases/f99008d821ab.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2124820386949009778)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
 
@@ -247,7 +247,7 @@ Important: Maintain consistent character appearances, clothing, hairstyles, and 
 
 ## E8 · A Stern Toddler Doctor and Her Nervous Adult Patient
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 87
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 86
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-ab2f8c8eec6c) · [finished media](https://media.goodcase.ai/cases/366adc3963e9.mp4) · [poster](https://media.goodcase.ai/cases/7e3154d06ba2.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2113820262743646446)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated comedy scene featuring an adorable toddler girl dressed as a tiny doctor. She has b…
 

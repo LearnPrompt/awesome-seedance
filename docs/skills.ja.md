@@ -19,11 +19,11 @@
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 125 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 117 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
-| [Cinematic travel montage](#travel-city-walk) | 76 | 5 |
+| [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 75 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 73 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 74 | 2 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 73 | 2 |
-| [Animation style and character consistency](#animation-style-consistency) | 65 | 2 |
+| [Animation style and character consistency](#animation-style-consistency) | 66 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 53 | 1 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
@@ -33,10 +33,10 @@
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 34 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
-| [Stage and dance music video](#stage-dance-music-video) | 11 | 0 |
+| [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
 | [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
-| [Code-rendered explainer video](#code-rendered-explainer-video) | 7 | 0 |
+| [Code-rendered explainer video](#code-rendered-explainer-video) | 8 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
 
@@ -126,7 +126,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > One traveller moves through a place scene by scene, each with its own timecode, location and one short line; polish comes from film grain and golden-hour light.
 
-47 人のクリエイターによる 76 ケース · クリエイターメソッド 5 件 · [goodcase.ai で開く](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+48 人のクリエイターによる 77 ケース · クリエイターメソッド 5 件 · [goodcase.ai で開く](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 31 件を再テスト、29 件が合格
 
@@ -167,7 +167,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-39 人のクリエイターによる 73 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+40 人のクリエイターによる 74 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 34 件を再テスト、31 件が合格
 
@@ -205,7 +205,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-52 人のクリエイターによる 65 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+53 人のクリエイターによる 66 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 38 件を再テスト、34 件が合格
 
@@ -380,7 +380,7 @@ npx skills add LearnPrompt/goodcase --skill cinematic-drama-scene
 
 > Choreograph stage, dance, and cut points to the beat for idol stages, dance covers, and music shorts.
 
-9 人のクリエイターによる 11 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+10 人のクリエイターによる 12 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/stage-dance-music-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 8 件を再テスト、7 件が合格
 
@@ -428,7 +428,7 @@ npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 
 > Have an AI write recordable HTML, Three.js, or SVG animation for explainers, data motion, and product demos.
 
-7 人のクリエイターによる 7 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+8 人のクリエイターによる 8 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/code-rendered-explainer-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 3 件を再テスト、0 件が合格
 

@@ -72,7 +72,7 @@ Cinematic sci-fi horror-action short film set in a research laboratory, opens wi
 
 ## E2 · Security Guard and Survivors in a Mall Zombie Outbreak
 
-- Seedance 2.5 · creator: @auqibhabib · heat: 93 · stability: 72
+- Seedance 2.5 · creator: @auqibhabib · heat: 92 · stability: 72
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-photorealistic-live-action-horror-short-film-set-inside-a-busy-modern-52b17b0d18ff) · [finished media](https://media.goodcase.ai/cases/1ae41e66d7df.mp4) · [poster](https://media.goodcase.ai/cases/be466ebf5501.jpg) · [original source](https://x.com/auqibhabib/status/2104107269206237325)
 - Summary: A sudden zombie outbreak erupts inside a crowded shopping mall as shoppers rush to escape. Seedance 2.5 Prompt: Create a photorealistic live action horror short…
 
@@ -112,7 +112,7 @@ The group reaches temporary safety behind the storefront. The guard slowly looks
 
 ## E3 · Infected Attack on a Japanese Highway Bus
 
-- Seedance 2.5 · creator: @auqibhabib · heat: 91 · stability: 76
+- Seedance 2.5 · creator: @auqibhabib · heat: 90 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-horror-action-short-film-set-aboard-a-japanese-highway-bus-during-the-5bc85c0e13d8) · [finished media](https://media.goodcase.ai/cases/167033959b74.mp4) · [poster](https://media.goodcase.ai/cases/f5434503545d.jpg) · [original source](https://x.com/auqibhabib/status/2102265619416768799)
 - Summary: Bus driver and conductor stop sudden attack, all passengers safe. Seedance 2.5 Prompt: Cinematic horror-action short film set aboard a Japanese highway bus duri…
 
@@ -178,7 +178,7 @@ Natural diegetic sound throughout — gasping, screaming, bus brakes screeching,
 
 ## E4 · University Lab Infection Turns Students into Zombies
 
-- Seedance 2.5 · creator: @AIwithSynthia · heat: 90
+- Seedance 2.5 · creator: @AIwithSynthia · heat: 89
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-live-action-zombie-horror-sequence-inside-a-modern-univ-8c8bb77e9ccd) · [finished media](https://media.goodcase.ai/cases/dbdca4f6279f.mp4) · [poster](https://media.goodcase.ai/cases/17336ecf1069.jpg) · [original source](https://x.com/AIwithSynthia/status/2106955772395659431)
 - Summary: The College Lab Infection 🧟‍♀️ Seedance 2.5 on @wavespeed_ai Prompt: Create a photorealistic live-action zombie-horror sequence inside a modern university scie…
 
@@ -242,7 +242,7 @@ STYLE: Photorealistic Korean horror, creepy laughter, milky-white eyes, realisti
 
 ## E6 · Seedance 2.5 机场僵尸逃生 20s
 
-- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 81
+- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a) · [finished media](https://media.goodcase.ai/cases/8a2acbf2be65.mp4) · [poster](https://media.goodcase.ai/cases/08e4a900c80f.jpg) · [original source](https://x.com/ElsaSofia__AI/status/2119023237220942281)
 - Summary: ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
 
@@ -299,7 +299,7 @@ Capture the girl performing a powerful running jump across the large opening in 
 
 ## E7 · 韩国惊悚片电梯恐怖续写提示词
 
-- Seedance 2.5 · creator: @navi_Ai2 · heat: 80
+- Seedance 2.5 · creator: @navi_Ai2 · heat: 79
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-5be984665a55) · [finished media](https://media.goodcase.ai/cases/3740eeb93988.mp4) · [poster](https://media.goodcase.ai/cases/bd59842ddacc.jpg) · [original source](https://x.com/navi_Ai2/status/2115811148796678209)
 - Summary: 使用 Seedance 2.5 生成的悬疑续写提示词，讲述一名男子在电梯中通过手机屏幕看到自己分身（doppelganger）的韩国真人惊悚故事。
 
@@ -323,7 +323,7 @@ No existing movie references, no copyrighted characters, no logos, no watermarks
 
 ## E8 · Neighbors Fight Back Against an Infected Attack at Dusk
 
-- Seedance 2.5 · creator: @auqibhabib · heat: 80
+- Seedance 2.5 · creator: @auqibhabib · heat: 79
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-horror-action-short-film-opens-with-an-instant-attack-no-slow-build-f8ebf859523e) · [finished media](https://media.goodcase.ai/cases/8f39846baced.mp4) · [poster](https://media.goodcase.ai/cases/c3e3f99fd4c6.jpg) · [original source](https://x.com/auqibhabib/status/2107346452494381298)
 - Summary: Sudden outbreak on quiet suburban street, residents fight back and contain the threat. Seedance 2.5 Prompt: Cinematic horror-action short film, opens with an in…
 
