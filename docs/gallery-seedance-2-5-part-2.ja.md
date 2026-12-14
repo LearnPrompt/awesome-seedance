@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全ケース（Part 2/10）
 
-Seedance 2.5 の全 842 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
+Seedance 2.5 の全 845 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
 
-このページ: 842 件中 85–164 件目。
+このページ: 845 件中 85–164 件目。
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · [Part 1](./gallery-seedance-2-5-part-1.ja.md) · **Part 2** · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · [Part 4](./gallery-seedance-2-5-part-4.ja.md) · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md)
 
@@ -278,6 +278,40 @@ A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a r
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-long-detailed-prompt-a5f5eb84df64?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Muscular Man Becomes a Moon Guardian to Face Trolls in a Cathedral
+
+> When magic awakens, everything changes. ✨ Created with Seedance 2.5 Prompt: SCENE 1: Wand & Trolls Setup (0:00 - 0:03) Cinematic wide shot, a muscular long-hair…
+
+[<img src="https://media.goodcase.ai/cases/04e5a525e474.jpg" width="600" alt="Muscular Man Becomes a Moon Guardian to Face Trolls in a Cathedral">](https://goodcase.ai/cases/seedance-2-5-scene-1-wand-trolls-setup-0-00-0-03-5b9c643f99ce?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @itsSaira_1 | **出典:** [元投稿](https://x.com/itsSaira_1/status/2109129359441457193) | **公開日:** 2026-10-11 | **ヒート:** 85
+
+<details>
+<summary><b>プロンプト全文（16 行、クリックで展開）</b></summary>
+
+```
+SCENE 1: Wand & Trolls Setup (0:00 - 0:03) 
+Cinematic wide shot, a muscular long-haired bearded man sitting on the marble floor of a grand gothic cathedral, surrounded by four menacing fantasy trolls. He holds a glowing pink magical heart wand, shouting with an intense facial expression, dramatic lighting, photorealistic, 4k.
+
+ SCENE 2: Levitation & Transformation (0:04 - 0:09) 
+Cinematic shot, a muscular bearded man floating in mid-air inside a cathedral, glowing full moon visible through stained glass. Swirling pink magical sparkles and stardust transform his clothing into a magical sailor guardian uniform with a dark cape, white gloves, and red boots, highly detailed.
+
+SCENE 3: Close-up Tiara & Glowing Eyes (0:10 - 0:11)
+Extreme close-up shot of the muscular man's face, a glowing golden crescent moon tiara materializing on his forehead with a pink gem, his eyes flashing bright pink magical light, cinematic lighting, 8k resolution.
+
+SCENE 4: Dynamic Landing & Moon Staff Pose (0:12 - 0:16)
+Cinematic wide shot, a muscular man in a sailor guardian costume landing dynamically on the cathedral floor, holding a tall glowing crescent moon staff, magical smoke and dust swirling, four trolls standing in background, epic movie action shot.
+
+NEGATIVE PROMPT (Use for all scenes) 
+low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, deformed hands, missing fingers, bad lighting, grainy, noise, glitch, cartoonish, low budget CGI, flickering, duplicate characters, distorted text.
+
+#AIArt #VisualStorytelling #AI
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-scene-1-wand-trolls-setup-0-00-0-03-5b9c643f99ce?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A Nun Becomes an Angel and Slays Demons in a Ruined Cathedral
 
 > ⚡One warrior queen, a thousand demons, and a fight for survival. Created with Seedance 2.5 Prompt: A cinematic 30-second sequence starting in a dark, ruined got…
@@ -540,37 +574,6 @@ Important: Maintain consistent baby character design, identical frog hat, clothi
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-824160459b18?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 孕妇的梦幻橄榄球
-
-> 一个用于生成 20 秒皮克斯风格 3D 动画短片的提示词，讲述一位孕妇想象宝宝踢橄榄球的场景，最后以一只搞笑猫咪的惊喜结尾。
-
-[<img src="https://media.goodcase.ai/cases/573c7eaac41b.jpg" width="600" alt="孕妇的梦幻橄榄球">](https://goodcase.ai/cases/case-dd9889bf2c2c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2116718625474396498) | **公開日:** 2026-11-01 | **ヒート:** 84
-
-<details>
-<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
-
-```
-Create a 20-second cinematic 3D animated short film in a high-quality Pixar-inspired style.
-
-Scene 1 (0–4 seconds): A beautiful pregnant blonde woman wearing a yellow-and-white striped tank top is lying in bed at night. She gently places her hands on her baby bump, looking surprised and curious. The bedroom is illuminated by soft blue moonlight.
-
-Scene 2 (4–10 seconds): Transition into a magical fantasy football world inside the mother's imagination. A cute, chubby baby boy with blonde hair, big expressive blue eyes, and a tiny curl on his head appears wearing a white T-shirt with a blue star and blue shorts. He runs across a green football field, kicks a blue-and-white star-patterned soccer ball, and performs an adorable goalkeeper jump to catch it.
-
-Scene 3 (10–14 seconds): The baby celebrates his football skills with a joyful smile. He then falls asleep peacefully, hugging the soccer ball like his favorite toy.
-
-Scene 4 (14–20 seconds): Return to the blue moonlit bedroom. The pregnant woman is sleeping beside her husband. Suddenly, a small black-and-white cat jumps onto the bed and lands near her baby bump. She wakes up with a shocked expression, creating a funny and unexpected ending.
-
-Visual Style: Ultra-detailed 3D Pixar-inspired animation, adorable character design, expressive facial emotions, cinematic camera movements, realistic fabric textures, beautiful lighting, smooth transitions, magical atmosphere, professional animated movie quality, 4K resolution, vertical 9:16 aspect ratio.
-
-Audio: Soft magical background music, gentle nighttime ambience, cute baby sounds, playful football sound effects, and a funny surprise sound at the ending.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-dd9889bf2c2c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### A girl in a blue gown fights students with a floral magic sword
 
 > This is AI video absolute masterpiece 🔥 Geranted with Seedance 2.5 Prompt 👇
@@ -802,65 +805,50 @@ Warm golden lighting, cozy home interior, soft cushions, wooden furniture, plant
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-27ee46690725?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 【全局视觉、物理光效与合规总控】
+### Shipwrecked giantess sleeps ashore as islanders and a dog examine her
 
-> 图片：Midjourney8.2 视频：Seedance2.5 1080P 提示词：【全局视觉、物理光效与合规总控】 16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶…
+> She washed ashore with one hand clenched shut. The whole island wanted to know why Made with Seedance 2.5 on @Wivyai. A clip this long runs about $1.08, setup i…
 
-[<img src="https://media.goodcase.ai/cases/55522a6c2335.jpg" width="600" alt="【全局视觉、物理光效与合规总控】">](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/4a4ef135a952.jpg" width="600" alt="Shipwrecked giantess sleeps ashore as islanders and a dog examine her">](https://goodcase.ai/cases/seedance-2-5-horizontal-16-9-video-26-seconds-eight-shots-with-hard-cuts-a-scene-from-a-l-537f76c15ae7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @iamzvai | **出典:** [元投稿](https://x.com/iamzvai/status/2126141464404971857) | **公開日:** 2026-11-27 | **ヒート:** 83
+**作者:** @devgetsit | **出典:** [元投稿](https://x.com/devgetsit/status/2132132872106414101) | **公開日:** 2026-12-13 | **ヒート:** 83
 
 <details>
-<summary><b>プロンプト全文（42 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（27 行、クリックで展開）</b></summary>
 
 ```
-【全局视觉、物理光效与合规总控】
-16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, natural muted colors, rich contrast, soft natural highlights, slow careful handheld camera with the small movements of a real operator. Natural sunlight filtered through palm leaves, warm dappled light and real shadows on skin, a dark green dense jungle softly out of focus in the background. Photorealistic, everything looks physically built and filmed for real, not CGI, not a 3D render, not a video game, not cartoon, no tilt-shift miniature effect. No music, only real sound: waves, wind in the palms, insects, wet sand, water, breathing, quiet voices.
 
-【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
-[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
-[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
-[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
+The scene: after a shipwreck the sea has washed a giant woman ashore. She is a real living giantess, her head alone is as big as a house, a gorgeous adult woman, 27 years old, with full, plump natural rosy lips, long lashes, green eyes and long wet dark auburn hair. She wears a simple torn dark navy linen dress. She is peacefully asleep and unharmed on wet sand at the edge of the jungle. At the start she lies on her side, facing the sea and the camera, her head on the left, her body stretching to the right, the jungle behind her back. One arm is under her body and hidden from view, the other arm is on top. She never sits up and never stands up. Her mouth stays closed the entire video: her lips rest together with no gap, never puckered, her teeth are never visible.
 
-【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not airbrushed: visible pores, fine vertical lip creases, soft peach fuzz on her cheeks, light freckles, slightly uneven natural skin tone, grains of wet sand and real water drops on it. It is the healthy skin of a beautiful young woman, without wrinkles or blemishes. The soft skin dents under hands and tools and springs back. Her skin tone stays the same natural fair tone in every shot.
 
-【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
-[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
-[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
-[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
+Her face is alive like a great film actress: she breathes, her eyelids, eyebrows, nostrils and cheeks move in small natural reactions.
 
-【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+The people: three members of a fictional island tribe, played like real film characters, all adults over 35, normal human proportions, real people, not toy figurines, the same three in every shot. The elder: a thin man around 70 with a gray beard, a long woven bark cloak and a carved wooden staff. The hunter: a strong man around 40 with short dark hair, a sleeveless tunic of woven plant fiber. The healer: a woman around 45 with a long dark braid, a wrapped woven dress and a shell necklace. Their clothes are handmade, worn, sun-faded and dirty from real use. No feathers, no face paint, no weapons. They behave seriously and carefully, with dignity. In shot 5 about twenty more adult villagers in similar clothes join them.
 
-【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
-[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
-[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
-[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
+Shot 1 (0-4.5s), low camera just above the wet sand, right behind the three running people, thin sea foam sliding across the sand from the right: from the very first frame her giant sleeping face rises in front of them like a hill and fills most of the frame, the dark jungle behind it. The three run up to her cheek and stop dead. The elder slowly reaches out with his staff and gently touches her cheek, the skin dents. Her eye opens and looks down at them, and all three step back in fright.
 
-【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+Shot 2 (4.5-7s), close-up of her cheek and eye, her cheek covered with wet sand: the healer, seen from behind at the edge of the frame, slowly pours water from half a coconut shell onto the cheek. The water runs down and carries the sand away, leaving clean wet skin. She flinches softly, and her eye slowly closes again.
 
-【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
-[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
-[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
-[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
+Shot 3 (7-10s), close shot along the sand: her long wet dark hair is spread over the sand like heavy fishing nets. The healer and two villagers slowly pull wooden rakes and an oar through a thick strand, and long green seaweed slides out of it. Right behind them her giant sleeping face fills the background, her eyes closed. Her eyebrows relax with pleasure.
 
-【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+Shot 4 (10-13.5s), over the elder's shoulder, close-up of her forehead and eyebrows: the elder points his staff confidently at her forehead, and the hunter slowly draws a wide brush of coconut fiber across it, leaving a smooth layer of translucent golden balm. She frowns, and her skin gathers into soft folds under the brush.
 
-【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
-[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
-[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
-[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
+Shot 5 (13.5-17s), camera on the sea side, close to her face and shoulder: thick ropes are tied softly around the wrist of her upper arm and run over her shoulder to the jungle side behind her back. There, behind her, the twenty villagers lean back with their feet digging into the sand and pull the ropes toward the jungle, away from the camera, the elder raises his staff and gives the command. Her upper arm goes back, her shoulder slowly rises, and she rolls heavily away from the camera onto her back, her face turning from the camera up to the sky. Wet sand and shallow water ripple under her real weight.
 
-【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+Shot 6 (17-20.5s), close-up on the sand: the hand that was hidden under her body is now visible, lying on the wet sand palm up, the giant fingers clenched tightly into a fist. The elder gently touches the fist with his staff. The hunter and the healer put their arms around one giant finger and slowly bend it open, and then the other fingers relax and open by themselves.
 
-【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
-[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
-[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
-[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
+Shot 7 (20.5-24s), close-up of the open giant palm, real skin lines and wet sand on it: in the middle of the palm sits a small soaking wet scruffy brown ship's dog, a real normal-sized dog, alive and well. It looks up at the people, blinks in the sun and shakes itself, water drops fly onto the elder. The elder slowly lowers his staff, his stern face softens.
+
+Shot 8 (24-26s), extreme close-up of her face lying on its back, seen from the side: the wet dog stands on her cheek next to her nose and licks the side of her nose, wagging its tail. Her nose wrinkles, her eyes slowly open and turn to the dog, they become wet with relief, and a warm closed-lip smile spreads across her face, lifting the cheek with the dog on it.
+
+Realistic physics: real weight, real water, real ropes, real fur, real fabric. Nobody gets hurt. Her mouth never opens, nobody touches her lips.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-horizontal-16-9-video-26-seconds-eight-shots-with-hard-cuts-a-scene-from-a-l-537f76c15ae7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Couple singing and laughing in a red convertible on the open road
 
@@ -1001,6 +989,37 @@ FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-pacing-moderately-fast-smooth-transitions-energetic-but-not-rushed-5592afeeb633?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 孕妇的梦幻橄榄球
+
+> 一个用于生成 20 秒皮克斯风格 3D 动画短片的提示词，讲述一位孕妇想象宝宝踢橄榄球的场景，最后以一只搞笑猫咪的惊喜结尾。
+
+[<img src="https://media.goodcase.ai/cases/573c7eaac41b.jpg" width="600" alt="孕妇的梦幻橄榄球">](https://goodcase.ai/cases/case-dd9889bf2c2c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2116718625474396498) | **公開日:** 2026-11-01 | **ヒート:** 83
+
+<details>
+<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
+
+```
+Create a 20-second cinematic 3D animated short film in a high-quality Pixar-inspired style.
+
+Scene 1 (0–4 seconds): A beautiful pregnant blonde woman wearing a yellow-and-white striped tank top is lying in bed at night. She gently places her hands on her baby bump, looking surprised and curious. The bedroom is illuminated by soft blue moonlight.
+
+Scene 2 (4–10 seconds): Transition into a magical fantasy football world inside the mother's imagination. A cute, chubby baby boy with blonde hair, big expressive blue eyes, and a tiny curl on his head appears wearing a white T-shirt with a blue star and blue shorts. He runs across a green football field, kicks a blue-and-white star-patterned soccer ball, and performs an adorable goalkeeper jump to catch it.
+
+Scene 3 (10–14 seconds): The baby celebrates his football skills with a joyful smile. He then falls asleep peacefully, hugging the soccer ball like his favorite toy.
+
+Scene 4 (14–20 seconds): Return to the blue moonlit bedroom. The pregnant woman is sleeping beside her husband. Suddenly, a small black-and-white cat jumps onto the bed and lands near her baby bump. She wakes up with a shocked expression, creating a funny and unexpected ending.
+
+Visual Style: Ultra-detailed 3D Pixar-inspired animation, adorable character design, expressive facial emotions, cinematic camera movements, realistic fabric textures, beautiful lighting, smooth transitions, magical atmosphere, professional animated movie quality, 4K resolution, vertical 9:16 aspect ratio.
+
+Audio: Soft magical background music, gentle nighttime ambience, cute baby sounds, playful football sound effects, and a funny surprise sound at the ending.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-dd9889bf2c2c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Courtyard Fighter Interrupted on Her Smoke Break
 
@@ -1320,6 +1339,66 @@ End text:
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/aiwithnatalia-seedance-ai-7597faa7285f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 【全局视觉、物理光效与合规总控】
+
+> 图片：Midjourney8.2 视频：Seedance2.5 1080P 提示词：【全局视觉、物理光效与合规总控】 16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶…
+
+[<img src="https://media.goodcase.ai/cases/55522a6c2335.jpg" width="600" alt="【全局视觉、物理光效与合规总控】">](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @iamzvai | **出典:** [元投稿](https://x.com/iamzvai/status/2126141464404971857) | **公開日:** 2026-11-27 | **ヒート:** 82
+
+<details>
+<summary><b>プロンプト全文（42 行、クリックで展開）</b></summary>
+
+```
+【全局视觉、物理光效与合规总控】
+16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
+
+【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
+[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
+[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
+[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
+
+【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
+[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
+[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
+[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
+
+【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
+[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
+[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
+[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
+
+【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
+[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
+[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
+[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
+
+【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
+[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
+[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
+[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
+
+【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
+[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
+[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
+[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Gym selfie vlog of jump-roping, then a water break
 
@@ -1797,52 +1876,6 @@ Use synchronized, exaggerated but realistic sound effects: shower valve click, t
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-photorealistic-live-action-miniature-person-vfx-comedy-vide-eb069c17b460?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Baby Copies Mom’s Morning Yoga and Ends with a Warm Hug
-
-> Made with seedance 2.5 Prompt 👇 Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style. Scene: A beautif…
-
-[<img src="https://media.goodcase.ai/cases/9f5595620b50.jpg" width="600" alt="Baby Copies Mom’s Morning Yoga and Ends with a Warm Hug">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-7b0d25662f25?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2106347953711661482) | **公開日:** 2026-10-03 | **ヒート:** 82
-
-<details>
-<summary><b>プロンプト全文（28 行、クリックで展開）</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style.
-
-Scene: A beautiful, modern, cozy living room filled with warm morning sunlight. A young, beautiful mother with dark brown hair tied in a neat bun is wearing a fitted black yoga outfit. Her adorable baby has big expressive brown eyes, chubby cheeks, tiny brown hair tied in a little ponytail, and a white onesie.
-
-Action Sequence:
-
-The mother begins her morning yoga routine on a purple yoga mat. Her adorable baby watches her curiously while standing nearby with a blue pacifier.
-
-As the mother bends forward into a yoga pose, the baby crawls toward her and tries to imitate her movements.
-
-The mother performs different yoga exercises, including standing balance poses and an impressive handstand. The baby adorably attempts to copy every movement, creating funny and heartwarming moments.
-
-Show cinematic close-ups of the baby's innocent, surprised facial expressions and exaggerated cute reactions.
-
-Final Scene: The mother finishes her yoga routine, lovingly picks up her baby, and gives the baby a warm hug. Both smile and laugh together.
-
-Visual Style: Premium 3D animated family film, ultra-detailed character design, expressive facial animation, realistic fabric textures, soft natural sunlight, warm pastel colors, cinematic depth of field, smooth camera movements, realistic shadows, adorable comedy, emotional storytelling, and fluid character animation.
-
-Camera: Dynamic wide shots, smooth tracking shots, medium shots, and expressive close-ups.
-
-Duration: 20 seconds.
-
-Aspect Ratio: 16:9.
-
-Important: Maintain identical character appearances, clothing, facial features, room design, lighting, and yoga mat throughout the entire video. No dialogue, no subtitles, no text, and no watermarks.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-7b0d25662f25?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Handheld Travel Vlog From Apartment to Beach
 
 > A 30-second handheld travel vlog that locks one woman's face and body across five everyday scenes, using camera-imperfection language instead of a cast or a plot to sell the friend-filmed feeling.
@@ -2022,6 +2055,52 @@ The final video must feel like real disaster footage, full of tension, urgency a
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-one-girl-5d30a4a6712c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Baby Copies Mom’s Morning Yoga and Ends with a Warm Hug
+
+> Made with seedance 2.5 Prompt 👇 Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style. Scene: A beautif…
+
+[<img src="https://media.goodcase.ai/cases/9f5595620b50.jpg" width="600" alt="Baby Copies Mom’s Morning Yoga and Ends with a Warm Hug">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-7b0d25662f25?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zarnab_with_Ai | **出典:** [元投稿](https://x.com/Zarnab_with_Ai/status/2106347953711661482) | **公開日:** 2026-10-03 | **ヒート:** 81
+
+<details>
+<summary><b>プロンプト全文（28 行、クリックで展開）</b></summary>
+
+```
+Made with seedance 2.5
+
+Prompt 👇 
+Create a 20-second heartwarming, cinematic 3D animated video in a high-quality Pixar-inspired animation style.
+
+Scene: A beautiful, modern, cozy living room filled with warm morning sunlight. A young, beautiful mother with dark brown hair tied in a neat bun is wearing a fitted black yoga outfit. Her adorable baby has big expressive brown eyes, chubby cheeks, tiny brown hair tied in a little ponytail, and a white onesie.
+
+Action Sequence:
+
+The mother begins her morning yoga routine on a purple yoga mat. Her adorable baby watches her curiously while standing nearby with a blue pacifier.
+
+As the mother bends forward into a yoga pose, the baby crawls toward her and tries to imitate her movements.
+
+The mother performs different yoga exercises, including standing balance poses and an impressive handstand. The baby adorably attempts to copy every movement, creating funny and heartwarming moments.
+
+Show cinematic close-ups of the baby's innocent, surprised facial expressions and exaggerated cute reactions.
+
+Final Scene: The mother finishes her yoga routine, lovingly picks up her baby, and gives the baby a warm hug. Both smile and laugh together.
+
+Visual Style: Premium 3D animated family film, ultra-detailed character design, expressive facial animation, realistic fabric textures, soft natural sunlight, warm pastel colors, cinematic depth of field, smooth camera movements, realistic shadows, adorable comedy, emotional storytelling, and fluid character animation.
+
+Camera: Dynamic wide shots, smooth tracking shots, medium shots, and expressive close-ups.
+
+Duration: 20 seconds.
+
+Aspect Ratio: 16:9.
+
+Important: Maintain identical character appearances, clothing, facial features, room design, lighting, and yoga mat throughout the entire video. No dialogue, no subtitles, no text, and no watermarks.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-7b0d25662f25?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Korean Woman's Workout at Her Local Gym
 
@@ -2488,82 +2567,6 @@ NO EXTRA VERSION OF <image_1>.
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-video-as-the-exact-motion-choreography-camera-fra-33097e57d4dc?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Korean Woman’s Summer Day on a Traditional Farm
-
-> Seedance 2.5 via @openart_ai made this farm day look way too real 😯 Prompt Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary su…
-
-[<img src="https://media.goodcase.ai/cases/38369ab7e574.jpg" width="600" alt="A Korean Woman’s Summer Day on a Traditional Farm">](https://goodcase.ai/cases/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @saniaspeaks_ | **出典:** [元投稿](https://x.com/saniaspeaks_/status/2098742251472261330) | **公開日:** 2026-09-12 | **ヒート:** 81
-
-**安定度:** 77/100
-
-**再テスト:** Grok Imagine · 2026-10-03 · ✅ 再現 (スコア 76.7) · [出力](https://media.goodcase.ai/retests/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>プロンプト全文（54 行、クリックで展開）</b></summary>
-
-```
-Seedance 2.5 via @openart_ai made this farm day look way too real 😯
-
-Prompt 
-
-Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer afternoon in the life of a young Korean woman visiting a small traditional farm and helping with the animals. No reference image.
-
-A naturally pretty beautiful Korean woman in her early 20s, realistic natural skin texture, minimal makeup, relaxed and cheerful personality. Long black hair tied in a loose low ponytail. She wears a loose white cotton T-shirt, light olive-green cargo pants, brown ankle boots, and a beige canvas crossbody bag. Keep the same face, hairstyle, clothing, body proportions, and overall appearance throughout the entire video.
-
-A small traditional countryside farm outside Seoul during a warm summer afternoon. Wooden fences, green fields, an old farmhouse, barn, hay bales, vegetable patches, chickens, cows, buckets, farming tools, trees and natural countryside surroundings. The farm feels ordinary and lived-in, not like a tourist attraction.
-
-The camera is ALWAYS positioned IN FRONT OF THE GIRL, never behind her. A friend stands or walks in front of her, casually filming her with a handheld consumer DV camcorder/smartphone. Her front face must remain clearly visible during the important moments. The camera naturally moves backward while she walks toward it. Use imperfect handheld movement, small shakes, slightly uneven framing, autofocus hunting, occasional exposure changes, natural motion blur, soft digital detail, mild image noise, faded early-2000s home-video colors, and occasional accidental zooms.
-
-Absolutely NO rear-view shots, NO filming from behind, NO drone, NO gimbal, NO cinematic tracking shots, NO polished commercial look, NO beauty filter. It should genuinely feel like a friend casually recorded this afternoon.
-
-TIMELINE
-
-0:00–0:05 — Arriving at the Farm
-
-The girl walks toward the farm entrance while the friend walks backward in front of her filming. She smiles naturally and looks around at the animals and fields. She says casually in Korean:
-
-“오늘 농장에 왔어요.”
-
-Natural footsteps, birds, insects and distant farm sounds.
-
-0:05–0:10 — Feeding the Cow
-
-Still filmed from the front, the girl approaches a calm cow and holds out fresh vegetables. The cow gently eats from her hand. She laughs naturally and looks at the camera, then back at the cow.
-
-0:10–0:15 — Helping With Vegetables
-
-Hard cut. The camera remains in front of her as she walks through a vegetable patch and picks fresh vegetables. She holds them up toward the camera with a happy smile.
-
-0:15–0:20 — Chickens
-
-Hard cut. Several chickens suddenly walk across the path in front of her. The camera stays facing her from the front as she laughs and carefully steps around them. One chicken comes close to her boots.
-
-0:20–0:25 — Farmhouse Break
-
-She sits outside the farmhouse with a basket of freshly picked vegetables and eats a piece of fresh fruit. She looks relaxed and slightly tired from working. She smiles at the camera and says:
-
-“생각보다 재밌어요.”
-
-0:25–0:30 — Walking Away / Goodbye
-She gets up and walks toward the camera, then stops near the farm entrance. The friend keeps filming from directly in front of her. She gives a small wave and says:
-
-“다음에 또 올게요. 안녕!”
-
-She walks past the camera as the recording ends naturally.
-
-AUDIO:
-Only authentic location sound: birds, chickens, cows, insects, footsteps, leaves, distant farm activity and natural conversation. No background music, no narration, no artificial sound effects.
-
-FINAL LOOK:
-Completely believable real-life home-video footage. Slightly imperfect, spontaneous, unpolished and human. Front-facing camera coverage throughout the story, with the girl's face clearly visible.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Thirty-Second Tropical Travel Vlog Montage in Bali
 
@@ -3541,33 +3544,6 @@ No scary elements, no distorted faces, no extra fingers, and no character change
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-5daf893fe041?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Man Rushes from Shower in a Towel to Find His Delivery
-
-> Sometimes the delivery comes at the worst possible time. Created with Seedance 2.5. Prompt: A young man is taking a normal shower in a modern apartment when his…
-
-[<img src="https://media.goodcase.ai/cases/18d636c8a022.jpg" width="600" alt="Man Rushes from Shower in a Towel to Find His Delivery">](https://goodcase.ai/cases/seedance-2-5-a-young-man-is-taking-a-normal-shower-in-a-modern-apartment-when-his-phone-sudd-af3385936722?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AIwithZeeshi | **出典:** [元投稿](https://x.com/AIwithZeeshi/status/2107317166995546481) | **公開日:** 2026-10-06 | **ヒート:** 80
-
-<details>
-<summary><b>プロンプト全文（9 行、クリックで展開）</b></summary>
-
-```
-A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
-
-He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realistic footprints as he carefully runs across the floor.
-
-He finally opens the door, but the delivery driver is already walking away. The package is sitting safely on the doormat.
-
-He looks at the package, then at the driver, completely exhausted.
-
-Photorealistic cinematic comedy, realistic water behavior, natural human movement, believable gravity and friction, consistent character appearance, realistic wet hair and fabric, natural facial expressions, smooth camera tracking, accurate shadows, realistic apartment lighting, and physically believable interactions throughout.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-young-man-is-taking-a-normal-shower-in-a-modern-apartment-when-his-phone-sudd-af3385936722?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Solo K-POP MV · Second-by-Second Y2K Candy World Storyboard
 
 > A 30-second, second-by-second K-POP MV script that locks choreography, lip-sync, editing, and scenes to the audio’s actual beats. The protagonist’s face and outfit remain fixed across six Y2K settings, the number and positions of backup dancers are precisely controlled segment by segment, and the ending hard-stops as a flip phone snaps shut.
@@ -3825,117 +3801,81 @@ CD表面产生真实彩虹衍射，像素星空和镀铬行星随节奏闪动。
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-25-kpop-mv-zero-to-pop?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Seedance Sixty-Second Gym Day-in-the-Life Vlog
+### A Korean Woman’s Summer Day on a Traditional Farm
 
-> Come spend a gym day with me 🎥🤍 Created with Seedance 2.5 on @Flovaai Prompt: Create a 60-second realistic day-in-the-
+> Seedance 2.5 via @openart_ai made this farm day look way too real 😯 Prompt Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary su…
 
-[<img src="https://media.goodcase.ai/media/poster/zarairahh-seedance-ai-3f362e9e352b.jpg" width="600" alt="Seedance Sixty-Second Gym Day-in-the-Life Vlog">](https://goodcase.ai/cases/zarairahh-seedance-ai-3f362e9e352b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/38369ab7e574.jpg" width="600" alt="A Korean Woman’s Summer Day on a Traditional Farm">](https://goodcase.ai/cases/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @ZaraIrahh | **出典:** [元投稿](https://x.com/ZaraIrahh/status/2089569072526823464) | **公開日:** 2026-08-18 | **ヒート:** 80
+**作者:** @saniaspeaks_ | **出典:** [元投稿](https://x.com/saniaspeaks_/status/2098742251472261330) | **公開日:** 2026-09-12 | **ヒート:** 80
 
-**安定度:** 70/100
+**安定度:** 77/100
 
-**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ 劣化 (スコア 70.3) · [出力](https://media.goodcase.ai/retests/zarairahh-seedance-ai-3f362e9e352b/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+**再テスト:** Grok Imagine · 2026-10-03 · ✅ 再現 (スコア 76.7) · [出力](https://media.goodcase.ai/retests/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c/video-grok-imagine-20261003-phase1/generated.mp4)
 
 <details>
-<summary><b>プロンプト全文（90 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（54 行、クリックで展開）</b></summary>
 
 ```
-Create a 60-second realistic day-in-the-life gym vlog following the same young Korean woman in her early twenties from waking up at home, getting ready, going to the gym, working out, and returning home.
+Seedance 2.5 via @openart_ai made this farm day look way too real 😯
 
-Overall visual style
+Prompt 
 
-One continuous handheld front-facing smartphone selfie vlog perspective. She always films herself with the phone in her own hand at arm’s length. No third-person camera, tripod, cinematic camera movements, drones, or external filming.
+Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer afternoon in the life of a young Korean woman visiting a small traditional farm and helping with the animals. No reference image.
 
-Make everything look like authentic modern smartphone footage:
+A naturally pretty beautiful Korean woman in her early 20s, realistic natural skin texture, minimal makeup, relaxed and cheerful personality. Long black hair tied in a loose low ponytail. She wears a loose white cotton T-shirt, light olive-green cargo pants, brown ankle boots, and a beige canvas crossbody bag. Keep the same face, hairstyle, clothing, body proportions, and overall appearance throughout the entire video.
 
-- Natural handheld shake and small framing imperfections
-- Realistic walking movement and occasional autofocus hunting
-- Minor exposure changes
-- Natural front-camera lens distortion
-- Soft natural morning light indoors and outdoors
-- Realistic, unfiltered smartphone colors
-- No beauty filter, skin smoothing, or cinematic color grading
-- Same face and hair throughout the entire vlog
-- Natural expressions, movements, and body language
-- No subtitles, captions, logos, watermarks, or on-screen text
-- No background music; use only natural diegetic sound
+A small traditional countryside farm outside Seoul during a warm summer afternoon. Wooden fences, green fields, an old farmhouse, barn, hay bales, vegetable patches, chickens, cows, buckets, farming tools, trees and natural countryside surroundings. The farm feels ordinary and lived-in, not like a tourist attraction.
 
-0–10 sec — Waking up
+The camera is ALWAYS positioned IN FRONT OF THE GIRL, never behind her. A friend stands or walks in front of her, casually filming her with a handheld consumer DV camcorder/smartphone. Her front face must remain clearly visible during the important moments. The camera naturally moves backward while she walks toward it. Use imperfect handheld movement, small shakes, slightly uneven framing, autofocus hunting, occasional exposure changes, natural motion blur, soft digital detail, mild image noise, faded early-2000s home-video colors, and occasional accidental zooms.
 
-She wakes up in her cozy bedroom wearing a cute, loose casual night suit. She grabs her phone from beside the bed and immediately starts filming herself selfie-style. She looks sleepy, messy-haired, and slightly tired, gives a small yawn, stretches, and smiles at the camera.
+Absolutely NO rear-view shots, NO filming from behind, NO drone, NO gimbal, NO cinematic tracking shots, NO polished commercial look, NO beauty filter. It should genuinely feel like a friend casually recorded this afternoon.
 
-She quietly says:
+TIMELINE
 
-“Good morning… I really don’t feel like going to the gym today.”
+0:00–0:05 — Arriving at the Farm
 
-She gets out of bed and walks toward the bathroom while holding the phone herself.
+The girl walks toward the farm entrance while the friend walks backward in front of her filming. She smiles naturally and looks around at the animals and fields. She says casually in Korean:
 
-10–18 sec — Brushing teeth
+“오늘 농장에 왔어요.”
 
-In the bathroom, she films herself in the mirror/selfie view while brushing her teeth. Keep it casual and imperfect, with realistic bathroom ambience and running-water sounds.
+Natural footsteps, birds, insects and distant farm sounds.
 
-She briefly looks into the camera with a sleepy expression, then rinses her mouth and smiles.
+0:05–0:10 — Feeding the Cow
 
-She says:
+Still filmed from the front, the girl approaches a calm cow and holds out fresh vegetables. The cow gently eats from her hand. She laughs naturally and looks at the camera, then back at the cow.
 
-“But I promised myself I’d go, so… let’s do it.”
+0:10–0:15 — Helping With Vegetables
 
-18–27 sec — Getting ready
+Hard cut. The camera remains in front of her as she walks through a vegetable patch and picks fresh vegetables. She holds them up toward the camera with a happy smile.
 
-Quick natural transition back to her bedroom. She changes from her night suit into a stylish but realistic gym outfit: fitted athletic top, high-waisted leggings or comfortable athletic bottoms, clean sneakers, and minimal accessories.
+0:15–0:20 — Chickens
 
-Show short selfie moments of her fixing her hair, adjusting her gym outfit, grabbing a water bottle and gym bag.
+Hard cut. Several chickens suddenly walk across the path in front of her. The camera stays facing her from the front as she laughs and carefully steps around them. One chicken comes close to her boots.
 
-She looks into the phone and says:
+0:20–0:25 — Farmhouse Break
 
-“Okay, now I actually look ready.”
+She sits outside the farmhouse with a basket of freshly picked vegetables and eats a piece of fresh fruit. She looks relaxed and slightly tired from working. She smiles at the camera and says:
 
-27–35 sec — Going to the gym
+“생각보다 재밌어요.”
 
-She leaves home with the phone in her hand. Film brief selfie moments while walking outside and naturally bouncing with her steps. Show quick glimpses of the street, morning traffic, buildings, and her gym bag.
+0:25–0:30 — Walking Away / Goodbye
+She gets up and walks toward the camera, then stops near the farm entrance. The friend keeps filming from directly in front of her. She gives a small wave and says:
 
-She arrives at the gym and turns the phone slightly to show the entrance before bringing it back to her face.
+“다음에 또 올게요. 안녕!”
 
-Natural street and gym ambience only.
+She walks past the camera as the recording ends naturally.
 
-35–52 sec — Workout
+AUDIO:
+Only authentic location sound: birds, chickens, cows, insects, footsteps, leaves, distant farm activity and natural conversation. No background music, no narration, no artificial sound effects.
 
-Inside the gym, she starts with a short warm-up on a treadmill, then moves through a few exercises such as light strength training, squats, dumbbell exercises, and stretching.
-
-Keep the camera mostly front-facing and handheld, occasionally tilting naturally toward the equipment before returning to her face.
-
-She becomes slightly sweaty and out of breath but stays cheerful. She laughs and says:
-
-“Okay… this is harder than I remembered.”
-
-She takes a quick drink of water, catches her breath, then gives the camera a satisfied smile and continues her workout.
-
-Include realistic sounds of footsteps, treadmill movement, weights clanking, machines, distant conversations, and gym room tone.
-
-52–60 sec — Returning home
-
-After finishing her workout, she leaves the gym and walks home. She looks pleasantly exhausted but happy.
-
-Cut naturally to her back at home, still holding the phone. She drops her gym bag down, takes a drink of water, relaxes on the couch or bed, and looks into the camera with a tired smile.
-
-She gives a small wave and says:
-
-“Workout done. I’m exhausted… but I’m glad I went.”
-
-She smiles, gives one final sleepy wave, and lowers the phone for a natural ending.
-
-Final requirements
-
-Keep the entire vlog fast, spontaneous, cozy, and realistic, with natural transitions between locations. The woman must remain visually consistent throughout: same facial identity, same hair, and realistic appearance. Her outfit changes only once, from the casual night suit to the gym outfit.
-
-All dialogue must be naturally spoken with visible lip movement. Use only diegetic audio—bedroom ambience, bathroom sounds, footsteps, street noise, gym sounds, water bottle sounds, and home ambience. No music, captions, subtitles, logos, watermarks, or cinematic effects.
-#Flovaai #Flovacpp
+FINAL LOOK:
+Completely believable real-life home-video footage. Slightly imperfect, spontaneous, unpolished and human. Front-facing camera coverage throughout the story, with the girl's face clearly visible.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/zarairahh-seedance-ai-3f362e9e352b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-seedance-2-5-via-made-this-farm-day-look-way-too-real-37f7dfec4b6c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 韩国惊悚片电梯恐怖续写提示词
 
@@ -4133,6 +4073,33 @@ Made with seedance 2.5 on @SocialSight
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-cinematic-horror-action-short-film-opens-with-an-instant-attack-no-slow-build-f8ebf859523e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Man Rushes from Shower in a Towel to Find His Delivery
+
+> Sometimes the delivery comes at the worst possible time. Created with Seedance 2.5. Prompt: A young man is taking a normal shower in a modern apartment when his…
+
+[<img src="https://media.goodcase.ai/cases/18d636c8a022.jpg" width="600" alt="Man Rushes from Shower in a Towel to Find His Delivery">](https://goodcase.ai/cases/seedance-2-5-a-young-man-is-taking-a-normal-shower-in-a-modern-apartment-when-his-phone-sudd-af3385936722?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @AIwithZeeshi | **出典:** [元投稿](https://x.com/AIwithZeeshi/status/2107317166995546481) | **公開日:** 2026-10-06 | **ヒート:** 79
+
+<details>
+<summary><b>プロンプト全文（9 行、クリックで展開）</b></summary>
+
+```
+A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
+
+He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realistic footprints as he carefully runs across the floor.
+
+He finally opens the door, but the delivery driver is already walking away. The package is sitting safely on the doormat.
+
+He looks at the package, then at the driver, completely exhausted.
+
+Photorealistic cinematic comedy, realistic water behavior, natural human movement, believable gravity and friction, consistent character appearance, realistic wet hair and fabric, natural facial expressions, smooth camera tracking, accurate shadows, realistic apartment lighting, and physically believable interactions throughout.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-young-man-is-taking-a-normal-shower-in-a-modern-apartment-when-his-phone-sudd-af3385936722?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Cyberpunk Holographic Dance Performance
 
@@ -4385,6 +4352,118 @@ Natural human reactions, imperfect timing, realistic physics, consistent objects
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-it-s-the-little-moments-that-make-ai-feel-this-real-57c748edf467?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Seedance Sixty-Second Gym Day-in-the-Life Vlog
+
+> Come spend a gym day with me 🎥🤍 Created with Seedance 2.5 on @Flovaai Prompt: Create a 60-second realistic day-in-the-
+
+[<img src="https://media.goodcase.ai/media/poster/zarairahh-seedance-ai-3f362e9e352b.jpg" width="600" alt="Seedance Sixty-Second Gym Day-in-the-Life Vlog">](https://goodcase.ai/cases/zarairahh-seedance-ai-3f362e9e352b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ZaraIrahh | **出典:** [元投稿](https://x.com/ZaraIrahh/status/2089569072526823464) | **公開日:** 2026-08-18 | **ヒート:** 79
+
+**安定度:** 70/100
+
+**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ 劣化 (スコア 70.3) · [出力](https://media.goodcase.ai/retests/zarairahh-seedance-ai-3f362e9e352b/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>プロンプト全文（90 行、クリックで展開）</b></summary>
+
+```
+Create a 60-second realistic day-in-the-life gym vlog following the same young Korean woman in her early twenties from waking up at home, getting ready, going to the gym, working out, and returning home.
+
+Overall visual style
+
+One continuous handheld front-facing smartphone selfie vlog perspective. She always films herself with the phone in her own hand at arm’s length. No third-person camera, tripod, cinematic camera movements, drones, or external filming.
+
+Make everything look like authentic modern smartphone footage:
+
+- Natural handheld shake and small framing imperfections
+- Realistic walking movement and occasional autofocus hunting
+- Minor exposure changes
+- Natural front-camera lens distortion
+- Soft natural morning light indoors and outdoors
+- Realistic, unfiltered smartphone colors
+- No beauty filter, skin smoothing, or cinematic color grading
+- Same face and hair throughout the entire vlog
+- Natural expressions, movements, and body language
+- No subtitles, captions, logos, watermarks, or on-screen text
+- No background music; use only natural diegetic sound
+
+0–10 sec — Waking up
+
+She wakes up in her cozy bedroom wearing a cute, loose casual night suit. She grabs her phone from beside the bed and immediately starts filming herself selfie-style. She looks sleepy, messy-haired, and slightly tired, gives a small yawn, stretches, and smiles at the camera.
+
+She quietly says:
+
+“Good morning… I really don’t feel like going to the gym today.”
+
+She gets out of bed and walks toward the bathroom while holding the phone herself.
+
+10–18 sec — Brushing teeth
+
+In the bathroom, she films herself in the mirror/selfie view while brushing her teeth. Keep it casual and imperfect, with realistic bathroom ambience and running-water sounds.
+
+She briefly looks into the camera with a sleepy expression, then rinses her mouth and smiles.
+
+She says:
+
+“But I promised myself I’d go, so… let’s do it.”
+
+18–27 sec — Getting ready
+
+Quick natural transition back to her bedroom. She changes from her night suit into a stylish but realistic gym outfit: fitted athletic top, high-waisted leggings or comfortable athletic bottoms, clean sneakers, and minimal accessories.
+
+Show short selfie moments of her fixing her hair, adjusting her gym outfit, grabbing a water bottle and gym bag.
+
+She looks into the phone and says:
+
+“Okay, now I actually look ready.”
+
+27–35 sec — Going to the gym
+
+She leaves home with the phone in her hand. Film brief selfie moments while walking outside and naturally bouncing with her steps. Show quick glimpses of the street, morning traffic, buildings, and her gym bag.
+
+She arrives at the gym and turns the phone slightly to show the entrance before bringing it back to her face.
+
+Natural street and gym ambience only.
+
+35–52 sec — Workout
+
+Inside the gym, she starts with a short warm-up on a treadmill, then moves through a few exercises such as light strength training, squats, dumbbell exercises, and stretching.
+
+Keep the camera mostly front-facing and handheld, occasionally tilting naturally toward the equipment before returning to her face.
+
+She becomes slightly sweaty and out of breath but stays cheerful. She laughs and says:
+
+“Okay… this is harder than I remembered.”
+
+She takes a quick drink of water, catches her breath, then gives the camera a satisfied smile and continues her workout.
+
+Include realistic sounds of footsteps, treadmill movement, weights clanking, machines, distant conversations, and gym room tone.
+
+52–60 sec — Returning home
+
+After finishing her workout, she leaves the gym and walks home. She looks pleasantly exhausted but happy.
+
+Cut naturally to her back at home, still holding the phone. She drops her gym bag down, takes a drink of water, relaxes on the couch or bed, and looks into the camera with a tired smile.
+
+She gives a small wave and says:
+
+“Workout done. I’m exhausted… but I’m glad I went.”
+
+She smiles, gives one final sleepy wave, and lowers the phone for a natural ending.
+
+Final requirements
+
+Keep the entire vlog fast, spontaneous, cozy, and realistic, with natural transitions between locations. The woman must remain visually consistent throughout: same facial identity, same hair, and realistic appearance. Her outfit changes only once, from the casual night suit to the gym outfit.
+
+All dialogue must be naturally spoken with visible lip movement. Use only diegetic audio—bedroom ambience, bathroom sounds, footsteps, street noise, gym sounds, water bottle sounds, and home ambience. No music, captions, subtitles, logos, watermarks, or cinematic effects.
+#Flovaai #Flovacpp
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/zarairahh-seedance-ai-3f362e9e352b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Nano Banana + Seedance 2.5 High School First Love Film
 
@@ -4771,32 +4850,6 @@ The final result should look like a polished 60-second scene from a premium cine
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/caden-flux-seedance-ai-8ffb5f062951?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Explorers in a blizzard approach a glowing alien ring core
-
-> Two completely different levels of sci-fi atmosphere from the exact same trailer prompt (sound on). ·HappyWan: decent blizzard walk and glowing sphere, but loud…
-
-[<img src="https://media.goodcase.ai/cases/ad22df69d5f7.jpg" width="600" alt="Explorers in a blizzard approach a glowing alien ring core">](https://goodcase.ai/cases/nusaiba0-seedance-2-5-ai-ff285cf3dfa5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Nusaiba0_ | **出典:** [元投稿](https://x.com/Nusaiba0_/status/2130714226511794179) | **公開日:** 2026-12-09 | **ヒート:** 78
-
-<details>
-<summary><b>プロンプト全文（8 行、クリックで展開）</b></summary>
-
-```
-Two completely different levels of sci-fi atmosphere from the exact same trailer prompt (sound on).
-
-·HappyWan: decent blizzard walk and glowing sphere, but louder stock-style drums, less scale, and an English title card at the finish.
-·Seedance 2.5: Denis Villeneuve-level dread—howling polar wind, intricate alien wall carvings, razor-sharp eye reflections, a killer shutdown sequence on the core, and proper French title typography.
-
-Can’t wait to test next week’s new Seedance release on big-screen concepts like this. 
-
-#Seedance
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/nusaiba0-seedance-2-5-ai-ff285cf3dfa5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Giant mermaid lips as a nighttime pool-party trampoline
 
 > The line for this ride was 40 minutes. Worth it? Tested Seedance 2.5 on @makeugc. Costs $1 to try it yourself, setup in the replies 👇 Every guy got a different…
@@ -4917,286 +4970,6 @@ SHOT 15 ECU to WS, 85mm pull-out / Final beauty close-up of her eyes, glossy lip
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-shot-1-ecu-85mm-push-in-close-up-of-a-smartphone-alarm-vibrating-beside-a-k-e0b5d7d74a37?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Daily Rural Life of a Young Woman in 19th-Century Tuscany
-
-> This AI video is a Masterpiece 👏 Seedance 2.5 Prompt: 30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A…
-
-[<img src="https://media.goodcase.ai/cases/d2a428b7016a.jpg" width="600" alt="Daily Rural Life of a Young Woman in 19th-Century Tuscany">](https://goodcase.ai/cases/seedance-2-5-30-second-ultra-realistic-documentary-slice-of-life-video-early-2000s-consumer-c3a9eabe6881?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Goodmanprotocol | **出典:** [元投稿](https://x.com/Goodmanprotocol/status/2107530733212590250) | **公開日:** 2026-10-06 | **ヒート:** 78
-
-<details>
-<summary><b>プロンプト全文（20 行、クリックで展開）</b></summary>
-
-```
-30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A young Italian peasant woman in her early 20s, sun-weathered olive skin with freckles, dark brown wavy hair loosely tied with a faded scarf, worn off-white linen blouse, earth-brown patched wool skirt, faded floral apron and muddy leather boots. Rural Tuscany in the late 1800s. Golden wheat fields, olive trees, stone farmhouse, cypress trees, stone walls, chickens, donkey and old stone well. No modern objects or machinery.
-
-[0–6s]
-Handheld camera follows her naturally along a dirt path through golden wheat fields. She carries a woven basket on her hip and brushes her free hand across the wheat. Wind moves the stalks and her loose hair.
-
-[6–12s]
-She reaches a wooden fence, sets down the basket and feeds scraps to several chickens gathered around her boots. The camera stays close and imperfect, briefly adjusting focus as she moves.
-
-[12–18s]
-She continues toward an old stone well. She lowers a wooden bucket on a rope, pulls it up with effort, then drinks fresh water from a small ladle. Water runs down her chin and she wipes it away with her sleeve.
-
-[18–24s]
-A donkey approaches. She smiles softly, pats its muzzle, then picks a small wildflower from the field and tucks it behind her ear. She lifts the basket and walks toward the farmhouse.
-
-[24–30s]
-Near the heavy wooden doorway, she notices the person filming. She gives a tired but warm smile and a small wave, then opens the door. She looks back once before stepping inside. The camera remains outside as the door slowly closes.
-
-STYLE: photorealistic historical documentary, authentic 1800s Tuscany, early-2000s consumer DV look, handheld shake, imperfect framing, autofocus hunting, slight exposure pumping, faded colors, soft contrast, mild digital compression and sensor noise. No stabilization, no cinematic camera moves, no modern color grading. One continuous fluid shot, no cuts, no captions, no music.
-
-AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on dry earth, rope and wooden bucket creaking, water splashing, donkey sounds, distant countryside atmosphere and the wooden door closing.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-30-second-ultra-realistic-documentary-slice-of-life-video-early-2000s-consumer-c3a9eabe6881?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Morning Kimchi Stew Stop at a Seoul Neighborhood Eatery
-
-> This AI video made me question what “AI-looking” even means anymore. Seedance 2.5 on @TapNow_AI Create a 15-second ultra-realistic early-2000s Sony MiniDV home-…
-
-[<img src="https://media.goodcase.ai/cases/89ff10c2393b.jpg" width="600" alt="A Morning Kimchi Stew Stop at a Seoul Neighborhood Eatery">](https://goodcase.ai/cases/seedance-this-ai-video-made-me-question-what-ai-looking-even-means-anymore-c3cc664055dd?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2104819017655648545) | **公開日:** 2026-09-29 | **ヒート:** 78
-
-<details>
-<summary><b>プロンプト全文（224 行、クリックで展開）</b></summary>
-
-```
-This AI video made me question what “AI-looking” even means anymore.
-
-Seedance 2.5 on @TapNow_AI 
-
-Create a 15-second ultra-realistic early-2000s Sony MiniDV home-video of a young Korean woman stopping at a small neighborhood Korean restaurant during a quiet morning in Seoul.
-
-MAIN SUBJECT
-
-Young Korean woman, 24 years old, naturally attractive with realistic skin texture, minimal makeup, expressive dark-brown eyes and long dark hair worn loosely down.
-
-Preserve her exact identity, facial features, hairstyle, body proportions and appearance throughout the entire video.
-
-OUTFIT
-
-Replace the maroon hoodie with a cozy casual early-2000s outfit:
-
-soft cream cable-knit cardigan
-muted dusty-blue fitted T-shirt underneath
-loose dark-brown straight-leg trousers
-worn white canvas sneakers
-small dark-brown canvas shoulder bag
-simple silver wristwatch
-
-Her clothing should look ordinary, comfortable and naturally lived-in rather than styled for a fashion shoot.
-
-LOCATION — SMALL KOREAN RESTAURANT
-
-A tiny family-run Korean restaurant tucked into an older residential neighborhood in Seoul.
-
-The restaurant feels authentic and modest rather than trendy.
-
-Outside are an aged Korean signboard, slightly faded menu posters, a small standing menu board, plastic beverage crates, potted plants, an old bicycle leaning against the wall and a glass entrance door covered with a few small Korean stickers.
-
-Inside, show glimpses of:
-
-compact wooden tables
-metal chopstick containers
-stainless-steel cups
-tissue boxes
-condiment bottles
-handwritten Korean menu sheets
-an old wall clock
-small refrigerator filled with drinks
-steaming pots behind the counter
-an older Korean woman preparing food
-
-Warm steam occasionally drifts from the kitchen.
-
-The restaurant should feel like a genuine neighborhood place that local residents have visited for years.
-
-LIGHTING & ATMOSPHERE
-
-Quiet early morning in Seoul.
-
-Soft overcast daylight outside has a cool blue-gray tone, while the restaurant interior glows with warm yellow fluorescent and tungsten light.
-
-This creates a cozy contrast between the cool street and warm restaurant.
-
-Muted colors, slightly underexposed shadows, soft highlights and imperfect white balance.
-
-A gentle breeze moves her loose hair and cardigan when she is outside.
-
-The atmosphere is peaceful, nostalgic, comfortable and slightly sleepy.
-
-CAMERA STYLE
-
-Ultra-realistic early-2000s Sony MiniDV home video, filmed casually by another person accompanying her.
-
-Completely candid and unstaged.
-
-Natural handheld operation with:
-
-subtle hand shake
-imperfect framing
-occasional crooked composition
-gentle accidental reframing
-slight autofocus hunting
-small exposure adjustments
-imperfect automatic white balance
-faded MiniDV colors
-soft contrast
-mild highlight blooming
-authentic DV compression
-subtle digital noise
-slight microphone hiss
-occasional autofocus breathing
-
-No stabilization. No cinematic gimbal movement. No modern commercial color grading.
-
-Motion remains fluid and natural at normal real-time speed.
-
-00:00–00:03 — ARRIVING
-
-The camcorder follows slightly behind her as she approaches the tiny neighborhood restaurant.
-
-She notices the faded menu displayed beside the entrance and slows down.
-
-She leans slightly toward it, reading the Korean dishes.
-
-A little steam escapes when another customer opens the restaurant door.
-
-She smiles and quietly says:
-
-WOMAN:
-“아… 배고프다.”
-
-She lightly touches her stomach and looks through the restaurant window.
-00:03–00:06 — LOOKING AT THE MENU
-
-She steps closer to the handwritten menu board.
-
-Her canvas bag slips slightly down her shoulder while she reads.
-
-She casually pushes it back up without looking.
-
-The person filming asks from behind the camcorder:
-
-CAMERA PERSON:
-“뭐 먹을래?”
-
-Without turning around, she continues studying the menu.
-
-WOMAN:
-“잠깐만…”
-
-She points at one item with her finger.
-00:06–00:09 — INSIDE
-
-Natural handheld cut as she pushes open the glass restaurant door.
-
-A small bell above the door jingles.
-The warm restaurant interior contrasts with the cool morning outside.
-
-An older woman behind the counter looks up.
-
-RESTAURANT OWNER:
-“어서 오세요.”
-
-The young woman gives a small polite bow.
-
-WOMAN:
-“안녕하세요.”
-
-She walks toward an empty table.
-
-00:09–00:12 — THE LITTLE ACCIDENT
-
-She sits at the small wooden table and begins removing her shoulder bag.
-
-Without noticing, her elbow lightly bumps the stainless-steel chopstick container.
-It tilts.
-
-She reacts quickly and catches it with both hands just before it falls over.
-
-Her eyes widen for a second.
-She freezes.
-
-Then she slowly looks directly toward the camcorder.
-
-The person filming quietly laughs.
-
-CAMERA PERSON:
-“야…”
-
-She immediately starts laughing too.
-
-WOMAN:
-“안 떨어졌잖아.”
-
-Her expression is playfully defensive and slightly embarrassed.
-
-00:12–00:15 — FOOD ARRIVES
-
-A steaming bowl of kimchi-jjigae is placed in front of her with rice and several small banchan dishes.
-
-Steam rises naturally toward her face.
-
-Her embarrassed expression immediately changes into a delighted smile.
-
-She leans slightly toward the bowl and inhales the aroma.
-
-WOMAN:
-“와… 맛있겠다.”
-She picks up her metal spoon, then briefly looks toward the camcorder with an excited little smile.
-
-The camera accidentally drifts downward toward the steaming stew before casually reframing her face.
-
-End naturally as she begins eating.
-AUDIO
-
-Natural location audio only.
-
-Include:
-
-soft neighborhood traffic, distant bicycle bell, footsteps, restaurant door bell, quiet Korean conversation in the background, kitchen utensils, bubbling stew, plates touching tables, metal chopsticks, refrigerator hum, ventilation fan, chair movement, fabric rustling and subtle MiniDV microphone hiss.
-
-No music. No narration. No artificial sound effects.
-
-MOTION & REALISM
-
-All movement must remain continuous, physically believable and real-time.
-
-The cardigan, hair and shoulder bag should have realistic secondary motion.
-
-Steam from the food should rise irregularly and naturally.
-When she accidentally knocks the chopstick container, it should only tilt slightly and she should realistically catch it—no exaggerated slapstick reaction.
-
-Her expressions should transition naturally:
-
-sleepy curiosity → hunger → concentration → surprise → embarrassment → laughter → excitement when the food arrives.
-
-The humor should come from an extremely ordinary human moment rather than staged comedy.
-
-IMPORTANT
-
-The video should feel like someone found an old MiniDV tape from a casual morning in Seoul around 2003–2005.
-
-Do not make the restaurant luxurious, modern, minimalist or Instagram-style.
-
-Avoid perfect compositions, dramatic cinematic lighting, beauty filters, overly clean skin, exaggerated acting, artificial slow motion, speed ramps, frame skipping, duplicated frames, stop-motion movement or excessive motion blur.
-
-The final glance at the camcorder should feel spontaneous and familiar, as though she is comfortable with the person filming her.
-
-The vintage appearance must come from realistic MiniDV camera behavior, autofocus, automatic exposure, white-balance imperfections, compression and casual handheld operation, not from choppy or artificially degraded motion.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-this-ai-video-made-me-question-what-ai-looking-even-means-anymore-c3cc664055dd?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Pink-Haired Girl’s Nighttime Functional Workout Challenge
 
@@ -5505,6 +5278,32 @@ Candid domestic humor, realistic fabric movement, nostalgic DV imperfections and
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-girl-main-character-young-korean-woman-in-her-early-20s-natural-makeup-bla-99a309189863?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Explorers in a blizzard approach a glowing alien ring core
+
+> Two completely different levels of sci-fi atmosphere from the exact same trailer prompt (sound on). ·HappyWan: decent blizzard walk and glowing sphere, but loud…
+
+[<img src="https://media.goodcase.ai/cases/ad22df69d5f7.jpg" width="600" alt="Explorers in a blizzard approach a glowing alien ring core">](https://goodcase.ai/cases/nusaiba0-seedance-2-5-ai-ff285cf3dfa5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Nusaiba0_ | **出典:** [元投稿](https://x.com/Nusaiba0_/status/2130714226511794179) | **公開日:** 2026-12-09 | **ヒート:** 77
+
+<details>
+<summary><b>プロンプト全文（8 行、クリックで展開）</b></summary>
+
+```
+Two completely different levels of sci-fi atmosphere from the exact same trailer prompt (sound on).
+
+·HappyWan: decent blizzard walk and glowing sphere, but louder stock-style drums, less scale, and an English title card at the finish.
+·Seedance 2.5: Denis Villeneuve-level dread—howling polar wind, intricate alien wall carvings, razor-sharp eye reflections, a killer shutdown sequence on the core, and proper French title typography.
+
+Can’t wait to test next week’s new Seedance release on big-screen concepts like this. 
+
+#Seedance
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/nusaiba0-seedance-2-5-ai-ff285cf3dfa5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Walking into a neon game-city shop to try on sunglasses
 
 > Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch. I just opened CapC…
@@ -5718,62 +5517,43 @@ Cinematic fantasy epic battle a towering colossal dark demon lord in ornate blac
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-cinematic-fantasy-epic-battle-a-towering-colossal-dark-demon-lord-in-ornate-bla-b2d3acf0e669?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A woman in Paris turns chasing monsters into pumpkin jelly
+### Daily Rural Life of a Young Woman in 19th-Century Tuscany
 
-> Imagine surviving Halloween with a jelly gun. Unlimited Seedance 2.5 on @makeugc prompt GLOBAL RULES: photorealistic monster chase in classical downtown Europe.…
+> This AI video is a Masterpiece 👏 Seedance 2.5 Prompt: 30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A…
 
-[<img src="https://media.goodcase.ai/cases/909fd6a0d5cb.jpg" width="600" alt="A woman in Paris turns chasing monsters into pumpkin jelly">](https://goodcase.ai/cases/seedance-2-5-imagine-surviving-halloween-with-a-jelly-gun-8bacb5b4af69?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/d2a428b7016a.jpg" width="600" alt="Daily Rural Life of a Young Woman in 19th-Century Tuscany">](https://goodcase.ai/cases/seedance-2-5-30-second-ultra-realistic-documentary-slice-of-life-video-early-2000s-consumer-c3a9eabe6881?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @BlairHayesAi | **出典:** [元投稿](https://x.com/BlairHayesAi/status/2117905062303604976) | **公開日:** 2026-11-04 | **ヒート:** 77
+**作者:** @Goodmanprotocol | **出典:** [元投稿](https://x.com/Goodmanprotocol/status/2107530733212590250) | **公開日:** 2026-10-06 | **ヒート:** 77
 
 <details>
-<summary><b>プロンプト全文（39 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（20 行、クリックで展開）</b></summary>
 
 ```
-Imagine surviving Halloween with a jelly gun.
+30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A young Italian peasant woman in her early 20s, sun-weathered olive skin with freckles, dark brown wavy hair loosely tied with a faded scarf, worn off-white linen blouse, earth-brown patched wool skirt, faded floral apron and muddy leather boots. Rural Tuscany in the late 1800s. Golden wheat fields, olive trees, stone farmhouse, cypress trees, stone walls, chickens, donkey and old stone well. No modern objects or machinery.
 
-Unlimited Seedance 2.5 on @makeugc 
+[0–6s]
+Handheld camera follows her naturally along a dirt path through golden wheat fields. She carries a woven basket on her hip and brushes her free hand across the wheat. Wind moves the stalks and her loose hair.
 
-prompt
+[6–12s]
+She reaches a wooden fence, sets down the basket and feeds scraps to several chickens gathered around her boots. The camera stays close and imperfect, briefly adjusting focus as she moves.
 
-GLOBAL RULES: photorealistic monster chase in classical downtown Europe. Vintage handheld camcorder, muted colors, low saturation, VHS grain, gritty cinematic realism. 
+[12–18s]
+She continues toward an old stone well. She lowers a wooden bucket on a rope, pulls it up with effort, then drinks fresh water from a small ladle. Water runs down her chin and she wipes it away with her sleeve.
 
-A young Korean woman <<<image_1>>> escapes monsters using a transformation gun <<<image_2>>> . Every monster has a completely unique appearance, silhouette, anatomy, size, texture, and movement. Extreme high-speed action, aggressive handheld tracking, fisheye angles, whip pans, snap zooms, speed ramps, heavy motion blur, speed streaks, subtle afterimages, and rapid cuts. 
+[18–24s]
+A donkey approaches. She smiles softly, pats its muzzle, then picks a small wildflower from the field and tucks it behind her ear. She lifts the basket and walks toward the farmhouse.
 
-Different camera angle for every cut. The gun fires invisible projectiles with NO light, beams, or muzzle flashes, only violent recoil and gray muzzle smoke. 
+[24–30s]
+Near the heavy wooden doorway, she notices the person filming. She gives a tired but warm smile and a small wave, then opens the door. She looks back once before stepping inside. The camera remains outside as the door slowly closes.
 
-Targets INSTANTLY transform on impact (under 0.5 seconds) into adorable, crystal-clear, translucent jack-o'-lantern jelly <<<image_3>>> versions of themselves in diverse vibrant colors—ruby red, emerald green, sapphire blue, amber yellow, violet, and pink. Each jack-o'-lantern jelly creature retains its original silhouette and distinctive features, with glossy gelatin surfaces, realistic light refraction, visible internal transparency, soft elastic wobbling. 
+STYLE: photorealistic historical documentary, authentic 1800s Tuscany, early-2000s consumer DV look, handheld shake, imperfect framing, autofocus hunting, slight exposure pumping, faded colors, soft contrast, mild digital compression and sensor noise. No stabilization, no cinematic camera moves, no modern color grading. One continuous fluid shot, no cuts, no captions, no music.
 
-Realistic bouncing and jiggling, never floating like balloons. No slow morphing, opaque jelly, cartoon rendering, subtitles, or logos.
-
-0–2s: Aerial quarter wide shot. Unique monsters chase her through Paris traffic.
-
-2–5s: Frontal quarter tracking. She sprints toward camera, monsters closing in at extreme speed.
-
-5–6.5s: Extreme left quarter close-up. She glances back and draws her gun. Snap zoom.
-
-6.5–10s: Over-the-shoulder. She spins, fires, instantly turning a horned monster into a transparent ruby-red jack-o'-lantern  jelly <<<image_3>>> creature.
-
-10–14.5s: Ground-level fisheye. She slides beneath two attacking monsters, fires twice, instantly transforming them into translucent emerald-green and sapphire-blue jack-o'-lantern jelly <<<image_3>>> creatures.
-
-14.5–16s: Dutch angle. A woman <<<image_1>>> performs aerial acrobatics and shoots a gun, and the monsters turn into jelly while floating in the air.
-
-16–20s: Side tracking. She leaps over a barrier, shoots a dumpster, instantly turning it into a giant transparent amber jack-o'-lantern jelly <<<image_3>>> Monsters crash into its elastic surface.
-
-20–22s: Extreme low angle. A colossal, uniquely shaped monster towers over Paris.
-
-22–27s: rear quarter hero shot. She fires to A colossal, uniquely shaped monster with massive recoil and smoke. 
-
-The giant instantly transforms into an enormous, crystal-clear violet jelly monster, turns into a giant jack-o'-lantern jelly <<<image_3>>>. 
-
-27–30 seconds: A medium close-up, upper-body shot from the front. A woman takes a jack-o'-lantern jelly <<<image_3>>> candy from a bag <<<image_4>>> and eats it. 
-
-The handheld camera slowly moves toward her face, capturing the contrast between the chaotic streets of Seoul—overrun by monsters—and her own remarkably calm reaction.
+AUDIO: natural ambience only -wind through wheat, birds, chickens, footsteps on dry earth, rope and wooden bucket creaking, water splashing, donkey sounds, distant countryside atmosphere and the wooden door closing.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-imagine-surviving-halloween-with-a-jelly-gun-8bacb5b4af69?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-30-second-ultra-realistic-documentary-slice-of-life-video-early-2000s-consumer-c3a9eabe6881?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Eight Cute Animals and Their English Names in a Storybook Meadow
 

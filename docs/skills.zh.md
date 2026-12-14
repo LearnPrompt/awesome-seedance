@@ -19,17 +19,17 @@
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 125 | 10 |
 | [动作连续性编排](#action-continuity-choreography) | 117 | 9 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
+| [体育与极限运动](#sports-extreme-stunts) | 78 | 2 |
 | [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 75 | 2 |
-| [宠物动物当主角](#pets-and-animals-lead) | 74 | 2 |
-| [体育与极限运动](#sports-extreme-stunts) | 73 | 2 |
+| [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 66 | 2 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 53 | 1 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 54 | 1 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 47 | 3 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
 | [反转搞笑短片](#twist-comedy-skit) | 41 | 1 |
-| [美食特写与吃播 ASMR](#food-asmr) | 38 | 0 |
+| [美食特写与吃播 ASMR](#food-asmr) | 39 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 38 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 34 | 0 |
 | [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
@@ -120,6 +120,25 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 | Goodmanprotocol | POV / Vlog 临场感 | 3 | `npx skills add LearnPrompt/goodcase --skill pov-vlog-presence-by-v2wqfs` | [goodcase.ai](https://goodcase.ai/skills/pov-vlog-presence-by-v2wqfs?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | YourAlphaMom | POV / Vlog 临场感<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pov-vlog-presence-by-yai6a9` | [goodcase.ai](https://goodcase.ai/skills/pov-vlog-presence-by-yai6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="sports-extreme-stunts"></a>
+
+### 体育与极限运动
+
+> 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
+
+78 个案例，来自 66 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 17 条例证实测，14 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
+```
+
+| 创作者 | 方法 | 案例 | 安装 | 页面 |
+| --- | --- | --- | --- | --- |
+| Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| bobolv235824 | 体育与极限运动 | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
 <a id="travel-city-walk"></a>
 
 ### 电影感旅行漫游
@@ -167,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > 动物是主角，镜头交给一台手机：数量锁死成一只，动物只做动物做的事，包袱留给它逼近镜头。
 
-74 个案例，来自 40 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+75 个案例，来自 41 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 34 条例证实测，31 条通过
 
@@ -179,25 +198,6 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 | --- | --- | --- | --- | --- |
 | Zarnab_with_Ai | 宠物动物当主角<br><sub>稳定复现 · 12 条例证实测，12 条通过</sub> | 16 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | ayzalnooor24521 | 宠物动物当主角<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-1tmw5t` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-1tmw5t?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
-<a id="sports-extreme-stunts"></a>
-
-### 体育与极限运动
-
-> 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
-
-73 个案例，来自 61 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 17 条例证实测，14 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
-```
-
-| 创作者 | 方法 | 案例 | 安装 | 页面 |
-| --- | --- | --- | --- | --- |
-| Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| bobolv235824 | 体育与极限运动 | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="animation-style-consistency"></a>
 
@@ -224,7 +224,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-53 个案例，来自 40 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+54 个案例，来自 41 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 
@@ -316,7 +316,7 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 > 烹饪特写、吃播和吃东西的 vlog。成立靠的是每一拍都让食物发生一个看得见的变化，再配上对应的一个声音，而且这道菜从头到尾都是同一道菜。
 
-38 个案例，来自 29 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+39 个案例，来自 30 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 18 条例证实测，15 条通过
 

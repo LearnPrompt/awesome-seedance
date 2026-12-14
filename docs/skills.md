@@ -19,17 +19,17 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 125 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 117 | 9 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 78 | 2 |
 | [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 75 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 74 | 2 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 73 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 66 | 2 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 53 | 1 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 54 | 1 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 47 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
 | [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
-| [Food close-ups and eating ASMR](#food-asmr) | 38 | 0 |
+| [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 38 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 34 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
@@ -120,6 +120,25 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 | Goodmanprotocol | POV and vlog presence | 3 | `npx skills add LearnPrompt/goodcase --skill pov-vlog-presence-by-v2wqfs` | [goodcase.ai](https://goodcase.ai/skills/pov-vlog-presence-by-v2wqfs?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | YourAlphaMom | POV and vlog presence<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pov-vlog-presence-by-yai6a9` | [goodcase.ai](https://goodcase.ai/skills/pov-vlog-presence-by-yai6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="sports-extreme-stunts"></a>
+
+### Sports and extreme stunts
+
+> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
+
+78 cases from 66 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+Stable · 17 tested, 14 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
+```
+
+| Creator | Method | Cases | Install | Page |
+| --- | --- | --- | --- | --- |
+| Viniai_ | Sports and extreme stunts<br><sub>Awaiting tests</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| bobolv235824 | Sports and extreme stunts | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
 <a id="travel-city-walk"></a>
 
 ### Cinematic travel montage
@@ -167,7 +186,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-74 cases from 40 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+75 cases from 41 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 34 tested, 31 passed
 
@@ -179,25 +198,6 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 | --- | --- | --- | --- | --- |
 | Zarnab_with_Ai | Pets and animals as the lead<br><sub>Stable · 12 tested, 12 passed</sub> | 16 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | ayzalnooor24521 | Pets and animals as the lead<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead-by-1tmw5t` | [goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead-by-1tmw5t?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
-<a id="sports-extreme-stunts"></a>
-
-### Sports and extreme stunts
-
-> It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
-
-73 cases from 61 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-Stable · 17 tested, 14 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
-```
-
-| Creator | Method | Cases | Install | Page |
-| --- | --- | --- | --- | --- |
-| Viniai_ | Sports and extreme stunts<br><sub>Awaiting tests</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| bobolv235824 | Sports and extreme stunts | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="animation-style-consistency"></a>
 
@@ -224,7 +224,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-53 cases from 40 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+54 cases from 41 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 
@@ -316,7 +316,7 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 > Cooking close-ups, mukbang and eating vlogs. They work when every beat shows one visible change in the food and one matching sound, and the dish stays the same dish from first frame to last.
 
-38 cases from 29 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+39 cases from 30 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 18 tested, 15 passed
 

@@ -882,6 +882,81 @@
       }
     },
     {
+      "slug": "sports-extreme-stunts",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "shared",
+      "title": {
+        "en": "Sports and extreme stunts",
+        "zh": "体育与极限运动"
+      },
+      "description": {
+        "en": "It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.",
+        "zh": "全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 78,
+      "creatorCount": 66,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts",
+      "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 17,
+        "passed": 14
+      }
+    },
+    {
+      "slug": "sports-extreme-stunts-by-1h6taec",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "creator_method",
+      "title": {
+        "en": "Viniai_ · Sports and extreme stunts",
+        "zh": "Viniai_ · 体育与极限运动"
+      },
+      "description": {
+        "en": "A recurring sports and extreme stunts method derived from 4 published cases by Viniai_.",
+        "zh": "从 Viniai_ 的 4 个已发布 Case 中归纳出的「体育与极限运动」方法。"
+      },
+      "styleTag": null,
+      "creator": "Viniai_",
+      "caseCount": 4,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec",
+      "cover": "https://media.goodcase.ai/cases/e6054ee8b421.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 0,
+        "passed": 0
+      }
+    },
+    {
+      "slug": "sports-extreme-stunts-by-fhv89v",
+      "baseSlug": "sports-extreme-stunts",
+      "kind": "creator_method",
+      "title": {
+        "en": "bobolv235824 · Sports and extreme stunts",
+        "zh": "bobolv235824 · 体育与极限运动"
+      },
+      "description": {
+        "en": "A recurring sports and extreme stunts method derived from 3 published cases by bobolv235824.",
+        "zh": "从 bobolv235824 的 3 个已发布 Case 中归纳出的「体育与极限运动」方法。"
+      },
+      "styleTag": null,
+      "creator": "bobolv235824",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v",
+      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v",
+      "cover": "https://media.goodcase.ai/cases/520f53cdb145.jpg",
+      "gate": {
+        "status": "untestable",
+        "tested": 0,
+        "passed": 0
+      }
+    },
+    {
       "slug": "travel-city-walk",
       "baseSlug": "travel-city-walk",
       "kind": "shared",
@@ -1123,8 +1198,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 74,
-      "creatorCount": 40,
+      "caseCount": 75,
+      "creatorCount": 41,
       "install": "npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead",
       "url": "https://goodcase.ai/skills/pets-and-animals-lead",
       "cover": "https://media.goodcase.ai/cases/ebfd507b2bc2.jpg",
@@ -1182,81 +1257,6 @@
         "status": "testing",
         "tested": 1,
         "passed": 1
-      }
-    },
-    {
-      "slug": "sports-extreme-stunts",
-      "baseSlug": "sports-extreme-stunts",
-      "kind": "shared",
-      "title": {
-        "en": "Sports and extreme stunts",
-        "zh": "体育与极限运动"
-      },
-      "description": {
-        "en": "It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.",
-        "zh": "全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 73,
-      "creatorCount": 61,
-      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
-      "url": "https://goodcase.ai/skills/sports-extreme-stunts",
-      "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 17,
-        "passed": 14
-      }
-    },
-    {
-      "slug": "sports-extreme-stunts-by-1h6taec",
-      "baseSlug": "sports-extreme-stunts",
-      "kind": "creator_method",
-      "title": {
-        "en": "Viniai_ · Sports and extreme stunts",
-        "zh": "Viniai_ · 体育与极限运动"
-      },
-      "description": {
-        "en": "A recurring sports and extreme stunts method derived from 4 published cases by Viniai_.",
-        "zh": "从 Viniai_ 的 4 个已发布 Case 中归纳出的「体育与极限运动」方法。"
-      },
-      "styleTag": null,
-      "creator": "Viniai_",
-      "caseCount": 4,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec",
-      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec",
-      "cover": "https://media.goodcase.ai/cases/e6054ee8b421.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 0,
-        "passed": 0
-      }
-    },
-    {
-      "slug": "sports-extreme-stunts-by-fhv89v",
-      "baseSlug": "sports-extreme-stunts",
-      "kind": "creator_method",
-      "title": {
-        "en": "bobolv235824 · Sports and extreme stunts",
-        "zh": "bobolv235824 · 体育与极限运动"
-      },
-      "description": {
-        "en": "A recurring sports and extreme stunts method derived from 3 published cases by bobolv235824.",
-        "zh": "从 bobolv235824 的 3 个已发布 Case 中归纳出的「体育与极限运动」方法。"
-      },
-      "styleTag": null,
-      "creator": "bobolv235824",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v",
-      "url": "https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v",
-      "cover": "https://media.goodcase.ai/cases/520f53cdb145.jpg",
-      "gate": {
-        "status": "untestable",
-        "tested": 0,
-        "passed": 0
       }
     },
     {
@@ -1351,8 +1351,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 53,
-      "creatorCount": 40,
+      "caseCount": 54,
+      "creatorCount": 41,
       "install": "npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait",
       "url": "https://goodcase.ai/skills/fashion-lookbook-portrait",
       "cover": "https://media.goodcase.ai/media/poster/aiwithnatalia-seedance-ai-12c56e79550f.jpg",
@@ -1676,8 +1676,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 38,
-      "creatorCount": 29,
+      "caseCount": 39,
+      "creatorCount": 30,
       "install": "npx skills add LearnPrompt/goodcase --skill food-asmr",
       "url": "https://goodcase.ai/skills/food-asmr",
       "cover": "https://media.goodcase.ai/media/poster/2d-38a41133eab1.jpg",

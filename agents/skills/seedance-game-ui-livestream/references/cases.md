@@ -318,7 +318,7 @@ ABSOLUTE LOCKS: Exactly one hard cut at 27s. First 27 seconds completely continu
 
 ## E7 · Three Children Search for a Mysterious Station Beneath the Snow
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 74 · stability: 82
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 73 · stability: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e) · [finished media](https://media.goodcase.ai/cases/9007759eac57.mp4) · [poster](https://media.goodcase.ai/cases/79e519115cd2.jpg) · [original source](https://x.com/Just_sharon7/status/2099820658880548879)
 - Summary: A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise. Seedance 2.5 on @SJinn_Agent Prompt A 30-seco…
 
@@ -352,7 +352,7 @@ Sequence:
 
 ## E8 · A shop clerk presents headphones and a speaker in a game store
 
-- Seedance 2.5 · creator: @Alifkhanzxx · heat: 70
+- Seedance 2.5 · creator: @Alifkhanzxx · heat: 69
 - Evidence: [GoodCase](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082) · [finished media](https://media.goodcase.ai/cases/517c0be9ca4d.mp4) · [poster](https://media.goodcase.ai/cases/514b46557ffd.jpg) · [original source](https://x.com/Alifkhanzxx/status/2124942301915177307)
 - Summary: This might be the most unexpected product placement in GTA 6. A digital camera sitting in a virtual shop, with an NPC doing the selling. I wanted to see how AI …
 

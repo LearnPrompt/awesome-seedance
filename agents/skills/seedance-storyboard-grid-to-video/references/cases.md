@@ -88,7 +88,7 @@ No timestamps. No dialogue. No singing. No extra characters. No enemies. N
 
 ## E2 · French Croissant-Making Process
 
-- Seedance 2.0 · creator: @TechieBySA · heat: 84 · stability: 85
+- Seedance 2.0 · creator: @TechieBySA · heat: 83 · stability: 85
 - Evidence: [GoodCase](https://goodcase.ai/cases/real-case-07-techiebysa) · [finished media](https://media.goodcase.ai/media/video/real-case-07-techiebysa.mp4) · [poster](https://media.goodcase.ai/media/poster/real-case-07-techiebysa.jpg) · [original source](https://x.com/TechieBySA/status/2053523775702925768)
 - Summary: 来自 X / 𝕏 的真实 视频 案例，由 @TechieBySA 发布。适合观察 Prompt 结构、素材组织和可复用的创作模式。
 
@@ -133,7 +133,7 @@ Create a 12-second 16:9 animated croissant-making sequence that follows the 8-sh
 
 ## E3 · Survival Run Through a Collapsing Kuala Lumpur
 
-- Seedance 2.5 · creator: @Xaroon_x · heat: 71
+- Seedance 2.5 · creator: @Xaroon_x · heat: 70
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-single-page-premium-hollywood-disaster-action-storyboard-in-16-9-wide-7cc2f22eaa0c) · [finished media](https://media.goodcase.ai/cases/1634f009339b.mp4) · [poster](https://media.goodcase.ai/cases/a4fc7d20210a.jpg) · [original source](https://x.com/Xaroon_x/status/2097267405399396457)
 - Summary: When every second feels cinematic, the action never stops. Created with the power of Seedance 2.5 on @nemovideoai A high-intensity cinematic action sequence fea…
 
