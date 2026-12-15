@@ -6,7 +6,7 @@
 
 <!-- 由 data/site-skills.json 生成，请勿手改；跑 npm run generate -->
 
-[goodcase.ai](https://goodcase.ai/skills?category=video&utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=intro) 上的全部视频 Skill：21 个官方 Skill，加 52 个创作者方法，共 73 个。Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。官方 Skill 从许多创作者的同类视频案例里提炼；创作者方法从某一位创作者反复使用的做法里提炼，带着这位创作者的风格。
+[goodcase.ai](https://goodcase.ai/skills?category=video&utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=intro) 上的全部视频 Skill：21 个官方 Skill，加 54 个创作者方法，共 75 个。Skill 是装进 Claude Code、Codex 这类 agent 里的指令包。官方 Skill 从许多创作者的同类视频案例里提炼；创作者方法从某一位创作者反复使用的做法里提炼，带着这位创作者的风格。
 
 每个 Skill 都能用 [skills CLI](https://github.com/vercel-labs/skills) 一行命令装好，安装命令就在下面。标题和简介来自 goodcase.ai，这一页每天按站点目录刷新。
 
@@ -17,11 +17,11 @@
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 125 | 10 |
-| [动作连续性编排](#action-continuity-choreography) | 117 | 9 |
+| [动作连续性编排](#action-continuity-choreography) | 117 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 78 | 2 |
+| [体育与极限运动](#sports-extreme-stunts) | 78 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
-| [产品广告镜头](#product-ad-shot-design) | 75 | 2 |
+| [产品广告镜头](#product-ad-shot-design) | 76 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 66 | 2 |
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 54 | 1 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-117 个案例，来自 72 位创作者 · 9 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+117 个案例，来自 72 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 
@@ -88,6 +88,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 | Aiwithmaha | 动作连续性编排<br><sub>待测</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1picsey` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1picsey?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Just_sharon7 | 动作连续性编排<br><sub>待测</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1wr1qau` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1wr1qau?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | itxsarmadd | 动作连续性编排<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-d5g808` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-d5g808?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| aimikoda | 动作连续性编排 | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-19ha59k` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-19ha59k?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | haruuraeadss | 剧场版赛璐珞奇幻 | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1lcb8j2` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1lcb8j2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AIwithkhan | 动作连续性编排<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
@@ -126,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-78 个案例，来自 66 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+78 个案例，来自 66 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -137,6 +138,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 | 创作者 | 方法 | 案例 | 安装 | 页面 |
 | --- | --- | --- | --- | --- |
 | Viniai_ | 体育与极限运动<br><sub>待测</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-1h6taec` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-1h6taec?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| Zarnab_with_Ai | 体育与极限运动<br><sub>待测</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-18gc2qf` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-18gc2qf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | bobolv235824 | 体育与极限运动 | 3 | `npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts-by-fhv89v` | [goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts-by-fhv89v?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="travel-city-walk"></a>
@@ -167,7 +169,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > 从产品卖点出发，编排开场钩子、使用场景和品牌收束镜头。
 
-75 个案例，来自 50 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+76 个案例，来自 50 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 44 条例证实测，43 条通过
 
