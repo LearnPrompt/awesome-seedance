@@ -16,10 +16,10 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 125 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 117 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 126 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 120 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 78 | 3 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 80 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
@@ -34,8 +34,8 @@
 | [3D cartoon character short](#3d-cartoon-character-short) | 34 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
+| [Storyboard grid to video](#storyboard-grid-to-video) | 10 | 0 |
 | [Gameplay capture with HUD and stream overlay](#game-ui-livestream) | 10 | 0 |
-| [Storyboard grid to video](#storyboard-grid-to-video) | 9 | 0 |
 | [Code-rendered explainer video](#code-rendered-explainer-video) | 8 | 0 |
 
 <a id="epic-fantasy-scifi-spectacle"></a>
@@ -44,7 +44,7 @@
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-85 人のクリエイターによる 125 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+86 人のクリエイターによる 126 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-72 人のクリエイターによる 117 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+74 人のクリエイターによる 120 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
@@ -87,8 +87,8 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 | AIwithSynthia | Action continuity choreography<br><sub>テスト待ち</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1ktgmlf` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1ktgmlf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Aiwithmaha | Action continuity choreography<br><sub>テスト待ち</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1picsey` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1picsey?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Just_sharon7 | Action continuity choreography<br><sub>テスト待ち</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1wr1qau` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1wr1qau?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| aimikoda | Action continuity choreography<br><sub>テスト待ち</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-19ha59k` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-19ha59k?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | itxsarmadd | Action continuity choreography<br><sub>テスト待ち</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-d5g808` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-d5g808?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| aimikoda | Action continuity choreography | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-19ha59k` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-19ha59k?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | haruuraeadss | Theatrical Cel-Shaded Fantasy | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1lcb8j2` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1lcb8j2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AIwithkhan | Action continuity choreography<br><sub>テスト待ち</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-66 人のクリエイターによる 78 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+67 人のクリエイターによる 80 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 17 件を再テスト、14 件が合格
 
@@ -392,6 +392,22 @@ npx skills add LearnPrompt/goodcase --skill stage-dance-music-video
 
 クリエイターメソッドはまだありません。
 
+<a id="storyboard-grid-to-video"></a>
+
+### Storyboard grid to video
+
+> Two stages: first a single sheet of numbered panels from an image model, then that sheet fed to Seedance as the reference; order, framing and timing live on the sheet.
+
+8 人のクリエイターによる 10 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/storyboard-grid-to-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+実例 4 件を再テスト、2 件が合格
+
+```bash
+npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
+```
+
+クリエイターメソッドはまだありません。
+
 <a id="game-ui-livestream"></a>
 
 ### Gameplay capture with HUD and stream overlay
@@ -404,22 +420,6 @@ npx skills add LearnPrompt/goodcase --skill stage-dance-music-video
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill game-ui-livestream
-```
-
-クリエイターメソッドはまだありません。
-
-<a id="storyboard-grid-to-video"></a>
-
-### Storyboard grid to video
-
-> Two stages: first a single sheet of numbered panels from an image model, then that sheet fed to Seedance as the reference; order, framing and timing live on the sheet.
-
-8 人のクリエイターによる 9 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/storyboard-grid-to-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-実例 4 件を再テスト、2 件が合格
-
-```bash
-npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video
 ```
 
 クリエイターメソッドはまだありません。

@@ -1,125 +1,10 @@
 # Seedance 2.5 — Full Gallery (Part 3/10)
 
-All 847 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 851 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 166–243 of 847.
+This page: cases 165–240 of 851.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · **Part 3** · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md)
-
-### Zombie Attack in a Japanese Classroom
-
-> One drop, one bite, and the safest place in school became a nightmare. 😳 Seedance 2.5 Prompt : Create a short, ultra-realistic Japanese high-school horror-acti…
-
-[<img src="https://media.goodcase.ai/cases/bd58f9078734.jpg" width="600" alt="Zombie Attack in a Japanese Classroom">](https://goodcase.ai/cases/seedance-create-a-short-ultra-realistic-japanese-high-school-horror-action-sequence-fea-5cf4a965e81a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2100575957451153626) | **Published:** 2026-09-17 | **Heat:** 77
-
-```
-Create a short, ultra-realistic Japanese high-school horror-action sequence featuring the female teacher from the reference image. She is teaching normally when a single drop of blood falls onto a student’s notebook. Everyone looks up as the ceiling suddenly cracks and a zombie crashes into the classroom, sending students into panic. As they rush for the exit, another student suddenly reveals he is already infected, turning the classroom into chaos. The teacher grabs a heavy wooden bench and fights back while several students use chairs and desks to defend themselves. They eventually knock down the attackers and barricade the door. Just as the room becomes silent, a deep zombie groan echoes from the hallway. The teacher slowly turns toward the blocked door as the handle begins to move.
-
-Photorealistic live-action, practical-effects horror, realistic Japanese classroom, natural handheld camera, authentic reactions, realistic physics, muted cinematic grading, diegetic sound only. No music, narration, excessive gore, graphic injuries, animation, anime, cartoon, CGI look, distorted anatomy, subtitles, text, or watermark.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-short-ultra-realistic-japanese-high-school-horror-action-sequence-fea-5cf4a965e81a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Flying Kick Transition to a Midnight Motorcycle
-
-> Bedroom chaos turns into midnight confidence with a seamless transition that hits right on the beat. Seedance 2.5 on @DomoAI_ Prompt FORMAT 10 seconds, 2 shots.…
-
-[<img src="https://media.goodcase.ai/cases/819f00fac5a1.jpg" width="600" alt="Flying Kick Transition to a Midnight Motorcycle">](https://goodcase.ai/cases/seedance-bedroom-chaos-turns-into-midnight-confidence-with-a-seamless-transition-that-hi-641d5d0012fa?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2099332819768291755) | **Published:** 2026-09-14 | **Heat:** 77
-
-<details>
-<summary><b>Full prompt (81 lines, click to expand)</b></summary>
-
-```
-FORMAT
-10 seconds, 2 shots.
-Shot 1: Indoor bedroom, 0.0–5.0s.
-Shot 2: Outdoor night street, 5.0–10.0s.
-Transition: seamless hard cut exactly on shoe impact.
-Style: photorealistic live-action, premium cinematic commercial, realistic movement/physics, authentic handheld cinematography.
-
-SHOT 1 — INDOOR BEDROOM | 0.0–5.0s
-
-ENVIRONMENT
-Minimalist young woman's @[Image 1](image_1) private bedroom in daylight; clean, modern, intimate, naturally lived-in. Large curtain several meters behind Sharon, simple desk/console farther behind, minimal personal objects and subtle decoration. Enough depth for subject separation. Background softly out of focus; Sharon remains sharp and readable.
-
-CAMERA / LIGHTING
-Eye-level handheld, medium-wide/full-body framing with room for lateral movement and shoe actions, moderate shallow depth of field. Soft natural daylight, natural skin tones, soft highlights, gentle realistic shadows, warm clean atmosphere.
-Camera is operated physically with Sharon: lateral tracking, short push-in, reactive pull-back, quick pans, tilts and reframing. Never perfectly smooth or automated; movement is quick, light, imperfect and physically motivated by her actions.
-
-ACTION + CAMERA
-0.0–1.1s — Sharon enters from RIGHT holding TWO SHOES, one in each hand, and walks toward center.
-Camera: handheld lateral tracking LEFT, physically stepping sideways while keeping medium-wide framing.
-
-1.1–1.8s — Sharon @[Image 1](image_1) stops near center, raises one shoe toward camera as if showing it, then brings it toward her nose.
-Camera: short handheld push-in; keep face and shoe sharp.
-
-1.8–2.4s — Sharon smells the shoe, immediately recoils with surprised disgust, pulls her face away and gives a short head shake.
-Camera: small reactive pull-back, then immediately settle toward her face.
-
-2.4–3.0s — Sharon casually throws the first shoe toward the side of the room.
-Camera: quick reactive pan following the shoe briefly, then fast pan back to Sinta; believable handheld imperfection.
-
-3.0–3.8s — Sharon shifts sideways, focuses on the second shoe, and throws it vertically upward.
-Camera: tilt up following the shoe; as it reaches the top of its trajectory, quickly tilt back down toward Sinta while keeping awareness of her and the descending shoe.
-
-3.8–4.4s — Sharon tracks the descending shoe with her eyes, adjusts footing, rotates slightly sideways and prepares a high side kick.
-Camera: short lateral handheld adjustment keeping body and falling shoe in frame; subtle natural Dutch tilt may develop.
-
-4.4–5.0s — Shoe descends into kicking range. Sharon performs a fast, precise HIGH SIDE KICK: leg extends sharply sideways, torso rotates slightly, supporting leg grounded, arms naturally counterbalance, eyes locked on the shoe. Full real-time.
-Camera: quick handheld lateral reposition and reactive pan following the kick; frame momentarily shifts with the force.
-
-EXACT MATCH CUT — 5.0s
-Hard cut at the exact moment Sharons extended foot contacts the airborne shoe. The kick is still at full speed and the cut happens DURING the action. Outdoor shot continues the same body direction, leg extension, torso rotation and momentum.
-
-SHOT 2 — NIGHT / QUIET CITY STREET | 5.0–10.0s
-
-ENVIRONMENT
-Relatively quiet modern urban street at night with broad paved roadway, streetlights, scattered storefronts, illuminated windows, trees, signage and distant buildings creating layered practical lighting. Sparse distant traffic. Spacious, cinematic, quiet.
-A WHITE SPORT MOTORCYCLE is behind Sinta and slightly toward one SIDE of frame, not centered directly behind her. Open street creates a clear diagonal path from Sharon to the motorcycle.
-
-LIGHTING / OUTFIT
-Naturalistic night lighting: warm streetlights mixed with cooler ambient city illumination, realistic highlights on black riding outfit, natural reflections on white motorcycle and asphalt, cinematic contrast with realistic exposure.
-Sharon wears a coordinated black-and-white motorcycle riding set: fitted black racing jacket with clean white shoulder/sleeve panels; fitted black short riding pants with subtle white detailing; compact black knee/shin protection; black motorcycle gloves with small white accents; clean white low-top sport sneakers; white crew socks to mid-calf; loose natural hair; no helmet.
-Motorcycle: white sport motorcycle.
-
-CAMERA
-Handheld kinetic cinematography. Operator physically follows Sharon using diagonal tracking, short arc movement, reactive panning, slight push-in and quick reframing. Never a perfectly programmed path; camera reacts to her changing body direction.
-
-ACTION + CAMERA
-5.0–5.5s — HARD CUT. Sharon appears outdoors continuing the indoor side kick: kicking leg extended, torso rotated, momentum continuing. White sport motorcycle partially visible behind her toward one side. Camera immediately reacts.
-Camera: quick handheld pan/reframe catching the continuing kick trajectory.
-
-5.5–6.3s — Sharon lowers her kicking leg naturally and does not stop. She moves DIAGONALLY across frame toward the motorcycle, forward-diagonal rather than straight backward/sideways, gradually turning torso and hips toward it while moving.
-Camera: handheld diagonal tracking with slight forward tracking plus lateral shift; keep Sharon dominant while motorcycle remains visible near the side.
-
-6.3–7.2s — Sharon continues diagonally; body progressively rotates toward motorcycle. This is a traveling diagonal turn, NOT a stationary turn-in-place. Feet keep carrying her forward while torso rotates.
-Camera: short handheld arc around Sharon while continuing diagonal tracking; slight angle change and subtle pan to keep her centered; motorcycle remains partially visible at the side.
-
-7.2–8.0s — SLOW MOTION BEGINS. Sharon is already mid-diagonal movement toward motorcycle. Body continues diagonal rotation; loose hair swings naturally; jacket moves with rotation; movement becomes elegant and cinematic.
-Camera: slightly smoother handheld character, subtle handheld push-in combined with short arc; stay physically close; motorcycle remains visible toward the side.
-
-8.0–8.4s — Gradually return to normal speed. Sharon completes diagonal rotation and now faces motorcycle more directly.
-Camera: normal handheld movement; quick reframing keeps Sharon and motorcycle visually connected.
-
-8.4–10.0s — Sharon moves confidently toward the white sport motorcycle, purposeful and energetic. Motorcycle stays slightly off-center. Camera: handheld forward tracking, maintaining medium-wide framing, subtle push-in, then small reactive pan toward motorcycle as Sharon reaches it. End with Sharon immediately beside the motorcycle.
-
-SPEED PRIORITY
-0.0–5.0s: full real-time; shoe throw and high side kick are fast; match cut at full-speed impact.
-5.0–7.2s: full real-time immediately after cut.
-7.2–8.0s: subtle slow motion only during diagonal body rotation toward motorcycle.
-8.0–10.0s: normal real-time.
-
-MATCH CUT PRIORITY
-Cut exactly on impact. Preserve across the cut: leg extension, torso rotation, body orientation, movement direction, screen position and continuous physical momentum. Location, time of day, lighting, wardrobe and motorcycle may change entirely through the hard cut. The transition must feel instantaneous, physical, stylish and seamless.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-bedroom-chaos-turns-into-midnight-confidence-with-a-seamless-transition-that-hi-641d5d0012fa?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### White-robed goddess faces a purple-armored demon in temple ruins
 
@@ -134,72 +19,6 @@ Cinematic fantasy epic battle a towering colossal dark demon lord in ornate blac
 ```
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-cinematic-fantasy-epic-battle-a-towering-colossal-dark-demon-lord-in-ornate-bla-b2d3acf0e669?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### GPT Image 2.6 + Seedance 2.5 雪夜情侣
-
-> ZaraIrahh：雪夜情侣完整 Prompt，GPT Image 2.6 + Seedance 2.5。
-
-[<img src="https://media.goodcase.ai/cases/726954ddc20f.jpg" width="600" alt="GPT Image 2.6 + Seedance 2.5 雪夜情侣">](https://goodcase.ai/cases/gpt-image-2-6-seedance-2-5-e586284b834e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @ZaraIrahh | **Source:** [Original](https://x.com/ZaraIrahh/status/2119293619282567471) | **Published:** 2026-11-08 | **Heat:** 76
-
-<details>
-<summary><b>Full prompt (48 lines, click to expand)</b></summary>
-
-```
-AUDIO RULE: Natural sound only. No music, no score, no voiceover, no dialogue. Ambient winter city sound and foley only.
-
-MOTION RULE: Continuous movement in every shot. The couple never stop, freeze or hold a pose, and the camera is always moving. Every romantic moment happens while they walk, spin or run.
-
-STYLE: Hand-painted illustrated look, matching the location reference: soft painterly brush texture, warm amber lamplight against cool lavender-gray snow haze. Same color grade in every shot.
-
-CHARACTER LOCK: <<<image_1>>>  is a single character sheet showing two people. The TOP ROW is the woman and the BOTTOM ROW is the man. Match both exactly in every shot.
-The woman (top row): messy curly dark-brown hair in a loose updo with loose strands, freckles, small gold hoop earrings. Long dark brown textured wool coat, white collared shirt, charcoal wide-leg trousers, black leather belt, black lace-up boots. She also wears a burgundy fringed wool scarf, as in the location image. She carries a paper cup of tea with the tea-bag tag hanging out.
-The man (bottom row): tall, tousled wavy dark-brown hair, freckles. Long brown herringbone tweed coat, olive-green fringed scarf, cream cable-knit sweater, dark brown trousers, dark leather boots.
-SCARF LOCK: His olive scarf stays on his neck and her burgundy scarf stays on hers in every shot. Scarves never move between people.
-Faces, hair, outfits, heights and proportions never change between shots. They look at each other with deep affection and never look at the camera.
-
-LOCATION: <<<image_2>>> , snowy Upper West Side at dusk. Gas-style street lamps, snow-covered trees, black iron fences, brownstones with warm lit windows and snowy stoops, a street sign reading "W 73 St / Broadway", a yellow taxi, the Empire State Building glowing in the haze. Soft snow falls throughout.
-
-SHOT 1 (0:00-0:03)
-Camera: Wide tracking shot gliding backward ahead of them down the snowy sidewalk, lamps streaking past.
-Action: They walk toward us, his arm around her shoulders, her tea steaming. She leans her head against him while they walk, and he kisses the top of her head without breaking stride. Snow swirls through the lamplight and a yellow taxi slides by behind them.
-Sound: Crunching, slushy footsteps, a muffled tire hiss, a soft contented sigh, gentle wind.
-
-HARD CUT
-
-SHOT 2 (0:03-0:06)
-Camera: Medium shot, smooth handheld tracking sideways at walking pace, shallow depth of field.
-Action: Still walking, he opens the front of his coat and pulls her in against his side, wrapping the coat around her shoulder. His olive scarf stays on his neck and her burgundy scarf stays on hers. She laughs, looks up at him, and catches a snowflake on her tongue. He grins and tucks a loose curl behind her ear as they keep moving.
-Sound: Her bright laugh, wool rustling, quick footsteps, snow hush.
-
-HARD CUT
-
-SHOT 3 (0:06-0:09)
-Camera: Low tracking shot at hip height, following their hands and the cup as they move, warm window lights streaming past.
-Action: They swing their linked hands as they walk. She lifts the steaming cup to his lips and he sips, smiling at her. Snowflakes melt on his knuckles and her burgundy scarf fringe while the tea-bag tag sways.
-Sound: Cup crinkle, a quiet sip, playful breath, soft footsteps, a car passing.
-
-HARD CUT
-
-SHOT 4 (0:09-0:12)
-Camera: Fast but smooth circling orbit around them, snow flying through the foreground.
-Action: He lifts her hand and spins her under his arm. Her coat flares and her curls swing as she twirls, laughing. She spins back into him and they keep moving in a flowing walking waltz down the sidewalk, foreheads close, eyes locked.
-Sound: Coat swish, her delighted laugh, quick light footsteps in snow, a distant bell.
-
-HARD CUT
-
-SHOT 5 (0:12-0:15)
-Camera: Sweeping crane move that begins close and rises into a wide pull-back, following them up the avenue with the Empire State Building glowing in the haze.
-Action: Hand in hand, they run a few joyful steps through the falling snow, then he pulls her in and they kiss mid-stride, still moving, her scarf fringe flying. They keep walking away up the avenue, arms around each other, leaving two sets of footprints as the flakes thicken.
-Sound: Quick crunching footsteps, a happy laugh, coat rustle, fading into the hush of falling snow.
-
-AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks, face or hairstyle drift, swapping the two characters' outfits, scarves moving between people, any change to coats, scarves, earrings or boots between shots, photorealistic style.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/gpt-image-2-6-seedance-2-5-e586284b834e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A woman in Paris turns chasing monsters into pumpkin jelly
 
@@ -258,283 +77,192 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-imagine-surviving-halloween-with-a-jelly-gun-8bacb5b4af69?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Female Clown Smashes a Jack-o’-Lantern in a Foggy Forest
+### Eight Cute Animals and Their English Names in a Storybook Meadow
 
-> A Halloween night to remember 🎃 I created this with Seedance 2.5 on @budgetpixel Prompt : Create a hyper-realistic, cinematic Halloween video in vertical 9:16 …
+> Made with seedance 2.5 Prompt 👇 Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation s…
 
-[<img src="https://media.goodcase.ai/cases/5291c57afe6b.jpg" width="600" alt="Female Clown Smashes a Jack-o’-Lantern in a Foggy Forest">](https://goodcase.ai/cases/seedance-2-5-create-a-hyper-realistic-cinematic-halloween-video-in-vertical-9-16-format-ap-c8caca653282?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/f8ef714634dd.jpg" width="600" alt="Eight Cute Animals and Their English Names in a Storybook Meadow">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @iam_mian7 | **Source:** [Original](https://x.com/iam_mian7/status/2116450954296074371) | **Published:** 2026-10-31 | **Heat:** 76
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2107293811714191628) | **Published:** 2026-10-06 | **Heat:** 76
 
 <details>
-<summary><b>Full prompt (35 lines, click to expand)</b></summary>
+<summary><b>Full prompt (59 lines, click to expand)</b></summary>
 
 ```
-Create a hyper-realistic, cinematic Halloween video in vertical 9:16 format, approximately 10 seconds long, with photorealistic 4K quality.
+Made with seedance 2.5
 
-Scene and Environment:
-A dark, spooky forest at night, filled with tall leafless trees, thick atmospheric fog, subtle floating red glowing particles, and dramatic moonlight. In the foreground, place a rustic, weathered wooden table.
+Prompt 👇 
+Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation style.
 
-Main Character:
-A beautiful young female Halloween clown standing behind the table. She wears an elaborate vintage circus clown costume featuring a black-and-white checkered bodice, red decorative accents, a layered grey tulle skirt, white gloves, and two high curly buns decorated with red roses. Her face has elegant but slightly creepy Halloween clown makeup, with pale skin, dark eyes, and red details.
+SCENE & BACKGROUND:
+A beautiful cheerful meadow in a magical children's storybook world. Lush green grass, colorful wildflowers in the foreground, rounded green trees, a few pink and orange trees, distant rolling hills and mountains, bright blue sky with fluffy white clouds. Warm sunny daylight, soft shadows, vibrant colors, clean polished 3D rendering.
 
-Action Sequence:
+STYLE:
+Cute premium 3D animated children's content, friendly and adorable animal designs, large expressive eyes, soft rounded shapes, colorful cinematic lighting, playful educational atmosphere, high detail but simple enough for young children.
 
-1. The camera remains fixed in a medium-wide frontal shot. The clown enters the scene holding a glowing orange jack-o'-lantern pumpkin. Several red helium balloons float above and behind her.
+CAMERA:
+Vertical composition, mostly static front-facing camera at children's eye level. Medium/full-body framing of each animal. Smooth subtle camera movement only. Keep the environment consistent throughout the video.
 
-2. She carefully places the pumpkin on the wooden table, adjusting it with both hands. The pumpkin has a realistically carved, illuminated scary face.
+SEQUENCE:
+Start with an empty beautiful meadow for a moment.
 
-3. She steps back, looks at the pumpkin, and raises her hands with a playful, mischievous expression.
+Then introduce animals one by one, each appearing clearly in the center of the frame:
 
-4. A large wooden baseball bat suddenly appears in her hands. She grips it firmly with both hands and prepares to swing.
+1. TIGER — a cute orange tiger with black stripes, big expressive eyes and a friendly smile.
+Display the word "TIGER" above the animal in large colorful playful children's typography.
 
-5. She performs a powerful horizontal baseball swing, striking the pumpkin with full force.
+2. ELEPHANT — a cute friendly gray elephant with large ears, short trunk and adorable expressive eyes.
+Display "ELEPHANT" above it.
 
-6. On impact, the pumpkin explodes dramatically into hundreds of realistic orange pieces, flying pumpkin seeds, glowing embers, and fiery particles. Create a spectacular cinematic slow-motion explosion with realistic physics.
+3. RHINOCEROS — a cute gray baby rhinoceros with a small horn, big eyes and friendly expression.
+Display "RHINOCEROS" above it.
 
-7. Finish with the clown holding her follow-through batting pose while pumpkin fragments scatter across the wooden table and foreground.
+4. HIPPOPOTAMUS — a cute chubby purple-gray hippopotamus with a big smile and playful expression.
+Display "HIPPOPOTAMUS" above it.
 
-**Final Frame:**
-Display bold, clean white uppercase text at the bottom center:
+5. LEOPARD — an adorable golden-yellow leopard covered with dark spots, big expressive eyes and a friendly smile.
+Display "LEOPARD" above it.
 
-"HAPPY HALLOWEEN"
+6. WOLF — a cute fluffy gray-and-white wolf with large expressive eyes and a friendly appearance.
+Display "WOLF" above it.
 
-Visual Style:
-Ultra-photorealistic cinematic horror fantasy, realistic human anatomy, detailed facial expressions, natural character movement, physically accurate object interactions, dramatic volumetric lighting, atmospheric fog, realistic fire and particle effects, professional Hollywood VFX, sharp details, natural motion blur.
+7. GIRAFFE — a cute tall giraffe with a warm orange-yellow coat and brown patches, smiling gently.
+Display "GIRAFFE" above it.
 
-Camera: Fixed frontal camera, medium-wide composition, no cuts, no zooms, consistent character appearance and costume throughout.
+8. CROCODILE — a cute green crocodile with a rounded friendly body, big eyes and a playful smile.
+Display "CROCODILE" above it.
 
-Important: No cartoon aesthetics, no animation look, no plastic skin, no character morphing, no extra limbs, no distorted hands, no scene transitions, and no changes to the character's identity.
+For every animal:
+The animal should enter or appear naturally, look toward the camera, make a small cute movement such as blinking, smiling, waving, walking a few steps or moving its head, then remain clearly visible for children to recognize.
+
+TEXT:
+Use large bold rounded children's lettering above each animal.
+Letters should be colorful, playful, highly readable and visually exciting.
+Add small colorful celebratory shapes such as stars or confetti when an animal appears.
+
+TRANSITIONS:
+Smooth playful transitions between animals while keeping the same meadow environment.
+No scary movements, no aggressive behavior, no dark scenes.
+
+FINAL SHOT:
+Return to the empty colorful meadow for a short moment.
+
+Overall feeling: cheerful, wholesome, educational, playful, colorful preschool animal-learning video, premium 3D cartoon quality.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-hyper-realistic-cinematic-halloween-video-in-vertical-9-16-format-ap-c8caca653282?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-91d794271aa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Korean Girl Outdoor Pool Vlog
+### A Ketchup Mix-Up at an Italian Restaurant
 
-> A vlog in a nostalgic 2000s DV camcorder style, following a young Korean girl enjoying a sunny afternoon at a quiet neighborhood pool.
+> A little pasta, a lot of chaos 😂🍝 Created with seedance 2.5 Prompt: Create a 15-second high-quality cinematic 3D animated restaurant sequence with expressive …
 
-[<img src="https://media.goodcase.ai/cases/68ae69f99fe4.jpg" width="600" alt="Korean Girl Outdoor Pool Vlog">](https://goodcase.ai/cases/vlog-9decd38e99a4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/620edbf4016f.jpg" width="600" alt="A Ketchup Mix-Up at an Italian Restaurant">](https://goodcase.ai/cases/seedance-2-5-create-a-15-second-high-quality-cinematic-3d-animated-restaurant-sequence-with-92b216cb0d21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Strength04_X | **Source:** [Original](https://x.com/Strength04_X/status/2091737661061095648) | **Published:** 2026-08-24 | **Heat:** 76
-
-**Retest:** Grok Imagine · 2026-10-03 · ❌ failed (score n/a)
-
-<details>
-<summary><b>Full prompt (13 lines, click to expand)</b></summary>
+**Author:** @Elvorya | **Source:** [Original](https://x.com/Elvorya/status/2106974836887318797) | **Published:** 2026-10-05 | **Heat:** 76
 
 ```
-Young Korean woman, early 20s, navy one-piece swimsuit with a loose oversized shirt worn open over it, hair tied up in a high bun, swim goggles around her neck, playful cheerful energy.
-Location: Quiet outdoor community pool, sunny midday. Blue tiled edges, pool floats scattered nearby, lounge chairs, a few potted palms. No crowds, no commercial branding.
-Visual Style: Ultra-realistic documentary realism, playful candid feeling, bright natural sunlight.
-Camera Style: Early 2000s DV camcorder, handheld with water-splash blur on lens occasionally, exposure blown out in bright sun, soft grain. No stabilization.
-Timeline (15 sec, each slot = 2 compressed beats):
-00:00–00:03 → She sits at the pool edge, feet dangling in the water, kicking gently.
-00:03–00:06 → She says to camera "물이 시원해서 좋다" ("The water feels nice and cool"), smiling.
-00:06–00:09 → She slides into the pool, then pushes off, swimming a short stretch.
-00:09–00:12 → She surfaces laughing, wiping water from her face.
-00:12–00:15 → She waves at camera saying "너도 들어와!" ("Come in too!"), splashing playfully as it fades.
-Audio:
-Water splashing, faint distant chatter, wind, birds. Her dialogue as noted above. No music.
-Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
+Create a 15-second high-quality cinematic 3D animated restaurant sequence with expressive stylized characters, warm lighting, detailed environments, smooth character animation, natural comedic reactions, and consistent character appearance throughout.
+
+Begin with a wide establishing shot inside a cozy Italian restaurant filled with wooden tables, red-and-white checkered tablecloths, framed food artwork, warm pendant lights, brick arches, and customers enjoying their meals → reveal a young man with messy brown hair sitting at a table with a young brunette woman, both waiting for their food while the busy restaurant continues around them → transition into a close-up as the young man gives an enthusiastic thumbs-up while a red ketchup bottle is squeezed dramatically over a plate of spaghetti, creating a playful food moment → cut to the chef in his white chef uniform and tall chef hat standing in the kitchen, reacting with a concerned and confused expression while holding a wooden spoon → transition to a medium shot of a waiter carrying plates through the restaurant as several customers suddenly look toward the commotion with surprised expressions → cut back to the young couple at their table as the chef approaches them holding a ketchup bottle, gesturing animatedly and trying to explain something → show the chef and the young man exchanging confused but humorous expressions while the woman watches curiously → transition into a dramatic close-up of the chef carefully presenting a beautifully plated spaghetti dish topped with tomato sauce, grated parmesan, and fresh basil → cut to an extreme close-up of a fork lifting a large portion of spaghetti, long noodles stretching upward with rich tomato sauce and steam rising from the freshly prepared food → transition back to the table as the young man and woman happily react while the chef proudly stands behind the dish → final shot becomes a warm cinematic wide shot of the restaurant, with the chef smiling proudly between the young couple as they enjoy their spaghetti, surrounding customers laughing and smiling, warm golden restaurant lighting creating a cozy happy ending.
+
+Style: polished cinematic 3D animation, expressive facial animation, charming family-friendly comedy, detailed character models, realistic food textures, warm Italian restaurant atmosphere, soft depth of field, smooth camera movement, cinematic composition, natural motion, high-quality animated-film rendering, consistent characters and environment throughout, no flickering, no character deformation, no identity drift, no text, no watermark.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-15-second-high-quality-cinematic-3d-animated-restaurant-sequence-with-92b216cb0d21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Roller Coaster Wig Mishap: A Second Take on Frozen Time
+
+> The same author's second freeze-and-rewind experiment, this time with a flying wig instead of spilled coffee, adding an original gum-and-reset punchline that turns a pure VFX trick into a small complete joke.
+
+[<img src="https://media.goodcase.ai/media/poster/youmind-rollercoaster-wig-time-freeze.jpg" width="600" alt="Roller Coaster Wig Mishap: A Second Take on Frozen Time">](https://goodcase.ai/cases/youmind-rollercoaster-wig-time-freeze?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @techhalla | **Source:** [Original](https://x.com/techhalla/status/2083585132917579834) | **Published:** 2026-08-01 | **Heat:** 76
+
+**Stability:** 74/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 73.8) · [output](https://media.goodcase.ai/retests/youmind-rollercoaster-wig-time-freeze/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (15 lines, click to expand)</b></summary>
+
+```
+Photorealistic cinematic daytime amusement park roller coaster, bright hard sunlight, strong wind, realistic motion blur on tracks and background, subtle handheld camera energy, rich skin detail, heavy natural film grain.
+
+0-5s: [Medium Shot] A young woman in her early 20s sits in the front seat of a moving roller coaster car, calm and slightly bored, hair whipping in the wind. Beside her sits a middle-aged man wearing what looks like a normal full head of hair. Behind them, another car with a woman is visible. The coaster drops and banks hard.
+
+5-9s: [Dynamic Tracking] The force of the turn rips the man's wig free. It peels off his bald head in a chaotic upward arc, spinning and flying backward through the air. The wig lands messily on the head of the woman in the car behind. Everyone's faces freeze in pure shock and confusion at the peak of the chaos. Time locks completely. Only the young woman in the front keeps moving.
+
+9-15s: [Slow Orbital + Detail] Camera slowly orbits the frozen cars. The wig hangs mid-air in a twisted shape with individual hairs suspended. The bald man's scalp is fully exposed, mouth open. The woman behind is frozen mid-scream with the wig draped over her face. The young woman looks sideways, rolls her eyes and mouths "joder, otra vez". She reaches into her pocket, pulls out a stick of chewing gum, unwraps it and calmly puts it in her mouth, starting to chew while the entire frozen scene (except her) begins a precise reverse.
+
+15-20s: [Medium Close-up] The rewind is controlled and elegant: the wig lifts off the woman behind, flies backward through the air in reverse, and returns exactly to the moment it is only beginning to peel off the bald man's head. Time freezes again at that precise instant — the front edge of the wig just lifting, a few strands already loose.
+
+20-26s: [Tight Medium] Still frozen for everyone else, the young woman takes the chewed gum out of her mouth, reaches over and firmly presses it onto the center of the bald man's scalp, right under the lifting wig. With the same hand she smooths and presses the wig back down into perfect place, locking it with the gum. She sits back, looks straight ahead with a tiny private smile, completely unbothered.
+
+26-30s: [Medium Shot] Time suddenly resumes at full real-time speed. The coaster continues its drop. The man touches his head, feels the wig still firmly in place, looks confused for a second, then breaks into a relieved, happy smile. The young woman stares forward, already chewing a new piece of gum, expression of quiet satisfaction.
+
+Photorealistic, ultra-detailed wind and hair physics, perfect motion blur only on moving elements, stable characters, cinematic lighting, heavy natural film grain, no artifacts, movie-level temporal coherence, high rewatch value.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/vlog-9decd38e99a4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/youmind-rollercoaster-wig-time-freeze?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Seedance 2.5 GoPro Fishing to Campfire Cook in One Run
+### A Pajama-Clad Family Comedy Sparked by a Girl's Backpack
 
-> A 30-second chest-mounted GoPro short in four hard cuts: casting, cleaning the trout, grilling over a campfire, eating. Props, focal lengths, physics, light and sound are pinned down.
+> Made with seedance 2.5 Prompt 👇 Create a heartwarming cinematic 3D animated family scene in a high-quality Pixar-style aesthetic, with expressive characters, s…
 
-[<img src="https://media.goodcase.ai/media/poster/seedance-2-5-gopro-94a73eef1dbf.jpg" width="600" alt="Seedance 2.5 GoPro Fishing to Campfire Cook in One Run">](https://goodcase.ai/cases/seedance-2-5-gopro-94a73eef1dbf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/d9dce07d0659.jpg" width="600" alt="A Pajama-Clad Family Comedy Sparked by a Girl's Backpack">](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-cf82b3d398ba?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @abxxai | **Source:** [Original](https://x.com/abxxai/status/2087189194720657649) | **Published:** 2026-08-11 | **Heat:** 76
-
-**Stability:** 79/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 79) · [output](https://media.goodcase.ai/retests/seedance-2-5-gopro-94a73eef1dbf/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2105120880926019827) | **Published:** 2026-09-30 | **Heat:** 76
 
 <details>
-<summary><b>Full prompt (56 lines, click to expand)</b></summary>
+<summary><b>Full prompt (21 lines, click to expand)</b></summary>
 
 ```
-SCENE CONTEXT
-POV river-to-campfire sequence at a jade-green alpine river through birch/cedar forest, late-afternoon light. A trout is caught, cleaned, seasoned, grilled over an open fire, then eaten, with one sip from a glass bottle while it cooks. 30s, four continuous segments, three hard cuts, real chest-mounted action camera.
+Create a heartwarming cinematic 3D animated family scene in a high-quality Pixar-style aesthetic, with expressive characters, soft realistic lighting, detailed facial expressions, and smooth natural animation.
 
-ACTIVE REFERENCES
+Scene 1: A cute little girl with big expressive eyes, short dark brown hair tied into small pigtails, wearing adorable cream-colored pajamas, stands beside a small pink children's backpack in a cozy modern living room. She looks worried and emotional.
 
-@location1
-: jade-green river, granite boulders, gravel bar, stone fire-ring, tree-stump table, birch/cedar tree line, faint peaks. 100% matches reference.
+Scene 2: A young father with short dark brown hair, wearing blue checkered pajamas, is sitting and then getting down to the little girl's level. He looks at her with a caring and slightly concerned expression. The little girl stays close to him while holding her pink backpack.
 
-@hands1
-: sun-tanned forearms, light-blond arm hair, olive sleeve rolled to elbow, braided wrist cord. Same fly rod, folding knife, wood board, wire grill basket, plain glass bottle, brown fizzy liquid, no label. 100% matches reference.
+Scene 3: The father sits on the floor beside his daughter. They look at each other emotionally. Use gentle camera movement and close-up shots to emphasize their facial expressions and their loving father-daughter relationship.
 
-LOCATION MAP
-Segment A: river foreground, tree line behind. Segments B-D: gravel bar foreground, fire-ring and stump table midground, tree line and peaks background. POV chest-to-eye height, moving only with the body. Key light low, behind camera-left.
+Scene 4: Cut to an extreme close-up of the father's face. His expression becomes emotional and exaggerated in a cute animated style. His eyes appear watery and tired, with colorful makeup-like details around his eyes and cheeks, creating a humorous emotional moment.
 
-FIRST FRAME / BLOCKING
-Non-empty opening frame: already mid-cast, rod raised, line already peeling off the reel. Water fills the lower two-thirds, forest/sky the top third.
+Scene 5: The father sits on the floor looking exhausted and emotional while the little girl stands beside him, looking up at him innocently.
 
-FORMAT MODE
-Controlled multi-shot, three HARD CUTs, camera does not cut anywhere else:
-A (0-9s) river, one continuous take. HARD CUT.
-B (9-21s) board, one continuous take. HARD CUT.
-C (21-27s) fire, one continuous take. HARD CUT.
-D (27-30s) eating, one continuous take.
+Scene 6: A young mother enters the room. She has dark brown hair, warm facial features, and wears soft pink pajamas. She looks surprised and concerned after seeing the situation.
 
-OPTICS
-84° in A easing to 63° through the fight. 63° easing to 18° across B. 63° opening to 29° in C. 29° held in D. No drift within any segment.
+Scene 7: Close-up of the little girl's face. Her huge expressive eyes brighten and she gives a sweet innocent smile.
 
-CAMERA
-Chest-height POV, moving only with body motion — forward stroke on the cast, downward tilt on the knife and grate, forward lean when hands work close. Soft highlight roll-off on bright water and hot metal.
+Scene 8: Close-up of the mother as her expression suddenly changes into a big joyful laugh. She closes her eyes and laughs warmly, creating a funny and heartwarming ending.
 
-ACTION
-A: rod arcs, line whistles; tip snaps down as the trout strikes; rod pumps, reel clicking, fish surfacing closer each pump; hand closes behind the gills, lifts the fish clear, holds it still one beat as water streams off. B: boots cross the gravel, fish set on the board, knife meets scales, scrapes tail to head; one clean line opens the belly, organs lift free; fish rinses in the shallows, pink cloud drifting off; salt, pepper, herbs scatter over the flesh; fish folds into the basket, latch clacks. C: kindling catches from a breath, flame licks up; basket lowers onto the grate, skin bubbles and browns, smoke lifts. D: bottle tips up for one swallow; fork pauses a half-second at the flesh before splitting it open, steam lifting as a piece rises toward camera, one quiet exhale closing the shot.
+Style: high-end cinematic 3D animation, adorable family characters, exaggerated expressive faces, realistic skin and hair details, soft warm indoor lighting, cozy modern home interior, smooth character animation, natural body movements, emotional storytelling, shallow depth of field, cinematic camera angles, detailed textures, vibrant but soft colors, professional animated movie quality, 4K, polished rendering.
 
-PERFORMANCE
-Hands stay continuously busy with real working tasks, never idle. Pore-level realism: vellus arm hair in the breeze, capillary flush from cold water. Movements read practiced, unhurried, one deliberate pause at the fish-lift and one at the first bite, restrained and human, never cartoonish.
-
-PHYSICS
-No floating props. Correct contact shadows under every prop, every segment. Water carries real weight and splash. Fire holds true flicker, heat-shimmer, smoke on a light breeze. Mass and inertia carry through the rod bend, the fish's thrashing and the latch.
-
-LIGHTING
-WB locked 5600K, warm low sun behind camera-left as key, cool sky fill through A-B. From C onward, ember-orange fire light adds a low rim on hands and fish alongside the same key.
-
-COLOR GRADE
-Cool jade-green river/forest in A, warm honey wood and pale gravel in B, ember-orange fire glow and seared skin in C-D. Color tied to source and surface, not a flat list.
-
-AUDIO
-Warm acoustic guitar bed under everything, mixed low, sitting quietly beneath the natural sound. Diegetic: river current and line-whistle opening A, splash and reel-drag through the fight; gravel footsteps opening B, knife-on-wood, one clean cut sound, rinse-splash, hinge-click closing it; twig-snap opening C, crackle into sizzle; glass clink and swallow opening D, fork scrape, steam hiss, one quiet chuckle closing the shot. No subtitles.
-
-STYLE
-8K photorealistic — no 3D render, no game engine, no game-cutscene aesthetic. Naturalistic master cinematography, fine film grain, true action-camera color science.
-
-OUTPUT SETTINGS
-Real-time throughout, no speed ramping, FOV holds exactly as stated per segment with no drift across any hard cut.
-
-POSITIVE LOCKS
-Same hands, sleeve and wrist cord across all four segments. Same rod, knife, board, basket and bottle, no substitutions across any cut. Same river, gravel bar and fire-ring geometry held across every segment. Fish skin and flesh stay anatomically real. Eyes stay natural — no eye glow. Contact shadows read clearly every segment. No logos, no UI, no subtitles anywhere in frame.
+Keep the characters' identities, clothing, hairstyle, proportions, and facial features consistent throughout the entire video. Focus strongly on facial expressions, emotional reactions, family chemistry, and comedic timing.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-gopro-94a73eef1dbf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-cf82b3d398ba?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Schoolgirl Steals a Diamond Necklace and Escapes by Train
+### Zombie Attack in a Japanese Classroom
 
-> Mission: The Great Diamond Escape Seedance 2.5 on @openart_ai Prompt 16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious …
+> One drop, one bite, and the safest place in school became a nightmare. 😳 Seedance 2.5 Prompt : Create a short, ultra-realistic Japanese high-school horror-acti…
 
-[<img src="https://media.goodcase.ai/cases/381369ef731a.jpg" width="600" alt="Schoolgirl Steals a Diamond Necklace and Escapes by Train">](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/bd58f9078734.jpg" width="600" alt="Zombie Attack in a Japanese Classroom">](https://goodcase.ai/cases/seedance-create-a-short-ultra-realistic-japanese-high-school-horror-action-sequence-fea-5cf4a965e81a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @saniaspeaks_ | **Source:** [Original](https://x.com/saniaspeaks_/status/2099700182388801793) | **Published:** 2026-09-15 | **Heat:** 76
-
-**Retest:** Grok Imagine · 2026-10-03 · ❌ failed (score n/a)
-
-<details>
-<summary><b>Full prompt (94 lines, click to expand)</b></summary>
+**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2100575957451153626) | **Published:** 2026-09-17 | **Heat:** 76
 
 ```
-Mission: The Great Diamond Escape
+Create a short, ultra-realistic Japanese high-school horror-action sequence featuring the female teacher from the reference image. She is teaching normally when a single drop of blood falls onto a student’s notebook. Everyone looks up as the ceiling suddenly cracks and a zombie crashes into the classroom, sending students into panic. As they rush for the exit, another student suddenly reveals he is already infected, turning the classroom into chaos. The teacher grabs a heavy wooden bench and fights back while several students use chairs and desks to defend themselves. They eventually knock down the attackers and barricade the door. Just as the room becomes silent, a deep zombie groan echoes from the hallway. The teacher slowly turns toward the blocked door as the handle begins to move.
 
-Seedance 2.5 on @openart_ai
-
-Prompt
-
-16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious Japanese train station. Realistic game-engine visuals, natural human animation, believable physics, detailed skin and hair, realistic clothing movement, marble reflections and cinematic daylight. Clearly a GAME, not anime or cartoon.
-
-NAGI: Use @ Image1 as exact face and identity reference. Japanese high-school girl, 17, long straight black hair with blunt bangs, white sailor blouse with pink collar stripes and pink ribbon, grey pleated skirt, black knee-high socks, white sneakers and school bag. Same face, hair and outfit throughout.
-
-MISSION: Steal a priceless diamond necklace from a VIP passenger's luxury suitcase and escape onto the departing train.
-
-CAMERA: One physical third-person camera, 1.5m behind NAGI, slightly camera-right. Natural gameplay spring movement, smooth FOV breathing 30°–60°. Camera follows her continuously.
-
-0–6s — INFILTRATION
-
-NAGI moves through the crowded luxury station toward a VIP waiting area. A wealthy passenger sits beside a black suitcase guarded by two security guards. She hides briefly behind a luggage cart as a guard passes.
-
-HUD:
-MISSION: STEAL VIP NECKLACE
-STEALTH MODE
-
-6–12s — THEFT
-
-NAGI reaches the suitcase while the VIP looks away. She opens it and finds a velvet jewelry case containing a stunning diamond necklace. She grabs it and hides it inside her bag.
-
-HUD:
-TARGET ACQUIRED
-
-Suddenly a guard notices her.
-
-ALERT
-
-12–19s — FIGHT
-
-The guard grabs NAGI's arm. She struggles hard to escape. He pulls her backward and she nearly falls. She pushes free and runs.
-
-A second guard intercepts her. They struggle physically in a realistic, difficult fight. NAGI finally breaks away, visibly exhausted.
-
-HUD:
-NECKLACE ACQUIRED
-ALERT LEVEL: CRITICAL
-
-19–25s — CHASE
-
-NAGI sprints toward the platform while two guards chase her. She jumps over luggage, turns sharply through a narrow passage and runs toward the departing luxury train.
-
-Her hair, skirt and bag move naturally with her speed.
-
-Station announcement:
-
-“Train departing shortly.”
-
-HUD:
-ESCAPE ROUTE: PLATFORM 4
-
-25–27s — LAST SECOND
-
-The train doors begin closing.
-
-A guard grabs NAGI's shoulder.
-
-She struggles free and runs the final few meters.
-
-She jumps into the train.
-
-The doors close immediately behind her.
-
-HUD:
-ESCAPE SUCCESSFUL
-
-27.0s HARD CUT
-
-27–30s — FINAL SHOT
-
-Locked frontal camera inside the moving luxury train, eye-level, 29° FOV, completely static.
-
-NAGI stands in the aisle facing camera, breathing heavily, hair slightly messy.
-
-She opens her bag and reveals the stolen diamond necklace.
-
-Bright afternoon sunlight enters through the train windows.
-
-HUD:
-
-MISSION COMPLETE
-DIAMOND SECURED
-ESCAPE RANK: S
-
-NAGI looks directly at camera and gives a tiny victorious smile.
-
-AUDIO: tense stealth music, station ambience, footsteps, luggage wheels, security radio, realistic struggle sounds, fast breathing, train warning chime and a short victory sting.
-
-ABSOLUTE LOCKS: Exactly one hard cut at 27s. First 27 seconds completely continuous. Same NAGI, same outfit, same necklace and same environment continuity. Realistic physics and difficult physical struggles. No superhuman movements, no cartoon animation, no face changes, no teleportation. Daytime only. HUD fixed in the same screen positions. All HUD text English; dialogue/announcements natural Japanese.
+Photorealistic live-action, practical-effects horror, realistic Japanese classroom, natural handheld camera, authentic reactions, realistic physics, muted cinematic grading, diegetic sound only. No music, narration, excessive gore, graphic injuries, animation, anime, cartoon, CGI look, distorted anatomy, subtitles, text, or watermark.
 ```
 
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-short-ultra-realistic-japanese-high-school-horror-action-sequence-fea-5cf4a965e81a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Finding Old Earphones While Tidying the Kitchen
 
@@ -694,33 +422,398 @@ Shot 26 (28.5–30.0s): Exterior wide shot of the train speeding through the nig
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-shot-1-0-0-1-2s-image-1-face-and-outfit-matching-reference-lying-in-b6d9ef0e370e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A desert motorcycle ride and a woman checking her phone on the street
+### Moonlit heroine with a violet crystal blade amid ruined magic circles
 
-> You don’t need a film crew or a massive budget to direct a K-drama anymore. The whole workflow took under a minute. Here is the exact step-by-step setup: 1. Go …
+> ChatGPT - Seedance 2.5 by @higgsfield I’m not sure if it’s "right," but for me, it’s perfect. The prompt is in the comments if you need it. #AIVideo
 
-[<img src="https://media.goodcase.ai/cases/24ebb59a64ca.jpg" width="600" alt="A desert motorcycle ride and a woman checking her phone on the street">](https://goodcase.ai/cases/hope-ai01-seedance-2-5-ai-e36fd407cb7d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/03a5c42e994e.jpg" width="600" alt="Moonlit heroine with a violet crystal blade amid ruined magic circles">](https://goodcase.ai/cases/seedance-2-5-20-second-aaa-fantasy-character-showcase-b1a44829f28b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Hope_Ai01 | **Source:** [Original](https://x.com/Hope_Ai01/status/2125572326796488764) | **Published:** 2026-11-25 | **Heat:** 75
+**Author:** @XNXX_EN | **Source:** [Original](https://x.com/XNXX_EN/status/2132536006666793083) | **Published:** 2026-12-14 | **Heat:** 75
 
 <details>
-<summary><b>Full prompt (10 lines, click to expand)</b></summary>
+<summary><b>Full prompt (309 lines, click to expand)</b></summary>
 
 ```
-You don’t need a film crew or a massive budget to direct a K-drama anymore. 
+SEEDANCE 2.5 — THE VIOLET BLADE
+20-Second AAA Fantasy Character Showcase
 
-The whole workflow took under a minute. Here is the exact step-by-step setup:
+[GLOBAL VISUAL TONE | AAA CHARACTER SHOWCASE × COMPOUND CINEMATIC CAMERA PIPELINE × PERSISTENT CRYSTAL WEAPON VFX × MOONLIT AMETHYST COLOR SCIENCE]
+20 seconds, 16:9, 1080p, 24fps.
 
-1. Go to: https://hub.media.io/4zCtaJa 
-and open Video AI (Text to Video)
-2. Select Seedance 2.5 as your video model
-3. Paste the multi-scene prompt
-4. Set Duration to 30s & Aspect Ratio to 16:9 (or 16:9 for Reels/Shorts)
-5. Hit Generate and download your finished film
+Cinema 4D and Unreal Engine 5 path-traced high-end Japanese semi-realistic 3D CGI film aesthetic. Official AAA fantasy game character reveal trailer. Exceptional cinematic material realism, sophisticated character animation, premium visual effects and physically coherent environmental interaction.
+
+STRICT CHARACTER AND DESIGN PRESERVATION:
+
+Use @Image1 and @Image2 as visual identity references for the same female protagonist. Preserve her exact original facial identity, facial proportions, dark eyes, long flowing black hair, natural skin tone, elegant feminine appearance and distinctive expression.
+
+Preserve her tall, elongated model proportions, long legs, refined waistline and graceful but powerful physical silhouette. Maintain the exact silver-lavender fantasy dress, intricate silver armor, flowing translucent fabric, violet gemstone ornaments and original weapon geometry, scale and proportions.
+
+No hat, no headwear, no hairstyle replacement, no costume redesign, no facial identity changes, no body proportion changes.
+
+The character must remain recognizably the same person throughout both shots.
+
+COLOR SCIENCE — MOONLIT AMETHYST:
+
+Replace the original warm golden and olive-green color grading with a sophisticated cool fantasy palette.
+
+Primary colors:
+Midnight Plum #292638 — deep architectural shadows, ancient structures and weapon foundations.
+
+Amethyst Violet #A99ACB — primary magical energy, crystalline weapon illumination and magical arrays.
+Moon Silver #DCD8E8 — armor highlights, reflective metallic details and luminous fabric.
+
+Storm Blue #8796A9 — atmospheric shadows, distant architecture and environmental depth.
+
+Orchid Pink #C5A9C4 — magical particles, delicate energy trails and floating petals.
+
+Pearl White #E9D9D1 — skin-friendly highlights, translucent silk and soft environmental illumination.
+
+Lighting design:
+Cool moonlit lavender-blue environmental illumination, soft silver-white rim lighting, restrained violet bounce lighting and delicate orchid-pink highlights.
+
+The environment should feel like an ancient forgotten civilization under an ethereal twilight sky, with luminous waterfalls, shattered stone arches, distant ruined towers and mysterious crystal formations.
+
+Avoid dominant yellow, orange, champagne-gold, olive-green and warm sepia grading. Do not reproduce the previous golden battlefield color scheme.
+OPTICAL AND MATERIAL REALISM:
+
+Cooke cinema lens characteristics, creamy highlight roll-off, subtle 1/4 Black Pro-Mist diffusion, Kodak 2383 film-print-inspired contrast adapted to a cool lavender color grade.
+
+Physically accurate skin microtextures, subtle pores, realistic subsurface scattering, individual hair strands, natural hair anisotropy, layered translucent silk, physically based metallic roughness, micro-scratches on armor, intricate silver filigree and realistic gemstone refraction.
+
+The violet crystal blade must exhibit physically accurate internal light scattering, volumetric refraction, caustic reflections and complex interactions between light and surrounding materials.
+
+CINEMATIC DEPTH:
+
+Rich foreground-midground-background separation, dynamic parallax, natural atmospheric perspective, volumetric mist, cinematic spatial compression and carefully controlled depth of field.
+
+The character's face and eyes remain exceptionally clear during all important character moments.
+
+ENVIRONMENTAL PHYSICS:
+
+Powerful but coherent magical wind fields drive long hair, flowing garments, translucent ribbons, floating petals, dust, debris and energy particles.
+
+Hair movement must follow believable inertia and wind direction. Fabric must respond naturally to body acceleration, turning momentum and environmental forces.
+
+Magical arrays, rotating rune rings, crystal fragments and energy trails must possess real three-dimensional depth, correct perspective, physical occlusion and interactive illumination.
+
+PERSISTENT WEAPON VFX:
+
+The original violet crystal weapon is already faintly illuminated from the first frame of each shot.
+
+A network of glowing amethyst energy veins flows continuously through the existing blade structure. The energy intensifies during weapon movements, producing violet reflections, soft volumetric light, crystalline particles and subtle energy distortion.
+
+The weapon must remain physically consistent, solid and structurally identical throughout the entire video.
+
+No weapon morphing, no random additional blades, no changing weapon proportions.
+
+CHARACTER PERFORMANCE:
+
+Both shots begin directly in motion.
+
+The character moves with confident, precise and elegant combat-trained body mechanics. Every movement has clear anticipation, acceleration, physical weight transfer and natural recovery.
+
+Her expression evolves subtly from calm determination to commanding confidence. Preserve natural blinking, subtle breathing, eye focus and believable facial micro-expressions.
+
+No exaggerated anime movement, no weightless floating, no mechanical animation.
+
+CAMERA LANGUAGE:
+
+Dynamic compound camera movements with controlled acceleration, deceleration, organic handheld inertia, cinematic tracking, low-angle perspective, fast lateral slides, curved orbital movements, dramatic foreground occlusion and controlled impact shake.
+
+Every camera movement must have a clear cinematic motivation. Maintain spatial continuity and avoid random camera shaking.
+
+[SHOT 1: 0.0s–10.0s | ANCHORED TO @Image1 | VIOLET ENERGY AWAKENING × FAST FLANK ORBIT × HEROIC CHARACTER REVEAL]
+
+[0.0s–2.5s | THE FIRST MOVEMENT]
+
+35mm ground-skimming Dutch-angle camera rapidly advances through defocused foreground crystal fragments, broken stone and drifting orchid-colored particles.
+
+The camera performs a curved tracking movement from the character's rear flank, following the direction of the enormous crystal sword.
+
+The character is already taking a deliberate step forward against a powerful magical wind field.
+Her long black hair flows backward in layered strands. The translucent lavender fabric and long silver-white dress extensions react naturally to the wind, creating elegant sweeping shapes.
+Her left shoulder and waist subtly rotate as she transfers her body weight into the forward step.
+
+The massive sword remains beside her, its dark silver metallic structure reflecting cool moonlight.
+Violet emissive veins are already flowing inside the crystal blade. Small amethyst particles escape from the weapon and drift into the surrounding mist.
+
+The background reveals monumental ruined architecture, distant waterfalls and pale violet atmospheric illumination.
+
+[2.5s–5.5s | THE WEAPON AWAKENS]
+
+The character decisively rotates her wrist, transferring force through her forearm, shoulders and waist into a powerful, controlled weapon flourish beside her body.
+
+The camera simultaneously executes a FAST FLANK ORBIT combined with a LOW-ANGLE UPWARD PUSH, sweeping rapidly from the rear flank toward a frontal three-quarter view and transitioning toward 65mm cinematic framing.
+
+The weapon's internal violet energy suddenly intensifies.
+
+Multiple intricate volumetric magical arrays emerge around the original weapon geometry.
+
+Layered circular rune formations appear at different distances and angles, each rotating independently with complex three-dimensional depth.
+
+Ancient luminous symbols orbit around the blade, while thin violet energy filaments connect selected points of the magical formations.
+
+The massive crystal blade releases a concentrated wave of purple light. Its internal crystalline structures refract the light into delicate violet, silver and orchid-pink highlights.
+Velocity-faded energy ribbons stretch naturally along the sword's movement.
+
+A field of Niagara-style tumbling metallic micro-foils, luminous crystal fragments, tiny violet particles and environmental dust scatters outward, following the weapon's direction and the environmental wind.
+
+The surrounding ruins receive subtle violet illumination from the activation.
+
+A sharp, controlled micro camera shake emphasizes the exact moment the weapon reaches peak energy.
+
+A delicate horizontal lavender Lens Flare sweeps across the distant background without obscuring the character's face.
+
+[5.5s–8.0s | THE EYES OF THE WARRIOR]
+
+The camera rapidly slides along the massive crystal blade, using its intricate metallic edge and luminous crystalline surface as dynamic foreground occlusion.
+
+Powerful cinematic parallax reveals the character behind the weapon.
+
+Rack focus transitions from microscopic crystal structures and metallic details to the character's eyes.
+
+Her expression remains composed, cold and confident.
+
+She smoothly recovers the weapon, adjusts her stance and raises her chin slightly.
+
+Her long black hair continues flowing naturally, with individual strands catching delicate silver and lavender rim lighting.
+
+Multiple magical rings continue rotating around the weapon, projecting intricate moving reflections across her face, armor, skin and translucent fabric.
+
+Subtle violet caustic light moves across the nearby stone surfaces.
+[8.0s–10.0s | HEROIC HALF-BODY REVEAL]
+
+85mm low-angle heroic half-body composition.
+
+The camera maintains a controlled curved lateral orbit with subtle organic handheld inertia.
+
+The character firmly holds the massive violet crystal greatsword in a confident, battle-ready position.
+
+Her posture is elegant and commanding, emphasizing her tall silhouette and long flowing hair.
+
+A powerful wind gust lifts her translucent lavender fabric and sends her hair sweeping dramatically behind her.
+
+The weapon's energy remains active, but its initial explosive activation gradually settles into a controlled luminous state.
+
+Violet energy ribbons decay into delicate orchid-colored afterglow.
+
+Floating crystal particles pass through the foreground while the monumental architecture dissolves into creamy Cooke bokeh.
+
+End this shot on a striking three-quarter character composition, with her face sharply defined and the glowing weapon clearly recognizable.
+Audio: powerful atmospheric wind shear, delicate crystal resonance, crisp metallic weapon movement, deep violet energy activation, magical rune vibrations and a restrained orchestral impact.
+
+[10.0s ABSOLUTE HARD CUT]
+
+Zero-latency cinematic hard cut into @Image2.
+
+Reset the camera position, lens, framing and immediate environmental composition.
+
+Maintain the EXACT SAME CHARACTER IDENTITY, face, hair, body proportions, outfit, armor, weapon geometry and Moonlit Amethyst color palette.
+
+Do not introduce a different character.
+
+The second shot should feel like a new cinematic camera setup within the same continuous fantasy world.
+
+[SHOT 2: 10.0s–20.0s | ANCHORED TO @Image2 | CRYSTAL BLADE MACRO REVEAL × COLOSSAL MAGICAL MANIFESTATION]
+
+[10.0s–12.5s | THE ANCIENT CRYSTAL]
+
+100mm Macro extreme close-up tracking rapidly along the massive weapon's intricate metallic edges, translucent violet crystalline structures and continuously flowing emissive energy.
+
+Reveal microscopic surface details: tiny scratches, layered crystal inclusions, subtle metallic imperfections, realistic reflections, refractive distortions and internal energy currents.
+
+Individual violet energy veins pulse beneath the crystal surface.
+
+Small luminous particles travel through the crystalline structures, creating the impression of an ancient weapon containing a living magical core.
+
+The camera suddenly executes a RAPID PULL-BACK combined with an upward CRANE REVEAL, transitioning toward a dramatic 35mm composition.
+
+Reveal the full scale of the character against the monumental ancient environment.
+
+The tall swordswoman is already moving naturally within the composition.
+
+Her long black hair and flowing silver-lavender garments react to the powerful environmental wind.
+
+Strong cool backlighting illuminates individual hair strands, airborne crystal fragments and drifting orchid petals.
+
+The contrast between the dark ancient architecture and the luminous violet weapon creates a powerful visual reveal.
+
+[12.5s–15.5s | THE GRAND MANIFESTATION]
+The character rapidly pivots, adjusts her footing and performs a decisive weapon flourish toward her side.
+Her movement begins with a controlled lower-body weight transfer, followed by a coordinated waist rotation, shoulder movement and precise wrist control.
+
+The enormous weapon follows a believable physical arc, maintaining its original mass and proportions.
+The camera simultaneously executes a high-speed LOW SEMI-ORBIT combined with a DUTCH-ANGLE ROLL-TO-LEVEL.
+
+The camera sweeps around the character, producing dramatic architectural rotation, foreground displacement and powerful spatial parallax.
+
+As the sword completes its movement, the ancient magical energy reaches its peak.
+
+A colossal volumetric 3D magical array manifests behind the character.
+
+The formation consists of multiple enormous concentric violet rune rings, intricate ancient geometric inscriptions, luminous orbital symbols and independently rotating crystalline segments.
+
+Each magical layer occupies a different spatial depth and rotates at a different speed.
+
+Thin energy connections stretch between selected runes, creating an elaborate three-dimensional magical architecture.
+
+The array expands outward in a controlled radial energy wave, illuminating the surrounding ruins.
+
+A dense Niagara particle field erupts around the character:
+
+Glowing amethyst fragments, floating orchid petals, silver metallic foils, tiny luminous dust particles and ultra-fine velocity energy ribbons.
+
+The pressure wave drives nearby dust and fragments outward, while her hair and flowing fabric react naturally to the expanding force.
+
+A brief 0.12-second cinematic impact accent emphasizes the peak of the magical activation.
+Immediately return to the original path-traced CGI aesthetic with controlled high-frequency camera shake.
+
+A delicate horizontal violet-white Lens Flare sweeps across the distant architecture.
+
+The character remains visually clear at the center of the magical manifestation.
+
+[15.5s–18.0s | THE POWER WITHIN]
+
+The camera accelerates diagonally through the foreground magical rings and scattered crystalline particles, performing a compound arc push toward a 65mm medium close-up.
+
+The character completes her weapon recovery with precise physical momentum.
+
+Her feet settle firmly, her shoulders relax slightly and her posture becomes tall, balanced and commanding.
+
+The energy pressure wave drives her long black hair and translucent lavender garments dramatically backward.
+
+The massive crystal sword remains illuminated with persistent violet energy, while delicate crystalline sparks travel along its original structure.
+
+Magical arrays continue rotating behind her, producing subtle dynamic shadows and violet-blue illumination across the ancient stone environment.
+
+Her eyes gradually turn toward the camera.
+
+She displays a calm, fearless and quietly powerful expression.
+
+The camera maintains exceptional facial clarity while preserving the complex three-dimensional magical background.
+
+[18.0s–20.0s | THE FINAL HERO SHOT]
+
+85mm low-angle heroic half-body close-up.
+
+The camera smoothly decelerates into a subtle curved lateral orbit with organic handheld movement.
+
+The character slightly raises her chin and confidently faces the camera.
+
+Her eyes remain steady and focused.
+
+Her long black hair moves gently in the remaining magical wind, with individual strands catching soft moon-silver rim lighting.
+
+The massive violet crystal greatsword occupies part of the foreground, its internal crystalline core still glowing with restrained but powerful energy.
+The colossal magical array continues rotating behind her, creating an unmistakable silhouette.
+
+Foreground metallic foils, orchid petals, luminous dust and tiny amethyst particles sweep past the lens with elegant depth and natural motion blur.
+
+Cool lavender-blue environmental light contrasts with the silver highlights of her armor and the delicate orchid reflections across her dress.
+
+The magical energy slowly stabilizes without disappearing.
+
+The camera settles into a breathtaking premium AAA game promotional composition.
+
+Final visual emphasis: her face, confident eyes, tall elegant silhouette, intricate silver-lavender armor and enormous luminous violet sword.
+
+Hold the final composition briefly to allow the viewer to appreciate the character.
+
+Audio: continuous crystalline energy hum, delicate metallic resonance, rapid weapon wind shear, deep magical array vibration, powerful activation impact, layered ethereal choir and a grand orchestral accent resolving precisely at 20.0 seconds.
+
+[GLOBAL QUALITY CONTROL | STRICT NEGATIVE CONSTRAINTS]
+
+Maintain the same female character throughout the entire video.
+
+No facial identity drift, no face morphing, no inconsistent eyes, no hair color changes, no outfit changes, no body proportion changes, no hat, no headwear.
+No weapon redesign, no blade deformation, no disappearing weapon, no duplicated weapons, no changing sword scale.
+
+No extra fingers, no broken hands, no distorted limbs, no unnatural joints, no floating feet, no sliding body movement, no weightless animation.
+
+No random costume ornaments, no excessive exposure, no exaggerated anime facial expressions.
+
+No flat 2D magical graphics. Magical formations must have physically coherent 3D depth, perspective, occlusion and lighting.
+
+No excessive bloom, no blown-out highlights, no oversaturated neon purple, no excessive lens flares, no muddy textures.
+
+No dominant golden, orange, olive-green or sepia color grading.
+
+No abrupt camera teleportation, no uncontrolled motion blur, no random scene changes, no unintended slow motion.
+
+Maintain premium path-traced CGI, realistic physical animation, consistent material properties and exceptional cinematic detail from the first frame to the final frame.
+
+No subtitles, no typography, no logos, no watermark.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/hope-ai01-seedance-2-5-ai-e36fd407cb7d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-20-second-aaa-fantasy-character-showcase-b1a44829f28b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### GPT Image 2.6 + Seedance 2.5 雪夜情侣
+
+> ZaraIrahh：雪夜情侣完整 Prompt，GPT Image 2.6 + Seedance 2.5。
+
+[<img src="https://media.goodcase.ai/cases/726954ddc20f.jpg" width="600" alt="GPT Image 2.6 + Seedance 2.5 雪夜情侣">](https://goodcase.ai/cases/gpt-image-2-6-seedance-2-5-e586284b834e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @ZaraIrahh | **Source:** [Original](https://x.com/ZaraIrahh/status/2119293619282567471) | **Published:** 2026-11-08 | **Heat:** 75
+
+<details>
+<summary><b>Full prompt (48 lines, click to expand)</b></summary>
+
+```
+AUDIO RULE: Natural sound only. No music, no score, no voiceover, no dialogue. Ambient winter city sound and foley only.
+
+MOTION RULE: Continuous movement in every shot. The couple never stop, freeze or hold a pose, and the camera is always moving. Every romantic moment happens while they walk, spin or run.
+
+STYLE: Hand-painted illustrated look, matching the location reference: soft painterly brush texture, warm amber lamplight against cool lavender-gray snow haze. Same color grade in every shot.
+
+CHARACTER LOCK: <<<image_1>>>  is a single character sheet showing two people. The TOP ROW is the woman and the BOTTOM ROW is the man. Match both exactly in every shot.
+The woman (top row): messy curly dark-brown hair in a loose updo with loose strands, freckles, small gold hoop earrings. Long dark brown textured wool coat, white collared shirt, charcoal wide-leg trousers, black leather belt, black lace-up boots. She also wears a burgundy fringed wool scarf, as in the location image. She carries a paper cup of tea with the tea-bag tag hanging out.
+The man (bottom row): tall, tousled wavy dark-brown hair, freckles. Long brown herringbone tweed coat, olive-green fringed scarf, cream cable-knit sweater, dark brown trousers, dark leather boots.
+SCARF LOCK: His olive scarf stays on his neck and her burgundy scarf stays on hers in every shot. Scarves never move between people.
+Faces, hair, outfits, heights and proportions never change between shots. They look at each other with deep affection and never look at the camera.
+
+LOCATION: <<<image_2>>> , snowy Upper West Side at dusk. Gas-style street lamps, snow-covered trees, black iron fences, brownstones with warm lit windows and snowy stoops, a street sign reading "W 73 St / Broadway", a yellow taxi, the Empire State Building glowing in the haze. Soft snow falls throughout.
+
+SHOT 1 (0:00-0:03)
+Camera: Wide tracking shot gliding backward ahead of them down the snowy sidewalk, lamps streaking past.
+Action: They walk toward us, his arm around her shoulders, her tea steaming. She leans her head against him while they walk, and he kisses the top of her head without breaking stride. Snow swirls through the lamplight and a yellow taxi slides by behind them.
+Sound: Crunching, slushy footsteps, a muffled tire hiss, a soft contented sigh, gentle wind.
+
+HARD CUT
+
+SHOT 2 (0:03-0:06)
+Camera: Medium shot, smooth handheld tracking sideways at walking pace, shallow depth of field.
+Action: Still walking, he opens the front of his coat and pulls her in against his side, wrapping the coat around her shoulder. His olive scarf stays on his neck and her burgundy scarf stays on hers. She laughs, looks up at him, and catches a snowflake on her tongue. He grins and tucks a loose curl behind her ear as they keep moving.
+Sound: Her bright laugh, wool rustling, quick footsteps, snow hush.
+
+HARD CUT
+
+SHOT 3 (0:06-0:09)
+Camera: Low tracking shot at hip height, following their hands and the cup as they move, warm window lights streaming past.
+Action: They swing their linked hands as they walk. She lifts the steaming cup to his lips and he sips, smiling at her. Snowflakes melt on his knuckles and her burgundy scarf fringe while the tea-bag tag sways.
+Sound: Cup crinkle, a quiet sip, playful breath, soft footsteps, a car passing.
+
+HARD CUT
+
+SHOT 4 (0:09-0:12)
+Camera: Fast but smooth circling orbit around them, snow flying through the foreground.
+Action: He lifts her hand and spins her under his arm. Her coat flares and her curls swing as she twirls, laughing. She spins back into him and they keep moving in a flowing walking waltz down the sidewalk, foreheads close, eyes locked.
+Sound: Coat swish, her delighted laugh, quick light footsteps in snow, a distant bell.
+
+HARD CUT
+
+SHOT 5 (0:12-0:15)
+Camera: Sweeping crane move that begins close and rises into a wide pull-back, following them up the avenue with the Empire State Building glowing in the haze.
+Action: Hand in hand, they run a few joyful steps through the falling snow, then he pulls her in and they kiss mid-stride, still moving, her scarf fringe flying. They keep walking away up the avenue, arms around each other, leaving two sets of footprints as the flakes thicken.
+Sound: Quick crunching footsteps, a happy laugh, coat rustle, fading into the hush of falling snow.
+
+AVOID: music, dialogue, text overlays, still poses, freeze frames, camera looks, face or hairstyle drift, swapping the two characters' outfits, scarves moving between people, any change to coats, scarves, earrings or boots between shots, photorealistic style.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/gpt-image-2-6-seedance-2-5-e586284b834e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Bullied schoolgirl awakens in a library and fights back unarmed
 
@@ -780,6 +873,59 @@ Final sequence: leader flees; So-Yeon overtakes him with a maximum-speed dash an
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-on-bc4e70582ca3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Female Clown Smashes a Jack-o’-Lantern in a Foggy Forest
+
+> A Halloween night to remember 🎃 I created this with Seedance 2.5 on @budgetpixel Prompt : Create a hyper-realistic, cinematic Halloween video in vertical 9:16 …
+
+[<img src="https://media.goodcase.ai/cases/5291c57afe6b.jpg" width="600" alt="Female Clown Smashes a Jack-o’-Lantern in a Foggy Forest">](https://goodcase.ai/cases/seedance-2-5-create-a-hyper-realistic-cinematic-halloween-video-in-vertical-9-16-format-ap-c8caca653282?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @iam_mian7 | **Source:** [Original](https://x.com/iam_mian7/status/2116450954296074371) | **Published:** 2026-10-31 | **Heat:** 75
+
+<details>
+<summary><b>Full prompt (35 lines, click to expand)</b></summary>
+
+```
+Create a hyper-realistic, cinematic Halloween video in vertical 9:16 format, approximately 10 seconds long, with photorealistic 4K quality.
+
+Scene and Environment:
+A dark, spooky forest at night, filled with tall leafless trees, thick atmospheric fog, subtle floating red glowing particles, and dramatic moonlight. In the foreground, place a rustic, weathered wooden table.
+
+Main Character:
+A beautiful young female Halloween clown standing behind the table. She wears an elaborate vintage circus clown costume featuring a black-and-white checkered bodice, red decorative accents, a layered grey tulle skirt, white gloves, and two high curly buns decorated with red roses. Her face has elegant but slightly creepy Halloween clown makeup, with pale skin, dark eyes, and red details.
+
+Action Sequence:
+
+1. The camera remains fixed in a medium-wide frontal shot. The clown enters the scene holding a glowing orange jack-o'-lantern pumpkin. Several red helium balloons float above and behind her.
+
+2. She carefully places the pumpkin on the wooden table, adjusting it with both hands. The pumpkin has a realistically carved, illuminated scary face.
+
+3. She steps back, looks at the pumpkin, and raises her hands with a playful, mischievous expression.
+
+4. A large wooden baseball bat suddenly appears in her hands. She grips it firmly with both hands and prepares to swing.
+
+5. She performs a powerful horizontal baseball swing, striking the pumpkin with full force.
+
+6. On impact, the pumpkin explodes dramatically into hundreds of realistic orange pieces, flying pumpkin seeds, glowing embers, and fiery particles. Create a spectacular cinematic slow-motion explosion with realistic physics.
+
+7. Finish with the clown holding her follow-through batting pose while pumpkin fragments scatter across the wooden table and foreground.
+
+**Final Frame:**
+Display bold, clean white uppercase text at the bottom center:
+
+"HAPPY HALLOWEEN"
+
+Visual Style:
+Ultra-photorealistic cinematic horror fantasy, realistic human anatomy, detailed facial expressions, natural character movement, physically accurate object interactions, dramatic volumetric lighting, atmospheric fog, realistic fire and particle effects, professional Hollywood VFX, sharp details, natural motion blur.
+
+Camera: Fixed frontal camera, medium-wide composition, no cuts, no zooms, consistent character appearance and costume throughout.
+
+Important: No cartoon aesthetics, no animation look, no plastic skin, no character morphing, no extra limbs, no distorted hands, no scene transitions, and no changes to the character's identity.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-hyper-realistic-cinematic-halloween-video-in-vertical-9-16-format-ap-c8caca653282?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Lone Figure in a Celestial Palace Above the Clouds
 
@@ -865,6 +1011,117 @@ Negative prompt: inconsistent face, changing clothes, morphing, distorted hands,
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-photorealistic-early-2000s-korean-dv-camcorder-home-vi-af75581b34cc?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Korean Girl Outdoor Pool Vlog
+
+> A vlog in a nostalgic 2000s DV camcorder style, following a young Korean girl enjoying a sunny afternoon at a quiet neighborhood pool.
+
+[<img src="https://media.goodcase.ai/cases/68ae69f99fe4.jpg" width="600" alt="Korean Girl Outdoor Pool Vlog">](https://goodcase.ai/cases/vlog-9decd38e99a4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Strength04_X | **Source:** [Original](https://x.com/Strength04_X/status/2091737661061095648) | **Published:** 2026-08-24 | **Heat:** 75
+
+**Retest:** Grok Imagine · 2026-10-03 · ❌ failed (score n/a)
+
+<details>
+<summary><b>Full prompt (13 lines, click to expand)</b></summary>
+
+```
+Young Korean woman, early 20s, navy one-piece swimsuit with a loose oversized shirt worn open over it, hair tied up in a high bun, swim goggles around her neck, playful cheerful energy.
+Location: Quiet outdoor community pool, sunny midday. Blue tiled edges, pool floats scattered nearby, lounge chairs, a few potted palms. No crowds, no commercial branding.
+Visual Style: Ultra-realistic documentary realism, playful candid feeling, bright natural sunlight.
+Camera Style: Early 2000s DV camcorder, handheld with water-splash blur on lens occasionally, exposure blown out in bright sun, soft grain. No stabilization.
+Timeline (15 sec, each slot = 2 compressed beats):
+00:00–00:03 → She sits at the pool edge, feet dangling in the water, kicking gently.
+00:03–00:06 → She says to camera "물이 시원해서 좋다" ("The water feels nice and cool"), smiling.
+00:06–00:09 → She slides into the pool, then pushes off, swimming a short stretch.
+00:09–00:12 → She surfaces laughing, wiping water from her face.
+00:12–00:15 → She waves at camera saying "너도 들어와!" ("Come in too!"), splashing playfully as it fades.
+Audio:
+Water splashing, faint distant chatter, wind, birds. Her dialogue as noted above. No music.
+Goal: A playful, refreshing pool afternoon cheerful, light, authentic.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/vlog-9decd38e99a4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Seedance 2.5 GoPro Fishing to Campfire Cook in One Run
+
+> A 30-second chest-mounted GoPro short in four hard cuts: casting, cleaning the trout, grilling over a campfire, eating. Props, focal lengths, physics, light and sound are pinned down.
+
+[<img src="https://media.goodcase.ai/media/poster/seedance-2-5-gopro-94a73eef1dbf.jpg" width="600" alt="Seedance 2.5 GoPro Fishing to Campfire Cook in One Run">](https://goodcase.ai/cases/seedance-2-5-gopro-94a73eef1dbf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @abxxai | **Source:** [Original](https://x.com/abxxai/status/2087189194720657649) | **Published:** 2026-08-11 | **Heat:** 75
+
+**Stability:** 79/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 79) · [output](https://media.goodcase.ai/retests/seedance-2-5-gopro-94a73eef1dbf/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (56 lines, click to expand)</b></summary>
+
+```
+SCENE CONTEXT
+POV river-to-campfire sequence at a jade-green alpine river through birch/cedar forest, late-afternoon light. A trout is caught, cleaned, seasoned, grilled over an open fire, then eaten, with one sip from a glass bottle while it cooks. 30s, four continuous segments, three hard cuts, real chest-mounted action camera.
+
+ACTIVE REFERENCES
+
+@location1
+: jade-green river, granite boulders, gravel bar, stone fire-ring, tree-stump table, birch/cedar tree line, faint peaks. 100% matches reference.
+
+@hands1
+: sun-tanned forearms, light-blond arm hair, olive sleeve rolled to elbow, braided wrist cord. Same fly rod, folding knife, wood board, wire grill basket, plain glass bottle, brown fizzy liquid, no label. 100% matches reference.
+
+LOCATION MAP
+Segment A: river foreground, tree line behind. Segments B-D: gravel bar foreground, fire-ring and stump table midground, tree line and peaks background. POV chest-to-eye height, moving only with the body. Key light low, behind camera-left.
+
+FIRST FRAME / BLOCKING
+Non-empty opening frame: already mid-cast, rod raised, line already peeling off the reel. Water fills the lower two-thirds, forest/sky the top third.
+
+FORMAT MODE
+Controlled multi-shot, three HARD CUTs, camera does not cut anywhere else:
+A (0-9s) river, one continuous take. HARD CUT.
+B (9-21s) board, one continuous take. HARD CUT.
+C (21-27s) fire, one continuous take. HARD CUT.
+D (27-30s) eating, one continuous take.
+
+OPTICS
+84° in A easing to 63° through the fight. 63° easing to 18° across B. 63° opening to 29° in C. 29° held in D. No drift within any segment.
+
+CAMERA
+Chest-height POV, moving only with body motion — forward stroke on the cast, downward tilt on the knife and grate, forward lean when hands work close. Soft highlight roll-off on bright water and hot metal.
+
+ACTION
+A: rod arcs, line whistles; tip snaps down as the trout strikes; rod pumps, reel clicking, fish surfacing closer each pump; hand closes behind the gills, lifts the fish clear, holds it still one beat as water streams off. B: boots cross the gravel, fish set on the board, knife meets scales, scrapes tail to head; one clean line opens the belly, organs lift free; fish rinses in the shallows, pink cloud drifting off; salt, pepper, herbs scatter over the flesh; fish folds into the basket, latch clacks. C: kindling catches from a breath, flame licks up; basket lowers onto the grate, skin bubbles and browns, smoke lifts. D: bottle tips up for one swallow; fork pauses a half-second at the flesh before splitting it open, steam lifting as a piece rises toward camera, one quiet exhale closing the shot.
+
+PERFORMANCE
+Hands stay continuously busy with real working tasks, never idle. Pore-level realism: vellus arm hair in the breeze, capillary flush from cold water. Movements read practiced, unhurried, one deliberate pause at the fish-lift and one at the first bite, restrained and human, never cartoonish.
+
+PHYSICS
+No floating props. Correct contact shadows under every prop, every segment. Water carries real weight and splash. Fire holds true flicker, heat-shimmer, smoke on a light breeze. Mass and inertia carry through the rod bend, the fish's thrashing and the latch.
+
+LIGHTING
+WB locked 5600K, warm low sun behind camera-left as key, cool sky fill through A-B. From C onward, ember-orange fire light adds a low rim on hands and fish alongside the same key.
+
+COLOR GRADE
+Cool jade-green river/forest in A, warm honey wood and pale gravel in B, ember-orange fire glow and seared skin in C-D. Color tied to source and surface, not a flat list.
+
+AUDIO
+Warm acoustic guitar bed under everything, mixed low, sitting quietly beneath the natural sound. Diegetic: river current and line-whistle opening A, splash and reel-drag through the fight; gravel footsteps opening B, knife-on-wood, one clean cut sound, rinse-splash, hinge-click closing it; twig-snap opening C, crackle into sizzle; glass clink and swallow opening D, fork scrape, steam hiss, one quiet chuckle closing the shot. No subtitles.
+
+STYLE
+8K photorealistic — no 3D render, no game engine, no game-cutscene aesthetic. Naturalistic master cinematography, fine film grain, true action-camera color science.
+
+OUTPUT SETTINGS
+Real-time throughout, no speed ramping, FOV holds exactly as stated per segment with no drift across any hard cut.
+
+POSITIVE LOCKS
+Same hands, sleeve and wrist cord across all four segments. Same rod, knife, board, basket and bottle, no substitutions across any cut. Same river, gravel bar and fire-ring geometry held across every segment. Fish skin and flesh stay anatomically real. Eyes stay natural — no eye glow. Contact shadows read clearly every segment. No logos, no UI, no subtitles anywhere in frame.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-gopro-94a73eef1dbf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A Pink-Haired Girl’s Lazy Playground Wander
 
 > That's me all the time at home, lazy ass Seedance 2.5 on @TapNow_AI Prompt Cinematic 30-second vertical or 16:9 music-video style sequence, photorealistic, high…
@@ -912,6 +1169,120 @@ Photorealistic, 4K, cinematic lighting, consistent character, natural skin textu
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-that-s-me-all-the-time-at-home-lazy-ass-214920102dc4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Schoolgirl Steals a Diamond Necklace and Escapes by Train
+
+> Mission: The Great Diamond Escape Seedance 2.5 on @openart_ai Prompt 16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious …
+
+[<img src="https://media.goodcase.ai/cases/381369ef731a.jpg" width="600" alt="Schoolgirl Steals a Diamond Necklace and Escapes by Train">](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @saniaspeaks_ | **Source:** [Original](https://x.com/saniaspeaks_/status/2099700182388801793) | **Published:** 2026-09-15 | **Heat:** 75
+
+**Retest:** Grok Imagine · 2026-10-03 · ❌ failed (score n/a)
+
+<details>
+<summary><b>Full prompt (94 lines, click to expand)</b></summary>
+
+```
+Mission: The Great Diamond Escape
+
+Seedance 2.5 on @openart_ai
+
+Prompt
+
+16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious Japanese train station. Realistic game-engine visuals, natural human animation, believable physics, detailed skin and hair, realistic clothing movement, marble reflections and cinematic daylight. Clearly a GAME, not anime or cartoon.
+
+NAGI: Use @ Image1 as exact face and identity reference. Japanese high-school girl, 17, long straight black hair with blunt bangs, white sailor blouse with pink collar stripes and pink ribbon, grey pleated skirt, black knee-high socks, white sneakers and school bag. Same face, hair and outfit throughout.
+
+MISSION: Steal a priceless diamond necklace from a VIP passenger's luxury suitcase and escape onto the departing train.
+
+CAMERA: One physical third-person camera, 1.5m behind NAGI, slightly camera-right. Natural gameplay spring movement, smooth FOV breathing 30°–60°. Camera follows her continuously.
+
+0–6s — INFILTRATION
+
+NAGI moves through the crowded luxury station toward a VIP waiting area. A wealthy passenger sits beside a black suitcase guarded by two security guards. She hides briefly behind a luggage cart as a guard passes.
+
+HUD:
+MISSION: STEAL VIP NECKLACE
+STEALTH MODE
+
+6–12s — THEFT
+
+NAGI reaches the suitcase while the VIP looks away. She opens it and finds a velvet jewelry case containing a stunning diamond necklace. She grabs it and hides it inside her bag.
+
+HUD:
+TARGET ACQUIRED
+
+Suddenly a guard notices her.
+
+ALERT
+
+12–19s — FIGHT
+
+The guard grabs NAGI's arm. She struggles hard to escape. He pulls her backward and she nearly falls. She pushes free and runs.
+
+A second guard intercepts her. They struggle physically in a realistic, difficult fight. NAGI finally breaks away, visibly exhausted.
+
+HUD:
+NECKLACE ACQUIRED
+ALERT LEVEL: CRITICAL
+
+19–25s — CHASE
+
+NAGI sprints toward the platform while two guards chase her. She jumps over luggage, turns sharply through a narrow passage and runs toward the departing luxury train.
+
+Her hair, skirt and bag move naturally with her speed.
+
+Station announcement:
+
+“Train departing shortly.”
+
+HUD:
+ESCAPE ROUTE: PLATFORM 4
+
+25–27s — LAST SECOND
+
+The train doors begin closing.
+
+A guard grabs NAGI's shoulder.
+
+She struggles free and runs the final few meters.
+
+She jumps into the train.
+
+The doors close immediately behind her.
+
+HUD:
+ESCAPE SUCCESSFUL
+
+27.0s HARD CUT
+
+27–30s — FINAL SHOT
+
+Locked frontal camera inside the moving luxury train, eye-level, 29° FOV, completely static.
+
+NAGI stands in the aisle facing camera, breathing heavily, hair slightly messy.
+
+She opens her bag and reveals the stolen diamond necklace.
+
+Bright afternoon sunlight enters through the train windows.
+
+HUD:
+
+MISSION COMPLETE
+DIAMOND SECURED
+ESCAPE RANK: S
+
+NAGI looks directly at camera and gives a tiny victorious smile.
+
+AUDIO: tense stealth music, station ambience, footsteps, luggage wheels, security radio, realistic struggle sounds, fast breathing, train warning chime and a short victory sting.
+
+ABSOLUTE LOCKS: Exactly one hard cut at 27s. First 27 seconds completely continuous. Same NAGI, same outfit, same necklace and same environment continuity. Realistic physics and difficult physical struggles. No superhuman movements, no cartoon animation, no face changes, no teleportation. Daytime only. HUD fixed in the same screen positions. All HUD text English; dialogue/announcements natural Japanese.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Nano Banana 2 + Seedance Pulled Through the Mirror
 
 > What would you do if this mirror pulled you underwater? Nano Banana 2 + Seedance 2.5 on @TapNow_AI prompt SCENE CONTEXT
@@ -936,6 +1307,34 @@ SCENE CONTEXT A girl Image flees something unseen through a glowing forest, trip
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-ai-594c65776c1c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A desert motorcycle ride and a woman checking her phone on the street
+
+> You don’t need a film crew or a massive budget to direct a K-drama anymore. The whole workflow took under a minute. Here is the exact step-by-step setup: 1. Go …
+
+[<img src="https://media.goodcase.ai/cases/24ebb59a64ca.jpg" width="600" alt="A desert motorcycle ride and a woman checking her phone on the street">](https://goodcase.ai/cases/hope-ai01-seedance-2-5-ai-e36fd407cb7d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Hope_Ai01 | **Source:** [Original](https://x.com/Hope_Ai01/status/2125572326796488764) | **Published:** 2026-11-25 | **Heat:** 74
+
+<details>
+<summary><b>Full prompt (10 lines, click to expand)</b></summary>
+
+```
+You don’t need a film crew or a massive budget to direct a K-drama anymore. 
+
+The whole workflow took under a minute. Here is the exact step-by-step setup:
+
+1. Go to: https://hub.media.io/4zCtaJa 
+and open Video AI (Text to Video)
+2. Select Seedance 2.5 as your video model
+3. Paste the multi-scene prompt
+4. Set Duration to 30s & Aspect Ratio to 16:9 (or 16:9 for Reels/Shorts)
+5. Hit Generate and download your finished film
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/hope-ai01-seedance-2-5-ai-e36fd407cb7d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A giant pink bubble floats through New York streets and a mall
 
@@ -979,415 +1378,6 @@ NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing obj
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-photorealistic-cinematic-one-take-chase-through-a-colorful-2467ff2506f3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A man fights off three muggers in a rainy Seoul alley
-
-> Wrong target. Big mistake. One man, three attackers, and a fight they won't forget. Never underestimate the quiet ones. Created with seedance 2.5 on @frameo_ai …
-
-[<img src="https://media.goodcase.ai/cases/de06a1cbae33.jpg" width="600" alt="A man fights off three muggers in a rainy Seoul alley">](https://goodcase.ai/cases/seedance-2-5-title-the-wrong-target-0ce4f0cea1e6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Hope_Ai01 | **Source:** [Original](https://x.com/Hope_Ai01/status/2122330543719366996) | **Published:** 2026-11-16 | **Heat:** 74
-
-<details>
-<summary><b>Full prompt (41 lines, click to expand)</b></summary>
-
-```
-Title: THE WRONG TARGET
-
-Create an exactly 30-second ultra-realistic Korean action thriller film.
-
-Scene 1 (0–10 seconds): The Encounter
-
-A young Korean man walks alone through a narrow Seoul street at night. Three suspicious men suddenly block his path. One man pushes him and demands his phone. The hero calmly looks at them without saying anything.
-
-Scene 2 (10–20 seconds): The Fight
-
-One attacker throws a punch. The hero dodges and responds with realistic hand-to-hand combat. He blocks attacks, delivers fast punches and uses practical defensive movements. The fight should feel intense, physical and believable, like a professional Korean action movie. No flying kicks or unrealistic stunts.
-
-Scene 3 (20–30 seconds): The Final Move
-
-Two attackers fall back while the third tries to attack from behind. The hero notices him, turns quickly and knocks the attacker off balance. All three retreat. The hero picks up his phone, adjusts his jacket and calmly walks away into the rainy street.
-
-Cinematography:
-
-- Ultra-realistic South Korean crime thriller style.
-- Authentic Korean actors.
-- Dark Seoul alley at night.
-- Rain-soaked streets and cinematic lighting.
-- Fast camera movements during combat.
-- Close-up shots of realistic facial expressions.
-- Wide shots showing complete fight choreography.
-- Smooth transitions and professional editing.
-
-Audio:
-Realistic punches, footsteps, rain ambience and intense cinematic background music.
-
-Important Requirements:
-
-- Exactly 30 seconds.
-- 16:9 widescreen.
-- 4K photorealistic quality.
-- No overacting.
-- No supernatural elements.
-- No cartoon effects.
-- No slow motion except one brief impact moment.
-- Consistent hero appearance throughout.
-- No subtitles, logos or text on screen.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-title-the-wrong-target-0ce4f0cea1e6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Pink-haired girl fights a giant bone spider in a ruined castle
-
-> The first monster was only the BEGINNING. Seedance 2.5 @dreamina_ai #dreamina #dreaminacreators Prompt VISUAL STYLE Ultra-realistic Hollywood cinematic dark fan…
-
-[<img src="https://media.goodcase.ai/cases/e3f25a8447ff.jpg" width="600" alt="Pink-haired girl fights a giant bone spider in a ruined castle">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-9b8359c04675?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2122037876124987416) | **Published:** 2026-11-15 | **Heat:** 74
-
-<details>
-<summary><b>Full prompt (288 lines, click to expand)</b></summary>
-
-```
-The first monster was only the BEGINNING.
-
-Seedance 2.5 @dreamina_ai 
-
-#dreamina #dreaminacreators
-
-Prompt
-
-VISUAL STYLE
-Ultra-realistic Hollywood cinematic dark fantasy horror, terrifying giant skeletal spider creature, extreme survival action, nonstop monster attacks, brutal environmental destruction, intense chase sequences, realistic physics, dynamic handheld camera movements, horrifying creature sound effects, dramatic lighting, detailed particle simulations, cinematic motion blur, 4K resolution, 16:9 widescreen, 60 FPS.
-CHARACTER — FEMALE WARRIOR
-
-A beautiful young female warrior @Image 1, age 25, with long pastel-pink hair, a slim athletic body, and icy-blue eyes.
-
-She wears the exact baby-blue and white princess-inspired coquette two-piece outfit shown in the reference image, featuring:
-
-A pearl-embellished cropped corset with delicate white lace trimming.
-
-Soft baby-blue satin panels and decorative blue satin ribbons.
-
-Romantic off-shoulder white puff sleeves.
-
-A matching baby-blue and white mini skirt.
-
-An oversized glossy baby-blue satin bow.
-A delicate blue heart pendant.
-Beautiful baby-blue hair bows.
-Preserve every outfit detail, fabric texture, color, accessory, hairstyle, and facial feature exactly as shown in @Image 1.
-WEAPON CONTINUITY: She holds a sharp steel spear firmly in her RIGHT HAND at all times. The spear must remain in her right hand during every action sequence, including combat, sliding, jumping, falling, running, and entering the next chamber.
-MONSTER — THE BONE SPIDER
-An enormous 25-foot-tall skeletal spider @Image 2.
-
-Its terrifying body is constructed from ancient human and animal bones, featuring eight enormous skeletal legs with razor-sharp tips, a cracked skull-like head, multiple glowing blood-red eyes, horrifying mandibles, and long protruding bone spikes.
-
-Thick black smoke continuously escapes from the joints of its skeletal body.
-
-Maintain the exact creature design from @Image 2, including its skull structure, skeletal proportions, red eyes, eight legs, and overall appearance.
-
-ENVIRONMENT — THE ABANDONED CASTLE
-
-Reference: @Image 3
-
-A terrifying abandoned underground medieval castle filled with broken stone pillars, enormous hanging spider webs, cracked ceilings, ancient skeletons, narrow dark corridors, and flickering wall-mounted torches.
-
-Dust floats through the cold air. Deep shadows cover the ancient stone walls, creating a claustrophobic and horrifying atmosphere.
-
-Preserve the exact architectural appearance, lighting style, textures, and environmental details from @Image 3.
-
-SCENE 1 (0–3 SEC): EXPLOSIVE OPENING HOOK
-
-THE VIDEO MUST BEGIN DIRECTLY WITH A TERRIFYING MONSTER ATTACK.
-
-The young female warrior @Image 1 stands inside the dark medieval castle corridor @Image 3, gripping her steel spear tightly in her RIGHT HAND.
-
-SUDDENLY, THE CEILING VIOLENTLY EXPLODES!
-
-An enormous 25-foot skeletal spider @Image 2 crashes through the ceiling and lands directly IN FRONT OF the girl, completely blocking her path.
-
-BOOOOOOM!
-
-Massive stone blocks crash onto the floor. Broken debris and thick clouds of dust explode in every direction.
-
-The giant spider lowers its enormous skull-like face until it is terrifyingly close to the girl's face.
-
-It opens its horrifying mandibles and unleashes a deafening scream.
-
-Female Dialogue (English, shocked): "WHATTTT?!"
-
-The camera captures an extreme close-up of the monster's glowing red eyes and razor-sharp mandibles.
-
-CAMERA: Violent handheld impact shake, low-angle monster reveal, rapid push-in toward the creature's terrifying skull.
-
-SCENE 2 (3–7 SEC): THE DEADLY FIRST ATTACK
-
-The giant skeletal spider @Image 2 swings one of its enormous bone legs toward the female warrior @Image 1 at terrifying speed.
-
-At the very last second, she slides across the stone floor, narrowly avoiding the attack.
-
-CRAAAAASH!
-
-The spider's enormous leg smashes into the ground, violently destroying the stone floor.
-
-The girl immediately recovers and charges toward the monster, keeping her steel spear firmly gripped in her RIGHT HAND.
-
-Suddenly, the monster opens its horrifying mouth and shoots thick, black, sticky spider webs directly toward her.
-
-She performs a powerful sideways jump, narrowly avoiding the incoming webs while maintaining her right-hand grip on the spear.
-
-CAMERA: Fast ground-level tracking shot, dynamic side-angle dodge, realistic debris and web physics.
-
-SCENE 3 (7–12 SEC): THE WALL OF BONES
-
-The giant skeletal spider suddenly climbs onto the castle walls and ceiling at terrifying speed.
-
-Its eight enormous skeletal legs violently strike the ancient stone surfaces as it moves.
-
-Without warning, the monster drops from above and lands directly BEHIND the girl.
-
-The female warrior instantly turns around, her steel spear still firmly held in her RIGHT HAND.
-
-The spider spreads its enormous skeletal legs, completely blocking every escape route.
-
-Its horrifying skull-like head moves closer.
-
-The monster opens its enormous mouth, revealing razor-sharp mandibles and a glowing red interior.
-
-The girl immediately thrusts her steel spear forward with her RIGHT HAND, driving the sharp tip directly into the monster's open mouth.
-
-CRAAAAACK!
-
-The creature unleashes a violent, deafening scream.
-
-Massive cracks begin spreading across its skeletal skull.
-
-CAMERA: Rapid over-the-shoulder shot, extreme close-up of the spear impact, violent monster reaction.
-
-SCENE 4 (12–17 SEC): THE MONSTER EXPLODES
-
-The female warrior pushes her steel spear deeper into the monster's glowing red core, maintaining a powerful RIGHT-HAND grip.
-
-Suddenly, the entire skeletal body begins shaking uncontrollably.
-
-The monster's eight enormous bone legs start cracking.
-
-Glowing red energy spreads through its skeletal structure.
-
-BOOOOOOOOOOM!
-
-The giant spider violently explodes into hundreds of shattered bone fragments.
-
-Broken skeletal pieces fly across the castle corridor.
-
-The powerful shockwave throws the female warrior backward.
-
-She crashes onto the stone floor and slides across the ground, protecting herself with her free left arm while keeping the steel spear securely in her RIGHT HAND.
-
-Thick dust and black smoke rapidly fill the corridor.
-
-CAMERA: Wide cinematic explosion shot, dramatic shockwave impact, ground-level tracking of the warrior sliding backward.
-
-SCENE 5 (17–22 SEC): THE HORRIFYING TWIST
-
-The female warrior slowly rises from the stone floor, breathing heavily.
-
-Her steel spear remains tightly gripped in her RIGHT HAND.
-
-She stares at the shattered remains of the giant skeletal spider.
-
-For a brief moment, she believes the monster is finally dead.
-
-Suddenly, strange clicking sounds begin coming from inside the creature's broken skull.
-
-CLICK... CLICK... CLICK...
-
-The camera rapidly pushes toward the shattered skull.
-
-Inside its hollow eye sockets, HUNDREDS OF TINY GLOWING RED EYES SUDDENLY OPEN!
-
-Without warning, approximately 100 small skeletal spiders burst out of the giant spider's shattered body.
-
-They crawl out through the broken ribs, cracked skull, and shattered skeletal joints.
-
-The tiny monsters rapidly spread across the stone floor, walls, and surrounding debris.
-
-They begin charging directly toward the female warrior at horrifying speed.
-
-Female Dialogue (English, terrified): "OH GOD... THERE'S MORE!"
-
-CAMERA: Extreme macro close-up of glowing eyes, rapid pullback revealing the entire swarm, frantic handheld movement.
-
-SCENE 6 (22–27 SEC): THE NIGHTMARE SWARM
-
-The female warrior turns and runs at full speed through the dark medieval corridor.
-
-Her steel spear remains firmly in her RIGHT HAND throughout the chase.
-
-Hundreds of small skeletal spiders pursue her relentlessly.
-
-They crawl across the walls, ceiling, and floor, moving with terrifying speed.
-
-Their tiny skeletal legs produce rapid, horrifying clicking sounds.
-
-While running, the girl swings her steel spear with her RIGHT HAND, knocking several approaching spiders away without releasing her weapon.
-
-Suddenly, she reaches an enormous ancient wooden door.
-
-She pushes the door open with her LEFT HAND while continuing to hold the spear in her RIGHT HAND.
-
-She immediately rushes inside the next chamber.
-
-ONLY AFTER SHE HAS COMPLETELY ENTERED THE ROOM, THE HEAVY WOODEN DOOR SLAMS SHUT BEHIND HER!
-
-BOOOOOOM!
-
-The skeletal spiders remain outside and violently attack the closed wooden door with hundreds of tiny claws.
-
-The door shakes under their relentless assault.
-
-CAMERA: Fast tracking shot from behind, side-angle sprint, close-up of her left hand pushing the door, dramatic interior shot as the door slams shut behind her.
-
-SCENE 7 (27–30 SEC): FINAL SHOCKING ENDING
-
-Inside the dark chamber, the female warrior stands motionless, breathing heavily.
-
-She is still holding her steel spear firmly in her RIGHT HAND.
-
-For one brief moment, she believes she has escaped.
-
-She slowly looks STRAIGHT AHEAD.
-
-Suddenly, in the darkness directly IN FRONT OF HER, EIGHT ENORMOUS GLOWING RED EYES OPEN SIMULTANEOUSLY.
-
-A horrifying 60-FOOT-TALL MOTHER BONE SPIDER emerges from the darkness.
-
-Its gigantic skeletal body towers above the girl.
-
-Its enormous skull-like head moves forward until it is terrifyingly close to her face.
-
-The girl freezes in absolute horror.
-
-Female Dialogue (English, terrified whisper): "That's... their mother."
-
-The Mother Bone Spider suddenly opens its enormous mouth, revealing gigantic razor-sharp mandibles.
-
-WITHOUT WARNING, THE MONSTER LUNGES DIRECTLY TOWARD THE GIRL WITH TERRIFYING SPEED!
-
-SMASH CUT TO BLACK.
-
-FINAL SFX: Deafening monster scream followed by complete silence.
-
-STRICT CINEMATIC REQUIREMENTS
-
-1. ABSOLUTE RIGHT-HAND SPEAR CONTINUITY
-
-The steel spear must remain in the female warrior's RIGHT HAND for the entire 30-second video.
-
-Never place the spear in her left hand.
-
-Never make the spear disappear.
-
-Never allow her to drop or throw the spear.
-
-During the stabbing scenes, she must keep her right hand gripping the spear shaft.
-
-During the explosion, she must retain her right-hand grip.
-
-During the chase, she must carry the spear in her right hand.
-
-When opening the wooden door, she must use her LEFT HAND while holding the spear in her RIGHT HAND.
-During the final Mother Spider reveal, the spear must still be visible in her RIGHT HAND.
-2. CHARACTER IDENTITY LOCK
-Maintain the exact face, pastel-pink hair, icy-blue eyes, baby-blue and white princess outfit, blue bows, pearl details, and accessories from @Image 1 throughout every scene.
-No facial changes, outfit changes, missing accessories, or random transformations.
-3. MONSTER CONSISTENCY
-The original giant skeletal spider must match @Image 2, with exactly eight skeletal legs, a consistent skull design, glowing red eyes, and black smoke emerging from its joints.
-The smaller skeletal spiders must appear as miniature versions of the original monster.
-
-The Mother Bone Spider must be significantly larger and more terrifying than the first creature.
-
-4. ACTION AND PHYSICS
-
-Realistic gravity, believable combat movements, accurate spear handling, realistic monster weight, physically convincing stone destruction, detailed dust simulations, and natural character reactions.
-
-No cartoon physics, floating characters, impossible movements, random teleportation, or inconsistent creature anatomy.
-
-5. CAMERA AND PACING
-
-The first second must immediately show the terrifying ceiling-breaking monster attack.
-
-No peaceful opening, no introductions, no unnecessary walking.
-
-Introduce a new threat, attack, escape, or horrifying reveal every 3–5 seconds.
-
-Use fast cinematic tracking shots, extreme close-ups, low-angle monster shots, dynamic handheld camera movements, and powerful impact shots.
-
-6. SOUND DESIGN
-
-Deafening monster roars, violent stone impacts, cracking bones, rapid skeletal clicking, terrifying spider screams, intense cinematic bass, realistic footsteps, heavy breathing, and dramatic silence before the final attack.
-
-7. ENDING
-
-The final scene must reveal the enormous Mother Bone Spider directly in frot of the girl.
-
-The Mother Spider must lunge toward the girl, not toward an unrelated character or empty space.
-
-End with an immediate smash cut to black at the exact moment of attack.
-
-FINAL OUTPUT: A terrifying, ultra-realistic, 30-second Hollywood monster-survival sequence featuring nonstop action, shocking creature reveals, consistent character identity, precise right-hand spear continuity, and an unforgettable cliffhanger.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-9b8359c04675?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A reindeer-riding man fights pale mutants in a foggy ruined city
-
-> A dark world, deadly creatures, and one last fight for survival. Created with Seedance 2.5 on @WizstarAI, cinematic AI storytelling at its best. #WizstarPartner…
-
-[<img src="https://media.goodcase.ai/cases/01c6688e41b2.jpg" width="600" alt="A reindeer-riding man fights pale mutants in a foggy ruined city">](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-live-action-survival-action-fi-dcc5a41d6673?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2120395099473322132) | **Published:** 2026-11-11 | **Heat:** 74
-
-<details>
-<summary><b>Full prompt (26 lines, click to expand)</b></summary>
-
-```
-THE LAST RIDE — ASHEN HUNTERS
-
-Create an exactly 30-second, 16:9 photorealistic live-action survival-action film. Hollywood cinematography, dynamic camera, realistic physics and gray-blue lighting.
-
-REFERENCES
-@image1: Male hero. Preserve exact face, hair, beard, age, body shape and identity. Outfit: distressed ivory Victorian shirt, dark tactical vest, olive backpack with katana, gloves, dark cargo pants and combat boots. He carries an assault rifle and holds the reins.
-@image2: Ashen Hunters — pale, hairless, muscular humanoid mutants with dark eyes, claws and sharp teeth.
-@image3: Ruined city, shattered skyscrapers, wrecked cars, wet asphalt, rubble and thick gray fog.
-
-AUDIO
-Tense score, percussion, hooves, wind, snarls, gunfire and impacts. No narration or subtitles.
-
-TIMELINE — TEN 3-SECOND SHOTS
-00–03: Wide tracking shot: a huge antlered reindeer gallops through the foggy ruined street with the armed hero riding.
-03–06: A mutant leaps from behind. The hero turns and fires; muzzle flash cuts through the fog.
-06–09: More mutants emerge between wrecked cars and chase. Fast side-tracking shot.
-09–12: The reindeer slips on wet asphalt and crashes. The hero is thrown into mud; rifle and casings scatter.
-12–15: Low handheld shot as he rises, grabs his rifle and faces the approaching mutants.
-15–18: Mutants charge from both sides. He fires close-range bursts with realistic recoil and impacts.
-18–21: One mutant lunges. The hero dodges and fires.
-21–24: Surrounded, he fights back as dust, fog and debris fill the street.
-24–27: Close-up: he shouts a defiant war cry and fires at the advancing creatures.
-27–30: Camera cranes above the street. Gray fog swallows the battle; tiny orange muzzle flashes flicker and fade.
-
-CONTINUITY
-Keep all characters, gear and locations consistent. Preserve @image1 identity exactly; follow @image2 and @image3 designs. Realistic anatomy and movement. No face/costume changes, extra limbs, cartoon style, glitches, text, logos or watermarks.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-live-action-survival-action-fi-dcc5a41d6673?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A rainy bookstore meet-cute that leads to coffee together
 
@@ -2190,82 +2180,6 @@ Maintain escalating tension, emotional intensity, supernatural dominance, and a 
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-never-touch-what-s-mine-4bde116aabed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Lightning Warrior and Spatial Rupture on an Abandoned Battlefield
-
-> This Ai video is absolutely masterpiece 🤯 Created with Seedance 2.5 on @lovart_ai Prompt: 16:9 • RAW DOCUMENTARY PHOTOREALISM • LIVE-ACTION IMAX/HDR • REALISTI…
-
-[<img src="https://media.goodcase.ai/cases/0e7af393b7ea.jpg" width="600" alt="Lightning Warrior and Spatial Rupture on an Abandoned Battlefield">](https://goodcase.ai/cases/seedance-2-5-a-dark-fantasy-warrior-with-long-disheveled-black-hair-cold-expression-tatter-7dd307108140?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @itxabdullaa | **Source:** [Original](https://x.com/itxabdullaa/status/2106702315239686628) | **Published:** 2026-10-04 | **Heat:** 74
-
-<details>
-<summary><b>Full prompt (19 lines, click to expand)</b></summary>
-
-```
-16:9 • RAW DOCUMENTARY PHOTOREALISM • LIVE-ACTION IMAX/HDR • REALISTIC PHYSICS
-
-A dark-fantasy warrior with long disheveled black hair, cold expression, tattered gray-white scarf, shattered dark cloak and white-gray outfit awakens an abandoned battlefield.
-
-0–5s: A tiny white-blue spark triggers the entire environment. Stones vibrate, cracks spread, invisible pressure bends the air, and a colossal thunderstorm ring forms overhead.
-
-5–10s: Shadow distortions hunt him. He explodes into motion—wall runs, aerial redirects, lightning-charged impacts and massive shockwaves destroy the ruins. Black smoke afterimages trail every movement.
-
-10–15s: He moves across falling debris at impossible speed. Multiple motion afterimages surround the battlefield before collapsing back into him, compressing into one devastating lightning strike.
-
-15–20s: The battlefield transforms into a rotating storm cage. Debris, dust, fabric and lightning orbit him. Everything suddenly compresses inward as a giant spatial crack opens behind him.
-
-20–27s: He launches into the fractured dimension, moving through floating ruins with punches, elbows and aerial strikes. All accumulated energy converges into a tiny, hyper-dense white-blue thunderstorm sphere.
-
-27–30s: Absolute silence. One spark. His eyes open. He unleashes the WORLD-SPLITTING STRIKE—a colossal white-blue shockwave tears through reality, followed by a black-and-white spatial implosion.
-
-Cut back to the ruined battlefield. He stands alone, dust falling, scarf moving in the residual wind. One final spark crosses his cheek.
-
-STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent lightning, black smoke/shattered-shadow afterimages, air distortion, debris interaction and violent wind pressure. No anime, no superhero CGI, no modern tech, no guns, no armor, no dialogue, no text, no subtitles, no logos, no face/hairstyle/costume changes. Continuous escalation from mystery → pursuit → impossible movement → environmental destruction → spatial rupture → silence.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-a-dark-fantasy-warrior-with-long-disheveled-black-hair-cold-expression-tatter-7dd307108140?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Bladesmith Competition Reality TV Video
-
-> A realistic reality TV style video prompt showing a bladesmith testing a forged machete against ceramic gnomes with dynamic impact physics and documentary camera work.
-
-[<img src="https://media.goodcase.ai/media/poster/bladesmith-competition-reality-tv-video.jpg" width="600" alt="Bladesmith Competition Reality TV Video">](https://goodcase.ai/cases/bladesmith-competition-reality-tv-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @techhalla | **Source:** [Original](https://x.com/techhalla/status/2084112771533189499) | **Published:** 2026-08-03 | **Heat:** 74
-
-**Stability:** 74/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 73.8) · [output](https://media.goodcase.ai/retests/bladesmith-competition-reality-tv-video/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (17 lines, click to expand)</b></summary>
-
-```
-Reality TV bladesmith competition testing segment, multi-camera documentary production, bright industrial workshop lighting, sharp HD broadcast look, practical forge practicals, natural handheld shake on action cams, clean documentary texture, no cinematic film look.
-
-0-4s: [Medium Two-Shot] Martial arts master of clear Asian ancestry in black tactical shirt stands facing the young female bladesmith in her early 20s (work apron, focused). He holds her forged machete, turns the blade once under the lights. Looks her in the eye: “Are you ready?” She answers firmly “Yes.” Quick cut to her determined face, then to three classic ceramic garden gnomes lined up on sturdy stands behind them.
-
-4-7s: [Low-Angle Tracking + Rapid Cuts] Master steps in, raises the machete. Hard cut to side angle as he delivers a powerful overhead chop into the first gnome. Impact explodes in slow motion: ceramic shatters into sharp fragments, paint chips and dust fly outward. Time locks at peak penetration. Camera orbits the frozen blade buried in the broken gnome for one second. Quick insert ECU of the edge biting through the ceramic body.
-
-7-11s: [Dynamic Side Tracking] Action resumes. Master yanks the machete free, immediately follows with a heavy diagonal slash across the second gnome. Slow-motion again: the figure tears apart sideways, large colored pieces and shards scatter. Freeze at maximum destruction. Two rapid cuts: one over-shoulder from behind the master, one low angle under the flying fragments. Orbit holds for half a second on the locked impact.
-
-11-15s: [Handheld Close Action] Third strike — short, vicious downward chop into the third gnome. Slow-mo impact, the ceramic erupts into dozens of pieces, hat and beard flying. Full freeze. Camera pushes in and circles the frozen chaos for one beat. Quick insert of the master’s focused face mid-swing, then back to the locked blade.
-
-15-19s: [Series of Fast Cuts] Time resumes. Master pulls the machete out, turns it under the light. Tight ECU tracks along the edge: a few small nicks and rolled spots visible. Cut to his fingers testing the edge. Cut to the ruined garden gnomes still shedding fragments. Cut to the young woman’s tense expression as she watches.
-
-19-24s: [Medium Close-Up] Master lowers the blade, looks straight at her. Calm, professional delivery: “There are a couple of nicks on the edge… but your weapon, ma’am… it kills.” Hard cut to her face — a small, controlled smile of pride breaks through.
-
-24-28s: [Final ECU Montage] Extreme close-up of the nicked but still lethal edge catching the light. Cut to the shattered remains of the garden gnomes. Final frame holds on the young bladesmith’s quiet satisfaction as the master nods once.
-
-Realistic TV broadcast quality, detailed ceramic shatter physics, sharp edge detail, natural motion blur only on moving elements, stable characters, coherent impact timing, no artifacts, high rewatch value.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/bladesmith-competition-reality-tv-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Toddler Helps a Rabbit Find Three Fruits
 
 > Made with Seedance 2.5 Prompt 👇 Create a high-quality 15-second vertical 9:16 3D animated educational kids video in a bright, colorful, cute nursery-rhyme styl…
@@ -2942,13 +2856,555 @@ No text, no subtitles, no logos, no watermark.
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/caden-flux-seedance-ai-473fedbbc75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A man fights off three muggers in a rainy Seoul alley
+
+> Wrong target. Big mistake. One man, three attackers, and a fight they won't forget. Never underestimate the quiet ones. Created with seedance 2.5 on @frameo_ai …
+
+[<img src="https://media.goodcase.ai/cases/de06a1cbae33.jpg" width="600" alt="A man fights off three muggers in a rainy Seoul alley">](https://goodcase.ai/cases/seedance-2-5-title-the-wrong-target-0ce4f0cea1e6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Hope_Ai01 | **Source:** [Original](https://x.com/Hope_Ai01/status/2122330543719366996) | **Published:** 2026-11-16 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (41 lines, click to expand)</b></summary>
+
+```
+Title: THE WRONG TARGET
+
+Create an exactly 30-second ultra-realistic Korean action thriller film.
+
+Scene 1 (0–10 seconds): The Encounter
+
+A young Korean man walks alone through a narrow Seoul street at night. Three suspicious men suddenly block his path. One man pushes him and demands his phone. The hero calmly looks at them without saying anything.
+
+Scene 2 (10–20 seconds): The Fight
+
+One attacker throws a punch. The hero dodges and responds with realistic hand-to-hand combat. He blocks attacks, delivers fast punches and uses practical defensive movements. The fight should feel intense, physical and believable, like a professional Korean action movie. No flying kicks or unrealistic stunts.
+
+Scene 3 (20–30 seconds): The Final Move
+
+Two attackers fall back while the third tries to attack from behind. The hero notices him, turns quickly and knocks the attacker off balance. All three retreat. The hero picks up his phone, adjusts his jacket and calmly walks away into the rainy street.
+
+Cinematography:
+
+- Ultra-realistic South Korean crime thriller style.
+- Authentic Korean actors.
+- Dark Seoul alley at night.
+- Rain-soaked streets and cinematic lighting.
+- Fast camera movements during combat.
+- Close-up shots of realistic facial expressions.
+- Wide shots showing complete fight choreography.
+- Smooth transitions and professional editing.
+
+Audio:
+Realistic punches, footsteps, rain ambience and intense cinematic background music.
+
+Important Requirements:
+
+- Exactly 30 seconds.
+- 16:9 widescreen.
+- 4K photorealistic quality.
+- No overacting.
+- No supernatural elements.
+- No cartoon effects.
+- No slow motion except one brief impact moment.
+- Consistent hero appearance throughout.
+- No subtitles, logos or text on screen.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-title-the-wrong-target-0ce4f0cea1e6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Pink-haired girl fights a giant bone spider in a ruined castle
+
+> The first monster was only the BEGINNING. Seedance 2.5 @dreamina_ai #dreamina #dreaminacreators Prompt VISUAL STYLE Ultra-realistic Hollywood cinematic dark fan…
+
+[<img src="https://media.goodcase.ai/cases/e3f25a8447ff.jpg" width="600" alt="Pink-haired girl fights a giant bone spider in a ruined castle">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-9b8359c04675?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2122037876124987416) | **Published:** 2026-11-15 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (288 lines, click to expand)</b></summary>
+
+```
+The first monster was only the BEGINNING.
+
+Seedance 2.5 @dreamina_ai 
+
+#dreamina #dreaminacreators
+
+Prompt
+
+VISUAL STYLE
+Ultra-realistic Hollywood cinematic dark fantasy horror, terrifying giant skeletal spider creature, extreme survival action, nonstop monster attacks, brutal environmental destruction, intense chase sequences, realistic physics, dynamic handheld camera movements, horrifying creature sound effects, dramatic lighting, detailed particle simulations, cinematic motion blur, 4K resolution, 16:9 widescreen, 60 FPS.
+CHARACTER — FEMALE WARRIOR
+
+A beautiful young female warrior @Image 1, age 25, with long pastel-pink hair, a slim athletic body, and icy-blue eyes.
+
+She wears the exact baby-blue and white princess-inspired coquette two-piece outfit shown in the reference image, featuring:
+
+A pearl-embellished cropped corset with delicate white lace trimming.
+
+Soft baby-blue satin panels and decorative blue satin ribbons.
+
+Romantic off-shoulder white puff sleeves.
+
+A matching baby-blue and white mini skirt.
+
+An oversized glossy baby-blue satin bow.
+A delicate blue heart pendant.
+Beautiful baby-blue hair bows.
+Preserve every outfit detail, fabric texture, color, accessory, hairstyle, and facial feature exactly as shown in @Image 1.
+WEAPON CONTINUITY: She holds a sharp steel spear firmly in her RIGHT HAND at all times. The spear must remain in her right hand during every action sequence, including combat, sliding, jumping, falling, running, and entering the next chamber.
+MONSTER — THE BONE SPIDER
+An enormous 25-foot-tall skeletal spider @Image 2.
+
+Its terrifying body is constructed from ancient human and animal bones, featuring eight enormous skeletal legs with razor-sharp tips, a cracked skull-like head, multiple glowing blood-red eyes, horrifying mandibles, and long protruding bone spikes.
+
+Thick black smoke continuously escapes from the joints of its skeletal body.
+
+Maintain the exact creature design from @Image 2, including its skull structure, skeletal proportions, red eyes, eight legs, and overall appearance.
+
+ENVIRONMENT — THE ABANDONED CASTLE
+
+Reference: @Image 3
+
+A terrifying abandoned underground medieval castle filled with broken stone pillars, enormous hanging spider webs, cracked ceilings, ancient skeletons, narrow dark corridors, and flickering wall-mounted torches.
+
+Dust floats through the cold air. Deep shadows cover the ancient stone walls, creating a claustrophobic and horrifying atmosphere.
+
+Preserve the exact architectural appearance, lighting style, textures, and environmental details from @Image 3.
+
+SCENE 1 (0–3 SEC): EXPLOSIVE OPENING HOOK
+
+THE VIDEO MUST BEGIN DIRECTLY WITH A TERRIFYING MONSTER ATTACK.
+
+The young female warrior @Image 1 stands inside the dark medieval castle corridor @Image 3, gripping her steel spear tightly in her RIGHT HAND.
+
+SUDDENLY, THE CEILING VIOLENTLY EXPLODES!
+
+An enormous 25-foot skeletal spider @Image 2 crashes through the ceiling and lands directly IN FRONT OF the girl, completely blocking her path.
+
+BOOOOOOM!
+
+Massive stone blocks crash onto the floor. Broken debris and thick clouds of dust explode in every direction.
+
+The giant spider lowers its enormous skull-like face until it is terrifyingly close to the girl's face.
+
+It opens its horrifying mandibles and unleashes a deafening scream.
+
+Female Dialogue (English, shocked): "WHATTTT?!"
+
+The camera captures an extreme close-up of the monster's glowing red eyes and razor-sharp mandibles.
+
+CAMERA: Violent handheld impact shake, low-angle monster reveal, rapid push-in toward the creature's terrifying skull.
+
+SCENE 2 (3–7 SEC): THE DEADLY FIRST ATTACK
+
+The giant skeletal spider @Image 2 swings one of its enormous bone legs toward the female warrior @Image 1 at terrifying speed.
+
+At the very last second, she slides across the stone floor, narrowly avoiding the attack.
+
+CRAAAAASH!
+
+The spider's enormous leg smashes into the ground, violently destroying the stone floor.
+
+The girl immediately recovers and charges toward the monster, keeping her steel spear firmly gripped in her RIGHT HAND.
+
+Suddenly, the monster opens its horrifying mouth and shoots thick, black, sticky spider webs directly toward her.
+
+She performs a powerful sideways jump, narrowly avoiding the incoming webs while maintaining her right-hand grip on the spear.
+
+CAMERA: Fast ground-level tracking shot, dynamic side-angle dodge, realistic debris and web physics.
+
+SCENE 3 (7–12 SEC): THE WALL OF BONES
+
+The giant skeletal spider suddenly climbs onto the castle walls and ceiling at terrifying speed.
+
+Its eight enormous skeletal legs violently strike the ancient stone surfaces as it moves.
+
+Without warning, the monster drops from above and lands directly BEHIND the girl.
+
+The female warrior instantly turns around, her steel spear still firmly held in her RIGHT HAND.
+
+The spider spreads its enormous skeletal legs, completely blocking every escape route.
+
+Its horrifying skull-like head moves closer.
+
+The monster opens its enormous mouth, revealing razor-sharp mandibles and a glowing red interior.
+
+The girl immediately thrusts her steel spear forward with her RIGHT HAND, driving the sharp tip directly into the monster's open mouth.
+
+CRAAAAACK!
+
+The creature unleashes a violent, deafening scream.
+
+Massive cracks begin spreading across its skeletal skull.
+
+CAMERA: Rapid over-the-shoulder shot, extreme close-up of the spear impact, violent monster reaction.
+
+SCENE 4 (12–17 SEC): THE MONSTER EXPLODES
+
+The female warrior pushes her steel spear deeper into the monster's glowing red core, maintaining a powerful RIGHT-HAND grip.
+
+Suddenly, the entire skeletal body begins shaking uncontrollably.
+
+The monster's eight enormous bone legs start cracking.
+
+Glowing red energy spreads through its skeletal structure.
+
+BOOOOOOOOOOM!
+
+The giant spider violently explodes into hundreds of shattered bone fragments.
+
+Broken skeletal pieces fly across the castle corridor.
+
+The powerful shockwave throws the female warrior backward.
+
+She crashes onto the stone floor and slides across the ground, protecting herself with her free left arm while keeping the steel spear securely in her RIGHT HAND.
+
+Thick dust and black smoke rapidly fill the corridor.
+
+CAMERA: Wide cinematic explosion shot, dramatic shockwave impact, ground-level tracking of the warrior sliding backward.
+
+SCENE 5 (17–22 SEC): THE HORRIFYING TWIST
+
+The female warrior slowly rises from the stone floor, breathing heavily.
+
+Her steel spear remains tightly gripped in her RIGHT HAND.
+
+She stares at the shattered remains of the giant skeletal spider.
+
+For a brief moment, she believes the monster is finally dead.
+
+Suddenly, strange clicking sounds begin coming from inside the creature's broken skull.
+
+CLICK... CLICK... CLICK...
+
+The camera rapidly pushes toward the shattered skull.
+
+Inside its hollow eye sockets, HUNDREDS OF TINY GLOWING RED EYES SUDDENLY OPEN!
+
+Without warning, approximately 100 small skeletal spiders burst out of the giant spider's shattered body.
+
+They crawl out through the broken ribs, cracked skull, and shattered skeletal joints.
+
+The tiny monsters rapidly spread across the stone floor, walls, and surrounding debris.
+
+They begin charging directly toward the female warrior at horrifying speed.
+
+Female Dialogue (English, terrified): "OH GOD... THERE'S MORE!"
+
+CAMERA: Extreme macro close-up of glowing eyes, rapid pullback revealing the entire swarm, frantic handheld movement.
+
+SCENE 6 (22–27 SEC): THE NIGHTMARE SWARM
+
+The female warrior turns and runs at full speed through the dark medieval corridor.
+
+Her steel spear remains firmly in her RIGHT HAND throughout the chase.
+
+Hundreds of small skeletal spiders pursue her relentlessly.
+
+They crawl across the walls, ceiling, and floor, moving with terrifying speed.
+
+Their tiny skeletal legs produce rapid, horrifying clicking sounds.
+
+While running, the girl swings her steel spear with her RIGHT HAND, knocking several approaching spiders away without releasing her weapon.
+
+Suddenly, she reaches an enormous ancient wooden door.
+
+She pushes the door open with her LEFT HAND while continuing to hold the spear in her RIGHT HAND.
+
+She immediately rushes inside the next chamber.
+
+ONLY AFTER SHE HAS COMPLETELY ENTERED THE ROOM, THE HEAVY WOODEN DOOR SLAMS SHUT BEHIND HER!
+
+BOOOOOOM!
+
+The skeletal spiders remain outside and violently attack the closed wooden door with hundreds of tiny claws.
+
+The door shakes under their relentless assault.
+
+CAMERA: Fast tracking shot from behind, side-angle sprint, close-up of her left hand pushing the door, dramatic interior shot as the door slams shut behind her.
+
+SCENE 7 (27–30 SEC): FINAL SHOCKING ENDING
+
+Inside the dark chamber, the female warrior stands motionless, breathing heavily.
+
+She is still holding her steel spear firmly in her RIGHT HAND.
+
+For one brief moment, she believes she has escaped.
+
+She slowly looks STRAIGHT AHEAD.
+
+Suddenly, in the darkness directly IN FRONT OF HER, EIGHT ENORMOUS GLOWING RED EYES OPEN SIMULTANEOUSLY.
+
+A horrifying 60-FOOT-TALL MOTHER BONE SPIDER emerges from the darkness.
+
+Its gigantic skeletal body towers above the girl.
+
+Its enormous skull-like head moves forward until it is terrifyingly close to her face.
+
+The girl freezes in absolute horror.
+
+Female Dialogue (English, terrified whisper): "That's... their mother."
+
+The Mother Bone Spider suddenly opens its enormous mouth, revealing gigantic razor-sharp mandibles.
+
+WITHOUT WARNING, THE MONSTER LUNGES DIRECTLY TOWARD THE GIRL WITH TERRIFYING SPEED!
+
+SMASH CUT TO BLACK.
+
+FINAL SFX: Deafening monster scream followed by complete silence.
+
+STRICT CINEMATIC REQUIREMENTS
+
+1. ABSOLUTE RIGHT-HAND SPEAR CONTINUITY
+
+The steel spear must remain in the female warrior's RIGHT HAND for the entire 30-second video.
+
+Never place the spear in her left hand.
+
+Never make the spear disappear.
+
+Never allow her to drop or throw the spear.
+
+During the stabbing scenes, she must keep her right hand gripping the spear shaft.
+
+During the explosion, she must retain her right-hand grip.
+
+During the chase, she must carry the spear in her right hand.
+
+When opening the wooden door, she must use her LEFT HAND while holding the spear in her RIGHT HAND.
+During the final Mother Spider reveal, the spear must still be visible in her RIGHT HAND.
+2. CHARACTER IDENTITY LOCK
+Maintain the exact face, pastel-pink hair, icy-blue eyes, baby-blue and white princess outfit, blue bows, pearl details, and accessories from @Image 1 throughout every scene.
+No facial changes, outfit changes, missing accessories, or random transformations.
+3. MONSTER CONSISTENCY
+The original giant skeletal spider must match @Image 2, with exactly eight skeletal legs, a consistent skull design, glowing red eyes, and black smoke emerging from its joints.
+The smaller skeletal spiders must appear as miniature versions of the original monster.
+
+The Mother Bone Spider must be significantly larger and more terrifying than the first creature.
+
+4. ACTION AND PHYSICS
+
+Realistic gravity, believable combat movements, accurate spear handling, realistic monster weight, physically convincing stone destruction, detailed dust simulations, and natural character reactions.
+
+No cartoon physics, floating characters, impossible movements, random teleportation, or inconsistent creature anatomy.
+
+5. CAMERA AND PACING
+
+The first second must immediately show the terrifying ceiling-breaking monster attack.
+
+No peaceful opening, no introductions, no unnecessary walking.
+
+Introduce a new threat, attack, escape, or horrifying reveal every 3–5 seconds.
+
+Use fast cinematic tracking shots, extreme close-ups, low-angle monster shots, dynamic handheld camera movements, and powerful impact shots.
+
+6. SOUND DESIGN
+
+Deafening monster roars, violent stone impacts, cracking bones, rapid skeletal clicking, terrifying spider screams, intense cinematic bass, realistic footsteps, heavy breathing, and dramatic silence before the final attack.
+
+7. ENDING
+
+The final scene must reveal the enormous Mother Bone Spider directly in frot of the girl.
+
+The Mother Spider must lunge toward the girl, not toward an unrelated character or empty space.
+
+End with an immediate smash cut to black at the exact moment of attack.
+
+FINAL OUTPUT: A terrifying, ultra-realistic, 30-second Hollywood monster-survival sequence featuring nonstop action, shocking creature reveals, consistent character identity, precise right-hand spear continuity, and an unforgettable cliffhanger.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-9b8359c04675?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A reindeer-riding man fights pale mutants in a foggy ruined city
+
+> A dark world, deadly creatures, and one last fight for survival. Created with Seedance 2.5 on @WizstarAI, cinematic AI storytelling at its best. #WizstarPartner…
+
+[<img src="https://media.goodcase.ai/cases/01c6688e41b2.jpg" width="600" alt="A reindeer-riding man fights pale mutants in a foggy ruined city">](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-live-action-survival-action-fi-dcc5a41d6673?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2120395099473322132) | **Published:** 2026-11-11 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (26 lines, click to expand)</b></summary>
+
+```
+THE LAST RIDE — ASHEN HUNTERS
+
+Create an exactly 30-second, 16:9 photorealistic live-action survival-action film. Hollywood cinematography, dynamic camera, realistic physics and gray-blue lighting.
+
+REFERENCES
+@image1: Male hero. Preserve exact face, hair, beard, age, body shape and identity. Outfit: distressed ivory Victorian shirt, dark tactical vest, olive backpack with katana, gloves, dark cargo pants and combat boots. He carries an assault rifle and holds the reins.
+@image2: Ashen Hunters — pale, hairless, muscular humanoid mutants with dark eyes, claws and sharp teeth.
+@image3: Ruined city, shattered skyscrapers, wrecked cars, wet asphalt, rubble and thick gray fog.
+
+AUDIO
+Tense score, percussion, hooves, wind, snarls, gunfire and impacts. No narration or subtitles.
+
+TIMELINE — TEN 3-SECOND SHOTS
+00–03: Wide tracking shot: a huge antlered reindeer gallops through the foggy ruined street with the armed hero riding.
+03–06: A mutant leaps from behind. The hero turns and fires; muzzle flash cuts through the fog.
+06–09: More mutants emerge between wrecked cars and chase. Fast side-tracking shot.
+09–12: The reindeer slips on wet asphalt and crashes. The hero is thrown into mud; rifle and casings scatter.
+12–15: Low handheld shot as he rises, grabs his rifle and faces the approaching mutants.
+15–18: Mutants charge from both sides. He fires close-range bursts with realistic recoil and impacts.
+18–21: One mutant lunges. The hero dodges and fires.
+21–24: Surrounded, he fights back as dust, fog and debris fill the street.
+24–27: Close-up: he shouts a defiant war cry and fires at the advancing creatures.
+27–30: Camera cranes above the street. Gray fog swallows the battle; tiny orange muzzle flashes flicker and fade.
+
+CONTINUITY
+Keep all characters, gear and locations consistent. Preserve @image1 identity exactly; follow @image2 and @image3 designs. Realistic anatomy and movement. No face/costume changes, extra limbs, cartoon style, glitches, text, logos or watermarks.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-live-action-survival-action-fi-dcc5a41d6673?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Lightning Warrior and Spatial Rupture on an Abandoned Battlefield
+
+> This Ai video is absolutely masterpiece 🤯 Created with Seedance 2.5 on @lovart_ai Prompt: 16:9 • RAW DOCUMENTARY PHOTOREALISM • LIVE-ACTION IMAX/HDR • REALISTI…
+
+[<img src="https://media.goodcase.ai/cases/0e7af393b7ea.jpg" width="600" alt="Lightning Warrior and Spatial Rupture on an Abandoned Battlefield">](https://goodcase.ai/cases/seedance-2-5-a-dark-fantasy-warrior-with-long-disheveled-black-hair-cold-expression-tatter-7dd307108140?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @itxabdullaa | **Source:** [Original](https://x.com/itxabdullaa/status/2106702315239686628) | **Published:** 2026-10-04 | **Heat:** 73
+
+<details>
+<summary><b>Full prompt (19 lines, click to expand)</b></summary>
+
+```
+16:9 • RAW DOCUMENTARY PHOTOREALISM • LIVE-ACTION IMAX/HDR • REALISTIC PHYSICS
+
+A dark-fantasy warrior with long disheveled black hair, cold expression, tattered gray-white scarf, shattered dark cloak and white-gray outfit awakens an abandoned battlefield.
+
+0–5s: A tiny white-blue spark triggers the entire environment. Stones vibrate, cracks spread, invisible pressure bends the air, and a colossal thunderstorm ring forms overhead.
+
+5–10s: Shadow distortions hunt him. He explodes into motion—wall runs, aerial redirects, lightning-charged impacts and massive shockwaves destroy the ruins. Black smoke afterimages trail every movement.
+
+10–15s: He moves across falling debris at impossible speed. Multiple motion afterimages surround the battlefield before collapsing back into him, compressing into one devastating lightning strike.
+
+15–20s: The battlefield transforms into a rotating storm cage. Debris, dust, fabric and lightning orbit him. Everything suddenly compresses inward as a giant spatial crack opens behind him.
+
+20–27s: He launches into the fractured dimension, moving through floating ruins with punches, elbows and aerial strikes. All accumulated energy converges into a tiny, hyper-dense white-blue thunderstorm sphere.
+
+27–30s: Absolute silence. One spark. His eyes open. He unleashes the WORLD-SPLITTING STRIKE—a colossal white-blue shockwave tears through reality, followed by a black-and-white spatial implosion.
+
+Cut back to the ruined battlefield. He stands alone, dust falling, scarf moving in the residual wind. One final spark crosses his cheek.
+
+STYLE: Extremely fast, agile, physically grounded combat. Dense semi-transparent lightning, black smoke/shattered-shadow afterimages, air distortion, debris interaction and violent wind pressure. No anime, no superhero CGI, no modern tech, no guns, no armor, no dialogue, no text, no subtitles, no logos, no face/hairstyle/costume changes. Continuous escalation from mystery → pursuit → impossible movement → environmental destruction → spatial rupture → silence.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-a-dark-fantasy-warrior-with-long-disheveled-black-hair-cold-expression-tatter-7dd307108140?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Bladesmith Competition Reality TV Video
+
+> A realistic reality TV style video prompt showing a bladesmith testing a forged machete against ceramic gnomes with dynamic impact physics and documentary camera work.
+
+[<img src="https://media.goodcase.ai/media/poster/bladesmith-competition-reality-tv-video.jpg" width="600" alt="Bladesmith Competition Reality TV Video">](https://goodcase.ai/cases/bladesmith-competition-reality-tv-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @techhalla | **Source:** [Original](https://x.com/techhalla/status/2084112771533189499) | **Published:** 2026-08-03 | **Heat:** 73
+
+**Stability:** 74/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 73.8) · [output](https://media.goodcase.ai/retests/bladesmith-competition-reality-tv-video/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (17 lines, click to expand)</b></summary>
+
+```
+Reality TV bladesmith competition testing segment, multi-camera documentary production, bright industrial workshop lighting, sharp HD broadcast look, practical forge practicals, natural handheld shake on action cams, clean documentary texture, no cinematic film look.
+
+0-4s: [Medium Two-Shot] Martial arts master of clear Asian ancestry in black tactical shirt stands facing the young female bladesmith in her early 20s (work apron, focused). He holds her forged machete, turns the blade once under the lights. Looks her in the eye: “Are you ready?” She answers firmly “Yes.” Quick cut to her determined face, then to three classic ceramic garden gnomes lined up on sturdy stands behind them.
+
+4-7s: [Low-Angle Tracking + Rapid Cuts] Master steps in, raises the machete. Hard cut to side angle as he delivers a powerful overhead chop into the first gnome. Impact explodes in slow motion: ceramic shatters into sharp fragments, paint chips and dust fly outward. Time locks at peak penetration. Camera orbits the frozen blade buried in the broken gnome for one second. Quick insert ECU of the edge biting through the ceramic body.
+
+7-11s: [Dynamic Side Tracking] Action resumes. Master yanks the machete free, immediately follows with a heavy diagonal slash across the second gnome. Slow-motion again: the figure tears apart sideways, large colored pieces and shards scatter. Freeze at maximum destruction. Two rapid cuts: one over-shoulder from behind the master, one low angle under the flying fragments. Orbit holds for half a second on the locked impact.
+
+11-15s: [Handheld Close Action] Third strike — short, vicious downward chop into the third gnome. Slow-mo impact, the ceramic erupts into dozens of pieces, hat and beard flying. Full freeze. Camera pushes in and circles the frozen chaos for one beat. Quick insert of the master’s focused face mid-swing, then back to the locked blade.
+
+15-19s: [Series of Fast Cuts] Time resumes. Master pulls the machete out, turns it under the light. Tight ECU tracks along the edge: a few small nicks and rolled spots visible. Cut to his fingers testing the edge. Cut to the ruined garden gnomes still shedding fragments. Cut to the young woman’s tense expression as she watches.
+
+19-24s: [Medium Close-Up] Master lowers the blade, looks straight at her. Calm, professional delivery: “There are a couple of nicks on the edge… but your weapon, ma’am… it kills.” Hard cut to her face — a small, controlled smile of pride breaks through.
+
+24-28s: [Final ECU Montage] Extreme close-up of the nicked but still lethal edge catching the light. Cut to the shattered remains of the garden gnomes. Final frame holds on the young bladesmith’s quiet satisfaction as the master nods once.
+
+Realistic TV broadcast quality, detailed ceramic shatter physics, sharp edge detail, natural motion blur only on moving elements, stable characters, coherent impact timing, no artifacts, high rewatch value.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/bladesmith-competition-reality-tv-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Three Children Search for a Mysterious Station Beneath the Snow
+
+> A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise. Seedance 2.5 on @SJinn_Agent Prompt A 30-seco…
+
+[<img src="https://media.goodcase.ai/cases/79e519115cd2.jpg" width="600" alt="Three Children Search for a Mysterious Station Beneath the Snow">](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2099820658880548879) | **Published:** 2026-09-15 | **Heat:** 73
+
+**Stability:** 82/100
+
+**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 81.5) · [output](https://media.goodcase.ai/retests/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (35 lines, click to expand)</b></summary>
+
+```
+A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise.
+
+Seedance 2.5 on @SJinn_Agent 
+
+Prompt
+
+A 30-second cinematic third-person open-world game trailer in a photorealistic Japanese animated-film aesthetic, blending hand-painted winter fantasy, luminous skies, and modern AAA game presentation.
+
+A snowbound mountain village in late January. Three elementary-school children: a boy in a red knit cap, cream winter jacket, navy snow pants, and blue backpack as the player character; a boy in a green puffer vest and wool scarf; and a girl with a ponytail, lavender coat, pink backpack, and knitted mittens.
+
+Soft blue winter light, sparkling snow crystals, visible breath, drifting powder, warm window glow, distant mountain peaks, frozen streams, and quiet snowfall. Always keep a GTA-style HUD: top-left snowflake icon + green/blue stamina and warmth bars, top-center objective banner in Japanese, top-right date/time (1月27日), bottom-left circular mini-map with player arrow, bottom-right context button prompts (走る / 調べる / のぼる / ライト). Smooth tracking camera behind the player, slight handheld game-feel, 24fps cinematic motion, high-fidelity skin, wool, snow, ice, wood, and foliage.
+
+Sequence:
+
+0–4s: Snow-covered mountain village street between wooden houses, glowing paper windows, stacked firewood, snow-covered roofs, and tall cedar trees. The player boy races downhill on a wooden sled while another child speeds ahead, kicking up powder. The girl waves from the roadside. They pass a small shrine gate half-buried in snow as the camera sweeps toward a vast frozen valley. Objective: 「雪山のてっぺんまで競争！」 Time 10:24.
+
+5–8s: Cut to a frozen waterfall deep in a cedar forest. Massive blue ice columns hang over a crystal-clear pool, with tiny trapped bubbles beneath the surface. The player stands on slippery rocks, peering into the ice. A strange warm glow moves behind the frozen waterfall, and a question-mark prompt appears. Objective: 「凍った滝の秘密を探せ」 Time 14:10. Camera glides close to the ice, briefly dipping beneath the translucent frozen pool as a mysterious shadow passes below.
+
+9–12s: Secret treehouse base built inside an enormous snow-covered cedar overlooking the village and mountain slopes. Inside, a glowing kotatsu, steaming mugs of cocoa, folded blankets, paper snow maps, and small lanterns create a cozy refuge. The player climbs a wooden ladder while the two friends sit around a hand-drawn map. A glowing red “?” marks an impossible railway line leading to a station that does not appear on any village map. Objective: 「秘密基地をあたためよう」 Time 16:32.
+
+13–17s: Blue-hour winter festival in the village square. Snow lanterns line the paths, children carry warm taiyaki, a small yakiimo stall sends smoke into the cold air, and distant taiko drums echo between the mountains. The three children race through the falling snow, then stop at an old wooden sign reading 「この先、存在しない駅」 pointing toward a closed mountain trail. Far above, a faint train whistle sounds through the clouds. Objective: 「存在しない駅への道を探そう」 Time 19:15.
+
+18–23s: Night. Abandoned railway platform hidden in a narrow mountain pass. Rusted rails disappear beneath snowdrifts, a broken sign reads 「立入禁止」, and the moon shines over silent pine trees. The three children approach cautiously. The player switches on a flashlight; its beam cuts through falling snow and mist. At the end of the tracks, a warm amber platform light flickers where no station should be. A distant train bell rings once. Objective: 「夜の線路を追え」 Time 20:08. Quiet, mysterious, and slightly eerie, but wholesome and magical rather than frightening.
+
+24–27s: Dawn at a high mountain overlook. The children stand beside a snow-covered signal tower as golden sunlight breaks across the peaks. The snow suddenly shifts, revealing the roof of an entire buried railway station beneath the mountain. An old station clock begins ticking. A notification appears: 「雪の下の駅を発見！」 Time 05:12. Location: 雪見ヶ峰.
+
+28–30s: Title card over the same sunrise mountain valley, with the newly revealed station glowing beneath the snow:
+
+ぼくらの冬休み
+
+— 雪の下の駅 —
+
+小さな字幕: 冬休みは、まだ終わらない。
+
+Mood: nostalgic Japanese childhood winter, friendship, warmth, discovery, and an impossible railway mystery that never becomes horror. Audio: excited Japanese children’s chatter, sled runners scraping over snow, wind through cedar trees, distant taiko drums, soft train bells, crackling firewood, gentle piano and strings swelling during the buried-station reveal. No violence, no adult characters in focus.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Static-Awakened Girl Fights Back in a School Gym
 
 > Super Woman finally revealed her powers. Seedance 2.5 prompt: 30s | 16:9 | one continuous generation | ultra-photorealis
 
 [<img src="https://media.goodcase.ai/cases/330ec609dd7e.jpg" width="600" alt="Static-Awakened Girl Fights Back in a School Gym">](https://goodcase.ai/cases/doctorwasif-seedance-ai-8a78efcb37f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @doctorwasif | **Source:** [Original](https://x.com/doctorwasif/status/2091388398153994395) | **Published:** 2026-08-23 | **Heat:** 74
+**Author:** @doctorwasif | **Source:** [Original](https://x.com/doctorwasif/status/2091388398153994395) | **Published:** 2026-08-23 | **Heat:** 73
 
 **Stability:** 80/100
 
@@ -2995,7 +3451,7 @@ CAMERA: close, kinetic handheld pursuit, tracking, low angles, OTS/facial insert
 
 [<img src="https://media.goodcase.ai/media/poster/ruzainameer-seedance-ai-e6073ec318f1.jpg" width="600" alt="Seedance 2.5 Thirty-Second 1080p Hyperreal Fantasy Epic">](https://goodcase.ai/cases/ruzainameer-seedance-ai-e6073ec318f1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @RuzainaMeer | **Source:** [Original](https://x.com/RuzainaMeer/status/2089595902818398461) | **Published:** 2026-08-18 | **Heat:** 74
+**Author:** @RuzainaMeer | **Source:** [Original](https://x.com/RuzainaMeer/status/2089595902818398461) | **Published:** 2026-08-18 | **Heat:** 73
 
 **Stability:** 76/100
 
@@ -3040,7 +3496,7 @@ Negative: No cartoon, anime, plastic CGI textures, rubbery movement, extra chara
 
 [<img src="https://media.goodcase.ai/cases/9918606ba150.jpg" width="600" alt="Fitting an Elon Musk mask onto a humanoid robot at a convention">](https://goodcase.ai/cases/eugbass-seedance-2-5-ai-5e6601a745eb?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @EugBass | **Source:** [Original](https://x.com/EugBass/status/2132083176344330592) | **Published:** 2026-12-13 | **Heat:** 73
+**Author:** @EugBass | **Source:** [Original](https://x.com/EugBass/status/2132083176344330592) | **Published:** 2026-12-13 | **Heat:** 72
 
 <details>
 <summary><b>Full prompt (23 lines, click to expand)</b></summary>
@@ -3075,13 +3531,58 @@ You’re still sure it’s just a mask or already questioning everything?
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/eugbass-seedance-2-5-ai-5e6601a745eb?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A modest mother hugs her family while a glamorous woman sits alone
+
+> Made with seedance 2.5 Prompt 👇 Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16…
+
+[<img src="https://media.goodcase.ai/cases/fa636f5e6d5d.jpg" width="600" alt="A modest mother hugs her family while a glamorous woman sits alone">](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2130125401888547178) | **Published:** 2026-12-08 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (27 lines, click to expand)</b></summary>
+
+```
+Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
+
+Scene 1 – The Shopping Mall:
+Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
+
+Scene 2 – The Humble Mother's Happiness:
+Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
+
+Scene 3 – The Elegant Woman:
+Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
+
+Scene 4 – A Loving Family Reunion:
+The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
+
+Scene 5 – A Lonely Return Home:
+Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
+
+Scene 6 – The Emotional Ending:
+She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
+
+Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
+
+Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
+
+Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
+
+Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Transfer student defeats three bullies in a school hallway
 
 > Never Mess With the Quietest Guy in School! 🔥👊 One Student. Three Bullies. One Epic Fight. Created with Seedance 2.5 using @link_model_ai Want to create reali…
 
 [<img src="https://media.goodcase.ai/cases/df9ef3bcd3a7.jpg" width="600" alt="Transfer student defeats three bullies in a school hallway">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-korean-high-school-action-movie-scene-f1345e893cb3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @aiwithleo1 | **Source:** [Original](https://x.com/aiwithleo1/status/2129946534368223536) | **Published:** 2026-12-07 | **Heat:** 73
+**Author:** @aiwithleo1 | **Source:** [Original](https://x.com/aiwithleo1/status/2129946534368223536) | **Published:** 2026-12-07 | **Heat:** 72
 
 <details>
 <summary><b>Full prompt (33 lines, click to expand)</b></summary>
@@ -3126,13 +3627,84 @@ Duration: 30 Seconds.
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-korean-high-school-action-movie-scene-f1345e893cb3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A fighter in blue battles a giant in an underground salt ring
+
+> She threw the one fight she could have won. Nobody in that mine noticed what was missing until it was too late. Created by Seedance 2.5 on @Wivyai Keep your eye…
+
+[<img src="https://media.goodcase.ai/cases/c006da0de07f.jpg" width="600" alt="A fighter in blue battles a giant in an underground salt ring">](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Mavern_0x | **Source:** [Original](https://x.com/Mavern_0x/status/2126034759981699475) | **Published:** 2026-11-26 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (53 lines, click to expand)</b></summary>
+
+```
+FORMAT: 30 seconds, 9:16 vertical 1080x1920, photorealistic live-action underground fight heist thriller, one generation with sound.
+Exactly 8 shots with hard cuts only between them. Each shot is one continuous take: every action starts and finishes inside its own shot, never cut in the middle of an action, no extra shots. No title card, no black screen; the video ends on a picture.
+
+CINEMATIC QUALITY (mandatory, applies to every shot of this video):
+Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with sharp focus on the subject and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or texture shimmer.
+
+REFERENCE:
+Image 1 - Rin: use only for her face, hair, body and outfit, identical in every shot. Do not copy the photo's pose, framing or background. No other references: every other person and object is described in text and stays consistent.
+
+REALISM & MOTION:
+Real weight. The Bull is about 140 kg, slow to start and stop, each step sinks into the salt; belly and beard shake on impacts. Rin is light and quick but cannot move him with a normal punch. Weight transfer through hips and feet: knees bend before a lift, torso leans before a push, feet re-plant for balance. Micro-movements: breathing in chest and shoulders, blinking, working jaw muscles. Rin's ponytail and Sora's bob and dress hem swing and settle. Coarse white salt crunches, sticks as dry matte dust to skin, rises in a low cloud on body impacts and falls back within a second, never hanging or glowing. Thick hemp ropes bend under load, creak and spring back with a short damped wobble. The rusty chain is heavy: swings slowly, drops straight, clinks. Hands always have five fingers and clear grips. One action at a time: each action finishes before the next begins.
+
+CHARACTERS:
+RIN (Image 1): 18-year-old adult Japanese woman, clearly adult. Black straight hair in a high messy ponytail, expressive dark eyes, full lips, natural skin with pores, dry matte white salt dust on skin. Athletic curvy build. Deep cobalt-blue short sports top with thick straps and matching biker shorts, the only saturated color in the video. Barefoot, grey cloth wraps on both hands. Calm, cocky, smiles when hurt. No blood before SHOT 4, then one thin line on her lower lip only.
+SORA: 18-year-old adult Japanese woman, clearly different from Rin: short chestnut bob (never a ponytail, never black hair), light freckles, slimmer and shorter, plain grey knee-length linen dress with side slit, tight brown leather belt, rough brown boots.
+THE BULL: huge bald miner, about 2 m tall, twice Rin's width, thick dark beard, bare torso in salt dust, dark worn work trousers, suspenders, heavy work boots.
+THE BOOKMAKER: thin man about 50, grey vest over white shirt, pencil behind his ear, at the front-right corner of the ring, back to the betting table.
+THE CROWD: about 30 miners in dark dusty work clothes, half-circle behind the ropes, crumpled money in fists, all bet on the Bull, roaring and stamping.
+
+ENVIRONMENT:
+One underground salt mine chamber: rough white salt walls, wooden support beams, coarse salt floor. Square ring of thick hemp ropes on four wooden posts in the lower-center of the frame; ropes never break or vanish. Fixed scene map, camera always on the crowd's side, 180-degree rule: Rin always on the LEFT of the ring, the Bull on the RIGHT. Betting table against the far left back wall behind the crowd, 8 m from the ring, under its own dim lamp, paper slips on it, with the CASH BOX: small low iron box the size of a shoebox, chipped dark green paint, brass handle on top, not a chest or safe, chained to the table leg by a heavy rusty chain until SHOT 5. A short miner's PICKAXE with wooden handle leans against the table in SHOTS 1-4. Tunnel opening further left and deeper, 4 m from the table, black arch with one small lamp above. All escape movement goes right to left toward the tunnel. The bookmaker must turn his head over his left shoulder to see the table. Light: warm kerosene lamps over the ring from above, dim warm lamps over the table and the tunnel, muted contrast, deep shadows, nothing glows.
+She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots. Exception: in SHOT 3 she only glances over her shoulder and looks straight back at the Bull.
+
+SHOTS (inside each shot actions are listed in order; there are no cuts inside a shot):
+SHOT 1, 0-4s, THE HOOK: Rin lies flat on her stomach in the salt, center-left foreground about 1.5 m from the lens, right cheek in the salt, face toward camera, eyes open, ponytail spread over the salt, no blood. The Bull, seen from the waist down on the right, has his boot planted between her shoulder blades. Crowd blurred, money raised. Deep far left under the table lamp, Sora crouches by the table, a small grey figure. First, Rin breathes heavily, salt grains tremble at her lips on each exhale. Then the Bull shifts weight onto the boot, her shoulders sink into the salt, she exhales sharply. Then, never looking up at him, her eyes stay on the far table and her lips slowly rise into a calm, amused, cocky closed-mouth smile. The boot stays on her.
+SHOT 2, 4-8s, THE PRESSURE: wide shot, whole ring, crowd half-circle, bookmaker at the front-right corner smirking. Deep left, Sora tugs the green box with both hands; it does not move. First, the Bull lifts his boot off her back. Then he bends, grabs her by both shoulders and yanks her up onto her feet in one heavy pull, her feet scraping salt. Then he shoves her left with both palms; she stumbles back, her back hits the left ropes, they bend outward and spring back. She drops onto both knees by the left ropes, chest heaving. Finally the Bull steps back right, 3 m away, and raises both arms to the crowd.
+SHOT 3, 8-12s, SHE SWITCHES ON: medium shot, Rin kneeling on the left in three-quarter view, the Bull at the right edge of frame. Behind her, closer and larger than before, the betting table: Sora clearly visible from the waist up. First, Rin glances over her left shoulder at the table; focus racks with a lag to Sora, who worriedly lifts the rusty chain with both hands and shows it, the box chained to the table leg. Focus racks back to Rin; she exhales through her nose and wipes salt from her lips with the back of her wrapped right hand. Then she stands, plants her feet, raises her fists to her face, eyes back on the Bull, and with a cocky half-smile says her line. The Bull raises his eyebrows, lowers his arms and turns to her.
+SHOT 4, 12-16s, ESCALATION: medium side shot, both full body, crowd behind, Sora small and blurred at the far-left table. First, the Bull takes two heavy steps right to left toward her. Rin drives a right fist into his stomach; it lands, he only sways slightly. Then he wraps both arms around her in a clinch, bends his knees and lifts her to his chest height, her feet off the ground. Then he throws her down on her back onto the salt in front of him; a low salt cloud rises, her head jerks back. She lies on her back, head to the left, breathing through her mouth; a thin line of blood appears on her lower lip where she bit it. The crowd roars, the bookmaker shouts at the ring.
+SHOT 5, 16-20s, THE TURN AND THE DANGER: medium shot at the table, Sora large in the foreground on the left holding the pickaxe with both hands, the green box in front of her, the chain around the table leg. Soft background right: the ring, the backs of the crowd, the bookmaker's silhouette at the ropes. Nobody turns. First, Sora strikes the chain only as the crowd roars, two strikes on the beat. On the second strike one rusty link snaps and the chain drops to the floor. Then she drops the pickaxe, grabs the box by its brass handle with both hands and presses it to her chest. Then focus shifts: the bookmaker starts turning his head over his left shoulder toward the table. Sora freezes and looks toward the ring.
+SHOT 6, 20-25s, THE MAIN MOMENT: wide side shot, Rin on her back in the left half of the ring 1.5 m from the left ropes, the Bull standing on the right, the bookmaker at the front-right corner with head half-turned, the table blurred deep left. First, Rin rises onto one knee facing the Bull and shouts at him; furious, the Bull charges right to left, three heavy steps, arms forward, full weight; the sound drops to near silence, only her breathing. SLOW MOTION STARTS: at the last moment Rin drops low and moves left out of his line; both hands grab his right leg just below the knee and pull it forward in the direction of his own run. He loses footing, his own momentum carries him on; his chest hits the top left rope, it bends almost to the floor, he tips over it and falls out of the ring face first, landing on chest and shoulder; a salt cloud rises, the ropes spring back. SLOW MOTION ENDS on the landing. At real speed, Rin sits back by the left ropes, ponytail swinging. The crowd explodes; the bookmaker snaps his head back to the ring, mouth open.
+SHOT 7, 25-28s, THE SURRENDER: medium shot, Rin sitting in the ring on the left, focus on her. Just outside the left ropes, 1 m away, the Bull slowly gets up facing her. Behind Rin, larger and clear in the upper-left depth, the tunnel opening under its lamp: Sora, the green box in her arms, stops in the arch, looks back at Rin and nods. First, Rin sees the nod; Sora steps into the darkness and is gone. Then Rin smiles, slowly lies on her back and slaps the salt three times with her open palm: she surrenders. Finally the Bull, confused, raises his arms and two miners lift him onto their shoulders.
+SHOT 8, 28-30s, THE ENDING: medium shot at the betting table, empty except the snapped rusty chain and paper slips, pickaxe on the floor; the dark tunnel arch behind it is empty. First, the bookmaker walks in, lifts the broken chain and freezes. Then focus shifts to the right background: the Bull on the miners' shoulders slowly stops smiling and turns his head to stare straight into the camera. Final frame: the bookmaker with the chain, the empty tunnel, the Bull's stare.
+
+SLOW MOTION:
+Only once, in SHOT 6, only on the leg pull and the fall, about 25 percent speed, smooth short ramps in and out. True high-frame-rate look: crisp salt grains, trouser fabric stretching, rope fibers compressing, Rin's fingers tightening, his face distorting. Sound muffled and pitched down; real speed and sound return together on the landing.
+
+CAMERA:
+Handheld at eye level, slight sway, slight focus lag, wide and medium shots, everyone in the action inside the vertical frame; fighters in the lower and middle frame, table and tunnel visible in the upper-left depth. SHOT 1 almost at floor level at her face height, medium close-up. SHOT 4 small jolt on impact. SHOT 6 whole trajectory visible from start to finish. No orbiting, no 360, no FPV, no drone, no chaotic shake.
+
+AUDIO, VOICE & MUSIC:
+Layered sound with stone-chamber reverb, exact sync: salt crunch, breathing, cloth, rope creak, chain clink, steel on iron, crowd murmur and roar, distant drips in the tunnel.
+Rin, SHOT 3: "Not yet, big guy." low, cocky, slightly breathless, natural human voice, precise lip sync. SHOT 6: one short wordless shout. SHOT 8: two girls' breathy laughter echoing from inside the dark tunnel, off-screen.
+Music: industrial blues, 84 BPM; crowd stamping and pickaxe strikes as the drum, slide guitar, low bass drum, sub-bass impacts; Rin's motif is a 4-note cocky harmonica phrase, down then up. SHOT 1: no music, one low drone. SHOT 2: stamping at 84 BPM, first pulse. SHOT 3: harmonica enters quietly; on "guy" a heavy bass-drum hit and slide guitar enter. SHOT 4: build, the body hitting salt on the strongest hit so far. SHOT 5: pickaxe strikes hidden in the roar on the beat, chain snaps on an accent, riser begins. SHOT 6: near silence about one second, then the Bull hitting salt and a deep sub-bass impact as one hit, the loudest moment. SHOT 7: impact tail and echo, roar returns, music fades, three dry palm slaps. SHOT 8: no music, laughter from the tunnel, chain clink, then the harmonica once (one light note) and a low uneasy tone on the Bull's stare, ending on the last frame.
+Music cuts land on the shot changes and hits land exactly on the key events. Music ducks under every line of dialogue. No generic stock trailer music, no constant wall of sound, no music under the hook, no lyrics, no vocals.
+
+CONTINUITY:
+Salt dust on Rin's skin throughout; blood only on her lip from SHOT 4. Ponytail messier after SHOT 6. Sora: at the table in SHOTS 1-6, in the tunnel arch in SHOT 7, gone in SHOT 8. Box on the table until SHOT 5, then with Sora. Chain intact until SHOT 5, snapped on the table in SHOT 8. Pickaxe on the floor after SHOT 5. Bookmaker at the front-right corner until SHOT 8. Ropes always intact.
+
+ANTI-AI:
+No motion smoothing, no frame interpolation, no beauty filter, no retouching, no waxy, glossy or plastic skin, no airbrushed surfaces, no sharpening halos, no smeared or melting detail in fast motion, no floaty movement, no morphing faces or objects, no oversaturation, no fake glow or bloom, no game or CGI render look, no low resolution or compression blur. Slow motion must look like true high-frame-rate camera capture, never interpolated frames.
+
+NEGATIVE CONSTRAINTS:
+No cartoon look, no extra limbs or fingers, no stiff or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no synthetic TTS voices, no audio desync, no on-screen text or subtitles. Rin never flips, jumps, kicks high or throws the Bull over her head; she only pulls his leg. The Bull never flies through the air from a punch. Sora never crosses the ring, never fights, never becomes a copy of Rin. Rin keeps her black ponytail, cobalt outfit, bare feet. The box stays small and green. No duplicate people, sparks, lens flares or neon, no watermark, no black screen at the end.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### Sports-ad montage of sprint, boxing, basketball, and surfing
 
 > Put 3 AI models to the same prompt test. Now I'm curious to know which one nailed it. What's your pick ?? 1- Seedance 2.5 2- Minimax 3- Gemini Omni Flash Made w…
 
 [<img src="https://media.goodcase.ai/cases/734b08194857.jpg" width="600" alt="Sports-ad montage of sprint, boxing, basketball, and surfing">](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @iam_mian7 | **Source:** [Original](https://x.com/iam_mian7/status/2125519396420432258) | **Published:** 2026-11-25 | **Heat:** 73
+**Author:** @iam_mian7 | **Source:** [Original](https://x.com/iam_mian7/status/2125519396420432258) | **Published:** 2026-11-25 | **Heat:** 72
 
 <details>
 <summary><b>Full prompt (32 lines, click to expand)</b></summary>
@@ -3176,13 +3748,89 @@ premium sports commercial, Nike-style ad, athletic performance, cinematic realis
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A female shinobi duels a giant samurai in a rainy ruined temple
+
+> Hollywood called. AI took over the action scene. 🔥🎬 Seedance 2.5 model Prompt : Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatur…
+
+[<img src="https://media.goodcase.ai/cases/a25655f42516.jpg" width="600" alt="A female shinobi duels a giant samurai in a rainy ruined temple">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-photorealistic-live-action-japanese-supernatura-646ec29d0656?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @aniyaintel | **Source:** [Original](https://x.com/aniyaintel/status/2125432882412061128) | **Published:** 2026-11-25 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (19 lines, click to expand)</b></summary>
+
+```
+Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatural martial arts battle featuring Hollywood-level action choreography, breathtaking cinematography, realistic physics, and spectacular practical-feeling VFX.
+
+OPENING SCENE: A beautiful, fierce Japanese female warrior in her early 20s stands in the middle of an ancient Japanese temple courtyard at night. She has long flowing black hair, intense eyes, and wears a fitted black shinobi combat outfit with layered dark robes, forearm wraps, a waist belt, and traditional black boots. Rain falls heavily as she faces a gigantic masked samurai warrior wearing dark ancient armor and carrying an enormous katana. Both prepare to attack.
+
+SCENE 1 – THE FIRST ATTACK: The masked samurai suddenly charges at incredible speed, swinging his massive katana toward her. She narrowly dodges, sliding beneath the blade as it smashes into the stone ground, sending fragments flying everywhere. She immediately launches a spinning kick toward his helmet, followed by a rapid combination of punches and elbow strikes. The camera follows every movement with dynamic tracking shots and brief cinematic slow motion.
+
+SCENE 2 – SWORD VS SHINOBI: The samurai unleashes a relentless series of powerful sword attacks. She dodges, blocks, and deflects each strike using her short black ninja blade. Sparks explode whenever their weapons collide. They exchange lightning-fast attacks, jumping across broken temple pillars and fighting through clouds of dust and rain. Every strike carries believable weight and physical impact.
+
+SCENE 3 – SUPERNATURAL POWER: The samurai raises his sword, releasing a gigantic wave of dark supernatural energy. She crosses her arms to defend herself, but the impact launches her backward through an ancient wooden structure. She lands on one knee, slowly rises, wipes the rain from her face, and forms precise ninja hand seals. Her eyes become intensely focused as powerful winds surround her.
+
+SCENE 4 – EPIC COUNTERATTACK: She suddenly disappears in a burst of black smoke. Multiple shadow clones emerge from different directions, attacking the samurai simultaneously. He desperately blocks their attacks, spinning his sword in every direction. The real woman appears above him, performing an incredible aerial spinning kick that sends him crashing through a massive stone gate.
+
+FINAL SCENE – THE FINISHING BLOW: As the samurai struggles to stand, she appears directly in front of him with unbelievable speed. She performs a powerful combination of three rapid strikes before delivering a devastating final kick to his chest. A massive shockwave erupts, sending rain, dust, broken stones, and leaves flying outward. The samurai's sword falls from his hand as he collapses onto the wet battlefield.
+
+ENDING SHOT: The female shinobi calmly turns away from her defeated opponent. Her long black hair moves naturally in the wind as she walks through the ruined temple courtyard. The camera slowly pulls backward, revealing the destroyed battlefield beneath the moonlight.
+
+VISUAL STYLE: AAA Hollywood live-action action movie, ultra-photorealistic Japanese dark fantasy, realistic human anatomy, authentic martial arts choreography, physically accurate weapon movements, detailed facial expressions, realistic skin textures, natural hair and clothing physics, cinematic rain simulation, dramatic moonlight, volumetric smoke, explosive debris, realistic sword sparks, dynamic camera tracking, carefully timed slow motion, seamless scene transitions, consistent character identity throughout.
+
+AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only realistic sword clashes, punches, kicks, footsteps, heavy breathing, rain, thunder, debris impacts, and powerful supernatural sound effects.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-photorealistic-live-action-japanese-supernatura-646ec29d0656?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Two Superfast Women Meet in a City Frozen in Time
+
+> She thought she was the only one with this power. Then she saw another girl running at the same speed. ⚡ Made using Seedance 2.5 Prompt 👇 Cinematic ultra-reali…
+
+[<img src="https://media.goodcase.ai/cases/fef7def89e62.jpg" width="600" alt="Two Superfast Women Meet in a City Frozen in Time">](https://goodcase.ai/cases/seedance-2-5-she-thought-she-was-the-only-one-with-this-power-d62b3603e6b7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @ai_anelia | **Source:** [Original](https://x.com/ai_anelia/status/2112960745168392440) | **Published:** 2026-10-21 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (21 lines, click to expand)</b></summary>
+
+```
+She thought she was the only one with this power.
+Then she saw another girl running at the same speed. ⚡
+
+Made using Seedance 2.5
+
+Prompt 👇
+
+Cinematic ultra-realistic sci-fi superpower short film, 16:9, 30 seconds, 24fps, shot like a high-budget streaming drama, bright natural daylight, downtown American-style city with tall glass and stone buildings, palm trees, traffic lights, wide crosswalks and parked cars, shallow depth of field, crisp detail, subtle film grain, natural color grade with warm sunlight and cool shadows.
+Character 1: A young Korean woman in her early 20s, long straight black hair, soft natural makeup, expressive wide eyes, wearing a light-blue open button-up shirt over a fitted white t-shirt, cream trousers and white sneakers. Gentle, curious and a little frightened at the start, slowly turning confident.
+Character 2: A young blonde woman in her mid-20s, wavy shoulder-length hair, calm sharp eyes, wearing a black sweater and blue jeans. Cool, mysterious and fast, with a hint of loneliness behind her eyes.
+Keep both faces, hairstyles and outfits identical in every shot.
+Setting: A busy city intersection that slowly turns completely empty and silent as the story goes on, with wind, dust and loose papers moving through the air.
+0–4s: Wide establishing shot of a sunny downtown street with pedestrians, taxis and cars. The Korean woman stands near a crosswalk. Time seems to slow down; the background blurs into soft motion and her eyes widen in shock as a car speeds straight toward her.
+4–8s: Extreme close-up of her startled face, then she bursts into superhuman speed. Her feet kick up dust and wind, her hair and shirt whip backward, and she weaves between moving cars and people, the city stretching into streaks of motion behind her. Low tracking shot, strong motion blur.
+8–12s: A shockwave of dust rolls across the crosswalk. From the side of the frame, the blonde woman appears running at the same impossible speed. They glance at each other, both stunned. Close-up of the Korean woman whispering: "There's someone else like me?"
+12–18s: They sprint side by side down the wide street, dust clouds exploding behind them, cars frozen in the background like statues. Dynamic side tracking shots, then a low-angle shot as they run past the camera, hair flying, determination on both faces.
+18–22s: The Korean woman launches into a long, graceful leap, gliding through the air above the street, while the blonde woman runs beneath her, hair blowing wildly in the wind. Slow-motion for the leap, cinematic and almost weightless.
+22–26s: Both slow down and come to a stop in the middle of a completely empty street. Papers drift down through the air, the wind fades, the whole city is silent and still around them. Wide shot from behind showing the two small figures in the empty avenue.
+26–30s: Calm close-ups, soft light on their faces. The blonde woman says quietly: "I thought I was the only one." The Korean woman smiles and answers: "So did I." Slow pull-back as they stand together in the empty street, then cut to black.
+Audio: Rushing wind, tire screeches fading into complete silence, a soft heartbeat, light footsteps, a subtle emotional orchestral score building gently, clear natural English dialogue.
+Style: Realistic grounded sci-fi action-drama, smooth physics, natural human movement, emotional performances, non-graphic, no text, no subtitles, no logos, no watermark.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-she-thought-she-was-the-only-one-with-this-power-d62b3603e6b7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A Woman Sips Coffee and Stretches on a Sunlit Balcony
 
 > Romanticizing my morning until my back starts cracking. Seedance 2.5 on @TapNow_AI Prompt SLOW MORNING STRETCH & COFFEE VLOG — 30 SECONDS CHARACTER IDENTITY LOC…
 
 [<img src="https://media.goodcase.ai/cases/b019863bbc2f.jpg" width="600" alt="A Woman Sips Coffee and Stretches on a Sunlit Balcony">](https://goodcase.ai/cases/seedance-2-5-romanticizing-my-morning-until-my-back-starts-cracking-44bd1f0d54be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2111084235742413076) | **Published:** 2026-10-16 | **Heat:** 73
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2111084235742413076) | **Published:** 2026-10-16 | **Heat:** 72
 
 <details>
 <summary><b>Full prompt (77 lines, click to expand)</b></summary>
@@ -3277,7 +3925,7 @@ Keep every movement anatomically accurate and physically natural. Dialogue must 
 
 [<img src="https://media.goodcase.ai/cases/5e41917cd901.jpg" width="600" alt="Flame Ritual Detonates a City in Ruins">](https://goodcase.ai/cases/seedance-pace-continuous-tension-and-escalation-zero-pauses-maximum-buildup-into-cata-4f6c927ebd3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @itxabdullaa | **Source:** [Original](https://x.com/itxabdullaa/status/2103698890516308313) | **Published:** 2026-09-26 | **Heat:** 73
+**Author:** @itxabdullaa | **Source:** [Original](https://x.com/itxabdullaa/status/2103698890516308313) | **Published:** 2026-09-26 | **Heat:** 72
 
 <details>
 <summary><b>Full prompt (61 lines, click to expand)</b></summary>
@@ -3350,62 +3998,27 @@ NO MUSIC. #higgsfield
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-pace-continuous-tension-and-escalation-zero-pauses-maximum-buildup-into-cata-4f6c927ebd3f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Three Children Search for a Mysterious Station Beneath the Snow
+### Infection Terror Aboard a Night Sleeper Train
 
-> A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise. Seedance 2.5 on @SJinn_Agent Prompt A 30-seco…
+> One passenger woke up. Everyone paid the price. 👀 Made using Seedance 2.5 on @wavespeed_ai Prompt : Preserve the exact face, hairstyle, golden-cream dress, tat…
 
-[<img src="https://media.goodcase.ai/cases/79e519115cd2.jpg" width="600" alt="Three Children Search for a Mysterious Station Beneath the Snow">](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/86a341e46f5f.jpg" width="600" alt="Infection Terror Aboard a Night Sleeper Train">](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2099820658880548879) | **Published:** 2026-09-15 | **Heat:** 73
+**Author:** @AIwithSynthia | **Source:** [Original](https://x.com/AIwithSynthia/status/2100803982197502368) | **Published:** 2026-09-18 | **Heat:** 72
 
-**Stability:** 82/100
+**Stability:** 66/100
 
-**Retest:** Grok Imagine · 2026-10-03 · ✅ reproduced (score 81.5) · [output](https://media.goodcase.ai/retests/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (35 lines, click to expand)</b></summary>
+**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 66.1) · [output](https://media.goodcase.ai/retests/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e/video-grok-imagine-20261003-phase1/generated.mp4)
 
 ```
-A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise.
+Preserve the exact face, hairstyle, golden-cream dress, tattoos, necklace, and overall appearance. She lies feverish and restless in the upper bunk of a dark sleeper train, slowly waking as her fingers tremble and dark veins appear. Her eyes turn cloudy white, her expression becomes unnaturally blank, and a dark drop falls onto the passenger below. She suddenly leans over, drops onto the lower bunk, and attacks the sleeping passenger non-graphically. Dark veins spread across him as he convulses, his eyes turn white, and he releases an inhuman scream.
 
-Seedance 2.5 on @SJinn_Agent 
+The infected passenger rushes into the corridor, awakening others and triggering chaos throughout the carriage. Curtains fly open, luggage falls, passengers scramble to escape, and more people become infected. A conductor grabs a fire extinguisher and blasts the approaching infected with white foam, giving survivors time to reach the connecting door. They slam it shut and barricade it with luggage and a fold-down seat as infected hands pound against the glass. Cracks begin spreading while terrified passengers retreat.
 
-Prompt
-
-A 30-second cinematic third-person open-world game trailer in a photorealistic Japanese animated-film aesthetic, blending hand-painted winter fantasy, luminous skies, and modern AAA game presentation.
-
-A snowbound mountain village in late January. Three elementary-school children: a boy in a red knit cap, cream winter jacket, navy snow pants, and blue backpack as the player character; a boy in a green puffer vest and wool scarf; and a girl with a ponytail, lavender coat, pink backpack, and knitted mittens.
-
-Soft blue winter light, sparkling snow crystals, visible breath, drifting powder, warm window glow, distant mountain peaks, frozen streams, and quiet snowfall. Always keep a GTA-style HUD: top-left snowflake icon + green/blue stamina and warmth bars, top-center objective banner in Japanese, top-right date/time (1月27日), bottom-left circular mini-map with player arrow, bottom-right context button prompts (走る / 調べる / のぼる / ライト). Smooth tracking camera behind the player, slight handheld game-feel, 24fps cinematic motion, high-fidelity skin, wool, snow, ice, wood, and foliage.
-
-Sequence:
-
-0–4s: Snow-covered mountain village street between wooden houses, glowing paper windows, stacked firewood, snow-covered roofs, and tall cedar trees. The player boy races downhill on a wooden sled while another child speeds ahead, kicking up powder. The girl waves from the roadside. They pass a small shrine gate half-buried in snow as the camera sweeps toward a vast frozen valley. Objective: 「雪山のてっぺんまで競争！」 Time 10:24.
-
-5–8s: Cut to a frozen waterfall deep in a cedar forest. Massive blue ice columns hang over a crystal-clear pool, with tiny trapped bubbles beneath the surface. The player stands on slippery rocks, peering into the ice. A strange warm glow moves behind the frozen waterfall, and a question-mark prompt appears. Objective: 「凍った滝の秘密を探せ」 Time 14:10. Camera glides close to the ice, briefly dipping beneath the translucent frozen pool as a mysterious shadow passes below.
-
-9–12s: Secret treehouse base built inside an enormous snow-covered cedar overlooking the village and mountain slopes. Inside, a glowing kotatsu, steaming mugs of cocoa, folded blankets, paper snow maps, and small lanterns create a cozy refuge. The player climbs a wooden ladder while the two friends sit around a hand-drawn map. A glowing red “?” marks an impossible railway line leading to a station that does not appear on any village map. Objective: 「秘密基地をあたためよう」 Time 16:32.
-
-13–17s: Blue-hour winter festival in the village square. Snow lanterns line the paths, children carry warm taiyaki, a small yakiimo stall sends smoke into the cold air, and distant taiko drums echo between the mountains. The three children race through the falling snow, then stop at an old wooden sign reading 「この先、存在しない駅」 pointing toward a closed mountain trail. Far above, a faint train whistle sounds through the clouds. Objective: 「存在しない駅への道を探そう」 Time 19:15.
-
-18–23s: Night. Abandoned railway platform hidden in a narrow mountain pass. Rusted rails disappear beneath snowdrifts, a broken sign reads 「立入禁止」, and the moon shines over silent pine trees. The three children approach cautiously. The player switches on a flashlight; its beam cuts through falling snow and mist. At the end of the tracks, a warm amber platform light flickers where no station should be. A distant train bell rings once. Objective: 「夜の線路を追え」 Time 20:08. Quiet, mysterious, and slightly eerie, but wholesome and magical rather than frightening.
-
-24–27s: Dawn at a high mountain overlook. The children stand beside a snow-covered signal tower as golden sunlight breaks across the peaks. The snow suddenly shifts, revealing the roof of an entire buried railway station beneath the mountain. An old station clock begins ticking. A notification appears: 「雪の下の駅を発見！」 Time 05:12. Location: 雪見ヶ峰.
-
-28–30s: Title card over the same sunrise mountain valley, with the newly revealed station glowing beneath the snow:
-
-ぼくらの冬休み
-
-— 雪の下の駅 —
-
-小さな字幕: 冬休みは、まだ終わらない。
-
-Mood: nostalgic Japanese childhood winter, friendship, warmth, discovery, and an impossible railway mystery that never becomes horror. Audio: excited Japanese children’s chatter, sled runners scraping over snow, wind through cedar trees, distant taiko drums, soft train bells, crackling firewood, gentle piano and strings swelling during the buried-station reveal. No violence, no adult characters in focus.
+End with survivors huddled together beneath flashing red emergency lights, protecting two children as the sealed door violently shakes behind them. Cut to an exterior wide shot of the train speeding through the dark countryside, sleeper-car windows flickering with red emergency light and chaotic silhouettes inside. Ultra-realistic cinematic zombie horror, authentic sleeper-train interior, blue night lighting, red emergency lights, realistic characters, handheld camera during chaos, practical effects, atmospheric shadows, tense sound design, no background music, no excessive gore, no subtitles, no watermark, no anime or cartoon style.
 ```
 
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Summer Evening DV Walk Through a Seoul Neighborhood Market
 
@@ -3413,7 +4026,7 @@ Mood: nostalgic Japanese childhood winter, friendship, warmth, discovery, and an
 
 [<img src="https://media.goodcase.ai/cases/db97afc7f01a.jpg" width="600" alt="A Summer Evening DV Walk Through a Seoul Neighborhood Market">](https://goodcase.ai/cases/seedance-real-life-has-never-looked-this-ai-64d1dedc739f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2098373444010443011) | **Published:** 2026-09-11 | **Heat:** 73
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2098373444010443011) | **Published:** 2026-09-11 | **Heat:** 72
 
 **Stability:** 77/100
 
@@ -3578,7 +4191,7 @@ The final result should feel like a genuine forgotten home-video recording from 
 
 [<img src="https://media.goodcase.ai/cases/9084b0f25038.jpg" width="600" alt="Golden Hour Mountain Fashion Film, Low Angle">](https://goodcase.ai/cases/seedance-cinematic-fashion-film-still-low-angle-shot-of-a-beautiful-young-woman-with-wa-fac7693b54a0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @noorlewisx | **Source:** [Original](https://x.com/noorlewisx/status/2096826123330138410) | **Published:** 2026-09-07 | **Heat:** 73
+**Author:** @noorlewisx | **Source:** [Original](https://x.com/noorlewisx/status/2096826123330138410) | **Published:** 2026-09-07 | **Heat:** 72
 
 **Stability:** 78/100
 
@@ -3589,456 +4202,6 @@ Cinematic fashion film still, low-angle shot of a beautiful young woman with wav
 ```
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-cinematic-fashion-film-still-low-angle-shot-of-a-beautiful-young-woman-with-wa-fac7693b54a0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seedance 2.5 Video Continuation Test Beyond Frame One
-
-> Making a video file longer is easy. Creating meaningful new content after the final frame is the difficult part. CapCut
-
-[<img src="https://media.goodcase.ai/cases/5e5021568098.jpg" width="600" alt="Seedance 2.5 Video Continuation Test Beyond Frame One">](https://goodcase.ai/cases/lexers-seedance-ai-7040e9b2e90e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @_lexers | **Source:** [Original](https://x.com/_lexers/status/2089734616890360165) | **Published:** 2026-08-18 | **Heat:** 73
-
-**Stability:** 67/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 66.8) · [output](https://media.goodcase.ai/retests/lexers-seedance-ai-7040e9b2e90e/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (9 lines, click to expand)</b></summary>
-
-```
-Making a video file longer is easy. Creating meaningful new content after the final frame is the difficult part.
-
-CapCut Seedance 2.5 1080p is now live.
-
-Start with AI Image for batch-generated references and AI Video for the core scene. A loop only repeats information, and interpolation only creates frames between existing moments. AI Extend in CapCut PC can generate what happens next—or what should have happened before—with prompt control.
-
-Use AI Edit for a local flaw, Edit Pilot for repeated adjustments, and the multi-track timeline for dialogue, captions, music and export.
-
-#CapCutPC #AIVideoEditor #CapCutSeedance25 #Seedance251080p
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/lexers-seedance-ai-7040e9b2e90e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seedance 2.5 Self vs Self: Sharon Fights Sharon
-
-> Sharon fighting other Sharon Seedance 2.5 on @DomoAI_ prompt Image : SHARON'S REAL FACE — sole source of her features, 1
-
-[<img src="https://media.goodcase.ai/cases/8ca3ebd21bfe.jpg" width="600" alt="Seedance 2.5 Self vs Self: Sharon Fights Sharon">](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2088878042034868640) | **Published:** 2026-08-16 | **Heat:** 73
-
-<details>
-<summary><b>Full prompt (70 lines, click to expand)</b></summary>
-
-```
-Sharon fighting other Sharon 
-
-Seedance 2.5 on @DomoAI_ 
-
-prompt
-
-Image : SHARON'S REAL FACE — sole source of her features, 100% match, zero drift: soft rounded oval face, warm light-beige skin with tiny freckles and beauty marks, GREEN eyes, dense straight feathered brows, small neat nose, full pink lips, small silver drop earring. 
-
-image Image 
-STYLE / PRIORITY
-
-Ultra-photorealistic live-action AAA Hollywood action film, ARRI ALEXA 65, IMAX, Panavision anamorphic, premium restrained semi-CGI VFX. Realistic anatomy, weight, gravity, momentum, and authentic Taekwondo biomechanics. One continuous uninterrupted 10-second combat shot, 16:9.
-
-**CHARACTERS**
-
-Image = FIGHTER. @Image2 = ENEMY. Preserve both references exactly: face, facial anatomy, eyes, hairstyle, physique, proportions, clothing, accessories, silhouette, identity. If references are sketches, use only as design blueprints; render as fully realistic live-action humans. Maintain consistency throughout.
-
-**COMBAT**
-
-Hand-to-hand only, no weapons. Both fighters remain aggressive and reactive. No passive waiting, idle stance, reset, teleportation, or position jumps.
-
-**00:00–00:02 — OPENING EXCHANGE**
-
-Start mid-fight. Image2 attacks: straight punch → hook → low kick. Image parries → slips under hook → checks low kick → immediately counters with fast body kick. Image2 blocks and is pushed backward. Both instantly reposition. Low-angle camera rapidly circles them.
-
-**00:02–00:03 — OPENING**
-
-she attacks again. Image1 narrowly sidesteps, pivots outside the attack angle, and @Image2 turns toward him, briefly exposing the torso. @Image1 explosively accelerates forward. Camera drops toward the feet. Supporting foot plants and hip rotation begins.
-
-**00:03–00:04.5 — CYCLONE 1**
-
-**DOLLYO CHAGI:** natural supporting-foot pivot, hip and torso rotation, kicking leg extends into Image2's torso. Realistic displacement, clothing compression and dust. 0.20s hyper slow motion only at impact, then instantly full speed. Landing immediately feeds the next rotation—NO RESET.
-
-**00:04.5–00:06 — CYCLONE 2**
-
-**TORNADO KICK:** landing momentum converts directly into explosive pivot and airborne rotation. Full-body rotation, kicking leg strikes Image2, driving him sideways. Camera rapidly orbits the airborne Fighter. Natural landing preserves rotational momentum. NO RESET.
-
-**00:06–00:07.5 — CYCLONE 3**
-
-**DWI HURRYEO CHAGI:** immediate continuous rotation. Hips and shoulders rotate together; heel/back of foot follows a clean circular trajectory and connects. Image2 is redirected sideways. 0.20s hyper slow motion at impact, dust/debris briefly suspended, heavy THOOM, then full speed. Rotation continues.
-
-**00:07.5–00:08.5 — CYCLONE 4**
-
-**SPINNING HEEL KICK:** no stance reset. Supporting foot establishes axis, rapid hip/torso rotation, heel travels circularly through Image2's raised guard and connects. Image2 is driven backward. Camera performs a fast 270° orbit. Image1 keeps rotating after impact.
-
-**00:08.5–00:10 — FINAL CYCLONE**
-
-**FINAL TORNADO KICK — STRONGEST IMPACT.** Maximum rotational acceleration, explosive ground push, vertical lift, rapid airborne rotation. Camera drops low then rises with Image Final kick connects with maximum physical force. 0.25s hyper slow motion, extreme close-up showing foot contact, clothing compression, natural facial reaction, dust/debris and camera recoil, then THOOOOOM and immediate full speed. Image2 is violently displaced backward across the arena. Image lands naturally and continues moving forward. No hero pose, no victory pose, no freeze.
-
-**ROTATIONAL MOMENTUM LOCK**
-
-The five techniques must function as ONE connected sequence:
-
-**DOLLYO CHAGI → LAND → TORNADO KICK → LAND → DWI HURRYEO CHAGI → SPINNING HEEL KICK → FINAL TORNADO KICK.**
-
-Never kick → stop → stance → kick. Always kick → momentum → rotation → kick → momentum → rotation → kick.
-
-**PHYSICS / CAMERA**
-
-Every movement is physically traveled through: footwork, pivots, hip rotation, torso rotation, leg acceleration, jump force and rotational momentum. Image2 reacts naturally according to impact direction; no exaggerated ragdoll or floating. Camera constantly chases the fighters using low-angle tracking, ground pursuit, lateral/reverse tracking, fast orbit, whip-pans, snap-reframes, impact jolts, rapid push-ins and low-angle aerial follow. Aggressive movement but each kick remains clearly readable. No excessive motion blur or camera shake.
-
-**ENVIRONMENT / VFX / AUDIO**
-
-Large cinematic outdoor combat arena with realistic ground, dust, small debris and detailed environmental depth; never an empty studio. Restrained photorealistic VFX: dust, debris, air displacement, natural motion streaks only. No aura, energy, glow or magic. No music. Realistic footsteps, shoe friction, punches, kicks, cloth movement, air whooshes, dust, body impacts and heavy final THOOM.
-
-**NEGATIVE**
-
-Teleportation, clones, duplicates, extra/missing limbs, malformed anatomy, broken joints, rubber/stretching limbs, disconnected body parts, impossible spine rotation, floating, weightless movement, random position jumps, kick-stop-kick, attack-wait-attack, idle pose, static/locked/gameplay camera, excessive shake, excessive motion blur, prolonged slow motion, unreadable action, looping animation, repeated identical kicks, giant aura, energy beams, magical powers, glowing body, cartoon, cel shading, videogame graphics, gore, blood, subtitles, text, logo, watermark, freeze frame, hero pose, victory pose, fade-out.
-
-**HIGHEST PRIORITY:** Hand-to-hand Taekwondo combat. Image = Fighter, Image2 = Enemy. Continuous realistic biomechanics. DOLLYO CHAGI → TORNADO KICK → DWI HURRYEO CHAGI → SPINNING HEEL KICK → FINAL TORNADO KICK, with zero idle, zero reset, zero teleportation, continuous rotational momentum, realistic enemy reactions, constantly moving camera, micro slow-motion only on decisive impacts, strongest final impact, and no hero pose.16:9.16:9.16:9.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Santa opens a golden perfume and flies over a snowy night city
-
-> Santa's got a magical Christmas surprise 🎅✨ Watch the festive magic come alive with Seedance 2.5 on @WizstarAI Pure Christmas wonder 🎄 #WizstarChristmas #Wizs…
-
-[<img src="https://media.goodcase.ai/cases/5f6125f159eb.jpg" width="600" alt="Santa opens a golden perfume and flies over a snowy night city">](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2130312395847238038) | **Published:** 2026-12-08 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (29 lines, click to expand)</b></summary>
-
-```
-Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
-
-IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
-
-SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
-
-PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
-
-SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
-
-SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
-
-SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
-
-SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
-
-SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
-
-END CARD:
-AURORA ETERNAL CHRISTMAS
-ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
-
-VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
-
-AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
-
-STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
-
-Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A modest mother hugs her family while a glamorous woman sits alone
-
-> Made with seedance 2.5 Prompt 👇 Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16…
-
-[<img src="https://media.goodcase.ai/cases/fa636f5e6d5d.jpg" width="600" alt="A modest mother hugs her family while a glamorous woman sits alone">](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2130125401888547178) | **Published:** 2026-12-08 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (27 lines, click to expand)</b></summary>
-
-```
-Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.
-
-Scene 1 – The Shopping Mall:
-Two women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.
-
-Scene 2 – The Humble Mother's Happiness:
-Show a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.
-
-Scene 3 – The Elegant Woman:
-Show the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.
-
-Scene 4 – A Loving Family Reunion:
-The modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.
-
-Scene 5 – A Lonely Return Home:
-Cut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.
-
-Scene 6 – The Emotional Ending:
-She slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.
-
-Visual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.
-
-Camera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.
-
-Audio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.
-
-Quality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-emotional-cinematic-3d-animated-short-film-in-a-high-quali-f1d718f3a1f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A fighter in blue battles a giant in an underground salt ring
-
-> She threw the one fight she could have won. Nobody in that mine noticed what was missing until it was too late. Created by Seedance 2.5 on @Wivyai Keep your eye…
-
-[<img src="https://media.goodcase.ai/cases/c006da0de07f.jpg" width="600" alt="A fighter in blue battles a giant in an underground salt ring">](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Mavern_0x | **Source:** [Original](https://x.com/Mavern_0x/status/2126034759981699475) | **Published:** 2026-11-26 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (53 lines, click to expand)</b></summary>
-
-```
-FORMAT: 30 seconds, 9:16 vertical 1080x1920, photorealistic live-action underground fight heist thriller, one generation with sound.
-Exactly 8 shots with hard cuts only between them. Each shot is one continuous take: every action starts and finishes inside its own shot, never cut in the middle of an action, no extra shots. No title card, no black screen; the video ends on a picture.
-
-CINEMATIC QUALITY (mandatory, applies to every shot of this video):
-Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with sharp focus on the subject and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or texture shimmer.
-
-REFERENCE:
-Image 1 - Rin: use only for her face, hair, body and outfit, identical in every shot. Do not copy the photo's pose, framing or background. No other references: every other person and object is described in text and stays consistent.
-
-REALISM & MOTION:
-Real weight. The Bull is about 140 kg, slow to start and stop, each step sinks into the salt; belly and beard shake on impacts. Rin is light and quick but cannot move him with a normal punch. Weight transfer through hips and feet: knees bend before a lift, torso leans before a push, feet re-plant for balance. Micro-movements: breathing in chest and shoulders, blinking, working jaw muscles. Rin's ponytail and Sora's bob and dress hem swing and settle. Coarse white salt crunches, sticks as dry matte dust to skin, rises in a low cloud on body impacts and falls back within a second, never hanging or glowing. Thick hemp ropes bend under load, creak and spring back with a short damped wobble. The rusty chain is heavy: swings slowly, drops straight, clinks. Hands always have five fingers and clear grips. One action at a time: each action finishes before the next begins.
-
-CHARACTERS:
-RIN (Image 1): 18-year-old adult Japanese woman, clearly adult. Black straight hair in a high messy ponytail, expressive dark eyes, full lips, natural skin with pores, dry matte white salt dust on skin. Athletic curvy build. Deep cobalt-blue short sports top with thick straps and matching biker shorts, the only saturated color in the video. Barefoot, grey cloth wraps on both hands. Calm, cocky, smiles when hurt. No blood before SHOT 4, then one thin line on her lower lip only.
-SORA: 18-year-old adult Japanese woman, clearly different from Rin: short chestnut bob (never a ponytail, never black hair), light freckles, slimmer and shorter, plain grey knee-length linen dress with side slit, tight brown leather belt, rough brown boots.
-THE BULL: huge bald miner, about 2 m tall, twice Rin's width, thick dark beard, bare torso in salt dust, dark worn work trousers, suspenders, heavy work boots.
-THE BOOKMAKER: thin man about 50, grey vest over white shirt, pencil behind his ear, at the front-right corner of the ring, back to the betting table.
-THE CROWD: about 30 miners in dark dusty work clothes, half-circle behind the ropes, crumpled money in fists, all bet on the Bull, roaring and stamping.
-
-ENVIRONMENT:
-One underground salt mine chamber: rough white salt walls, wooden support beams, coarse salt floor. Square ring of thick hemp ropes on four wooden posts in the lower-center of the frame; ropes never break or vanish. Fixed scene map, camera always on the crowd's side, 180-degree rule: Rin always on the LEFT of the ring, the Bull on the RIGHT. Betting table against the far left back wall behind the crowd, 8 m from the ring, under its own dim lamp, paper slips on it, with the CASH BOX: small low iron box the size of a shoebox, chipped dark green paint, brass handle on top, not a chest or safe, chained to the table leg by a heavy rusty chain until SHOT 5. A short miner's PICKAXE with wooden handle leans against the table in SHOTS 1-4. Tunnel opening further left and deeper, 4 m from the table, black arch with one small lamp above. All escape movement goes right to left toward the tunnel. The bookmaker must turn his head over his left shoulder to see the table. Light: warm kerosene lamps over the ring from above, dim warm lamps over the table and the tunnel, muted contrast, deep shadows, nothing glows.
-She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots. Exception: in SHOT 3 she only glances over her shoulder and looks straight back at the Bull.
-
-SHOTS (inside each shot actions are listed in order; there are no cuts inside a shot):
-SHOT 1, 0-4s, THE HOOK: Rin lies flat on her stomach in the salt, center-left foreground about 1.5 m from the lens, right cheek in the salt, face toward camera, eyes open, ponytail spread over the salt, no blood. The Bull, seen from the waist down on the right, has his boot planted between her shoulder blades. Crowd blurred, money raised. Deep far left under the table lamp, Sora crouches by the table, a small grey figure. First, Rin breathes heavily, salt grains tremble at her lips on each exhale. Then the Bull shifts weight onto the boot, her shoulders sink into the salt, she exhales sharply. Then, never looking up at him, her eyes stay on the far table and her lips slowly rise into a calm, amused, cocky closed-mouth smile. The boot stays on her.
-SHOT 2, 4-8s, THE PRESSURE: wide shot, whole ring, crowd half-circle, bookmaker at the front-right corner smirking. Deep left, Sora tugs the green box with both hands; it does not move. First, the Bull lifts his boot off her back. Then he bends, grabs her by both shoulders and yanks her up onto her feet in one heavy pull, her feet scraping salt. Then he shoves her left with both palms; she stumbles back, her back hits the left ropes, they bend outward and spring back. She drops onto both knees by the left ropes, chest heaving. Finally the Bull steps back right, 3 m away, and raises both arms to the crowd.
-SHOT 3, 8-12s, SHE SWITCHES ON: medium shot, Rin kneeling on the left in three-quarter view, the Bull at the right edge of frame. Behind her, closer and larger than before, the betting table: Sora clearly visible from the waist up. First, Rin glances over her left shoulder at the table; focus racks with a lag to Sora, who worriedly lifts the rusty chain with both hands and shows it, the box chained to the table leg. Focus racks back to Rin; she exhales through her nose and wipes salt from her lips with the back of her wrapped right hand. Then she stands, plants her feet, raises her fists to her face, eyes back on the Bull, and with a cocky half-smile says her line. The Bull raises his eyebrows, lowers his arms and turns to her.
-SHOT 4, 12-16s, ESCALATION: medium side shot, both full body, crowd behind, Sora small and blurred at the far-left table. First, the Bull takes two heavy steps right to left toward her. Rin drives a right fist into his stomach; it lands, he only sways slightly. Then he wraps both arms around her in a clinch, bends his knees and lifts her to his chest height, her feet off the ground. Then he throws her down on her back onto the salt in front of him; a low salt cloud rises, her head jerks back. She lies on her back, head to the left, breathing through her mouth; a thin line of blood appears on her lower lip where she bit it. The crowd roars, the bookmaker shouts at the ring.
-SHOT 5, 16-20s, THE TURN AND THE DANGER: medium shot at the table, Sora large in the foreground on the left holding the pickaxe with both hands, the green box in front of her, the chain around the table leg. Soft background right: the ring, the backs of the crowd, the bookmaker's silhouette at the ropes. Nobody turns. First, Sora strikes the chain only as the crowd roars, two strikes on the beat. On the second strike one rusty link snaps and the chain drops to the floor. Then she drops the pickaxe, grabs the box by its brass handle with both hands and presses it to her chest. Then focus shifts: the bookmaker starts turning his head over his left shoulder toward the table. Sora freezes and looks toward the ring.
-SHOT 6, 20-25s, THE MAIN MOMENT: wide side shot, Rin on her back in the left half of the ring 1.5 m from the left ropes, the Bull standing on the right, the bookmaker at the front-right corner with head half-turned, the table blurred deep left. First, Rin rises onto one knee facing the Bull and shouts at him; furious, the Bull charges right to left, three heavy steps, arms forward, full weight; the sound drops to near silence, only her breathing. SLOW MOTION STARTS: at the last moment Rin drops low and moves left out of his line; both hands grab his right leg just below the knee and pull it forward in the direction of his own run. He loses footing, his own momentum carries him on; his chest hits the top left rope, it bends almost to the floor, he tips over it and falls out of the ring face first, landing on chest and shoulder; a salt cloud rises, the ropes spring back. SLOW MOTION ENDS on the landing. At real speed, Rin sits back by the left ropes, ponytail swinging. The crowd explodes; the bookmaker snaps his head back to the ring, mouth open.
-SHOT 7, 25-28s, THE SURRENDER: medium shot, Rin sitting in the ring on the left, focus on her. Just outside the left ropes, 1 m away, the Bull slowly gets up facing her. Behind Rin, larger and clear in the upper-left depth, the tunnel opening under its lamp: Sora, the green box in her arms, stops in the arch, looks back at Rin and nods. First, Rin sees the nod; Sora steps into the darkness and is gone. Then Rin smiles, slowly lies on her back and slaps the salt three times with her open palm: she surrenders. Finally the Bull, confused, raises his arms and two miners lift him onto their shoulders.
-SHOT 8, 28-30s, THE ENDING: medium shot at the betting table, empty except the snapped rusty chain and paper slips, pickaxe on the floor; the dark tunnel arch behind it is empty. First, the bookmaker walks in, lifts the broken chain and freezes. Then focus shifts to the right background: the Bull on the miners' shoulders slowly stops smiling and turns his head to stare straight into the camera. Final frame: the bookmaker with the chain, the empty tunnel, the Bull's stare.
-
-SLOW MOTION:
-Only once, in SHOT 6, only on the leg pull and the fall, about 25 percent speed, smooth short ramps in and out. True high-frame-rate look: crisp salt grains, trouser fabric stretching, rope fibers compressing, Rin's fingers tightening, his face distorting. Sound muffled and pitched down; real speed and sound return together on the landing.
-
-CAMERA:
-Handheld at eye level, slight sway, slight focus lag, wide and medium shots, everyone in the action inside the vertical frame; fighters in the lower and middle frame, table and tunnel visible in the upper-left depth. SHOT 1 almost at floor level at her face height, medium close-up. SHOT 4 small jolt on impact. SHOT 6 whole trajectory visible from start to finish. No orbiting, no 360, no FPV, no drone, no chaotic shake.
-
-AUDIO, VOICE & MUSIC:
-Layered sound with stone-chamber reverb, exact sync: salt crunch, breathing, cloth, rope creak, chain clink, steel on iron, crowd murmur and roar, distant drips in the tunnel.
-Rin, SHOT 3: "Not yet, big guy." low, cocky, slightly breathless, natural human voice, precise lip sync. SHOT 6: one short wordless shout. SHOT 8: two girls' breathy laughter echoing from inside the dark tunnel, off-screen.
-Music: industrial blues, 84 BPM; crowd stamping and pickaxe strikes as the drum, slide guitar, low bass drum, sub-bass impacts; Rin's motif is a 4-note cocky harmonica phrase, down then up. SHOT 1: no music, one low drone. SHOT 2: stamping at 84 BPM, first pulse. SHOT 3: harmonica enters quietly; on "guy" a heavy bass-drum hit and slide guitar enter. SHOT 4: build, the body hitting salt on the strongest hit so far. SHOT 5: pickaxe strikes hidden in the roar on the beat, chain snaps on an accent, riser begins. SHOT 6: near silence about one second, then the Bull hitting salt and a deep sub-bass impact as one hit, the loudest moment. SHOT 7: impact tail and echo, roar returns, music fades, three dry palm slaps. SHOT 8: no music, laughter from the tunnel, chain clink, then the harmonica once (one light note) and a low uneasy tone on the Bull's stare, ending on the last frame.
-Music cuts land on the shot changes and hits land exactly on the key events. Music ducks under every line of dialogue. No generic stock trailer music, no constant wall of sound, no music under the hook, no lyrics, no vocals.
-
-CONTINUITY:
-Salt dust on Rin's skin throughout; blood only on her lip from SHOT 4. Ponytail messier after SHOT 6. Sora: at the table in SHOTS 1-6, in the tunnel arch in SHOT 7, gone in SHOT 8. Box on the table until SHOT 5, then with Sora. Chain intact until SHOT 5, snapped on the table in SHOT 8. Pickaxe on the floor after SHOT 5. Bookmaker at the front-right corner until SHOT 8. Ropes always intact.
-
-ANTI-AI:
-No motion smoothing, no frame interpolation, no beauty filter, no retouching, no waxy, glossy or plastic skin, no airbrushed surfaces, no sharpening halos, no smeared or melting detail in fast motion, no floaty movement, no morphing faces or objects, no oversaturation, no fake glow or bloom, no game or CGI render look, no low resolution or compression blur. Slow motion must look like true high-frame-rate camera capture, never interpolated frames.
-
-NEGATIVE CONSTRAINTS:
-No cartoon look, no extra limbs or fingers, no stiff or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no synthetic TTS voices, no audio desync, no on-screen text or subtitles. Rin never flips, jumps, kicks high or throws the Bull over her head; she only pulls his leg. The Bull never flies through the air from a punch. Sora never crosses the ring, never fights, never becomes a copy of Rin. Rin keeps her black ponytail, cobalt outfit, bare feet. The box stays small and green. No duplicate people, sparks, lens flares or neon, no watermark, no black screen at the end.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-exactly-8-shots-with-hard-cuts-only-between-them-2e38d3fab7be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A female shinobi duels a giant samurai in a rainy ruined temple
-
-> Hollywood called. AI took over the action scene. 🔥🎬 Seedance 2.5 model Prompt : Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatur…
-
-[<img src="https://media.goodcase.ai/cases/a25655f42516.jpg" width="600" alt="A female shinobi duels a giant samurai in a rainy ruined temple">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-photorealistic-live-action-japanese-supernatura-646ec29d0656?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @aniyaintel | **Source:** [Original](https://x.com/aniyaintel/status/2125432882412061128) | **Published:** 2026-11-25 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (19 lines, click to expand)</b></summary>
-
-```
-Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatural martial arts battle featuring Hollywood-level action choreography, breathtaking cinematography, realistic physics, and spectacular practical-feeling VFX.
-
-OPENING SCENE: A beautiful, fierce Japanese female warrior in her early 20s stands in the middle of an ancient Japanese temple courtyard at night. She has long flowing black hair, intense eyes, and wears a fitted black shinobi combat outfit with layered dark robes, forearm wraps, a waist belt, and traditional black boots. Rain falls heavily as she faces a gigantic masked samurai warrior wearing dark ancient armor and carrying an enormous katana. Both prepare to attack.
-
-SCENE 1 – THE FIRST ATTACK: The masked samurai suddenly charges at incredible speed, swinging his massive katana toward her. She narrowly dodges, sliding beneath the blade as it smashes into the stone ground, sending fragments flying everywhere. She immediately launches a spinning kick toward his helmet, followed by a rapid combination of punches and elbow strikes. The camera follows every movement with dynamic tracking shots and brief cinematic slow motion.
-
-SCENE 2 – SWORD VS SHINOBI: The samurai unleashes a relentless series of powerful sword attacks. She dodges, blocks, and deflects each strike using her short black ninja blade. Sparks explode whenever their weapons collide. They exchange lightning-fast attacks, jumping across broken temple pillars and fighting through clouds of dust and rain. Every strike carries believable weight and physical impact.
-
-SCENE 3 – SUPERNATURAL POWER: The samurai raises his sword, releasing a gigantic wave of dark supernatural energy. She crosses her arms to defend herself, but the impact launches her backward through an ancient wooden structure. She lands on one knee, slowly rises, wipes the rain from her face, and forms precise ninja hand seals. Her eyes become intensely focused as powerful winds surround her.
-
-SCENE 4 – EPIC COUNTERATTACK: She suddenly disappears in a burst of black smoke. Multiple shadow clones emerge from different directions, attacking the samurai simultaneously. He desperately blocks their attacks, spinning his sword in every direction. The real woman appears above him, performing an incredible aerial spinning kick that sends him crashing through a massive stone gate.
-
-FINAL SCENE – THE FINISHING BLOW: As the samurai struggles to stand, she appears directly in front of him with unbelievable speed. She performs a powerful combination of three rapid strikes before delivering a devastating final kick to his chest. A massive shockwave erupts, sending rain, dust, broken stones, and leaves flying outward. The samurai's sword falls from his hand as he collapses onto the wet battlefield.
-
-ENDING SHOT: The female shinobi calmly turns away from her defeated opponent. Her long black hair moves naturally in the wind as she walks through the ruined temple courtyard. The camera slowly pulls backward, revealing the destroyed battlefield beneath the moonlight.
-
-VISUAL STYLE: AAA Hollywood live-action action movie, ultra-photorealistic Japanese dark fantasy, realistic human anatomy, authentic martial arts choreography, physically accurate weapon movements, detailed facial expressions, realistic skin textures, natural hair and clothing physics, cinematic rain simulation, dramatic moonlight, volumetric smoke, explosive debris, realistic sword sparks, dynamic camera tracking, carefully timed slow motion, seamless scene transitions, consistent character identity throughout.
-
-AUDIO: No background music, narration, subtitles, or unnecessary dialogue. Only realistic sword clashes, punches, kicks, footsteps, heavy breathing, rain, thunder, debris impacts, and powerful supernatural sound effects.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-photorealistic-live-action-japanese-supernatura-646ec29d0656?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Pink-haired schoolgirl and the shadow guardian behind her
-
-> My guardian is always behind me. Seedance 2.5 on @dreamina_ai prompt Create an extremely intense, photorealistic 30-second Korean supernatural action short film…
-
-[<img src="https://media.goodcase.ai/cases/559983354a4e.jpg" width="600" alt="Pink-haired schoolgirl and the shadow guardian behind her">](https://goodcase.ai/cases/seedance-2-5-my-guardian-is-always-behind-me-8c9ae83e0ba4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2117969622658117900) | **Published:** 2026-11-04 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (21 lines, click to expand)</b></summary>
-
-```
-My guardian is always behind me.
-
-Seedance 2.5 on @dreamina_ai 
-
-prompt
-
-Create an extremely intense, photorealistic 30-second Korean supernatural action short film titled "THE SHADOW EMPRESS." The film must feature a terrifying opening within the first second, escalating supernatural horror, explosive shadow-based combat, powerful slow-motion moments, aggressive cinematic camera movements, and an unforgettable final twist. 
-
-The entire sequence takes place inside the same abandoned-looking Korean high school corridor at dusk. Maintain strict character identity, location continuity, lighting consistency, and physically believable supernatural VFX. CHARACTER CONSISTENCY THE HEROINE: 
-
-A beautiful 19-year-old Korean schoolgirl
-pink hair pink dress
-Her personality is quiet, fearless, mysterious, and unnaturally calm. Her eyes transform into brilliant icy electric-pink glowing irises when her powers activate. THE SHADOW GUARDIAN:
-
-hf_20261104_125552_30d014a7-83ec-40fe-9efa-57c34aa71c35
-A terrifying 10-foot-tall humanoid entity formed entirely from dense, liquid-black supernatural shadows. Its body is muscular, fluid, and constantly shifting, with elongated arms, enormous claw-like hands, jagged shoulders, smoke-like tendrils, and two piercing electric-pink eyes. It has no visible human skin or clothing. THE ENEMY:
-
-hf_20261104_125518_1bb32dfe-4b58-4e84-baf6-78164955aca4
-A grotesque 8-foot-tall shadow monster with an unnaturally elongated body, twisted limbs, razor-like claws, a distorted featureless face, and glowing crimson eyes. Its movements are violently fast, animalistic, and unpredictable. Keep the guardian and enemy visually distinct throughout. The guardian has blue eyes and controlled liquid-black movements. The enemy has crimson eyes and chaotic, aggressive movements. ENVIRONMENT An empty Korean high school corridor with pale green walls, classroom doors, Korean classroom signs, fluorescent ceiling lights, large windows, polished tile floors, and scattered school papers. Cold blue dusk light enters through the windows. Fluorescent lights flicker violently during supernatural events. All action takes place in the same corridor. No sudden location changes. SHOT-BY-SHOT ACTION SEQUENCE SHOT 1 — 0:00–0:03 | THE IMPOSSIBLE SHADOW — EXTREME HOOK Camera: Ground-level tracking → violent whip-pan → extreme close-up Open immediately with an extremely unsettling low-angle close-up of the heroine's black shadow stretching across the polished school corridor floor. Within the first 0.5 seconds, her shadow suddenly turns its head 180 degrees, even though the real girl remains completely motionless. The shadow's head snaps toward the camera, and two brilliant electric-pink eyes open inside its darkness. A terrifying bass impact shakes the soundtrack. The heroine freezes mid-step. Her shadow violently detaches from her feet and begins crawling backward across the floor at impossible speed. The camera whips upward to her shocked face. A deep, distorted whisper echoes through the corridor: "Behind you." SHOT 2 — 0:03–0:06 | SOMETHING BREAKS THROUGH Camera: Fast dolly-in → handheld tracking → Dutch angle A classroom door at the far end of the corridor suddenly explodes outward, sending wooden fragments and dust across the floor. A gigantic black creature
-hf_20261104_125518_1bb32dfe-4b58-4e84-baf6-78164955aca4
-crawls through the doorway on all fours, its twisted limbs striking the tiles with violent force. Its crimson eyes ignite. The creature instantly charges toward the heroine at terrifying speed, claws scraping the walls and producing showers of sparks. The camera races backward directly in front of the monster as it accelerates. Ceiling lights burst one after another behind it. The heroine turns slowly toward the approaching creature. SHOT 3 — 0:06–0:09 | THE SHADOW EMPRESS AWAKENS Camera: Extreme eye close-up → low-angle orbit → rapid pullback Extreme macro close-up of the heroine's eyes. Her pupils contract. BOOM. Both irises ignite with blinding electric-pink supernatural energy. Intricate rotating pink sigils appear inside her pupils. Black veins of shadow energy spread across the floor beneath her shoes. Her ponytail and blazer begin floating in an invisible supernatural wind. She slowly raises one hand. The entire corridor darkens as every shadow stretches unnaturally toward her. A massive black silhouette begins rising directly behind her. SHOT 4 — 0:09–0:12 | THE GUARDIAN ERUPTS Camera: Low-angle wide shot → explosive upward tilt → 360° orbit A gigantic 10-foot-tall shadow guardian erupts violently from the floor behind the heroine. Liquid-black tendrils explode outward in every direction. The guardian's enormous shoulders form from swirling darkness. Its elongated arms unfold with terrifying force. Two brilliant electric-pink eyes ignite inside its featureless head. The floor ripples like black water. The monster leaps toward the heroine. The guardian intercepts it with a devastating open-palm strike, sending the creature crashing backward through a row of lockers. Metal doors buckle and debris explodes into the corridor. The heroine remains completely motionless. SHOT 5 — 0:12–0:16 | BRUTAL SUPERNATURAL COMBAT Camera: High-speed tracking → whip-pans → 120 FPS slow-motion effect The enemy instantly recovers and launches a furious counterattack. The shadow guardian and monster collide in an incredibly fast, aggressive supernatural battle. The monster slashes with both claws. The guardian blocks with its massive forearms, producing explosive blue-black energy impacts. Four enormous shadow tendrils erupt from the guardian's back, striking from different directions. The creature dodges one attack, climbs sideways across the corridor wall, and launches itself toward the guardian's head. The guardian catches its arm and violently hurls it across the corridor. Use rapid cuts between wide combat shots, close-ups of claws colliding, and dramatic slow-motion impact frames. Each collision sends rippling black energy across the walls and floor. The heroine walks slowly forward through the destruction, her expression cold and emotionless. SHOT 6 — 0:16–0:20 | THE MONSTER ALMOST REACHES HER Camera: Monster POV → extreme slow-motion → dramatic side-angle The enemy suddenly splits into three shadow afterimages and slips past the guardian. The real creature launches itself directly toward the heroine's face, claws extended. EXTREME SLOW MOTION. Its razor-sharp claws approach within inches of her eyes. Her loose hair strands float backward. She does not blink. At the last possible instant, an enormous liquid-black hand erupts from the floor and catches the creature by its throat, suspending it directly in front of her. The guardian's electric-pink eyes flare brighter. Time returns to normal. A violent shockwave shatters the nearby classroom windows. SHOT 7 — 0:20–0:24 | THE EMPRESS UNLEASHES HER TRUE POWER Camera: Extreme facial close-up → overhead spiral → wide cinematic reveal The heroine slowly tilts her head. Her glowing eyes become almost completely white-pink. She raises two fingers. Every shadow in the entire corridor suddenly comes alive. Dozens of gigantic black tendrils erupt from the walls, ceiling, lockers, and floor. They wrap around the monster's arms, legs, and torso, immobilizing it in midair. The guardian rises behind her, expanding into an enormous terrifying silhouette that fills the corridor. A massive rotating black portal opens beneath the suspended creature, its edges illuminated by violent electric-pink energy. The monster struggles furiously as the portal pulls it downward. SHOT 8 — 0:24–0:27 | DISAPPEAR — THE FINAL STRIKE Camera: Extreme close-up → violent overhead plunge → explosive wide shot Cut to an extreme close-up of the heroine's face. She looks directly at the monster and whispers in Korean: "사라져." (Disappear.) Instantly, the guardian releases an earth-shaking supernatural roar. Its gigantic hand slams the restrained monster directly into the swirling black portal. A colossal circular wave of black-and-pink energy erupts across the corridor. The ceiling lights explode in sequence. The portal violently collapses into a tiny black point and disappears. SUDDEN COMPLETE SILENCE. All supernatural energy vanishes. SHOT 9 — 0:27–0:30 | THE TERRIFYING FINAL TWIST Camera: Slow push-in → ground-level shadow close-up → final eye close-up The heroine stands alone in the damaged corridor. Her glowing eyes gradually return to normal. She adjusts her school backpack and calmly begins walking away. The camera tilts down toward the floor. Her shadow follows her normally for one second. Then suddenly— THE SHADOW STOPS WALKING. It slowly turns its head toward the camera, revealing two glowing electric-pink eyes. The shadow raises one enormous clawed hand and gives a disturbingly gentle wave. Cut to the heroine's face. A tiny, knowing smile appears. HARD CUT TO BLACK. A final deep supernatural heartbeat echoes. CINEMATIC VFX AND ACTION REQUIREMENTS Intensity: Maintain escalating danger and supernatural action throughout all 30 seconds, with no prolonged static shots. Shadow effects: Dense liquid-black shadows with realistic fluid movement, volumetric smoke, tendrils, and physically integrated lighting. Eye effects: Brilliant icy-pink glowing irises with intricate circular supernatural patterns and realistic light spill on the heroine's skin. Combat: Fast, aggressive, clearly readable choreography with powerful impacts, believable weight, destructive environmental interaction, and brief slow-motion emphasis. Guardian movement: Extremely fast, heavy, protective, and controlled. Its movements must feel significantly more powerful than the enemy's. Camera: Rapid dolly movements, dramatic low angles, whip-pans, dynamic tracking, 360-degree orbits, extreme close-ups, and speed ramps. Lighting: Cold cinematic blue tones, deep black shadows, flickering fluorescent lights, strong contrast, and realistic reflections on the polished floor. Slow motion: Use selectively for the monster's near-contact attack, the guardian's interception, and the final portal strike. Return immediately to high-speed action. Continuity: The heroine's appearance, guardian design, enemy design, and corridor layout must remain identical throughout. AUDIO AND MUSIC DESIGN Use an intense cinematic Korean dark-fantasy action score with deep orchestral percussion, aggressive distorted bass, ominous strings, supernatural whisper textures, and powerful impact sounds. Music progression: 0–3s: Immediate terrifying bass hit, reversed whisper, sharp supernatural sting. 3–9s: Rapid heartbeat percussion, rising tension, electrical crackling. 9–16s: Explosive orchestral drums, aggressive low brass, heavy combat impacts. 16–24s: Faster percussion, distorted bass pulses, supernatural roars, intense rising strings. 24–27s: Massive orchestral impact synchronized with the portal strike. 27–30s: Sudden silence, faint unsettling whisper, one final deep heartbeat. Use realistic Korean dialogue, accurate lip synchronization, immersive spatial sound, and no narration. STRICT NEGATIVE PROMPT No cartoon, no anime, no stylized CGI, no plastic-looking skin, no comedic combat, no weak impacts, no slow repetitive attacks, no static camera throughout, no inconsistent guardian size, no changing school uniforms, no changing hairstyles, no changing faces, no extra limbs on the heroine, no duplicated characters, no random students, no daylight exterior, no unrelated locations, no guns, no swords, no fire magic, no purple energy, no oversized text, no subtitles, no watermark, no excessive gore, no broken anatomy, no distorted hands, no floating objects without supernatural cause. FINAL OUTPUT: A coherent, terrifying, extremely intense 30-second Korean supernatural action film featuring an unforgettable moving-shadow opening, explosive guardian manifestation, relentless shadow-monster combat, a near-death slow-motion interception, a devastating dimensional-portal finishing move, and a chilling final shadow-wave twist. Most important direction: The heroine must remain unnaturally calm while her shadow guardian fights with overwhelming ferocity. The contrast between her peaceful expression and the violent supernatural destruction is the film's defining visual identity. #dreamina #dreaminacreators
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-my-guardian-is-always-behind-me-8c9ae83e0ba4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Two Superfast Women Meet in a City Frozen in Time
-
-> She thought she was the only one with this power. Then she saw another girl running at the same speed. ⚡ Made using Seedance 2.5 Prompt 👇 Cinematic ultra-reali…
-
-[<img src="https://media.goodcase.ai/cases/fef7def89e62.jpg" width="600" alt="Two Superfast Women Meet in a City Frozen in Time">](https://goodcase.ai/cases/seedance-2-5-she-thought-she-was-the-only-one-with-this-power-d62b3603e6b7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @ai_anelia | **Source:** [Original](https://x.com/ai_anelia/status/2112960745168392440) | **Published:** 2026-10-21 | **Heat:** 72
-
-<details>
-<summary><b>Full prompt (21 lines, click to expand)</b></summary>
-
-```
-She thought she was the only one with this power.
-Then she saw another girl running at the same speed. ⚡
-
-Made using Seedance 2.5
-
-Prompt 👇
-
-Cinematic ultra-realistic sci-fi superpower short film, 16:9, 30 seconds, 24fps, shot like a high-budget streaming drama, bright natural daylight, downtown American-style city with tall glass and stone buildings, palm trees, traffic lights, wide crosswalks and parked cars, shallow depth of field, crisp detail, subtle film grain, natural color grade with warm sunlight and cool shadows.
-Character 1: A young Korean woman in her early 20s, long straight black hair, soft natural makeup, expressive wide eyes, wearing a light-blue open button-up shirt over a fitted white t-shirt, cream trousers and white sneakers. Gentle, curious and a little frightened at the start, slowly turning confident.
-Character 2: A young blonde woman in her mid-20s, wavy shoulder-length hair, calm sharp eyes, wearing a black sweater and blue jeans. Cool, mysterious and fast, with a hint of loneliness behind her eyes.
-Keep both faces, hairstyles and outfits identical in every shot.
-Setting: A busy city intersection that slowly turns completely empty and silent as the story goes on, with wind, dust and loose papers moving through the air.
-0–4s: Wide establishing shot of a sunny downtown street with pedestrians, taxis and cars. The Korean woman stands near a crosswalk. Time seems to slow down; the background blurs into soft motion and her eyes widen in shock as a car speeds straight toward her.
-4–8s: Extreme close-up of her startled face, then she bursts into superhuman speed. Her feet kick up dust and wind, her hair and shirt whip backward, and she weaves between moving cars and people, the city stretching into streaks of motion behind her. Low tracking shot, strong motion blur.
-8–12s: A shockwave of dust rolls across the crosswalk. From the side of the frame, the blonde woman appears running at the same impossible speed. They glance at each other, both stunned. Close-up of the Korean woman whispering: "There's someone else like me?"
-12–18s: They sprint side by side down the wide street, dust clouds exploding behind them, cars frozen in the background like statues. Dynamic side tracking shots, then a low-angle shot as they run past the camera, hair flying, determination on both faces.
-18–22s: The Korean woman launches into a long, graceful leap, gliding through the air above the street, while the blonde woman runs beneath her, hair blowing wildly in the wind. Slow-motion for the leap, cinematic and almost weightless.
-22–26s: Both slow down and come to a stop in the middle of a completely empty street. Papers drift down through the air, the wind fades, the whole city is silent and still around them. Wide shot from behind showing the two small figures in the empty avenue.
-26–30s: Calm close-ups, soft light on their faces. The blonde woman says quietly: "I thought I was the only one." The Korean woman smiles and answers: "So did I." Slow pull-back as they stand together in the empty street, then cut to black.
-Audio: Rushing wind, tire screeches fading into complete silence, a soft heartbeat, light footsteps, a subtle emotional orchestral score building gently, clear natural English dialogue.
-Style: Realistic grounded sci-fi action-drama, smooth physics, natural human movement, emotional performances, non-graphic, no text, no subtitles, no logos, no watermark.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-she-thought-she-was-the-only-one-with-this-power-d62b3603e6b7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Classic Mustang Golden Hour Drive
-
-> A cinematic commercial-style prompt of a woman driving a vintage Mustang through a city at sunset, featuring elegant lighting and tracking shots.
-
-[<img src="https://media.goodcase.ai/cases/5144aead9488.jpg" width="600" alt="Classic Mustang Golden Hour Drive">](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2085277106960007654) | **Published:** 2026-08-06 | **Heat:** 72
-
-**Stability:** 81/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 81.3) · [output](https://media.goodcase.ai/retests/classic-mustang-golden-hour-drive/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (9 lines, click to expand)</b></summary>
-
-```
-Cinematic 30-second video of a glamorous blonde woman driving a classic dark-green 1960s Ford Mustang coupe through a tree-lined city avenue at golden hour. She wears a patterned silk headscarf, large brown sunglasses, a brown blazer, and large statement rings (one yellow diamond, one emerald).
-
-Stylish slow-motion tracking shots of the car speeding past buildings and traffic. Close-up of her focused face, sunglasses catching the golden light. Close-up of her hands on the wooden steering wheel, rings glinting. Rear-view mirror reflection of her eyes. Her jeweled hand resting on the car door, wind catching a loose strand of hair from the headscarf.
-
-A red traffic light glowing as the Mustang idles, engine humming, heat shimmer off the hood. A motorcycle with a passenger weaves through traffic beside her. Wide low-angle shot of the Mustang's grille and headlights as it accelerates past camera. A bearded man in a black beanie stands on the sidewalk, watching the Mustang drive away into the sunlit street, his gaze lingering.
-
-New scenes: A brief shot of pedestrians and café awnings blurring past in the background bokeh. An aerial/drone-style shot pulling back to reveal the full tree-lined avenue as the Mustang weaves gently between light and shadow from the trees. A final slow-motion hero shot — the Mustang turning a corner into direct sunset flare, silhouette and lens flare dominating the frame, her profile briefly lit gold before the light overtakes the frame.
-
-Warm sunset lighting, lens flares, motion blur, elegant and mysterious atmosphere, high-end commercial style, anamorphic lens feel, shallow depth of field, watermark-free.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Infection Terror Aboard a Night Sleeper Train
-
-> One passenger woke up. Everyone paid the price. 👀 Made using Seedance 2.5 on @wavespeed_ai Prompt : Preserve the exact face, hairstyle, golden-cream dress, tat…
-
-[<img src="https://media.goodcase.ai/cases/86a341e46f5f.jpg" width="600" alt="Infection Terror Aboard a Night Sleeper Train">](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AIwithSynthia | **Source:** [Original](https://x.com/AIwithSynthia/status/2100803982197502368) | **Published:** 2026-09-18 | **Heat:** 72
-
-**Stability:** 66/100
-
-**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 66.1) · [output](https://media.goodcase.ai/retests/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e/video-grok-imagine-20261003-phase1/generated.mp4)
-
-```
-Preserve the exact face, hairstyle, golden-cream dress, tattoos, necklace, and overall appearance. She lies feverish and restless in the upper bunk of a dark sleeper train, slowly waking as her fingers tremble and dark veins appear. Her eyes turn cloudy white, her expression becomes unnaturally blank, and a dark drop falls onto the passenger below. She suddenly leans over, drops onto the lower bunk, and attacks the sleeping passenger non-graphically. Dark veins spread across him as he convulses, his eyes turn white, and he releases an inhuman scream.
-
-The infected passenger rushes into the corridor, awakening others and triggering chaos throughout the carriage. Curtains fly open, luggage falls, passengers scramble to escape, and more people become infected. A conductor grabs a fire extinguisher and blasts the approaching infected with white foam, giving survivors time to reach the connecting door. They slam it shut and barricade it with luggage and a fold-down seat as infected hands pound against the glass. Cracks begin spreading while terrified passengers retreat.
-
-End with survivors huddled together beneath flashing red emergency lights, protecting two children as the sealed door violently shakes behind them. Cut to an exterior wide shot of the train speeding through the dark countryside, sleeper-car windows flickering with red emergency light and chaotic silhouettes inside. Ultra-realistic cinematic zombie horror, authentic sleeper-train interior, blue night lighting, red emergency lights, realistic characters, handheld camera during chaos, practical effects, atmospheric shadows, tense sound design, no background music, no excessive gore, no subtitles, no watermark, no anime or cartoon style.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Magic Pen Street Transport Vlog, 2D Over Live Action
 
@@ -4150,143 +4313,210 @@ SFX: Sharp throwing whoosh + spreading watercolor-ink bloom + felt-tip marker sq
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-magic-pen-street-transport-vlog-28d80bd05eda?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Pink-haired girl flees armed pursuit across a sunset harbor
+### Seedance 2.5 Video Continuation Test Beyond Frame One
 
-> These Zombies are never gonna leave you alone. Seedance 2.5 on @TapNow_AI prompt THE HELICOPTER CHASE (00:00–00:30) MASTER VIDEO PROMPT: Create an extremely int…
+> Making a video file longer is easy. Creating meaningful new content after the final frame is the difficult part. CapCut
 
-[<img src="https://media.goodcase.ai/cases/42bb0a4e43eb.jpg" width="600" alt="Pink-haired girl flees armed pursuit across a sunset harbor">](https://goodcase.ai/cases/seedance-2-5-create-an-extremely-intense-photorealistic-high-budget-hollywood-action-seque-58578af4be40?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/5e5021568098.jpg" width="600" alt="Seedance 2.5 Video Continuation Test Beyond Frame One">](https://goodcase.ai/cases/lexers-seedance-ai-7040e9b2e90e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2119088751699763477) | **Published:** 2026-11-07 | **Heat:** 71
+**Author:** @_lexers | **Source:** [Original](https://x.com/_lexers/status/2089734616890360165) | **Published:** 2026-08-18 | **Heat:** 72
+
+**Stability:** 67/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 66.8) · [output](https://media.goodcase.ai/retests/lexers-seedance-ai-7040e9b2e90e/video-minimax-h3-768p-20260907-phase1/generated.mp4)
 
 <details>
-<summary><b>Full prompt (103 lines, click to expand)</b></summary>
+<summary><b>Full prompt (9 lines, click to expand)</b></summary>
 
 ```
-Create an extremely intense, photorealistic, high-budget Hollywood action sequence featuring a fearless 25-year-old Korean woman escaping a large group of armed pursuers through an industrial waterfront facility at sunset.
+Making a video file longer is easy. Creating meaningful new content after the final frame is the difficult part.
 
-MAIN CHARACTER — STRICT IDENTITY LOCK
+CapCut Seedance 2.5 1080p is now live.
 
-A beautiful, athletic Korean woman, approximately 25 years old, with long flowing dark-brown hair, sharp expressive eyes, natural facial features, and a slim but powerful athletic physique.
+Start with AI Image for batch-generated references and AI Video for the core scene. A loop only repeats information, and interpolation only creates frames between existing moments. AI Extend in CapCut PC can generate what happens next—or what should have happened before—with prompt control.
 
-Outfit: Dark-purple fitted leather jacket, black cropped top, short pleated lavender skirt, black choker necklace, and knee-high black combat boots. Her outfit, face, hairstyle, and body proportions must remain identical throughout both parts.
+Use AI Edit for a local flaw, Edit Pilot for repeated adjustments, and the multi-track timeline for dialogue, captions, music and export.
 
-ENVIRONMENT: A massive industrial harbor complex with black production trailers, metal staircases, loading docks, shipping containers, warehouses, security barriers, a waterfront promenade, and a helicopter flying overhead. Warm orange sunset, atmospheric dust, dramatic shadows, realistic reflections.
-
-00:00–00:05 — THE PURSUIT BEGINS
-
-Open with an extreme close-up tracking shot of the Korean woman sprinting at full speed alongside enormous black industrial trailers. Her long hair whips violently behind her, her jacket flutters, and her boots slam against the concrete.
-
-Behind her, approximately fifteen aggressive men dressed in dark tactical clothing chase her through the facility.
-
-The camera races backward directly in front of her face, capturing her intense breathing, focused eyes, and desperate determination.
-
-She makes a sudden sharp turn around a trailer, narrowly avoiding the first pursuer.
-
-00:05–00:10 — THE ROOFTOP ESCAPE
-
-The woman accelerates toward a metal staircase attached to a large industrial trailer.
-
-Without slowing down, she leaps onto a low platform, plants one boot against the trailer wall, and launches herself upward.
-
-The camera performs a fast whip-pan to reveal her sprinting across the trailer rooftop.
-
-Below, the pursuing men rush toward the staircase, shouting and climbing after her.
-
-A helicopter suddenly appears above the facility, its rotor blades producing powerful downdrafts.
-
-Use a dramatic wide-angle crane shot showing the woman running across the rooftop while enemies swarm beneath her.
-
-00:10–00:15 — THE IMPOSSIBLE JUMP
-
-Reaching the rooftop edge, the woman launches herself into an enormous airborne leap.
-
-A helicopter flies dangerously close overhead.
-
-She stretches both arms upward and catches a long hanging rescue rope suspended beneath the helicopter.
-
-Her body swings violently backward from the sudden force.
-
-Three pursuers desperately attempt to grab her boots, but she kicks free.
-
-The helicopter immediately accelerates upward.
-
-Use a breathtaking low-angle shot showing the woman dangling high above the industrial complex, with the sunset behind her.
-
-Insert a brief 120 FPS slow-motion close-up of her fingers tightening around the rope before snapping back to full speed.
-
-00:15–00:21 — HELICOPTER AERIAL CHAOS
-
-The helicopter races above the waterfront industrial rooftops.
-
-The woman swings beneath it, gripping the rope with both hands as the aircraft banks sharply.
-
-Capture a spectacular overhead aerial shot looking directly downward at the enormous drop beneath her.
-
-The helicopter tilts dangerously, forcing her body into a massive pendulum swing.
-
-Wind tears through her hair and jacket.
-
-Below, the industrial buildings and shipping containers rush past at terrifying speed.
-
-A second helicopter appears in the distance, creating additional tension.
-
-The camera circles around her in a sweeping 360-degree aerial movement, emphasizing the height, danger, and speed.
-
-00:21–00:25 — THE EXPLOSIVE LANDING
-
-The helicopter descends rapidly toward the industrial yard.
-
-The woman releases the rope at a carefully timed moment, drops onto the roof of a low industrial structure, rolls across the surface, and launches herself down onto the concrete.
-
-Behind her, a massive explosion erupts beside a parked industrial trailer.
-
-A towering fireball expands into the sky, followed by thick black smoke and flying debris.
-
-The blast knocks several pursuers off balance.
-
-The woman lands in a controlled shoulder roll, immediately pushes herself upright, and continues running without hesitation.
-
-00:25–00:30 — NO WAY BACK
-
-Cut to a tight front-facing tracking shot as the woman sprints along the waterfront promenade.
-
-A huge explosion continues burning behind her, sending black smoke upward.
-
-Her hair flows wildly, and her expression changes from fear to fierce determination.
-
-She spots a small metal maintenance building beside the water.
-
-She races toward its heavy door, throws it open, and disappears inside.
-
-The camera rushes after her.
-
-FINAL FRAME: The woman reaches the opposite doorway and sees a narrow waterfront escape route ahead. Her eyes widen as approaching footsteps echo behind her.
-
-Cut immediately to black.
-
-SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussion, pounding footsteps, metal impacts, roaring wind, explosive bass hits, sharp whooshes, and rapidly intensifying orchestral tension.
+#CapCutPC #AIVideoEditor #CapCutSeedance25 #Seedance251080p
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-extremely-intense-photorealistic-high-budget-hollywood-action-seque-58578af4be40?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/lexers-seedance-ai-7040e9b2e90e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Baby and Dog Make a Kitchen Mess as Dad Slips on a Banana Peel
+### Seedance 2.5 Self vs Self: Sharon Fights Sharon
 
-> Made with seedance 2.5 Prompt 👇 Create an ultra-realistic, cinematic 3D animated family comedy featuring an adorable chubby baby wearing a blue teddy-bear romp…
+> Sharon fighting other Sharon Seedance 2.5 on @DomoAI_ prompt Image : SHARON'S REAL FACE — sole source of her features, 1
 
-[<img src="https://media.goodcase.ai/cases/f6f7ba3e361b.jpg" width="600" alt="Baby and Dog Make a Kitchen Mess as Dad Slips on a Banana Peel">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2d09fa99a65e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/8ca3ebd21bfe.jpg" width="600" alt="Seedance 2.5 Self vs Self: Sharon Fights Sharon">](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2110558398492348605) | **Published:** 2026-10-15 | **Heat:** 71
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2088878042034868640) | **Published:** 2026-08-16 | **Heat:** 72
+
+<details>
+<summary><b>Full prompt (70 lines, click to expand)</b></summary>
 
 ```
-Made with seedance 2.5
+Sharon fighting other Sharon 
 
-Prompt 👇 
-Create an ultra-realistic, cinematic 3D animated family comedy featuring an adorable chubby baby wearing a blue teddy-bear romper, a beautiful mother in a white sweater, a father in a dark business suit, and a playful golden-brown dog. Inside a cozy modern home, the baby creates a funny mess in the kitchen, plays with toys, and giggles mischievously. The curious dog follows the baby around while the mother reacts with surprise and amusement. Suddenly, the distracted father enters while looking at his phone, accidentally slips on a banana peel, and falls harmlessly onto a soft mat. The baby bursts into laughter as the father makes an exaggerated shocked expression. End with the baby smiling innocently while the father looks confused. Maintain consistent character faces, clothing, and proportions, with expressive facial animations, realistic textures, smooth movements, cinematic lighting, and perfectly timed comedic sound effects. Pixar-style 3D animation, vertical 9:16, 1080p, family-friendly, high-quality rendering.
+Seedance 2.5 on @DomoAI_ 
+
+prompt
+
+Image : SHARON'S REAL FACE — sole source of her features, 100% match, zero drift: soft rounded oval face, warm light-beige skin with tiny freckles and beauty marks, GREEN eyes, dense straight feathered brows, small neat nose, full pink lips, small silver drop earring. 
+
+image Image 
+STYLE / PRIORITY
+
+Ultra-photorealistic live-action AAA Hollywood action film, ARRI ALEXA 65, IMAX, Panavision anamorphic, premium restrained semi-CGI VFX. Realistic anatomy, weight, gravity, momentum, and authentic Taekwondo biomechanics. One continuous uninterrupted 10-second combat shot, 16:9.
+
+**CHARACTERS**
+
+Image = FIGHTER. @Image2 = ENEMY. Preserve both references exactly: face, facial anatomy, eyes, hairstyle, physique, proportions, clothing, accessories, silhouette, identity. If references are sketches, use only as design blueprints; render as fully realistic live-action humans. Maintain consistency throughout.
+
+**COMBAT**
+
+Hand-to-hand only, no weapons. Both fighters remain aggressive and reactive. No passive waiting, idle stance, reset, teleportation, or position jumps.
+
+**00:00–00:02 — OPENING EXCHANGE**
+
+Start mid-fight. Image2 attacks: straight punch → hook → low kick. Image parries → slips under hook → checks low kick → immediately counters with fast body kick. Image2 blocks and is pushed backward. Both instantly reposition. Low-angle camera rapidly circles them.
+
+**00:02–00:03 — OPENING**
+
+she attacks again. Image1 narrowly sidesteps, pivots outside the attack angle, and @Image2 turns toward him, briefly exposing the torso. @Image1 explosively accelerates forward. Camera drops toward the feet. Supporting foot plants and hip rotation begins.
+
+**00:03–00:04.5 — CYCLONE 1**
+
+**DOLLYO CHAGI:** natural supporting-foot pivot, hip and torso rotation, kicking leg extends into Image2's torso. Realistic displacement, clothing compression and dust. 0.20s hyper slow motion only at impact, then instantly full speed. Landing immediately feeds the next rotation—NO RESET.
+
+**00:04.5–00:06 — CYCLONE 2**
+
+**TORNADO KICK:** landing momentum converts directly into explosive pivot and airborne rotation. Full-body rotation, kicking leg strikes Image2, driving him sideways. Camera rapidly orbits the airborne Fighter. Natural landing preserves rotational momentum. NO RESET.
+
+**00:06–00:07.5 — CYCLONE 3**
+
+**DWI HURRYEO CHAGI:** immediate continuous rotation. Hips and shoulders rotate together; heel/back of foot follows a clean circular trajectory and connects. Image2 is redirected sideways. 0.20s hyper slow motion at impact, dust/debris briefly suspended, heavy THOOM, then full speed. Rotation continues.
+
+**00:07.5–00:08.5 — CYCLONE 4**
+
+**SPINNING HEEL KICK:** no stance reset. Supporting foot establishes axis, rapid hip/torso rotation, heel travels circularly through Image2's raised guard and connects. Image2 is driven backward. Camera performs a fast 270° orbit. Image1 keeps rotating after impact.
+
+**00:08.5–00:10 — FINAL CYCLONE**
+
+**FINAL TORNADO KICK — STRONGEST IMPACT.** Maximum rotational acceleration, explosive ground push, vertical lift, rapid airborne rotation. Camera drops low then rises with Image Final kick connects with maximum physical force. 0.25s hyper slow motion, extreme close-up showing foot contact, clothing compression, natural facial reaction, dust/debris and camera recoil, then THOOOOOM and immediate full speed. Image2 is violently displaced backward across the arena. Image lands naturally and continues moving forward. No hero pose, no victory pose, no freeze.
+
+**ROTATIONAL MOMENTUM LOCK**
+
+The five techniques must function as ONE connected sequence:
+
+**DOLLYO CHAGI → LAND → TORNADO KICK → LAND → DWI HURRYEO CHAGI → SPINNING HEEL KICK → FINAL TORNADO KICK.**
+
+Never kick → stop → stance → kick. Always kick → momentum → rotation → kick → momentum → rotation → kick.
+
+**PHYSICS / CAMERA**
+
+Every movement is physically traveled through: footwork, pivots, hip rotation, torso rotation, leg acceleration, jump force and rotational momentum. Image2 reacts naturally according to impact direction; no exaggerated ragdoll or floating. Camera constantly chases the fighters using low-angle tracking, ground pursuit, lateral/reverse tracking, fast orbit, whip-pans, snap-reframes, impact jolts, rapid push-ins and low-angle aerial follow. Aggressive movement but each kick remains clearly readable. No excessive motion blur or camera shake.
+
+**ENVIRONMENT / VFX / AUDIO**
+
+Large cinematic outdoor combat arena with realistic ground, dust, small debris and detailed environmental depth; never an empty studio. Restrained photorealistic VFX: dust, debris, air displacement, natural motion streaks only. No aura, energy, glow or magic. No music. Realistic footsteps, shoe friction, punches, kicks, cloth movement, air whooshes, dust, body impacts and heavy final THOOM.
+
+**NEGATIVE**
+
+Teleportation, clones, duplicates, extra/missing limbs, malformed anatomy, broken joints, rubber/stretching limbs, disconnected body parts, impossible spine rotation, floating, weightless movement, random position jumps, kick-stop-kick, attack-wait-attack, idle pose, static/locked/gameplay camera, excessive shake, excessive motion blur, prolonged slow motion, unreadable action, looping animation, repeated identical kicks, giant aura, energy beams, magical powers, glowing body, cartoon, cel shading, videogame graphics, gore, blood, subtitles, text, logo, watermark, freeze frame, hero pose, victory pose, fade-out.
+
+**HIGHEST PRIORITY:** Hand-to-hand Taekwondo combat. Image = Fighter, Image2 = Enemy. Continuous realistic biomechanics. DOLLYO CHAGI → TORNADO KICK → DWI HURRYEO CHAGI → SPINNING HEEL KICK → FINAL TORNADO KICK, with zero idle, zero reset, zero teleportation, continuous rotational momentum, realistic enemy reactions, constantly moving camera, micro slow-motion only on decisive impacts, strongest final impact, and no hero pose.16:9.16:9.16:9.
 ```
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2d09fa99a65e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-ai-8085c03efbb0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Santa opens a golden perfume and flies over a snowy night city
+
+> Santa's got a magical Christmas surprise 🎅✨ Watch the festive magic come alive with Seedance 2.5 on @WizstarAI Pure Christmas wonder 🎄 #WizstarChristmas #Wizs…
+
+[<img src="https://media.goodcase.ai/cases/5f6125f159eb.jpg" width="600" alt="Santa opens a golden perfume and flies over a snowy night city">](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Xaroon_x | **Source:** [Original](https://x.com/Xaroon_x/status/2130312395847238038) | **Published:** 2026-12-08 | **Heat:** 71
+
+<details>
+<summary><b>Full prompt (29 lines, click to expand)</b></summary>
+
+```
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
+
+SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
+
+PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
+
+SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
+
+SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
+
+SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
+
+SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
+
+SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
+
+END CARD:
+AURORA ETERNAL CHRISTMAS
+ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
+
+VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
+
+AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
+
+STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
+
+Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Pink-haired schoolgirl and the shadow guardian behind her
+
+> My guardian is always behind me. Seedance 2.5 on @dreamina_ai prompt Create an extremely intense, photorealistic 30-second Korean supernatural action short film…
+
+[<img src="https://media.goodcase.ai/cases/559983354a4e.jpg" width="600" alt="Pink-haired schoolgirl and the shadow guardian behind her">](https://goodcase.ai/cases/seedance-2-5-my-guardian-is-always-behind-me-8c9ae83e0ba4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2117969622658117900) | **Published:** 2026-11-04 | **Heat:** 71
+
+<details>
+<summary><b>Full prompt (21 lines, click to expand)</b></summary>
+
+```
+My guardian is always behind me.
+
+Seedance 2.5 on @dreamina_ai 
+
+prompt
+
+Create an extremely intense, photorealistic 30-second Korean supernatural action short film titled "THE SHADOW EMPRESS." The film must feature a terrifying opening within the first second, escalating supernatural horror, explosive shadow-based combat, powerful slow-motion moments, aggressive cinematic camera movements, and an unforgettable final twist. 
+
+The entire sequence takes place inside the same abandoned-looking Korean high school corridor at dusk. Maintain strict character identity, location continuity, lighting consistency, and physically believable supernatural VFX. CHARACTER CONSISTENCY THE HEROINE: 
+
+A beautiful 19-year-old Korean schoolgirl
+pink hair pink dress
+Her personality is quiet, fearless, mysterious, and unnaturally calm. Her eyes transform into brilliant icy electric-pink glowing irises when her powers activate. THE SHADOW GUARDIAN:
+
+hf_20261104_125552_30d014a7-83ec-40fe-9efa-57c34aa71c35
+A terrifying 10-foot-tall humanoid entity formed entirely from dense, liquid-black supernatural shadows. Its body is muscular, fluid, and constantly shifting, with elongated arms, enormous claw-like hands, jagged shoulders, smoke-like tendrils, and two piercing electric-pink eyes. It has no visible human skin or clothing. THE ENEMY:
+
+hf_20261104_125518_1bb32dfe-4b58-4e84-baf6-78164955aca4
+A grotesque 8-foot-tall shadow monster with an unnaturally elongated body, twisted limbs, razor-like claws, a distorted featureless face, and glowing crimson eyes. Its movements are violently fast, animalistic, and unpredictable. Keep the guardian and enemy visually distinct throughout. The guardian has blue eyes and controlled liquid-black movements. The enemy has crimson eyes and chaotic, aggressive movements. ENVIRONMENT An empty Korean high school corridor with pale green walls, classroom doors, Korean classroom signs, fluorescent ceiling lights, large windows, polished tile floors, and scattered school papers. Cold blue dusk light enters through the windows. Fluorescent lights flicker violently during supernatural events. All action takes place in the same corridor. No sudden location changes. SHOT-BY-SHOT ACTION SEQUENCE SHOT 1 — 0:00–0:03 | THE IMPOSSIBLE SHADOW — EXTREME HOOK Camera: Ground-level tracking → violent whip-pan → extreme close-up Open immediately with an extremely unsettling low-angle close-up of the heroine's black shadow stretching across the polished school corridor floor. Within the first 0.5 seconds, her shadow suddenly turns its head 180 degrees, even though the real girl remains completely motionless. The shadow's head snaps toward the camera, and two brilliant electric-pink eyes open inside its darkness. A terrifying bass impact shakes the soundtrack. The heroine freezes mid-step. Her shadow violently detaches from her feet and begins crawling backward across the floor at impossible speed. The camera whips upward to her shocked face. A deep, distorted whisper echoes through the corridor: "Behind you." SHOT 2 — 0:03–0:06 | SOMETHING BREAKS THROUGH Camera: Fast dolly-in → handheld tracking → Dutch angle A classroom door at the far end of the corridor suddenly explodes outward, sending wooden fragments and dust across the floor. A gigantic black creature
+hf_20261104_125518_1bb32dfe-4b58-4e84-baf6-78164955aca4
+crawls through the doorway on all fours, its twisted limbs striking the tiles with violent force. Its crimson eyes ignite. The creature instantly charges toward the heroine at terrifying speed, claws scraping the walls and producing showers of sparks. The camera races backward directly in front of the monster as it accelerates. Ceiling lights burst one after another behind it. The heroine turns slowly toward the approaching creature. SHOT 3 — 0:06–0:09 | THE SHADOW EMPRESS AWAKENS Camera: Extreme eye close-up → low-angle orbit → rapid pullback Extreme macro close-up of the heroine's eyes. Her pupils contract. BOOM. Both irises ignite with blinding electric-pink supernatural energy. Intricate rotating pink sigils appear inside her pupils. Black veins of shadow energy spread across the floor beneath her shoes. Her ponytail and blazer begin floating in an invisible supernatural wind. She slowly raises one hand. The entire corridor darkens as every shadow stretches unnaturally toward her. A massive black silhouette begins rising directly behind her. SHOT 4 — 0:09–0:12 | THE GUARDIAN ERUPTS Camera: Low-angle wide shot → explosive upward tilt → 360° orbit A gigantic 10-foot-tall shadow guardian erupts violently from the floor behind the heroine. Liquid-black tendrils explode outward in every direction. The guardian's enormous shoulders form from swirling darkness. Its elongated arms unfold with terrifying force. Two brilliant electric-pink eyes ignite inside its featureless head. The floor ripples like black water. The monster leaps toward the heroine. The guardian intercepts it with a devastating open-palm strike, sending the creature crashing backward through a row of lockers. Metal doors buckle and debris explodes into the corridor. The heroine remains completely motionless. SHOT 5 — 0:12–0:16 | BRUTAL SUPERNATURAL COMBAT Camera: High-speed tracking → whip-pans → 120 FPS slow-motion effect The enemy instantly recovers and launches a furious counterattack. The shadow guardian and monster collide in an incredibly fast, aggressive supernatural battle. The monster slashes with both claws. The guardian blocks with its massive forearms, producing explosive blue-black energy impacts. Four enormous shadow tendrils erupt from the guardian's back, striking from different directions. The creature dodges one attack, climbs sideways across the corridor wall, and launches itself toward the guardian's head. The guardian catches its arm and violently hurls it across the corridor. Use rapid cuts between wide combat shots, close-ups of claws colliding, and dramatic slow-motion impact frames. Each collision sends rippling black energy across the walls and floor. The heroine walks slowly forward through the destruction, her expression cold and emotionless. SHOT 6 — 0:16–0:20 | THE MONSTER ALMOST REACHES HER Camera: Monster POV → extreme slow-motion → dramatic side-angle The enemy suddenly splits into three shadow afterimages and slips past the guardian. The real creature launches itself directly toward the heroine's face, claws extended. EXTREME SLOW MOTION. Its razor-sharp claws approach within inches of her eyes. Her loose hair strands float backward. She does not blink. At the last possible instant, an enormous liquid-black hand erupts from the floor and catches the creature by its throat, suspending it directly in front of her. The guardian's electric-pink eyes flare brighter. Time returns to normal. A violent shockwave shatters the nearby classroom windows. SHOT 7 — 0:20–0:24 | THE EMPRESS UNLEASHES HER TRUE POWER Camera: Extreme facial close-up → overhead spiral → wide cinematic reveal The heroine slowly tilts her head. Her glowing eyes become almost completely white-pink. She raises two fingers. Every shadow in the entire corridor suddenly comes alive. Dozens of gigantic black tendrils erupt from the walls, ceiling, lockers, and floor. They wrap around the monster's arms, legs, and torso, immobilizing it in midair. The guardian rises behind her, expanding into an enormous terrifying silhouette that fills the corridor. A massive rotating black portal opens beneath the suspended creature, its edges illuminated by violent electric-pink energy. The monster struggles furiously as the portal pulls it downward. SHOT 8 — 0:24–0:27 | DISAPPEAR — THE FINAL STRIKE Camera: Extreme close-up → violent overhead plunge → explosive wide shot Cut to an extreme close-up of the heroine's face. She looks directly at the monster and whispers in Korean: "사라져." (Disappear.) Instantly, the guardian releases an earth-shaking supernatural roar. Its gigantic hand slams the restrained monster directly into the swirling black portal. A colossal circular wave of black-and-pink energy erupts across the corridor. The ceiling lights explode in sequence. The portal violently collapses into a tiny black point and disappears. SUDDEN COMPLETE SILENCE. All supernatural energy vanishes. SHOT 9 — 0:27–0:30 | THE TERRIFYING FINAL TWIST Camera: Slow push-in → ground-level shadow close-up → final eye close-up The heroine stands alone in the damaged corridor. Her glowing eyes gradually return to normal. She adjusts her school backpack and calmly begins walking away. The camera tilts down toward the floor. Her shadow follows her normally for one second. Then suddenly— THE SHADOW STOPS WALKING. It slowly turns its head toward the camera, revealing two glowing electric-pink eyes. The shadow raises one enormous clawed hand and gives a disturbingly gentle wave. Cut to the heroine's face. A tiny, knowing smile appears. HARD CUT TO BLACK. A final deep supernatural heartbeat echoes. CINEMATIC VFX AND ACTION REQUIREMENTS Intensity: Maintain escalating danger and supernatural action throughout all 30 seconds, with no prolonged static shots. Shadow effects: Dense liquid-black shadows with realistic fluid movement, volumetric smoke, tendrils, and physically integrated lighting. Eye effects: Brilliant icy-pink glowing irises with intricate circular supernatural patterns and realistic light spill on the heroine's skin. Combat: Fast, aggressive, clearly readable choreography with powerful impacts, believable weight, destructive environmental interaction, and brief slow-motion emphasis. Guardian movement: Extremely fast, heavy, protective, and controlled. Its movements must feel significantly more powerful than the enemy's. Camera: Rapid dolly movements, dramatic low angles, whip-pans, dynamic tracking, 360-degree orbits, extreme close-ups, and speed ramps. Lighting: Cold cinematic blue tones, deep black shadows, flickering fluorescent lights, strong contrast, and realistic reflections on the polished floor. Slow motion: Use selectively for the monster's near-contact attack, the guardian's interception, and the final portal strike. Return immediately to high-speed action. Continuity: The heroine's appearance, guardian design, enemy design, and corridor layout must remain identical throughout. AUDIO AND MUSIC DESIGN Use an intense cinematic Korean dark-fantasy action score with deep orchestral percussion, aggressive distorted bass, ominous strings, supernatural whisper textures, and powerful impact sounds. Music progression: 0–3s: Immediate terrifying bass hit, reversed whisper, sharp supernatural sting. 3–9s: Rapid heartbeat percussion, rising tension, electrical crackling. 9–16s: Explosive orchestral drums, aggressive low brass, heavy combat impacts. 16–24s: Faster percussion, distorted bass pulses, supernatural roars, intense rising strings. 24–27s: Massive orchestral impact synchronized with the portal strike. 27–30s: Sudden silence, faint unsettling whisper, one final deep heartbeat. Use realistic Korean dialogue, accurate lip synchronization, immersive spatial sound, and no narration. STRICT NEGATIVE PROMPT No cartoon, no anime, no stylized CGI, no plastic-looking skin, no comedic combat, no weak impacts, no slow repetitive attacks, no static camera throughout, no inconsistent guardian size, no changing school uniforms, no changing hairstyles, no changing faces, no extra limbs on the heroine, no duplicated characters, no random students, no daylight exterior, no unrelated locations, no guns, no swords, no fire magic, no purple energy, no oversized text, no subtitles, no watermark, no excessive gore, no broken anatomy, no distorted hands, no floating objects without supernatural cause. FINAL OUTPUT: A coherent, terrifying, extremely intense 30-second Korean supernatural action film featuring an unforgettable moving-shadow opening, explosive guardian manifestation, relentless shadow-monster combat, a near-death slow-motion interception, a devastating dimensional-portal finishing move, and a chilling final shadow-wave twist. Most important direction: The heroine must remain unnaturally calm while her shadow guardian fights with overwhelming ferocity. The contrast between her peaceful expression and the violent supernatural destruction is the film's defining visual identity. #dreamina #dreaminacreators
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-my-guardian-is-always-behind-me-8c9ae83e0ba4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Toddler Teaching Body Parts in English in a Colorful Classroom
 
@@ -4366,23 +4596,36 @@ Multi-shot sequence with hard cuts between shots. Keep the same characters and v
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/case-44b9dbf5729c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Underwater Animal Orchestra
+### Classic Mustang Golden Hour Drive
 
-> A creative cinematic prompt for Seedance 2.5 depicting an orchestra of sea animals like octopuses and dolphins performing deep underwater.
+> A cinematic commercial-style prompt of a woman driving a vintage Mustang through a city at sunset, featuring elegant lighting and tracking shots.
 
-[<img src="https://media.goodcase.ai/cases/650742381d92.jpg" width="600" alt="Underwater Animal Orchestra">](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/5144aead9488.jpg" width="600" alt="Classic Mustang Golden Hour Drive">](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @thisismariaa25 | **Source:** [Original](https://x.com/thisismariaa25/status/2087112692809060493) | **Published:** 2026-08-11 | **Heat:** 71
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2085277106960007654) | **Published:** 2026-08-06 | **Heat:** 71
 
-**Stability:** 80/100
+**Stability:** 81/100
 
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 79.5) · [output](https://media.goodcase.ai/retests/underwater-animal-orchestra/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 81.3) · [output](https://media.goodcase.ai/retests/classic-mustang-golden-hour-drive/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (9 lines, click to expand)</b></summary>
 
 ```
-An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
+Cinematic 30-second video of a glamorous blonde woman driving a classic dark-green 1960s Ford Mustang coupe through a tree-lined city avenue at golden hour. She wears a patterned silk headscarf, large brown sunglasses, a brown blazer, and large statement rings (one yellow diamond, one emerald).
+
+Stylish slow-motion tracking shots of the car speeding past buildings and traffic. Close-up of her focused face, sunglasses catching the golden light. Close-up of her hands on the wooden steering wheel, rings glinting. Rear-view mirror reflection of her eyes. Her jeweled hand resting on the car door, wind catching a loose strand of hair from the headscarf.
+
+A red traffic light glowing as the Mustang idles, engine humming, heat shimmer off the hood. A motorcycle with a passenger weaves through traffic beside her. Wide low-angle shot of the Mustang's grille and headlights as it accelerates past camera. A bearded man in a black beanie stands on the sidewalk, watching the Mustang drive away into the sunlit street, his gaze lingering.
+
+New scenes: A brief shot of pedestrians and café awnings blurring past in the background bokeh. An aerial/drone-style shot pulling back to reveal the full tree-lined avenue as the Mustang weaves gently between light and shadow from the trees. A final slow-motion hero shot — the Mustang turning a corner into direct sunset flare, silhouette and lens flare dominating the frame, her profile briefly lit gold before the light overtakes the frame.
+
+Warm sunset lighting, lens flares, motion blur, elegant and mysterious atmosphere, high-end commercial style, anamorphic lens feel, shallow depth of field, watermark-free.
 ```
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Fight on a Rain-Slicked Subway Platform
 
@@ -4410,24 +4653,6 @@ Negative prompt: distorted faces, changing faces, character morphing, extra limb
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-10-second-cinematic-action-sequence-set-inside-a-gritty-modern-subway-82a998c1a0e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Synchronized Rotation of Model and Outfit Items
-
-> Korean outfit style board Using GPT Image 2 and Seedance 2.5 Prompt : Create a clean, premium 8-second fashion infographic animation based on the outfit-board l…
-
-[<img src="https://media.goodcase.ai/cases/725dd3117245.jpg" width="600" alt="Synchronized Rotation of Model and Outfit Items">](https://goodcase.ai/cases/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2101148067458347258) | **Published:** 2026-09-19 | **Heat:** 71
-
-**Stability:** 62/100
-
-**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 62.2) · [output](https://media.goodcase.ai/retests/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e/video-grok-imagine-20261003-phase1/generated.mp4)
-
-```
-Create a clean, premium 8-second fashion infographic animation based on the outfit-board layout. The entire composition remains visible on a white minimalist background.The female model on the right begins a smooth 360° rotation on her vertical axis, like a fashion showcase turntable. Her movement is elegant and continuous, maintaining natural posture and realistic cloth physics. Hair, skirt straps, and accessories react subtly to motion. At the exact same time, every item displayed inside the numbered boxes rotates synchronously:Necklace rotates slowly in 3D, revealing chain depth and pendant details. Hair bow spins gracefully around its center.Handhel d gaming console rotates on its vertical axis like a product commercial.Cargo mini skirt rotates 360° to showcase front, side, and back views.Platform boots rotate together like luxury product display renders. Black off-shoulder top rotates smoothly to reveal full garment shape.All items complete their rotations in perfect sync with the model's rotation speed. The boxes, numbers, typography, and layout remain fixed in position while only the products rotate inside their frames. Camera remains mostly static with a subtle cinematic push-in. Soft studio lighting, realistic shadows, clean commercial fashion-ad aesthetic, ultra-sharp details, premium motion graphics, smooth easing, luxury catalog presentation, 4K, 60fps.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Her Autumn Day in the City
 
@@ -4672,88 +4897,126 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-26-second-ultra-realistic-hollywood-action-sequence-featuring-as-the-p-2b25365eb96d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Woman in a bedroom covers her face, then talks to the camera
+### Pink-haired girl flees armed pursuit across a sunset harbor
 
-> AI videos are getting too good we’re cooked. here's the full workflow with prompts, step-by-step: 1. find a real UGC video on TikTok as a reference for style, e…
+> These Zombies are never gonna leave you alone. Seedance 2.5 on @TapNow_AI prompt THE HELICOPTER CHASE (00:00–00:30) MASTER VIDEO PROMPT: Create an extremely int…
 
-[<img src="https://media.goodcase.ai/cases/aa80c1145168.jpg" width="600" alt="Woman in a bedroom covers her face, then talks to the camera">](https://goodcase.ai/cases/seedance-2-5-ai-videos-are-getting-too-good-8355bd5f49be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/42bb0a4e43eb.jpg" width="600" alt="Pink-haired girl flees armed pursuit across a sunset harbor">](https://goodcase.ai/cases/seedance-2-5-create-an-extremely-intense-photorealistic-high-budget-hollywood-action-seque-58578af4be40?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @maxxmalist | **Source:** [Original](https://x.com/maxxmalist/status/2118433993486205051) | **Published:** 2026-11-05 | **Heat:** 70
+**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2119088751699763477) | **Published:** 2026-11-07 | **Heat:** 70
 
 <details>
-<summary><b>Full prompt (65 lines, click to expand)</b></summary>
+<summary><b>Full prompt (103 lines, click to expand)</b></summary>
 
 ```
-AI videos are getting too good
+Create an extremely intense, photorealistic, high-budget Hollywood action sequence featuring a fearless 25-year-old Korean woman escaping a large group of armed pursuers through an industrial waterfront facility at sunset.
 
-we’re cooked.
+MAIN CHARACTER — STRICT IDENTITY LOCK
 
-here's the full workflow with prompts, step-by-step:
+A beautiful, athletic Korean woman, approximately 25 years old, with long flowing dark-brown hair, sharp expressive eyes, natural facial features, and a slim but powerful athletic physique.
 
-1. find a real UGC video on TikTok as a reference for style, emotions, and movement (style reference not a copycat video with different face)
+Outfit: Dark-purple fitted leather jacket, black cropped top, short pleated lavender skirt, black choker necklace, and knee-high black combat boots. Her outfit, face, hairstyle, and body proportions must remain identical throughout both parts.
 
-2. create your reference image, use Nano Banana Pro instead of GPT-image 2, nano was trained on older phones so it's not overpolished
+ENVIRONMENT: A massive industrial harbor complex with black production trailers, metal staircases, loading docks, shipping containers, warehouses, security barriers, a waterfront promenade, and a helicopter flying overhead. Warm orange sunset, atmospheric dust, dramatic shadows, realistic reflections.
 
-3. get a clear image of the product you want to advertise
+00:00–00:05 — THE PURSUIT BEGINS
 
-4. upload everything you have to GPT with prompt template (below)  to generate prompt
+Open with an extreme close-up tracking shot of the Korean woman sprinting at full speed alongside enormous black industrial trailers. Her long hair whips violently behind her, her jacket flutters, and her boots slam against the concrete.
 
-5. upload all 3 references to Seedance 2.5 and generate using references mode, 720p is enough, and your preferred aspect ratio and duration
+Behind her, approximately fifteen aggressive men dressed in dark tactical clothing chase her through the facility.
 
-6. watch the result with sound and always check the eyes, skin, voice, and background
+The camera races backward directly in front of her face, capturing her intense breathing, focused eyes, and desperate determination.
 
-7. try the same setup in Wan 3.0 for a 2x cheaper alternative
+She makes a sudden sharp turn around a trailer, narrowly avoiding the first pursuer.
 
-===
+00:05–00:10 — THE ROOFTOP ESCAPE
 
-prompt template:
+The woman accelerates toward a metal staircase attached to a large industrial trailer.
 
-You are an expert at writing prompts for Seedance 2.5 (reference mode) that produce realistic, TikTok-style UGC videos. Nothing about the result should look or sound like AI.
+Without slowing down, she leaps onto a low platform, plants one boot against the trailer wall, and launches herself upward.
 
-I'm uploading:
-- @Image1 – the exact first frame of the video (the person, outfit, setting, lighting and framing)
-- @Video1 – a real TikTok video. Copy the person's physical performance, energy, movement and way of talking from it
-- @Image2 – the product
+The camera performs a fast whip-pan to reveal her sprinting across the trailer rooftop.
 
-Study all three files carefully. Then write one prompt in plain English, lowercase, with these 7 numbered sections and nothing else:
+Below, the pursuing men rush toward the staircase, shouting and climbing after her.
 
-1. format & visual references
-The length of the video, "natural tiktok ugc style", @Image1 as the exact first frame and visual reference for the person, outfit, setting, lighting and framing, @Video1 as the reference for physical performance, voice and accent.
+A helicopter suddenly appears above the facility, its rotor blades producing powerful downdrafts.
 
-2. body language & movement
-Match the posture, hand gestures, facial movements and body language from @Video1. Describe 1–2 specific movements you can actually see in @Video1 (for example, how she sits down, leans in or moves her hands while she talks).
+Use a dramatic wide-angle crane shot showing the woman running across the rooftop while enemies swarm beneath her.
 
-3. dialogue
-"she says exactly what is written between the brackets: [ ... ]". Write the script in the brackets. It should sound like a real person talking to a friend, not like an ad: short sentences, small reactions, no marketing words. It must fit the video length when spoken at a natural pace.
+00:10–00:15 — THE IMPOSSIBLE JUMP
 
-4. voice, emotions & reactions
-How she speaks (pace, energy, tone) and how her emotions change line by line. Quote specific lines from the script and describe the reaction on each one (a quick laugh, disbelief, getting excited, turning mock-serious, ending warmly). Ask for natural changes in pitch, emphasis and speed, with tiny pauses that fit the reactions.
+Reaching the rooftop edge, the woman launches herself into an enormous airborne leap.
 
-5. product interaction
-Exactly when and how @Image2 comes into the video (where she takes it from, on which line it appears), how she shows it to the camera with the label visible, and what her other hand does at the same time.
+A helicopter flies dangerously close overhead.
 
-6. timing & realism
-Fit the full performance within the video length. Realistic skin texture, natural blinking, accurate lip sync and room sound that fits the setting (echo in a bathroom, quiet hum in a bedroom, wind and traffic outside).
+She stretches both arms upward and catches a long hanging rescue rope suspended beneath the helicopter.
 
-7. camera & restrictions
-One continuous shot, the same camera as in @Image1 (handheld or stationary), and a list of what the video must NOT have: no shouting, no music, no cuts, no zooms, no captions, no tiktok logo, no extra spoken words.
+Her body swings violently backward from the sudden force.
 
-Rules:
-- Use @Image1, @Video1 and @Image2 exactly like that, so Seedance knows which file is which.
-- Describe only what you can see in the files. Don't invent a new room, outfit or person.
-- Keep every section short and concrete. No general phrases like "high quality" or "cinematic".
-- Give me only the finished prompt, ready to paste.
+Three pursuers desperately attempt to grab her boots, but she kicks free.
 
-MY VIDEO
-- Product: [product name + what it does]
-- Video length: [e.g. 15–20 seconds]
-- Accent: [e.g. american]
-- What she should say / the idea: [e.g. she just spent the last of her money on this cream and she's excited but feels a bit guilty]
+The helicopter immediately accelerates upward.
+
+Use a breathtaking low-angle shot showing the woman dangling high above the industrial complex, with the sunset behind her.
+
+Insert a brief 120 FPS slow-motion close-up of her fingers tightening around the rope before snapping back to full speed.
+
+00:15–00:21 — HELICOPTER AERIAL CHAOS
+
+The helicopter races above the waterfront industrial rooftops.
+
+The woman swings beneath it, gripping the rope with both hands as the aircraft banks sharply.
+
+Capture a spectacular overhead aerial shot looking directly downward at the enormous drop beneath her.
+
+The helicopter tilts dangerously, forcing her body into a massive pendulum swing.
+
+Wind tears through her hair and jacket.
+
+Below, the industrial buildings and shipping containers rush past at terrifying speed.
+
+A second helicopter appears in the distance, creating additional tension.
+
+The camera circles around her in a sweeping 360-degree aerial movement, emphasizing the height, danger, and speed.
+
+00:21–00:25 — THE EXPLOSIVE LANDING
+
+The helicopter descends rapidly toward the industrial yard.
+
+The woman releases the rope at a carefully timed moment, drops onto the roof of a low industrial structure, rolls across the surface, and launches herself down onto the concrete.
+
+Behind her, a massive explosion erupts beside a parked industrial trailer.
+
+A towering fireball expands into the sky, followed by thick black smoke and flying debris.
+
+The blast knocks several pursuers off balance.
+
+The woman lands in a controlled shoulder roll, immediately pushes herself upright, and continues running without hesitation.
+
+00:25–00:30 — NO WAY BACK
+
+Cut to a tight front-facing tracking shot as the woman sprints along the waterfront promenade.
+
+A huge explosion continues burning behind her, sending black smoke upward.
+
+Her hair flows wildly, and her expression changes from fear to fierce determination.
+
+She spots a small metal maintenance building beside the water.
+
+She races toward its heavy door, throws it open, and disappears inside.
+
+The camera rushes after her.
+
+FINAL FRAME: The woman reaches the opposite doorway and sees a narrow waterfront escape route ahead. Her eyes widen as approaching footsteps echo behind her.
+
+Cut immediately to black.
+
+SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussion, pounding footsteps, metal impacts, roaring wind, explosive bass hits, sharp whooshes, and rapidly intensifying orchestral tension.
 ```
 
 </details>
 
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-ai-videos-are-getting-too-good-8355bd5f49be?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-extremely-intense-photorealistic-high-budget-hollywood-action-seque-58578af4be40?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Woman in Black Chased by a Pumpkin Monster in a Haunted Village
 
@@ -4784,20 +5047,6 @@ No cartoon, anime, or stylized animation.
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-realistic-halloween-horror-video-starring-a-beautiful-young-adu-26616ed017f9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Boy Meets a Little Fox in a Golden Mountain Meadow
-
-> When a quiet mountain adventure turns into an unforgettable friendship… 🦊🏔️✨ Created on Seedance 2.5 Prompt: Create a 30-second cinematic, ultra-detailed 3D a…
-
-[<img src="https://media.goodcase.ai/cases/87a886ee7875.jpg" width="600" alt="A Boy Meets a Little Fox in a Golden Mountain Meadow">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Elvorya | **Source:** [Original](https://x.com/Elvorya/status/2114235357961306286) | **Published:** 2026-10-25 | **Heat:** 70
-
-```
-Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set in a beautiful mountain meadow during golden hour. Show a close-up of a young boy with dark hair and a tiny fox-like creature nestled beside his face → camera pulls back to reveal the boy standing in a vast field of golden grass surrounded by majestic blue mountains → show the boy noticing a small fox in the distance as warm sunlight illuminates the meadow → transition to a close-up of the boy crouching down and gently reaching toward the fox with curiosity and kindness → show the boy kneeling in the tall grass, carefully approaching the little fox as it looks at him with bright, expressive eyes → the fox comes closer, creating a heartwarming moment of connection → show the boy gently interacting with the fox in the golden grass → end with a wide cinematic shot of the boy standing on a winding mountain path while the little fox walks nearby, surrounded by endless golden meadows and breathtaking mountain scenery. Warm golden-hour lighting, soft atmospheric mountain haze, detailed grass movement, expressive animated characters, realistic fur textures, natural body movements, beautiful environmental depth, smooth cinematic camera transitions, rich colors, emotional storytelling, high-quality 3D animation, polished feature-film aesthetic, magical yet natural atmosphere. Maintain consistent character designs, clothing, and fox appearance throughout the entire sequence. No text, subtitles, logos or watermark.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Young Woman and a White Dragon Cook in a Medieval Village
 
@@ -4845,6 +5094,41 @@ Format: 16:9 widescreen, 30 seconds, 24 FPS, consistent character design, consis
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-a-dragon-joining-the-cooking-session-ad39ae8242ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Baby and Dog Make a Kitchen Mess as Dad Slips on a Banana Peel
+
+> Made with seedance 2.5 Prompt 👇 Create an ultra-realistic, cinematic 3D animated family comedy featuring an adorable chubby baby wearing a blue teddy-bear romp…
+
+[<img src="https://media.goodcase.ai/cases/f6f7ba3e361b.jpg" width="600" alt="Baby and Dog Make a Kitchen Mess as Dad Slips on a Banana Peel">](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2d09fa99a65e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Zarnab_with_Ai | **Source:** [Original](https://x.com/Zarnab_with_Ai/status/2110558398492348605) | **Published:** 2026-10-15 | **Heat:** 70
+
+```
+Made with seedance 2.5
+
+Prompt 👇 
+Create an ultra-realistic, cinematic 3D animated family comedy featuring an adorable chubby baby wearing a blue teddy-bear romper, a beautiful mother in a white sweater, a father in a dark business suit, and a playful golden-brown dog. Inside a cozy modern home, the baby creates a funny mess in the kitchen, plays with toys, and giggles mischievously. The curious dog follows the baby around while the mother reacts with surprise and amusement. Suddenly, the distracted father enters while looking at his phone, accidentally slips on a banana peel, and falls harmlessly onto a soft mat. The baby bursts into laughter as the father makes an exaggerated shocked expression. End with the baby smiling innocently while the father looks confused. Maintain consistent character faces, clothing, and proportions, with expressive facial animations, realistic textures, smooth movements, cinematic lighting, and perfectly timed comedic sound effects. Pixar-style 3D animation, vertical 9:16, 1080p, family-friendly, high-quality rendering.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2d09fa99a65e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Underwater Animal Orchestra
+
+> A creative cinematic prompt for Seedance 2.5 depicting an orchestra of sea animals like octopuses and dolphins performing deep underwater.
+
+[<img src="https://media.goodcase.ai/cases/650742381d92.jpg" width="600" alt="Underwater Animal Orchestra">](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @thisismariaa25 | **Source:** [Original](https://x.com/thisismariaa25/status/2087112692809060493) | **Published:** 2026-08-11 | **Heat:** 70
+
+**Stability:** 80/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 79.5) · [output](https://media.goodcase.ai/retests/underwater-animal-orchestra/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+```
+An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, dolphins singing opera.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Schoolgirl Destroys a Tank Assault with Supernatural Power
 
@@ -4905,6 +5189,24 @@ NEGATIVE: No character change, face change, hairstyle change, outfit change, age
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Synchronized Rotation of Model and Outfit Items
+
+> Korean outfit style board Using GPT Image 2 and Seedance 2.5 Prompt : Create a clean, premium 8-second fashion infographic animation based on the outfit-board l…
+
+[<img src="https://media.goodcase.ai/cases/725dd3117245.jpg" width="600" alt="Synchronized Rotation of Model and Outfit Items">](https://goodcase.ai/cases/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2101148067458347258) | **Published:** 2026-09-19 | **Heat:** 70
+
+**Stability:** 62/100
+
+**Retest:** Grok Imagine · 2026-10-03 · ⚠️ degraded (score 62.2) · [output](https://media.goodcase.ai/retests/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e/video-grok-imagine-20261003-phase1/generated.mp4)
+
+```
+Create a clean, premium 8-second fashion infographic animation based on the outfit-board layout. The entire composition remains visible on a white minimalist background.The female model on the right begins a smooth 360° rotation on her vertical axis, like a fashion showcase turntable. Her movement is elegant and continuous, maintaining natural posture and realistic cloth physics. Hair, skirt straps, and accessories react subtly to motion. At the exact same time, every item displayed inside the numbered boxes rotates synchronously:Necklace rotates slowly in 3D, revealing chain depth and pendant details. Hair bow spins gracefully around its center.Handhel d gaming console rotates on its vertical axis like a product commercial.Cargo mini skirt rotates 360° to showcase front, side, and back views.Platform boots rotate together like luxury product display renders. Black off-shoulder top rotates smoothly to reveal full garment shape.All items complete their rotations in perfect sync with the model's rotation speed. The boxes, numbers, typography, and layout remain fixed in position while only the products rotate inside their frames. Camera remains mostly static with a subtle cinematic push-in. Soft studio lighting, realistic shadows, clean commercial fashion-ad aesthetic, ultra-sharp details, premium motion graphics, smooth easing, luxury catalog presentation, 4K, 60fps.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-clean-premium-8-second-fashion-infographic-animation-based-on-the-out-e90669bb477e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Slow Autumn Travel Vlog in Kyoto
 
@@ -5032,285 +5334,6 @@ Low tracking, front pursuit, side tracking, shoulder-mounted chase, whip-pans an
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-single-page-premium-hollywood-disaster-action-storyboard-in-16-9-wide-7cc2f22eaa0c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seaside Walk Turned Wholesome Korean Vlog
-
-> A simple seaside walk turned into the most unexpectedly wholesome Korean vlog. Made with Seedance 2.5 on @TapNow_AI Prompt: Preserve the exact facial features, …
-
-[<img src="https://media.goodcase.ai/media/poster/seedance-preserve-the-exact-facial-features-identity-skin-tone-and-natural-facial-pro-1c752f954b52.jpg" width="600" alt="Seaside Walk Turned Wholesome Korean Vlog">](https://goodcase.ai/cases/seedance-preserve-the-exact-facial-features-identity-skin-tone-and-natural-facial-pro-1c752f954b52?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @ShamiWeb3 | **Source:** [Original](https://x.com/ShamiWeb3/status/2096101448090267992) | **Published:** 2026-09-05 | **Heat:** 70
-
-<details>
-<summary><b>Full prompt (19 lines, click to expand)</b></summary>
-
-```
-Preserve the exact facial features, identity, skin tone, and natural facial proportions from @image1 throughout. Do not copy the reference hairstyle or outfit. Outfit: lightweight cream sleeveless blouse, high-waisted faded blue jeans, white canvas sneakers, small gold hoop earrings, loose natural wavy hair. Authentic Korean woman. Late-2000s personal vlog aesthetic. Extremely raw handheld flip-camera footage with heavy camera shake, spontaneous reframing, partial face crops, focus hunting, exposure shifts, warm faded colors, mild digital noise, and authentic home-video imperfections. No posing, no cinematic glamour, no stabilization, no modern color grading.
-
-00:00–00:04 Walking quickly down a narrow seaside alley while holding the camera, suddenly spotting the ocean at the end of the street. She turns the camera toward it and excitedly says in Korean, "잠깐, 바다가 보여요!"
-
-00:04–00:08 Runs toward a small harbor, laughing as the camera shakes heavily. She reaches the railing, leans over carefully, and watches fishing boats moving across the water.
-
-00:08–00:12 Spots a fisherman pulling in a small fishing net and asks if she can help. She grabs one end of the net, struggles with the weight, laughs, and says in Korean, "생각보다 훨씬 무거운데요?"
-
-00:12–00:16 The fisherman shows her a freshly caught fish. She reacts with wide-eyed surprise, steps backward laughing, then cautiously reaches out to touch it while saying, "우와, 진짜 크다!"
-
-00:16–00:20 Walks into a tiny harbor-side snack shop, discovers a bowl of freshly made fish cake soup, sits at the counter, takes a sip, and smiles with satisfaction.
-
-00:20–00:24 Steps outside holding the warm cup, notices a group of neighborhood grandmothers playing a casual Korean card game at a plastic table. She joins them briefly, laughs at their playful reactions, and gestures toward the camera.
-
-00:24–00:27 Walks along the harbor promenade eating a small ice cream, filming boats and seagulls before accidentally getting a little ice cream on her nose. She notices it and laughs.
-
-00:27–00:30 Stops beside the harbor railing as the wind moves her hair, turns the camera toward herself, smiles naturally, and says in Korean, "오늘 진짜 재밌었다. 다음에 또 올게요. 안녕!" She waves and the recording ends abruptly.
-
-Natural ambience only: ocean waves, seagulls, fishing boats, harbor conversations, footsteps, wind, net ropes, shop sounds, card-table laughter, distant scooters, and neighborhood activity. No background music, subtitles, logos, or watermarks. The footage should feel exactly like a genuine late-2000s handheld flip-camera Korean vacation vlog with spontaneous actions, imperfect framing, authentic Korean dialogue, realistic human movement, and natural interactions. Aspect ratio: 16:9.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-preserve-the-exact-facial-features-identity-skin-tone-and-natural-facial-pro-1c752f954b52?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Thirty-Second Photoreal Nike Air Max Commercial
-
-> Created with Seedance 2.5 A late-night deadline, one creative idea, and an unexpected twist. Prompt: Create a 30-second ultra-photorealistic cinematic commercia…
-
-[<img src="https://media.goodcase.ai/media/poster/seedance-create-a-30-second-ultra-photorealistic-cinematic-commercial-for-nike-air-max-c205a472781d.jpg" width="600" alt="Thirty-Second Photoreal Nike Air Max Commercial">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-commercial-for-nike-air-max-c205a472781d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @SyntheSarah | **Source:** [Original](https://x.com/SyntheSarah/status/2096099021152498159) | **Published:** 2026-09-05 | **Heat:** 70
-
-**Stability:** 82/100
-
-**Retest:** Grok Imagine · 2026-10-02 · ✅ reproduced (score 82) · [output](https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-cinematic-commercial-for-nike-air-max-c205a472781d/video-grok-imagine-20261002-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (31 lines, click to expand)</b></summary>
-
-```
-Create a 30-second ultra-photorealistic cinematic commercial for Nike Air Max, combining premium sports advertising, creativity, subtle comedy, and a surprising twist.
-
-Keep the female creative director’s face, hairstyle, clothing, body proportions, and appearance perfectly consistent throughout.
-
-0–4s — THE DEADLINE
-Late-night creative studio. A stylish young female creative director sits surrounded by monitors and unfinished projects. Nike Air Max sneakers sit on her desk. Notifications appear rapidly. She says:
-“Five projects. One deadline.”
-
-4–8s — THE IDEA
-She looks at the Nike Air Max, gets an idea, rapidly creates a campaign on her computer, and hits ENTER. The screen flashes.
-
-8–16s — THE CAMPAIGN
-A powerful athlete wearing the same Nike Air Max runs through multiple cinematic environments: a futuristic city at sunrise, rain-soaked streets, and mountains. Show extreme close-ups of the sneakers, realistic Air Max cushioning compression, pavement impacts, water splashes, and seamless match cuts between locations.
-
-16–21s — DONE
-Back in the studio, her monitors display polished Nike Air Max campaign visuals. Only seconds have passed. Shocked, she says:
-“Wait… that's it?”
-
-21–26s — THE TWIST
-She relaxes with coffee. A notification appears: CAMPAIGN APPROVED. She smiles. Another appears:
-CLIENT: “Can we make 10 more?”
-Her smile disappears. She looks at the camera and says:
-“Never mind.”
-
-26–30s — HERO REVEAL
-Extreme cinematic product shot of Nike Air Max on a dark reflective surface. Dramatic lighting, floating particles, slow camera rotation. Final frame:
-NIKE — JUST DO IT.
-
-STYLE: Ultra-photorealistic, premium global sports commercial, cinematic lighting, realistic skin, fabric, reflections, shadows, natural motion, dynamic camera movement, shallow depth of field, subtle slow motion. No cartoon style, distorted anatomy, fake logos, fake text, watermarks, or altered shoe design.
-
-AUDIO: Keyboard and notification sounds at the start, building into energetic cinematic music during the running sequence. Powerful footsteps, sneaker impacts, water splashes, and bass hits. Music drops for the comedy moment and ends with a strong cinematic hit.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-commercial-for-nike-air-max-c205a472781d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A pink-haired woman takes down three thugs in a late-night laundromat
-
-> She came to clean her clothes. She ended up cleaning the whole laundromat. Seedance 2.5 on @FishCreativeHQ prompt STYLE: Ultra-realistic Korean action cinema, H…
-
-[<img src="https://media.goodcase.ai/cases/7895b44c0322.jpg" width="600" alt="A pink-haired woman takes down three thugs in a late-night laundromat">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-73a847a18c26?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Just_sharon7 | **Source:** [Original](https://x.com/Just_sharon7/status/2125641745387970762) | **Published:** 2026-11-25 | **Heat:** 69
-
-<details>
-<summary><b>Full prompt (138 lines, click to expand)</b></summary>
-
-```
-She came to clean her clothes. She ended up cleaning the whole laundromat.
-
-Seedance 2.5 on @FishCreativeHQ 
-
-prompt
-
-STYLE: Ultra-realistic Korean action cinema, Hollywood-level fight choreography, explosive close-range combat, lightning-fast reflexes, realistic body physics, intense facial expressions, dynamic camera movements, dramatic blue-green fluorescent lighting, and powerful cinematic sound design.
-CHARACTERS
-FEMALE LEAD — YUNA (25 Years Old)
-
-An extremely beautiful 25-year-old Korean woman with long, straight pastel pink hair, sharp facial features, cold expressive eyes, and a slim athletic physique. She wears an oversized black leather jacket, a fitted white crop top, dark grey cargo pants, black combat boots, and wireless headphones.
-
-She appears innocent, relaxed, and unbothered, but is secretly a highly trained martial arts fighter. Her personality is fearless, composed, confident, and extremely dangerous.
-
-THREE GANGSTERS
-Gangster 1: Tall, muscular Korean man with blond hair, a black leather jacket, a silver chain, and an arrogant personality.
-Gangster 2: Korean man with buzz-cut hair, a dark green bomber jacket, and an aggressive personality.
-Gangster 3: Heavily built Korean man wearing a black hoodie, with tattooed arms and a violent temperament.
-EMPLOYEE: A 21-year-old Korean man with an innocent appearance, wearing a blue uniform. He is nervous and physically intimidated by the gangsters.
-LOCATION
-It is 12:47 AM inside a 24-hour laundromat on a deserted street in Seoul. Heavy rain pours outside. Raindrops cover the large glass windows, reflecting colorful neon signs from the street.
-
-The interior features rows of stainless steel washing machines, metallic laundry baskets, folding tables, plastic chairs, detergent bottles, and cold fluorescent ceiling lights.
-
-The constant humming of washing machines blends with the sound of heavy rainfall, creating a quiet but atmospheric environment.
-DETAILED 30-SECOND CINEMATIC VIDEO PROMPT
-SHOT 01 — Midnight Trouble (0–3 Seconds)
-The camera smoothly moves from the rain-soaked street through the laundromat's glass window, revealing its interior.
-
-Yuna sits casually in front of a washing machine, listening to music through her wireless headphones. A laundry basket rests beside her.
-
-Suddenly, three aggressive gangsters violently push open the entrance door. One grabs the young employee by his collar and slams him against the counter.
-
-Gangster: "Empty the register. Now!"
-
-The employee trembles in fear.
-SHOT 02 — The Final Warning (3–6 Seconds)
-The frightened employee attempts to step backward, but the blond gangster aggressively slaps him across the face.
-
-Yuna slowly raises her eyes, removes her headphones, and places them inside her laundry basket.
-
-The background music abruptly stops.
-
-Yuna: "Let him go."
-
-The blond gangster laughs arrogantly, approaches her, and violently kicks her laundry basket across the floor. Clean clothes scatter everywhere.
-
-Gangster: "Or what?"
-
-An extreme close-up captures Yuna's expression transforming from calm indifference into cold, dangerous determination.
-SHOT 03 — First Impact (6–9 Seconds)
-The blond gangster reaches forward to grab Yuna.
-
-She instantly rises from her chair with lightning-fast reflexes. An explosive martial arts combination sends him stumbling backward into a stainless steel washing machine before collapsing onto the floor.
-
-Capture the impact in dramatic 120 FPS slow motion. His silver chain swings through the air as the washing machine vibrates violently.
-
-The camera immediately returns to normal speed.
-SHOT 04 — Chaos Between Machines (9–13 Seconds)
-The second gangster angrily grabs a metallic laundry basket and swings it toward Yuna.
-
-She narrowly dodges the attack. The basket crashes against a washing machine, producing a deafening metallic sound.
-
-Yuna unleashes a rapid series of powerful counterattacks, causing the gangster to lose his balance and crash onto a folding table.
-
-Clothes, detergent bottles, and laundry accessories scatter through the air.
-
-The camera performs a fast 180-degree orbit around the characters, capturing the explosive choreography and environmental destruction.
-SHOT 05 — The Heavyweight (13–17 Seconds)
-The third, heavily muscular gangster charges toward Yuna while screaming furiously.
-
-Gangster: "You're dead!"
-
-He attempts to overpower her and push her against the washing machines. Yuna maintains her balance as an intense close-range fight erupts.
-
-Rapid punches, defensive blocks, narrow evasions, and explosive counterattacks create a brutal, fast-paced exchange.
-
-Yuna narrowly avoids a powerful attack before sending the gangster crashing into a row of metallic chairs.
-
-Use aggressive handheld tracking, rapid whip-pans, dramatic low-angle shots, and realistic impact vibrations.
-SHOT 06 — Three Against One (17–22 Seconds)
-The first two gangsters struggle back onto their feet. All three attackers surround Yuna in the narrow aisle between the washing machines.
-
-Yuna calmly adjusts her leather jacket and looks at them with an unimpressed expression.
-
-Yuna: "Seriously?"
-
-All three gangsters attack simultaneously.
-
-In one uninterrupted, high-speed cinematic tracking shot, Yuna dodges incoming attacks and performs explosive martial arts combinations with incredible speed and precision.
-
-Metallic laundry baskets slide across the floor, chairs overturn, clothes scatter, and detergent powder bursts into the air beneath the fluorescent lights.
-
-Every movement must demonstrate realistic physical weight, momentum, balance, and natural reactions. The attackers must not stand idle or wait for their turns.
-SHOT 07 — The Final Spin (22–26 Seconds)
-The blond gangster makes one final desperate attempt, charging toward Yuna with an enraged expression.
-
-Yuna executes a powerful cinematic spinning kick.
-
-Capture the decisive impact in dramatic 120 FPS slow motion, with her pastel pink hair and leather jacket moving naturally through the air.
-
-The gangster crashes backward into a metallic laundry trolley, which rolls across the floor before stopping near the glass entrance.
-
-All three gangsters lie defeated on the floor, groaning in pain.
-
-Suddenly, the entire laundromat becomes silent.
-
-Washing machine: "Beep. Beep. Beep."
-
-An extreme close-up reveals the illuminated digital display:
-
-CYCLE COMPLETE
-SHOT 08 — Perfect Timing (26–30 Seconds)
-Yuna's dangerous expression immediately returns to calm indifference.
-
-She opens the washing machine, removes her freshly washed clothes, and begins folding them neatly on the table as though nothing happened.
-
-The employee stares at her in complete disbelief.
-
-Employee: "Who... are you?"
-
-Yuna glances toward the washing machine with a subtle, confident smirk.
-
-Yuna: "Perfect timing."
-
-She puts her headphones back on, and her relaxing music resumes.
-
-The camera slowly dollies backward, revealing the entire laundromat. Yuna peacefully folds her clothes in the foreground while all three defeated gangsters lie scattered across the floor in the background.
-
-End naturally on this cinematic wide shot. No fade-out or black screen.
-SOUND DESIGN
-Deep cinematic bass and aggressive industrial percussion during combat.
-Heavy, realistic punch and kick impact sounds.
-Loud metallic collisions, sliding laundry baskets, overturned chairs, and vibrating washing machines.
-Natural breathing, footsteps, shoe friction, and clothing movements.
-Continuous rainfall and occasional thunder outside.
-Sudden silence immediately before the washing machine's completion beep.
-Relaxing lo-fi headphone music during the final scene, creating a humorous contrast with the destruction.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-73a847a18c26?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Woman in a cream winter jacket on a snowy cabin porch
-
-> cozy cabin snowy landscapes and a jacket designed for warmth and elegance The perfect winter aesthetic. Made with seedance 2.5 Prompt: Create a 30-second cinema…
-
-[<img src="https://media.goodcase.ai/cases/64fc9b0f4e70.jpg" width="600" alt="Woman in a cream winter jacket on a snowy cabin porch">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-winter-jacket-commercial-closely-following-the-or-580ff177e350?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @ClaraOnAI | **Source:** [Original](https://x.com/ClaraOnAI/status/2125225700336517601) | **Published:** 2026-11-24 | **Heat:** 69
-
-<details>
-<summary><b>Full prompt (15 lines, click to expand)</b></summary>
-
-```
-Create a 30-second cinematic winter jacket commercial, closely following the original video's scene composition, pacing, camera movements, and shot sequence. Replace the original woman with a different young adult woman, around 24 years old, with long dark brown hair and a natural appearance.
-
-Scene 1 (0–5 seconds): Establish the exact cozy rustic wooden cabin porch, wooden walls, red cabin door, outdoor chair, small table, lantern, and snow-covered pine forest. Cinematic slow camera movement.
-
-Scene 2 (5–10 seconds): The young woman wearing a premium cream-white padded winter jacket, brown knit sweater, black winter pants, and black boots slowly steps out through the cabin door onto the snowy porch. Keep the framing and movement similar to the original.
-
-Scene 3 (10–15 seconds): A medium cinematic shot as she walks naturally along the wooden porch, with the snowy pine trees in the background. The camera gently tracks her movement.
-
-Scene 4 (15–20 seconds): She pauses near the porch railing, gently adjusts the collar of her cream-white jacket, and looks toward the snowy forest. Soft natural expressions and realistic movement.
-
-Scene 5 (20–25 seconds): Cinematic close-up of the jacket, showing its padded texture, stitching, zipper, collar, and premium fabric details. Her hand gently touches and adjusts the collar.
-
-Scene 6 (25–30 seconds): A beautiful final cinematic shot of the woman standing on the snowy cabin porch, with snow-covered trees behind her. Slow camera push-in, soft winter lighting, premium fashion advertisement look.
-
-Photorealistic cinematic commercial, consistent character and outfit in every shot, realistic body movement, natural lighting, high-end winter fashion advertising, smooth transitions, 4K visual quality. Preserve the original video's overall atmosphere and shot style.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-winter-jacket-commercial-closely-following-the-or-580ff177e350?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A shop clerk presents headphones and a speaker in a game store
 

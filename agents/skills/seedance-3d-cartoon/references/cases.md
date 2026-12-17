@@ -221,7 +221,7 @@ Keep the characters consistent throughout the entire video. Preserve the toddler
 
 ## E7 · Baby daughter styles her chubby dad with makeup and a bow
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 88
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 87
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83) · [finished media](https://media.goodcase.ai/cases/906412b61dfe.mp4) · [poster](https://media.goodcase.ai/cases/f99008d821ab.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2124820386949009778)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
 

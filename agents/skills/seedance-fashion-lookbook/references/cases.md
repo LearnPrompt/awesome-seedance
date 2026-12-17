@@ -80,7 +80,7 @@ AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, o
 
 ## E4 · Woman Playing Tennis on a Skateboard on a Pink Court at Night
 
-- Seedance 2.5 · creator: @AIwithNatalia · heat: 85
+- Seedance 2.5 · creator: @AIwithNatalia · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-cinematic-fashion-sports-video-set-on-a-pink-tennis-cou-b27f2c8361f5) · [finished media](https://media.goodcase.ai/cases/6d94ac862edd.mp4) · [poster](https://media.goodcase.ai/cases/322498c2ac13.jpg) · [original source](https://x.com/AIwithNatalia/status/2107056982163402833)
 - Summary: Too glam to play by the rules🖤🎾🛹 Created with Seedance 2.5 on @TapNow_AI PROMPT: Create a photorealistic cinematic fashion-sports video set on a pink tennis …
 
@@ -146,7 +146,7 @@ Cinematic fashion film, editorial movement, motion blur, anamorphic flares, gold
 
 ## E6 · A Woman Changes Outfits on a Persian Rug Beneath a Ceiling Fan
 
-- Seedance 2.5 · creator: @Zoyavelle · heat: 79
+- Seedance 2.5 · creator: @Zoyavelle · heat: 78
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-cinematic-top-down-overhead-shot-of-a-young-asian-woman-lying-barefoot-on-an-279944014505) · [finished media](https://media.goodcase.ai/cases/6c0160709a73.mp4) · [poster](https://media.goodcase.ai/cases/8457e12426f4.jpg) · [original source](https://x.com/Zoyavelle/status/2108060187840180394)
 - Summary: Made with seedance 2.5 Prompt: A cinematic top-down overhead shot of a young Asian woman lying barefoot on an elegant vintage Persian rug in a warm, cozy living…
 

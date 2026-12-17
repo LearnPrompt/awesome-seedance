@@ -32,7 +32,7 @@ Photorealistic AAA cinematic short, GTA-style urban energy: saturated colors, pu
 
 ## E2 · Fox’s Self-Filmed Walk Along a Forest Stream
 
-- Seedance 2.5 · creator: @MrDasOnX · heat: 89 · stability: 75
+- Seedance 2.5 · creator: @MrDasOnX · heat: 88 · stability: 75
 - Evidence: [GoodCase](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259) · [finished media](https://media.goodcase.ai/media/video/mrdasonx-seedance-ai-ccaa50150259.mp4) · [poster](https://media.goodcase.ai/media/poster/mrdasonx-seedance-ai-ccaa50150259.jpg) · [original source](https://x.com/MrDasOnX/status/2089969922617266257)
 - Summary: Curious Fox & Mountain Stream Vlog with Seedance 2.5 Prompt: Create a single continuous self-filmed vlog recorded on a h
 
@@ -62,7 +62,7 @@ The camera naturally lowers a little as he walks further along the path beside t
 
 ## E3 · A small rooster leaves giant tracks on wet concrete
 
-- Seedance 2.5 · creator: @Ambani_Wessley · heat: 85
+- Seedance 2.5 · creator: @Ambani_Wessley · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-small-rooster-walks-on-wet-concrete-leaving-giant-chicken-tracks-25b16f13a3fb) · [finished media](https://media.goodcase.ai/cases/4f0fa1f89cf3.mp4) · [poster](https://media.goodcase.ai/cases/6f8b5d0e802a.jpg) · [original source](https://x.com/Ambani_Wessley/status/2120560736804245591)
 - Summary: A rooster walked across my fresh cement and left the biggest chicken tracks I've ever seen 💀 Made this with Pika" "Seedance 2.5 4K. Look at the cement texture …
 
@@ -74,7 +74,7 @@ Try it here 👉 https://t.co/JoRJCS9cUz
 
 ## E4 · A Cat's Cozy Day Filmed as a Selfie Vlog
 
-- Seedance 2.5 · creator: @ZaraIrahh · heat: 83 · stability: 70
+- Seedance 2.5 · creator: @ZaraIrahh · heat: 82 · stability: 70
 - Evidence: [GoodCase](https://goodcase.ai/cases/zarairahh-seedance-ai-f89372941867) · [finished media](https://media.goodcase.ai/media/video/zarairahh-seedance-ai-f89372941867.mp4) · [poster](https://media.goodcase.ai/media/poster/zarairahh-seedance-ai-f89372941867.jpg) · [original source](https://x.com/ZaraIrahh/status/2091385137133219971)
 - Summary: Just a normal day in the life of a very busy cat 🐱✨ Created with Seedance 2.5 on @wavespeed_ai Prompt: Create a 60-seco
 
@@ -195,7 +195,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 
 ## E6 · Underwater Animal Orchestra
 
-- Seedance 2.5 · creator: @thisismariaa25 · heat: 71 · stability: 80
+- Seedance 2.5 · creator: @thisismariaa25 · heat: 70 · stability: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/underwater-animal-orchestra) · [finished media](https://media.goodcase.ai/media/video/underwater-animal-orchestra.mp4) · [poster](https://media.goodcase.ai/cases/650742381d92.jpg) · [original source](https://x.com/thisismariaa25/status/2087112692809060493)
 - Summary: A creative cinematic prompt for Seedance 2.5 depicting an orchestra of sea animals like octopuses and dolphins performing deep underwater.
 
@@ -255,7 +255,7 @@ Maintain consistent animal appearances throughout the entire video.
 
 ## E8 · Woman rescues a rain-soaked kitten, then they share spaghetti
 
-- Seedance 2.5 · creator: @Aiwithmaha · heat: 67
+- Seedance 2.5 · creator: @Aiwithmaha · heat: 66
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-emotional-short-film-in-vertical-9-020b16110b31) · [finished media](https://media.goodcase.ai/cases/184bd993e72a.mp4) · [poster](https://media.goodcase.ai/cases/9568bce8bc64.jpg) · [original source](https://x.com/Aiwithmaha/status/2118903281280020855)
 - Summary: A little kindness can turn a rainy day into a beautiful story. Sometimes, saving a tiny life means everything! Made using Seedance 2.5 on @CuddlerAI #CuddlerHal…
 

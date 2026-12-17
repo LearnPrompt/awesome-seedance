@@ -1,19 +1,19 @@
 {
-  "cases": 1163,
+  "cases": 1168,
   "siteTotalCases": 2535,
   "siteVideoCases": 1481,
   "siteCreators": 643,
   "siteFetchedAt": "2026-12-17",
   "videoSkillsOnSite": 75,
   "skills": 91,
-  "seedance25": 847,
-  "seedance20": 316,
-  "authors": 265,
+  "seedance25": 851,
+  "seedance20": 317,
+  "authors": 267,
   "retestRuns": 494,
   "retestCases": 481,
   "stabilityCases": 478,
   "stabilityAvg": 78,
   "templates": 27,
   "templateCategories": 6,
-  "lastUpdated": "2026-12-16"
+  "lastUpdated": "2026-12-18"
 }

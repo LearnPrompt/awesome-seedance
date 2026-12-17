@@ -24,8 +24,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 125,
-      "creatorCount": 85,
+      "caseCount": 126,
+      "creatorCount": 86,
       "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
       "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
       "cover": "https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261020/6ad4b41e000000000c009966/poster-cover.webp",
@@ -299,8 +299,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 117,
-      "creatorCount": 72,
+      "caseCount": 120,
+      "creatorCount": 74,
       "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography",
       "url": "https://goodcase.ai/skills/action-continuity-choreography",
       "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",
@@ -461,6 +461,31 @@
       }
     },
     {
+      "slug": "action-continuity-choreography-by-19ha59k",
+      "baseSlug": "action-continuity-choreography",
+      "kind": "creator_method",
+      "title": {
+        "en": "aimikoda · Action continuity choreography",
+        "zh": "aimikoda · 动作连续性编排"
+      },
+      "description": {
+        "en": "A recurring action continuity choreography method derived from 4 published cases by aimikoda.",
+        "zh": "从 aimikoda 的 4 个已发布 Case 中归纳出的「动作连续性编排」方法。"
+      },
+      "styleTag": null,
+      "creator": "aimikoda",
+      "caseCount": 4,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-19ha59k",
+      "url": "https://goodcase.ai/skills/action-continuity-choreography-by-19ha59k",
+      "cover": "https://media.goodcase.ai/cases/e116b1a1d1fe.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
       "slug": "action-continuity-choreography-by-d5g808",
       "baseSlug": "action-continuity-choreography",
       "kind": "creator_method",
@@ -483,31 +508,6 @@
         "status": "testing",
         "tested": 1,
         "passed": 0
-      }
-    },
-    {
-      "slug": "action-continuity-choreography-by-19ha59k",
-      "baseSlug": "action-continuity-choreography",
-      "kind": "creator_method",
-      "title": {
-        "en": "aimikoda · Action continuity choreography",
-        "zh": "aimikoda · 动作连续性编排"
-      },
-      "description": {
-        "en": "A recurring action continuity choreography method derived from 3 published cases by aimikoda.",
-        "zh": "从 aimikoda 的 3 个已发布 Case 中归纳出的「动作连续性编排」方法。"
-      },
-      "styleTag": null,
-      "creator": "aimikoda",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-19ha59k",
-      "url": "https://goodcase.ai/skills/action-continuity-choreography-by-19ha59k",
-      "cover": "https://media.goodcase.ai/cases/e116b1a1d1fe.jpg",
-      "gate": {
-        "status": "untestable",
-        "tested": 1,
-        "passed": 1
       }
     },
     {
@@ -920,8 +920,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 78,
-      "creatorCount": 66,
+      "caseCount": 80,
+      "creatorCount": 67,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",
       "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
@@ -1838,6 +1838,31 @@
       }
     },
     {
+      "slug": "storyboard-grid-to-video",
+      "baseSlug": "storyboard-grid-to-video",
+      "kind": "shared",
+      "title": {
+        "en": "Storyboard grid to video",
+        "zh": "分镜网格转视频"
+      },
+      "description": {
+        "en": "Two stages: first a single sheet of numbered panels from an image model, then that sheet fed to Seedance as the reference; order, framing and timing live on the sheet.",
+        "zh": "两步走：先用图像模型出一张带编号格子的分镜图，再把它当参考喂给 Seedance；顺序、构图和时长由分镜图定死。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 10,
+      "creatorCount": 8,
+      "install": "npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video",
+      "url": "https://goodcase.ai/skills/storyboard-grid-to-video",
+      "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",
+      "gate": {
+        "status": "below",
+        "tested": 4,
+        "passed": 2
+      }
+    },
+    {
       "slug": "game-ui-livestream",
       "baseSlug": "game-ui-livestream",
       "kind": "shared",
@@ -1860,31 +1885,6 @@
         "status": "below",
         "tested": 5,
         "passed": 3
-      }
-    },
-    {
-      "slug": "storyboard-grid-to-video",
-      "baseSlug": "storyboard-grid-to-video",
-      "kind": "shared",
-      "title": {
-        "en": "Storyboard grid to video",
-        "zh": "分镜网格转视频"
-      },
-      "description": {
-        "en": "Two stages: first a single sheet of numbered panels from an image model, then that sheet fed to Seedance as the reference; order, framing and timing live on the sheet.",
-        "zh": "两步走：先用图像模型出一张带编号格子的分镜图，再把它当参考喂给 Seedance；顺序、构图和时长由分镜图定死。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 9,
-      "creatorCount": 8,
-      "install": "npx skills add LearnPrompt/goodcase --skill storyboard-grid-to-video",
-      "url": "https://goodcase.ai/skills/storyboard-grid-to-video",
-      "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",
-      "gate": {
-        "status": "below",
-        "tested": 4,
-        "passed": 2
       }
     },
     {
