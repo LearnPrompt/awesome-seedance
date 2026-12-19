@@ -1,10 +1,24 @@
 # Seedance 2.5 — 全量案例（第 4/10 页）
 
-Seedance 2.5 全部 853 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 855 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 243–331 条，共 853 条。
+本页：第 244–332 条，共 855 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md)
+
+### 少年与小狐狸在金色山间草甸相遇
+
+> When a quiet mountain adventure turns into an unforgettable friendship… 🦊🏔️✨ Created on Seedance 2.5 Prompt: Create a 30-second cinematic, ultra-detailed 3D a…
+
+[<img src="https://media.goodcase.ai/cases/87a886ee7875.jpg" width="600" alt="少年与小狐狸在金色山间草甸相遇">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Elvorya | **来源:** [原帖](https://x.com/Elvorya/status/2114235357961306286) | **发布:** 2026-10-25 | **热度:** 69
+
+```
+Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set in a beautiful mountain meadow during golden hour. Show a close-up of a young boy with dark hair and a tiny fox-like creature nestled beside his face → camera pulls back to reveal the boy standing in a vast field of golden grass surrounded by majestic blue mountains → show the boy noticing a small fox in the distance as warm sunlight illuminates the meadow → transition to a close-up of the boy crouching down and gently reaching toward the fox with curiosity and kindness → show the boy kneeling in the tall grass, carefully approaching the little fox as it looks at him with bright, expressive eyes → the fox comes closer, creating a heartwarming moment of connection → show the boy gently interacting with the fox in the golden grass → end with a wide cinematic shot of the boy standing on a winding mountain path while the little fox walks nearby, surrounded by endless golden meadows and breathtaking mountain scenery. Warm golden-hour lighting, soft atmospheric mountain haze, detailed grass movement, expressive animated characters, realistic fur textures, natural body movements, beautiful environmental depth, smooth cinematic camera transitions, rich colors, emotional storytelling, high-quality 3D animation, polished feature-film aesthetic, magical yet natural atmosphere. Maintain consistent character designs, clothing, and fox appearance throughout the entire sequence. No text, subtitles, logos or watermark.
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 少女以异能摧毁坦克军团
 
@@ -243,43 +257,6 @@ AUDIO: Keyboard and notification sounds at the start, building into energetic ci
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-commercial-for-nike-air-max-c205a472781d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### GPT Image 2 + Seedance 真人实拍混二维手绘动画
-
-> GPT Image 2 and Seedance 2.5 Prompt: Style: Cinematic live-action seamlessly blended with 2D hand-drawn line-art animati
-
-[<img src="https://media.goodcase.ai/media/poster/sairah-0-seedance-ai-19e5d269c3e0.jpg" width="600" alt="GPT Image 2 + Seedance 真人实拍混二维手绘动画">](https://goodcase.ai/cases/sairah-0-seedance-ai-19e5d269c3e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Sairah_0 | **来源:** [原帖](https://x.com/Sairah_0/status/2089556355384512991) | **发布:** 2026-08-18 | **热度:** 69
-
-**稳定度：** 85/100
-
-**复测：** MiniMax H3 Max 768p · 2026-09-07 · ✅ 复现 (84.5 分) · [产物](https://media.goodcase.ai/retests/sairah-0-seedance-ai-19e5d269c3e0/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（15 行，点开展开）</b></summary>
-
-```
-Style: Cinematic live-action seamlessly blended with 2D hand-drawn line-art animation, using a playful rotoscoping-inspired transformation effect.
-
-Visual Direction:
-First-person POV throughout. A hand holding a blue pencil appears at the bottom of the frame, seemingly tracing over real-world objects. Wherever the pencil moves, the live-action environment gradually transforms into expressive 2D illustrations.
-
-Scene Transitions & Subjects:
-
-- Train: A white-and-green train travels across an elevated urban overpass. As the blue pencil traces along it, the train smoothly converts into clean black-and-white sketch line art, while retaining its movement and perspective.
-- Cat: An orange tabby cat casually walks along a paved sidewalk. The pencil follows its movement, transforming the cat into a white hand-drawn cartoon with stylized illustrated shadows.
-- Bus: A light-colored compact bus drives through the street. As it passes beneath the pencil’s tracing path, it morphs into a colorful pastel illustration with loose, artistic hand-drawn outlines.
-- Girl: A woman sits naturally on a bench in a narrow urban alley, looking at her phone. The pencil traces around her and the surroundings, seamlessly turning the scene into a stylized 2D color-block illustration.
-
-Tone & Atmosphere: Bright natural daylight, contemporary urban environment, playful and whimsical mood, fluid camera movement, dynamic transformations, and seamless transitions between realistic footage and hand-drawn animation.
-
-Overall Effect: The video should feel as though the blue pencil is literally drawing reality into an animated world, with each subject transforming organically rather than appearing as a sudden cut or visual effect.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/sairah-0-seedance-ai-19e5d269c3e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 深夜洗衣店粉发少女放倒三名混混
 
@@ -756,6 +733,43 @@ Ultra-detailed 3D animation, 9:16 vertical format, 4K quality, smooth motion, ci
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-e1a0ed3f28c2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### GPT Image 2 + Seedance 真人实拍混二维手绘动画
+
+> GPT Image 2 and Seedance 2.5 Prompt: Style: Cinematic live-action seamlessly blended with 2D hand-drawn line-art animati
+
+[<img src="https://media.goodcase.ai/media/poster/sairah-0-seedance-ai-19e5d269c3e0.jpg" width="600" alt="GPT Image 2 + Seedance 真人实拍混二维手绘动画">](https://goodcase.ai/cases/sairah-0-seedance-ai-19e5d269c3e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Sairah_0 | **来源:** [原帖](https://x.com/Sairah_0/status/2089556355384512991) | **发布:** 2026-08-18 | **热度:** 68
+
+**稳定度：** 85/100
+
+**复测：** MiniMax H3 Max 768p · 2026-09-07 · ✅ 复现 (84.5 分) · [产物](https://media.goodcase.ai/retests/sairah-0-seedance-ai-19e5d269c3e0/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（15 行，点开展开）</b></summary>
+
+```
+Style: Cinematic live-action seamlessly blended with 2D hand-drawn line-art animation, using a playful rotoscoping-inspired transformation effect.
+
+Visual Direction:
+First-person POV throughout. A hand holding a blue pencil appears at the bottom of the frame, seemingly tracing over real-world objects. Wherever the pencil moves, the live-action environment gradually transforms into expressive 2D illustrations.
+
+Scene Transitions & Subjects:
+
+- Train: A white-and-green train travels across an elevated urban overpass. As the blue pencil traces along it, the train smoothly converts into clean black-and-white sketch line art, while retaining its movement and perspective.
+- Cat: An orange tabby cat casually walks along a paved sidewalk. The pencil follows its movement, transforming the cat into a white hand-drawn cartoon with stylized illustrated shadows.
+- Bus: A light-colored compact bus drives through the street. As it passes beneath the pencil’s tracing path, it morphs into a colorful pastel illustration with loose, artistic hand-drawn outlines.
+- Girl: A woman sits naturally on a bench in a narrow urban alley, looking at her phone. The pencil traces around her and the surroundings, seamlessly turning the scene into a stylized 2D color-block illustration.
+
+Tone & Atmosphere: Bright natural daylight, contemporary urban environment, playful and whimsical mood, fluid camera movement, dynamic transformations, and seamless transitions between realistic footage and hand-drawn animation.
+
+Overall Effect: The video should feel as though the blue pencil is literally drawing reality into an animated world, with each subject transforming organically rather than appearing as a sudden cut or visual effect.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/sairah-0-seedance-ai-19e5d269c3e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 红衣女子与金角黑山羊的雪山生日
 
@@ -1941,22 +1955,6 @@ Quiet room tone, faint indistinct television ambience, chewing, the little tap o
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-15-seconds-7c9898be00bf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 女子通过Cars24卖掉前男友闲置的SUV
-
-> THE EX-BOYFRIEND'S CAR 😂🚗 #cars24 #ElevenCreativeCPP Seedance 2.5 on @ElevenCreative Prompt : A stylish young woman discovers a message from her ex-boyfriend …
-
-[<img src="https://media.goodcase.ai/cases/32968a582a4c.jpg" width="600" alt="女子通过Cars24卖掉前男友闲置的SUV">](https://goodcase.ai/cases/seedance-2-5-a-stylish-young-woman-discovers-a-message-from-her-ex-boyfriend-asking-to-colle-816cb1dd1064?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @aniyaintel | **来源:** [原帖](https://x.com/aniyaintel/status/2131037048337559717) | **发布:** 2026-12-10 | **热度:** 65
-
-```
-A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
-
-Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.
-```
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-stylish-young-woman-discovers-a-message-from-her-ex-boyfriend-asking-to-colle-816cb1dd1064?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 蚊子生存游戏：黄裙模特身上的任务关卡
 
 > Mosquitos can't leave you alone anywhere! Seedance 2.5 on @FishCreativeHQ Prompt THE MOSQUITO HEIST — MISSION IMPOSSIBLE Style: Ultra-photorealistic live-action…
@@ -2533,61 +2531,6 @@ AUDIO: Original tribal orchestral score, war drums, low strings, taiko percussio
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-creature-action-film-f3d3687d73c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 赤红能量战甲英雄雨夜激战蒙面人
-
-> Pushing AI filmmaking to the next level with cinematic visuals, seamless transformations, and action-packed storytelling. #Loovaai Powered by Seedance 2.5 on @L…
-
-[<img src="https://media.goodcase.ai/cases/0dc41c20a4a2.jpg" width="600" alt="赤红能量战甲英雄雨夜激战蒙面人">](https://goodcase.ai/cases/seedance-2-5-crimson-flashpoint-48-seconds-16-9-12-shots-4-seconds-eaef000addde?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2110248837432439129) | **发布:** 2026-10-14 | **热度:** 65
-
-<details>
-<summary><b>完整 prompt（37 行，点开展开）</b></summary>
-
-```
-CRIMSON FLASHPOINT — 48 seconds, 16:9, 12 shots × 4 seconds. Photorealistic Hollywood superhero action film, ARRI ALEXA 65, anamorphic look, subtle film grain.
-
-LOCATION: Rain-soaked neon downtown intersection at night, glass skyscrapers, abstract cyan/magenta/amber signs, reflective wet asphalt, steam grates, parked cars, dark alley on the right. Heavy rain throughout; crimson is the dominant accent.
-
-HERO (@image1): Preserve identical face, hair, beard, skin tone, age, and build in every shot. Original outfit before transformation; afterward, matte-black articulated armor with glowing crimson seams across ribs, arms, legs, and spine, segmented chest plate with a faint red core, fingerless armored gloves. No helmet or cape; face fully visible.
-
-ENEMIES: Exactly three masked men in black tactical jackets, cargo pants, grey gloves, and matte-black full-face masks. Man 1 is tall and lean with a steel baton; Man 2 is broad with a crowbar; Man 3 has a medium build and baton. No dialogue.
-
-SHOT 01 (00–04): Extreme-wide low-angle skyline under storm clouds. A bright crimson streak cuts diagonally through the sky, illuminating rain and glass towers.
-
-SHOT 02 (04–08): Fast overhead tracking follows the falling streak toward street level. A faint human silhouette appears inside the light as crimson reflections sweep across the road.
-
-SHOT 03 (08–12): Hero lands in a one-knee, one-fist crouch in his original outfit. Water explodes outward; red energy threads crawl across his arms and torso.
-
-SHOT 04 (12–16): Smooth 360° orbit as crimson energy assembles the black armor panel by panel. The chest plate locks into place and red seams ignite.
-
-SHOT 05 (16–20): 85mm close-up. Rain beads on his face and armor; a red spark flickers in his eyes as he looks forward with controlled determination.
-
-SHOT 06 (20–24): Low side-tracking shot. Fully armored hero sprints down the wet street at superhuman speed, spraying water and leaving a thin crimson trail.
-
-SHOT 07 (24–28): Over-the-shoulder shot. Three masked men emerge from the right-side alley, spreading out with weapons ready. Hero skids to a defensive stop.
-
-SHOT 08 (28–32): Hero dashes forward as a crimson blur and strikes Man 1, launching him backward. Rain and water burst outward in slow motion.
-
-SHOT 09 (32–36): Man 2 swings his crowbar. Hero ducks, spins, and lands one strike, sending him sliding through a puddle toward a parked car.
-
-SHOT 10 (36–40): Man 3 lunges with his baton. Hero dodges inches away and delivers a powerful palm strike, blasting him backward through an explosive ring of water. Bright crimson flash at impact.
-
-SHOT 11 (40–44): Wide low-angle pull-back. Hero stands calmly between all three fallen attackers as rain pours over his armor and crimson seams gradually dim.
-
-SHOT 12 (44–48): Extreme close-up of the hero lifting his head with quiet confidence. A tiny red spark crosses his eyes before the image cuts to black.
-
-AUDIO: Original cinematic orchestral-synth score, heavy rain, electrical crackle, realistic impacts, water splashes, accelerating percussion, and a powerful musical peak at Shot 10. No dialogue.
-
-CONTINUITY: Maintain exact hero identity, armor design, enemy count, location layout, lighting, and screen direction across all shots. Realistic physics, consistent rain, natural motion blur, controlled speed ramps, clean cuts, and stable camera movement.
-
-NEGATIVE: Cartoon, artificial CGI appearance, plastic skin, face changes, inconsistent armor, extra characters, duplicate bodies, extra fingers, deformed hands, cape, helmet, yellow accents, lightning-bolt emblem, blood, gore, impossible physics, random camera movement, jitter, flicker, readable text, logos, or watermark.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-crimson-flashpoint-48-seconds-16-9-12-shots-4-seconds-eaef000addde?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 迷你厨师的煎饼大冒险
 
 > Concept: Tiny Chef, Giant Kitchen 👩‍🍳 Made using Seedance 2.5 Prompt : Subject A miniature hand-drawn 2D animated girl with curly black hair, a yellow apron, …
@@ -2655,52 +2598,6 @@ Create a 15-second cinematic fantasy slice-of-life sequence following a young bo
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-sometimes-the-smallest-moments-become-the-most-magical-adventures-3f69aef4c82b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 蓝天下俏皮眨眼的奶油小兔
-
-> Made with seedance 2.5 Prompt 👇 Create a cute, heartwarming, ultra-realistic 3D animated video of an adorable fluffy cream-colored baby bunny with huge glossy …
-
-[<img src="https://media.goodcase.ai/cases/90afb6103701.jpg" width="600" alt="蓝天下俏皮眨眼的奶油小兔">](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-4cfd04335a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zarnab_with_Ai | **来源:** [原帖](https://x.com/Zarnab_with_Ai/status/2099809558894112907) | **发布:** 2026-09-15 | **热度:** 65
-
-**稳定度：** 87/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (86.7 分) · [产物](https://media.goodcase.ai/retests/seedance-made-with-seedance-2-5-4cfd04335a3a/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（24 行，点开展开）</b></summary>
-
-```
-Made with seedance 2.5
-
-Prompt 👇 
-Create a cute, heartwarming, ultra-realistic 3D animated video of an adorable fluffy cream-colored baby bunny with huge glossy brown eyes, long soft ears, rosy cheeks, tiny pink nose, and delicate eyelashes.
-
-The bunny wears a soft pink gingham headband with long bunny ears and a matching pink-and-white checkered scarf tied into a cute bow around its neck.
-
-The scene is bright, cheerful, and whimsical, set outdoors beneath a vivid blue sky filled with soft fluffy white clouds. Use a close-up portrait composition with the bunny centered in the frame, looking directly into the camera.
-
-The bunny makes natural, playful facial expressions throughout the video: gently tilting its head from side to side, blinking, winking, opening its mouth in a cute surprised expression, smiling brightly, and giggling happily with its eyes partially closed. Toward the end, the bunny raises its tiny paws near its chest and gives an irresistibly adorable happy expression.
-
-Use subtle, smooth character animation with realistic fur movement, expressive eyes, soft facial motion, and natural ear movement. Keep the character consistent throughout the entire video.
-
-Style: high-end cinematic 3D animation, ultra-detailed soft fur, adorable Disney/Pixar-inspired charm, realistic lighting, soft depth of field, vibrant colors, polished textures, cute fantasy atmosphere.
-
-Camera: static close-up portrait shot, slight natural camera movement, centered composition, vertical 9:16 format.
-
-Lighting: bright natural daylight, soft warm highlights, gentle shadows, clean and vibrant outdoor illumination.
-
-Mood: joyful, innocent, playful, wholesome, cute, and heartwarming.
-
-Duration: approximately 10 seconds.
-
-Avoid text, subtitles, logos, watermarks, distorted facial features, extra limbs, unnatural movements, flickering, or changes in character appearance.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-4cfd04335a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 亡母来电阻止雨夜山路车祸
 
@@ -3052,6 +2949,22 @@ Quality requirements: Realistic fabric textures, consistent product identity, pr
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 女子通过Cars24卖掉前男友闲置的SUV
+
+> THE EX-BOYFRIEND'S CAR 😂🚗 #cars24 #ElevenCreativeCPP Seedance 2.5 on @ElevenCreative Prompt : A stylish young woman discovers a message from her ex-boyfriend …
+
+[<img src="https://media.goodcase.ai/cases/32968a582a4c.jpg" width="600" alt="女子通过Cars24卖掉前男友闲置的SUV">](https://goodcase.ai/cases/seedance-2-5-a-stylish-young-woman-discovers-a-message-from-her-ex-boyfriend-asking-to-colle-816cb1dd1064?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @aniyaintel | **来源:** [原帖](https://x.com/aniyaintel/status/2131037048337559717) | **发布:** 2026-12-10 | **热度:** 64
+
+```
+A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
+
+Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-stylish-young-woman-discovers-a-message-from-her-ex-boyfriend-asking-to-colle-816cb1dd1064?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 黑衣女剑士街头迎战巨型角兽
 
 > A breathtaking urban fantasy battle with cinematic action and stunning VFX a fearless warrior dark energy and a monster unleashed. Made with Seedance 2.5 Prompt…
@@ -3237,6 +3150,61 @@ Created a 25 second video, beautiful Korean girls, cinematic lifestyle film set 
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-created-a-25-second-video-beautiful-korean-girls-cinematic-lifestyle-film-set-72a46c0e7206?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 赤红能量战甲英雄雨夜激战蒙面人
+
+> Pushing AI filmmaking to the next level with cinematic visuals, seamless transformations, and action-packed storytelling. #Loovaai Powered by Seedance 2.5 on @L…
+
+[<img src="https://media.goodcase.ai/cases/0dc41c20a4a2.jpg" width="600" alt="赤红能量战甲英雄雨夜激战蒙面人">](https://goodcase.ai/cases/seedance-2-5-crimson-flashpoint-48-seconds-16-9-12-shots-4-seconds-eaef000addde?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2110248837432439129) | **发布:** 2026-10-14 | **热度:** 64
+
+<details>
+<summary><b>完整 prompt（37 行，点开展开）</b></summary>
+
+```
+CRIMSON FLASHPOINT — 48 seconds, 16:9, 12 shots × 4 seconds. Photorealistic Hollywood superhero action film, ARRI ALEXA 65, anamorphic look, subtle film grain.
+
+LOCATION: Rain-soaked neon downtown intersection at night, glass skyscrapers, abstract cyan/magenta/amber signs, reflective wet asphalt, steam grates, parked cars, dark alley on the right. Heavy rain throughout; crimson is the dominant accent.
+
+HERO (@image1): Preserve identical face, hair, beard, skin tone, age, and build in every shot. Original outfit before transformation; afterward, matte-black articulated armor with glowing crimson seams across ribs, arms, legs, and spine, segmented chest plate with a faint red core, fingerless armored gloves. No helmet or cape; face fully visible.
+
+ENEMIES: Exactly three masked men in black tactical jackets, cargo pants, grey gloves, and matte-black full-face masks. Man 1 is tall and lean with a steel baton; Man 2 is broad with a crowbar; Man 3 has a medium build and baton. No dialogue.
+
+SHOT 01 (00–04): Extreme-wide low-angle skyline under storm clouds. A bright crimson streak cuts diagonally through the sky, illuminating rain and glass towers.
+
+SHOT 02 (04–08): Fast overhead tracking follows the falling streak toward street level. A faint human silhouette appears inside the light as crimson reflections sweep across the road.
+
+SHOT 03 (08–12): Hero lands in a one-knee, one-fist crouch in his original outfit. Water explodes outward; red energy threads crawl across his arms and torso.
+
+SHOT 04 (12–16): Smooth 360° orbit as crimson energy assembles the black armor panel by panel. The chest plate locks into place and red seams ignite.
+
+SHOT 05 (16–20): 85mm close-up. Rain beads on his face and armor; a red spark flickers in his eyes as he looks forward with controlled determination.
+
+SHOT 06 (20–24): Low side-tracking shot. Fully armored hero sprints down the wet street at superhuman speed, spraying water and leaving a thin crimson trail.
+
+SHOT 07 (24–28): Over-the-shoulder shot. Three masked men emerge from the right-side alley, spreading out with weapons ready. Hero skids to a defensive stop.
+
+SHOT 08 (28–32): Hero dashes forward as a crimson blur and strikes Man 1, launching him backward. Rain and water burst outward in slow motion.
+
+SHOT 09 (32–36): Man 2 swings his crowbar. Hero ducks, spins, and lands one strike, sending him sliding through a puddle toward a parked car.
+
+SHOT 10 (36–40): Man 3 lunges with his baton. Hero dodges inches away and delivers a powerful palm strike, blasting him backward through an explosive ring of water. Bright crimson flash at impact.
+
+SHOT 11 (40–44): Wide low-angle pull-back. Hero stands calmly between all three fallen attackers as rain pours over his armor and crimson seams gradually dim.
+
+SHOT 12 (44–48): Extreme close-up of the hero lifting his head with quiet confidence. A tiny red spark crosses his eyes before the image cuts to black.
+
+AUDIO: Original cinematic orchestral-synth score, heavy rain, electrical crackle, realistic impacts, water splashes, accelerating percussion, and a powerful musical peak at Shot 10. No dialogue.
+
+CONTINUITY: Maintain exact hero identity, armor design, enemy count, location layout, lighting, and screen direction across all shots. Realistic physics, consistent rain, natural motion blur, controlled speed ramps, clean cuts, and stable camera movement.
+
+NEGATIVE: Cartoon, artificial CGI appearance, plastic skin, face changes, inconsistent armor, extra characters, duplicate bodies, extra fingers, deformed hands, cape, helmet, yellow accents, lightning-bolt emblem, blood, gore, impossible physics, random camera movement, jitter, flicker, readable text, logos, or watermark.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-crimson-flashpoint-48-seconds-16-9-12-shots-4-seconds-eaef000addde?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 雾林中的女子化身黑豹
 
 > "Her true nature was never meant to stay hidden.✨ Made with Seedance 2.5 on @sunra_ai Prompt: Cinematic realistic jungle scene, misty rainforest, soft natural l…
@@ -3316,6 +3284,52 @@ Natural Seoul neighborhood ambience only — footsteps, children chatting, bicyc
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-b300f1e6166d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 蓝天下俏皮眨眼的奶油小兔
+
+> Made with seedance 2.5 Prompt 👇 Create a cute, heartwarming, ultra-realistic 3D animated video of an adorable fluffy cream-colored baby bunny with huge glossy …
+
+[<img src="https://media.goodcase.ai/cases/90afb6103701.jpg" width="600" alt="蓝天下俏皮眨眼的奶油小兔">](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-4cfd04335a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zarnab_with_Ai | **来源:** [原帖](https://x.com/Zarnab_with_Ai/status/2099809558894112907) | **发布:** 2026-09-15 | **热度:** 64
+
+**稳定度：** 87/100
+
+**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (86.7 分) · [产物](https://media.goodcase.ai/retests/seedance-made-with-seedance-2-5-4cfd04335a3a/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（24 行，点开展开）</b></summary>
+
+```
+Made with seedance 2.5
+
+Prompt 👇 
+Create a cute, heartwarming, ultra-realistic 3D animated video of an adorable fluffy cream-colored baby bunny with huge glossy brown eyes, long soft ears, rosy cheeks, tiny pink nose, and delicate eyelashes.
+
+The bunny wears a soft pink gingham headband with long bunny ears and a matching pink-and-white checkered scarf tied into a cute bow around its neck.
+
+The scene is bright, cheerful, and whimsical, set outdoors beneath a vivid blue sky filled with soft fluffy white clouds. Use a close-up portrait composition with the bunny centered in the frame, looking directly into the camera.
+
+The bunny makes natural, playful facial expressions throughout the video: gently tilting its head from side to side, blinking, winking, opening its mouth in a cute surprised expression, smiling brightly, and giggling happily with its eyes partially closed. Toward the end, the bunny raises its tiny paws near its chest and gives an irresistibly adorable happy expression.
+
+Use subtle, smooth character animation with realistic fur movement, expressive eyes, soft facial motion, and natural ear movement. Keep the character consistent throughout the entire video.
+
+Style: high-end cinematic 3D animation, ultra-detailed soft fur, adorable Disney/Pixar-inspired charm, realistic lighting, soft depth of field, vibrant colors, polished textures, cute fantasy atmosphere.
+
+Camera: static close-up portrait shot, slight natural camera movement, centered composition, vertical 9:16 format.
+
+Lighting: bright natural daylight, soft warm highlights, gentle shadows, clean and vibrant outdoor illumination.
+
+Mood: joyful, innocent, playful, wholesome, cute, and heartwarming.
+
+Duration: approximately 10 seconds.
+
+Avoid text, subtitles, logos, watermarks, distorted facial features, extra limbs, unnatural movements, flickering, or changes in character appearance.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-4cfd04335a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 怀表里的微缩城市随时间演化
 
@@ -3968,50 +3982,6 @@ The final result should feel like a professionally designed interactive luxury c
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-09d3c76c320f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 舞蹈室里对镜练舞的年轻女孩
-
-> Seedance 2.5 on @openart_ai This is how I stay stress-free, with a dance session, even on Sundays Prompt; Create a 30-second ultra-realistic personal home-video…
-
-[<img src="https://media.goodcase.ai/cases/b0a75124c67a.jpg" width="600" alt="舞蹈室里对镜练舞的年轻女孩">](https://goodcase.ai/cases/mehvishs25-seedance-2-5-ai-3012d4aee5c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @mehvishs25 | **来源:** [原帖](https://x.com/mehvishs25/status/2129428168599855445) | **发布:** 2026-12-06 | **热度:** 62
-
-<details>
-<summary><b>完整 prompt（26 行，点开展开）</b></summary>
-
-```
-Seedance 2.5 on @openart_ai
-
-This is how I stay stress-free, with a dance session, even on Sundays
-
-Prompt;
-Create a 30-second ultra-realistic personal home-video capturing a young Korean woman in her early 20s practicing choreography inside a modern dance studio. Use the uploaded reference photo as the exact character reference. Maintain her facial identity, hairstyle, eye color, skin tone, makeup, and natural body proportions consistently throughout the video.
-
-Visual Style: Authentic early-2000s MiniDV footage, photorealistic live-action, casual handheld filming by a friend, slightly shaky camera movements, imperfect framing, occasional autofocus adjustments, subtle exposure fluctuations, natural digital grain, soft camcorder sharpness, and an intimate behind-the-scenes atmosphere.
-
-Scene & Action:
-
-She arrives at the dance studio wearing a fitted white baby tee, relaxed low-rise dark grey sweatpants, and comfortable white sneakers. Her long black hair is loosely tied in a high ponytail, with a few strands falling naturally around her face. She drops her small shoulder bag near the wall, connects her phone to the studio speaker, and starts stretching.
-
-As the music begins, she practices a lively K-pop-inspired dance routine in front of a large studio mirror. She starts slowly, marking the choreography with her hands and feet, then gradually performs the moves with more confidence and energy.
-
-Show her practicing rhythmic footwork, sharp arm movements, smooth body transitions, turns, and coordinated hip-hop dance steps. She occasionally stops to replay a section, watches herself in the mirror, adjusts her positioning, and tries the choreography again.
-
-Include a moment where she gets one move wrong, laughs at herself, shakes her head playfully, and immediately attempts it again. The camera captures spontaneous close-ups of her expressions, her sneakers moving across the wooden floor, and her reflection in the mirror.
-
-Towards the end, she performs the entire short routine with more confidence, finishes with a playful pose, and laughs breathlessly while looking directly at the camera.
-
-She casually says, “Wait, let me do that one more time!” before laughing.
-
-Camera Direction: Footage recorded by a friend standing around the studio, casually following her movements. Mix wide shots showing the full choreography, slightly crooked mirror shots, spontaneous close-ups, occasional zoom-ins, and imperfect camera repositioning. Keep the filming spontaneous and personal, like a friend documenting an ordinary dance practice session rather than a professionally produced music video.
-
-Audio: Natural studio ambience, sneakers squeaking against the wooden floor, footsteps, clothing movement, breathing, occasional laughter, distant voices, and music playing softly from a Bluetooth speaker. The music should feel like an original upbeat K-pop-inspired instrumental without recognizable copyrighted songs.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/mehvishs25-seedance-2-5-ai-3012d4aee5c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 巨龙飞行奇幻冒险提示词
 
 > 为 Seedance 2.5 优化的详细提示词，用于生成骑龙飞越阿尔卑斯山景观的超写实电影感奇幻视频。
@@ -4386,41 +4356,6 @@ STYLE:** Hollywood blockbuster action. Photorealistic live-action, anamorphic AR
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-characters-hero-exact-character-from-same-face-hair-build-clothing-i-4fc9b091c2ab?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 雨中奔跑的日系街区女孩
-
-> A little rain a peaceful walk and endless beautiful moments. Sometimes, happiness is found in the simplest things. Made with Seedance 2.5 Prompt: Create an ultr…
-
-[<img src="https://media.goodcase.ai/cases/67e0404b0dc5.jpg" width="600" alt="雨中奔跑的日系街区女孩">](https://goodcase.ai/cases/seedance-create-an-ultra-realistic-cinematic-japanese-lifestyle-vlog-featuring-a-young-j-117213b692cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ZorviaLux | **来源:** [原帖](https://x.com/ZorviaLux/status/2105533415026241635) | **发布:** 2026-10-01 | **热度:** 62
-
-**稳定度：** 83/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (83.3 分) · [产物](https://media.goodcase.ai/retests/seedance-create-an-ultra-realistic-cinematic-japanese-lifestyle-vlog-featuring-a-young-j-117213b692cf/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（13 行，点开展开）</b></summary>
-
-```
-Create an ultra-realistic cinematic Japanese lifestyle vlog featuring a young Japanese woman enjoying a peaceful rainy day in a quiet Japanese neighborhood.
-
-A young woman with black hair tied in a neat ponytail, wearing a white and navy striped oversized T-shirt, beige shorts, and white sneakers, stands under a traditional covered bus stop during light rain. She looks outside, gently extends her hand to feel the raindrops, then turns around and runs playfully along a quiet residential street.
-
-Show cinematic transitions of her running through the wet neighborhood, passing traditional Japanese houses, green trees, and a peaceful park. She eventually reaches a wooden shelter in the park, adjusts her ponytail, stretches her arms, and smiles naturally toward the camera.
-
-Visual Style: Photorealistic Japanese slice-of-life cinematography, soft overcast daylight, realistic rain reflections, natural human movements, beautiful greenery, peaceful atmosphere, authentic Japanese residential environment.
-
-Camera Direction: Start with a cinematic side-profile close-up, transition into a medium shot of her touching raindrops, followed by a smooth rear tracking shot while running. Finish with emotional close-ups and a warm natural smile.
-
-Technical: 4K, 9:16 vertical, 24fps, realistic facial expressions, consistent character identity, smooth camera movement, natural physics, detailed environment, cinematic color grading.
-
-Important: Maintain the same woman's face, hairstyle, outfit, and body proportions throughout every scene. No facial distortion, no outfit changes, no unnatural movements, no text or watermark.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-an-ultra-realistic-cinematic-japanese-lifestyle-vlog-featuring-a-young-j-117213b692cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 吊扇掠影下的秋日换装
 
 > One fan .. Four Autumn looks .. This is trending 😺 Using Seedance 2.5 Prompt : Create a 15-second ultra-realistic vertical 9: 16 fashion film shot entirely fro…
@@ -4438,63 +4373,6 @@ Create a 15-second ultra-realistic vertical 9: 16 fashion film shot entirely fro
 ```
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-15-second-ultra-realistic-vertical-9-16-fashion-film-shot-entirely-fr-8a5224b777f2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 霓虹夜幕下的屋顶金库劫案
-
-> Midnight Protocol Made with Seedance 2.5 on @supercool_hq Prompt: 35-shot, 30-second cinematic noir rooftop heist. Keep Character A’s face, outfit, and appearan…
-
-[<img src="https://media.goodcase.ai/cases/8424b8d29652.jpg" width="600" alt="霓虹夜幕下的屋顶金库劫案">](https://goodcase.ai/cases/seedance-35-shot-30-second-cinematic-noir-rooftop-heist-9e1bb095d4c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @doctorwasif | **来源:** [原帖](https://x.com/doctorwasif/status/2100181300049232193) | **发布:** 2026-09-16 | **热度:** 62
-
-<details>
-<summary><b>完整 prompt（39 行，点开展开）</b></summary>
-
-```
-35-shot, 30-second cinematic noir rooftop heist. Keep Character A’s face, outfit, and appearance identical to the reference image. Sleek tactical gear, neon-lit city, tense professional choreography, realistic cinematic lighting, sharp cuts, no dialogue.
-
-1. 0.0–1.0s: A crouches on a rooftop ledge at night, checks wrist device, neon skyline behind.
-2. 1.0–1.6s: Extreme close-up of her eyes scanning the opposite building, neon reflections.
-3. 1.6–2.2s: Teammate mechanically checks a grappling-hook launcher.
-4. 2.2–2.8s: Wide neon city skyline establishing shot.
-5. 2.8–3.4s: Two teammates exchange a precise silent hand signal.
-6. 3.4–4.0s: A fires grappling hook across the gap; cable snaps taut.
-7. 4.0–4.6s: Teammate checks a countdown timer.
-8. 4.6–5.4s: A launches across the gap, city lights streaking below.
-9. 5.4–6.0s: She lands silently, rolls, and immediately readies herself.
-10. 6.0–6.6s: Security camera pans while team freezes in shadows.
-11. 6.6–7.2s: Camera passes; teammate exhales in brief relief.
-12. 7.2–7.8s: Three teammates synchronize watches and countdown gestures.
-13. 7.8–8.6s: Team crosses rooftop in perfect formation, silhouetted against neon.
-14. 8.6–9.2s: Gloved hands bypass a keypad with a decoding device.
-15. 9.2–9.8s: Access panel opens; teammate silently signals success.
-16. 9.8–10.6s: Team descends through rooftop hatch into a dark maintenance corridor.
-17. 10.6–11.4s: Security guard patrols below, unaware; team hides above stairwell.
-18. 11.4–12.2s: A signals “wait,” tracking the guard through railing.
-19. 12.2–13.0s: Guard turns away; team swiftly moves past.
-20. 13.0–13.8s: Team reaches a reinforced metallic vault door.
-21. 13.8–14.6s: Decoding device attaches to vault lock; numbers cycle rapidly.
-22. 14.6–15.6s: Close-ups of tense faces and countdown timer.
-23. 15.6–16.6s: A guards the corridor, alert and weapon-free.
-24. 16.6–17.6s: Decoder numbers slow toward final combination.
-25. 17.6–18.8s: Slow motion: final digit locks; vault mechanisms release.
-26. 18.8–20.0s: Slow motion: massive vault door opens, dramatic light spills out.
-27. 20.0–21.0s: Team exchanges a restrained, silent look of triumph.
-28. 21.0–22.0s: Wide reveal of sleek high-value contents inside vault.
-29. 22.0–23.0s: A checks corridor again, maintaining vigilance.
-30. 23.0–24.0s: Team efficiently secures the objective.
-31. 24.0–25.2s: Distant alarm begins; team instantly shifts into calm exit mode.
-32. 25.2–26.4s: Team retreats through rooftop access hatch.
-33. 26.4–27.6s: A briefly looks back at the building, neon reflected in her eyes.
-34. 27.6–28.8s: Team rappels down the exterior toward a waiting vehicle.
-35. 28.8–30.0s: Wide final shot: vehicle speeds through neon city streets as rooftop lights fade behind, cinematic noir heist ending.
-
-Style: high-end cinematic action thriller, realistic tactical movement, neon noir, dramatic contrast, atmospheric night lighting, dynamic camera work, precise choreography, seamless continuity, realistic physics, restrained professional emotion, no dialogue.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-35-shot-30-second-cinematic-noir-rooftop-heist-9e1bb095d4c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 雨天自拍中抢发圈扑镜头的小猫
 
@@ -4635,6 +4513,159 @@ NEGATIVE PROMPT: any man in frame with a visible face, a fourth character, sharp
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/aiwithjessica-seedance-ai-f519acb4b6b4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 舞蹈室里对镜练舞的年轻女孩
+
+> Seedance 2.5 on @openart_ai This is how I stay stress-free, with a dance session, even on Sundays Prompt; Create a 30-second ultra-realistic personal home-video…
+
+[<img src="https://media.goodcase.ai/cases/b0a75124c67a.jpg" width="600" alt="舞蹈室里对镜练舞的年轻女孩">](https://goodcase.ai/cases/mehvishs25-seedance-2-5-ai-3012d4aee5c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @mehvishs25 | **来源:** [原帖](https://x.com/mehvishs25/status/2129428168599855445) | **发布:** 2026-12-06 | **热度:** 61
+
+<details>
+<summary><b>完整 prompt（26 行，点开展开）</b></summary>
+
+```
+Seedance 2.5 on @openart_ai
+
+This is how I stay stress-free, with a dance session, even on Sundays
+
+Prompt;
+Create a 30-second ultra-realistic personal home-video capturing a young Korean woman in her early 20s practicing choreography inside a modern dance studio. Use the uploaded reference photo as the exact character reference. Maintain her facial identity, hairstyle, eye color, skin tone, makeup, and natural body proportions consistently throughout the video.
+
+Visual Style: Authentic early-2000s MiniDV footage, photorealistic live-action, casual handheld filming by a friend, slightly shaky camera movements, imperfect framing, occasional autofocus adjustments, subtle exposure fluctuations, natural digital grain, soft camcorder sharpness, and an intimate behind-the-scenes atmosphere.
+
+Scene & Action:
+
+She arrives at the dance studio wearing a fitted white baby tee, relaxed low-rise dark grey sweatpants, and comfortable white sneakers. Her long black hair is loosely tied in a high ponytail, with a few strands falling naturally around her face. She drops her small shoulder bag near the wall, connects her phone to the studio speaker, and starts stretching.
+
+As the music begins, she practices a lively K-pop-inspired dance routine in front of a large studio mirror. She starts slowly, marking the choreography with her hands and feet, then gradually performs the moves with more confidence and energy.
+
+Show her practicing rhythmic footwork, sharp arm movements, smooth body transitions, turns, and coordinated hip-hop dance steps. She occasionally stops to replay a section, watches herself in the mirror, adjusts her positioning, and tries the choreography again.
+
+Include a moment where she gets one move wrong, laughs at herself, shakes her head playfully, and immediately attempts it again. The camera captures spontaneous close-ups of her expressions, her sneakers moving across the wooden floor, and her reflection in the mirror.
+
+Towards the end, she performs the entire short routine with more confidence, finishes with a playful pose, and laughs breathlessly while looking directly at the camera.
+
+She casually says, “Wait, let me do that one more time!” before laughing.
+
+Camera Direction: Footage recorded by a friend standing around the studio, casually following her movements. Mix wide shots showing the full choreography, slightly crooked mirror shots, spontaneous close-ups, occasional zoom-ins, and imperfect camera repositioning. Keep the filming spontaneous and personal, like a friend documenting an ordinary dance practice session rather than a professionally produced music video.
+
+Audio: Natural studio ambience, sneakers squeaking against the wooden floor, footsteps, clothing movement, breathing, occasional laughter, distant voices, and music playing softly from a Bluetooth speaker. The music should feel like an original upbeat K-pop-inspired instrumental without recognizable copyrighted songs.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/mehvishs25-seedance-2-5-ai-3012d4aee5c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 南极冰海中的女旅者与企鹅
+
+> A little escape to the edge of the world🌍 Made with Seedance 2.5 on @ElevenCreative #ElevenLabsAmbassador Prompt: Photorealistic cinematic travel film, 20 seco…
+
+[<img src="https://media.goodcase.ai/cases/ecbdab6ce860.jpg" width="600" alt="南极冰海中的女旅者与企鹅">](https://goodcase.ai/cases/seedance-2-5-photorealistic-cinematic-travel-film-20-seconds-8b95657afaa9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ChillaiKalan__ | **来源:** [原帖](https://x.com/ChillaiKalan__/status/2128022699192803586) | **发布:** 2026-12-02 | **热度:** 61
+
+<details>
+<summary><b>完整 prompt（91 行，点开展开）</b></summary>
+
+```
+Photorealistic cinematic travel film, 20 seconds. Consistent female lead: young woman @74925c5d-6927-462e-b052-38eb8fb3a25a in her mid-to-late 20s with long voluminous dark brown wavy hair, soft oval face, defined arched eyebrows, warm brown eyes, full natural lips, olive-golden skin tone. Calm, slightly smiling, thoughtful expression. Side braid in early shots, loose and windblown later.  
+
+Clothing: cream/beige puffer jacket with navy blue inner layer and dark blue scarf in the opening; light grey knit sweater with a bold red scarf in the snow scenes; blue-and-orange life vest over the puffer jacket on the boat.
+
+Overall look: soft overcast Antarctic light, blue hour, and golden sunset. Cool desaturated blues, whites, and icy teals with warm amber accents. High-detail snow, realistic icebergs, floating sea ice, distant snow-covered mountains, gentle wind, falling snow particles, natural skin texture. Cinema-camera quality with subtle film grain. Smooth, elegant camera moves.
+
+**Voiceover / Dialogue:**  
+
+Soft, warm, calm female voice (slightly breathy, inviting, clear neutral accent). Speaks naturally with accurate lip sync on the opening lines. Ambient sound of soft wind, distant water, and light snow.
+
+**Shot-by-shot timeline:**
+
+**0:00–0:02**  
+
+Medium close-up, eye-level, locked-off. Woman stands in the snow, right hand gently touching her chin, looking slightly off-camera then toward the lens while speaking. Sunglasses rest on top of her head. Cream puffer jacket, navy scarf, side braid. Soft blue-hour lighting. Background: frozen water with scattered icebergs and a colony of penguins on the ice. Gentle wind moves a few strands of hair. Shallow depth of field.  
+
+**Dialogue (spoken on camera):**  
+
+“I would love to introduce you to the edge of the world.”
+
+**0:02–0:04**  
+
+Hard cut to wide establishing shot. Calm dark blue water in the foreground, massive snow-covered mountain range and glaciers under a pale overcast sky. Clean space in the center of the frame for the title “WELCOME TO ANTARCTICA”. Slow subtle push-in.  
+
+**Dialogue / Voiceover:**  
+
+“Welcome to Antarctica.”
+
+**0:04–0:06**  
+
+Medium shot. Woman leans on a thick snow-covered ship railing, arms crossed, wearing a red scarf and light grey sweater. Heavy falling snow. She looks down and to the side with a soft, contemplative expression. Cool blue ambient light, snow particles clearly visible in the air.
+
+**0:06–0:07**  
+
+Extreme close-up macro of chunky white sea ice and snow floating on dark water. Soft focus, snowflakes drifting across the frame.
+
+**0:07–0:09**  
+
+Medium shot of Gentoo penguins on the ice. One penguin in sharp focus in the center, others slightly soft. Large blue iceberg in the background. Gentle handheld micro-movement. Natural wildlife documentary feel.
+
+**0:09–0:11**  
+
+Medium shot on a rigid inflatable boat. Woman sits holding a large telephoto camera up to her eye, photographing the landscape. Cream puffer jacket under a bright blue and orange life vest. Snowy mountains and icebergs behind her. Soft daylight, slight boat motion.
+
+**0:11–0:12**  
+
+Wide shot. Black inflatable boat with several people in red jackets cruising past a large sculpted blue iceberg, steep snow-covered mountains in the background. Natural overcast daylight.
+
+**0:12–0:13**  
+
+Wide cinematic shot of a white expedition cruise ship floating in calm water, surrounded by dramatic snow-covered peaks and glaciers. Warm interior lights glowing from the windows. Soft blue hour, perfect reflections on the water. Slow lateral drift.
+
+**0:13–0:14**  
+
+Interior POV looking out a ship window. A hand pulls a white curtain aside, revealing a misty view of icebergs and mountains outside. Soft, diffused light.
+
+**0:14–0:16**  
+
+Medium close-up. Woman in profile three-quarter view, red scarf, cream jacket, long hair dramatically windblown across her face. She closes her eyes briefly, then opens them and looks toward the horizon with a gentle smile. Golden-hour light catching the edges of her hair and the water. Soft bokeh icebergs in the distance.
+
+**0:16–0:17**  
+
+Close-up of golden sunset light shimmering across dark water ripples. Warm amber and copper tones.
+
+**0:17–0:18**  
+
+Wide dramatic shot of a massive tabular iceberg backlit by intense orange sunset. Birds flying past. Volumetric light rays and soft mist. Strong contrast between the cool blue ice and the fiery sky.
+
+**0:18–0:20**  
+
+Profile medium close-up. Woman stands at the snowy railing, red scarf, looking upward and slightly toward camera as light snow falls around her. Cool blue-grey light. Clean negative space above her head for the end card “I’ll see you out there…”. Soft, lingering feel.  
+
+**Dialogue / Voiceover:**  
+
+“I’ll see you out there…”
+
+**Technical notes:**  
+
+- Lock the woman’s face and identity consistently across every shot.  
+
+- Accurate lip sync on the opening spoken lines.  
+
+- Realistic fabric movement on the puffer jacket and scarves, natural hair physics, and accurate snow interaction.  
+
+- Cool color grade until the golden-hour transition.  
+
+- Camera movement intentional and premium — slow pushes, gentle drifts, and locked-off frames where specified.  
+
+- High detail on ice texture, water surface, and falling snow.  
+
+- Aspect ratio 16:9, 24fps cinematic motion.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-photorealistic-cinematic-travel-film-20-seconds-8b95657afaa9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md)

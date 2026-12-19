@@ -1,41 +1,10 @@
 # Seedance 2.5 — 全量案例（第 2/10 页）
 
-Seedance 2.5 全部 853 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 855 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 86–167 条，共 853 条。
+本页：第 86–167 条，共 855 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · **Part 2** · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md)
-
-### 石屋炉火旁，女子悄悄喂养粉色幼龙
-
-> She raised it in secret, fed it by hand... and now it trusts her completely 🐉🔥 Dark Fantasy • Forbidden Bond • Hidden Truth 🥺 🎬 Made With Seedance 2.5 Promp…
-
-[<img src="https://media.goodcase.ai/cases/1e9b51bf4919.jpg" width="600" alt="石屋炉火旁，女子悄悄喂养粉色幼龙">](https://goodcase.ai/cases/seedance-2-5-long-detailed-prompt-a5f5eb84df64?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Adnan_Ai2 | **来源:** [原帖](https://x.com/Adnan_Ai2/status/2113451899013996748) | **发布:** 2026-10-23 | **热度:** 85
-
-<details>
-<summary><b>完整 prompt（13 行，点开展开）</b></summary>
-
-```
-**Long / Detailed Prompt:**
-
-A warm, intimate scene continuing a dark-fantasy medieval drama, shot inside a rustic stone cottage interior with a prestige-television cinematic aesthetic — soft natural window light mixed with warm firelight, shallow depth of field, photorealistic creature texture work, handheld yet controlled camera movement, 16:9 widescreen, 24fps film grain, muted earthy color palette with warm amber accents.
-
-**Scene 1 (0–6s):** Extreme close-up, low-angle shot on a rough-hewn wooden tabletop inside a dimly lit stone cottage. A small baby dragon — pale translucent pink skin, delicate frilled wing-like fins flaring from its head down its spine, large glossy dark eyes, soft rounded snout, and tiny sharp claws — crouches low on the table, sniffing curiously at a single gleaming gold coin resting in front of it. Faint dust motes drift through a shaft of soft light. Background softly blurred: a clay jug, a wooden bowl, and stone wall textures. The creature's skin has a faint wet sheen and subtle veining, anatomically detailed and grounded rather than cartoonish.
-
-**Scene 2 (6–12s):** Wider shot reveals a young woman with long, dark, loosely tousled hair, wearing a cream lace-trimmed chemise beneath a dark woolen cloak, leaning across the wooden table toward the dragon. Her expression is tender, watchful, and slightly anxious — the look of someone hiding a secret and caring for it in private. A stone fireplace crackles warmly in the background, casting flickering amber light across the room, with a wrought-iron fire tool and hanging lantern visible nearby. A small leaded-glass window lets in cool grey daylight from the left, creating a natural contrast between warm interior firelight and cool exterior light.
-
-**Scene 3 (12–20s):** The woman holds up a small torn piece of meat or bread between her fingers, offering it to the dragon. The baby dragon's eyes light up with eager attention; it opens its mouth to reveal small sharp teeth, its delicate wing-fins fluttering slightly with excitement, front claws gripping the wooden table as it leans forward to reach the food. Close-up alternating shots capture the dragon's playful, almost puppy-like eagerness and the woman's warm, affectionate half-smile as she watches it, clearly growing emotionally attached despite the danger of what the creature represents.
-
-**Scene 4 (20–25s):** A final tender close-up — the dragon playfully snaps at the food, wings spreading slightly in excitement, while the woman smiles softly, her eyes reflecting the warm firelight. The mood is quiet, domestic, and secretly joyful, a brief moment of peace and bonding hidden away from the dangers of the outside world established in the earlier birth scene.
-
-**Overall tone and continuity:** This is a direct continuation of the cave-birth dark-fantasy story — the same woman now secretly raising the dragon hatchling in hiding inside a humble medieval cottage, their bond deepening through small domestic moments like feeding. Visual continuity maintained: same character designs, same practical-effect creature texture (wet, fleshy, finely scaled, non-cartoonish), same muted cold-vs-warm cinematic color grading. Emotional core: forbidden maternal tenderness and quiet domestic intimacy contrasted against the creature's mythic, dangerous nature. Sound design implied: crackling fire, soft creature chirps/snorts, quiet ambient room tone. Aspect ratio 16:9, cinematic film grain, award-drama quality lighting and composition.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-long-detailed-prompt-a5f5eb84df64?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 壮汉在大教堂变身月光守护者对峙巨魔
 
@@ -71,29 +40,80 @@ low quality, low resolution, blurry, distorted face, extra limbs, bad anatomy, d
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-scene-1-wand-trolls-setup-0-00-0-03-5b9c643f99ce?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 修女化身天使，在废墟教堂中斩灭群魔
+### 红裙女子提着食材登上云端山顶小屋
 
-> ⚡One warrior queen, a thousand demons, and a fight for survival. Created with Seedance 2.5 Prompt: A cinematic 30-second sequence starting in a dark, ruined got…
+> Somewhere between reality and a dream.🌫️✨ Created with Seedance 2.5 on @FishCreativeHQ PROMPT : Create a cinematic, photorealistic 30-second vertical video usi…
 
-[<img src="https://media.goodcase.ai/cases/605e835bd0b1.jpg" width="600" alt="修女化身天使，在废墟教堂中斩灭群魔">](https://goodcase.ai/cases/seedance-2-5-a-cinematic-30-second-sequence-starting-in-a-dark-ruined-gothic-cathedral-at-n-ff745f107b14?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/ae2aea3e33c4.jpg" width="600" alt="红裙女子提着食材登上云端山顶小屋">](https://goodcase.ai/cases/seedance-2-5-create-a-cinematic-photorealistic-30-second-vertical-video-using-the-provided-9668ab5250ad?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2108765927194198397) | **发布:** 2026-10-10 | **热度:** 85
+**作者:** @sophiaparkerr_ | **来源:** [原帖](https://x.com/sophiaparkerr_/status/2107096810783461509) | **发布:** 2026-10-05 | **热度:** 85
 
 <details>
-<summary><b>完整 prompt（6 行，点开展开）</b></summary>
+<summary><b>完整 prompt（57 行，点开展开）</b></summary>
 
 ```
-A cinematic 30-second sequence starting in a dark, ruined gothic cathedral at night with a full moon. A woman dressed as a nun is kneeling inside a glowing magical rune circle on a stone floor, holding a bloodied sword, surrounded by hordes of terrifying demonic creatures. She pulls the sword to her chest, bursting with fiery light from her ribcage, and transforms into a powerful entity with large white glowing angelic wings and a halo, her clothes changing into an ornate dark blue gown with golden embroidery. She wields glowing magical swords, fighting off and defeating the demons with fiery energy and brilliant flashes of light in an epic action sequence. Finally, she plants her glowing sword into the ground, creating a protective circle with giant glowing crosses, standing victorious as the cathedral clears.
+Create a cinematic, photorealistic 30-second vertical video using the provided girl reference image as the strict character reference.
 
-Negative Prompt:
-blurry, low quality, distorted, deformed, bad anatomy, extra limbs, poorly drawn face, poorly drawn hands, watermark, signature, ugly, low resolution, choppy animation
+Preserve her exact facial identity, facial structure, skin tone, hairstyle, age, and natural proportions throughout the entire video. Do not change her identity or facial features.
 
-#AI #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualart
+Character: The same woman from the reference image, wearing an elegant deep burgundy/red long-sleeve midi dress with a subtle vintage pattern, a matching belt, and elegant burgundy high heels. She carries a simple brown kraft-paper grocery bag containing a few visible groceries.
+
+Shot 1 — 0–5 sec
+
+Begin with a breathtaking aerial establishing shot high above the clouds. A gigantic, extremely tall, narrow rocky mountain spire rises vertically through a sea of white clouds. The peak is covered with patches of green vegetation, with a tiny charming house perched impossibly at the very top.
+
+Slow cinematic drone movement toward the mountain. Bright blue sky, warm sunlight, soft atmospheric haze, realistic clouds, immense sense of scale.
+
+Shot 2 — 5–10 sec
+
+Cut to a close-up of the woman's feet as she carefully climbs uneven stone steps carved into the side of the mountain.
+
+Her burgundy high heels step naturally from one stone ledge to another. The hem of her dress moves gently in the wind. Far below, clouds and the distant landscape are visible.
+
+Use realistic foot movement, natural weight, physically accurate fabric motion, shallow depth of field, cinematic lens.
+
+Shot 3 — 10–15 sec
+
+Reveal the woman from a side/back angle as she continues climbing toward the summit.
+
+She carries the brown grocery bag naturally in one hand. Her burgundy dress flows slightly in the strong mountain breeze.
+
+The camera slowly tracks beside her, revealing the enormous drop and clouds stretching endlessly below. She remains calm and composed despite the surreal height.
+
+Shot 4 — 15–20 sec
+
+The woman reaches the tiny house at the summit and walks through its doorway while still holding the grocery bag.
+
+Transition from the bright outdoor environment into a warm, cozy interior. Golden sunlight enters through the doorway. She walks naturally through the small home and places the grocery bag inside.
+
+Maintain the exact same character appearance, dress, hairstyle, and proportions.
+
+Shot 5 — 20–26 sec
+
+Show the woman standing inside the cozy house beside a huge floor-to-ceiling window overlooking the clouds.
+
+She pauses with a cup in her hand and looks peacefully toward the breathtaking view. The camera slowly moves backward, revealing the warm interior, wooden furniture, soft curtains, and the enormous mountain landscape outside.
+
+Golden-hour lighting, subtle curtain movement, realistic shadows, cinematic atmosphere.
+
+Shot 6 — 26–30 sec
+
+Return to a spectacular wide aerial shot of the entire impossibly tall mountain spire rising above the clouds.
+
+The tiny house is visible at the very top, emphasizing the incredible scale. Slowly pull the camera farther away until the mountain becomes surrounded by an endless sea of clouds.
+
+End on a beautiful cinematic wide shot.
+
+Visual style: ultra-realistic cinematic photography, premium film look, natural skin texture, realistic physics, realistic fabric and hair movement, volumetric sunlight, atmospheric perspective, detailed environments, subtle film grain, shallow depth of field where appropriate, high dynamic range, smooth camera motion, believable lighting.
+
+Camera: cinematic drone shots, slow tracking shots, low-angle detail shots, gentle push-ins, smooth aerial pullback, realistic handheld micro-movements only when appropriate.
+
+Important: Keep the woman's identity perfectly consistent across every shot. No face morphing, no character changes, no extra fingers, no distorted hands, no warped feet, no duplicated objects, no floating objects, no unnatural body movement, no cartoon or CGI appearance, no text, no subtitles, no logos.
 ```
 
 </details>
 
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-cinematic-30-second-sequence-starting-in-a-dark-ruined-gothic-cathedral-at-n-ff745f107b14?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-cinematic-photorealistic-30-second-vertical-video-using-the-provided-9668ab5250ad?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 微缩女子的便利店跑酷冒险
 
@@ -301,6 +321,30 @@ Audio: gentle fireplace crackling, soft dragon chirps, a magical sparkling sound
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-video-prompt-95f4064ef712?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 修女化身天使，在废墟教堂中斩灭群魔
+
+> ⚡One warrior queen, a thousand demons, and a fight for survival. Created with Seedance 2.5 Prompt: A cinematic 30-second sequence starting in a dark, ruined got…
+
+[<img src="https://media.goodcase.ai/cases/605e835bd0b1.jpg" width="600" alt="修女化身天使，在废墟教堂中斩灭群魔">](https://goodcase.ai/cases/seedance-2-5-a-cinematic-30-second-sequence-starting-in-a-dark-ruined-gothic-cathedral-at-n-ff745f107b14?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2108765927194198397) | **发布:** 2026-10-10 | **热度:** 84
+
+<details>
+<summary><b>完整 prompt（6 行，点开展开）</b></summary>
+
+```
+A cinematic 30-second sequence starting in a dark, ruined gothic cathedral at night with a full moon. A woman dressed as a nun is kneeling inside a glowing magical rune circle on a stone floor, holding a bloodied sword, surrounded by hordes of terrifying demonic creatures. She pulls the sword to her chest, bursting with fiery light from her ribcage, and transforms into a powerful entity with large white glowing angelic wings and a halo, her clothes changing into an ornate dark blue gown with golden embroidery. She wields glowing magical swords, fighting off and defeating the demons with fiery energy and brilliant flashes of light in an epic action sequence. Finally, she plants her glowing sword into the ground, creating a protective circle with giant glowing crosses, standing victorious as the cathedral clears.
+
+Negative Prompt:
+blurry, low quality, distorted, deformed, bad anatomy, extra limbs, poorly drawn face, poorly drawn hands, watermark, signature, ugly, low resolution, choppy animation
+
+#AI #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #visualart
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-cinematic-30-second-sequence-starting-in-a-dark-ruined-gothic-cathedral-at-n-ff745f107b14?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 女子在夜间粉色球场滑着滑板打网球
 
@@ -699,73 +743,6 @@ Natural window light, muted filmic color palette, shallow depth of field, slight
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 花天狂骨枯松心中决战
-
-> This AI is just cooking it 🔥 Seedance 2.5 on @ImagineArt_X @imagineart_creo Prompt 👇🏻 SCENE — KATEN KYŌKOTSU: KARAMATSU SHINJŪ DURATION: exactly 10 seconds F…
-
-[<img src="https://media.goodcase.ai/cases/2b89a640f391.jpg" width="600" alt="花天狂骨枯松心中决战">](https://goodcase.ai/cases/seedance-this-ai-is-just-cooking-it-755e0fc25962?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @itxabdullaa | **来源:** [原帖](https://x.com/itxabdullaa/status/2102609881677107243) | **发布:** 2026-09-23 | **热度:** 83
-
-<details>
-<summary><b>完整 prompt（49 行，点开展开）</b></summary>
-
-```
-This AI is just cooking it 🔥 
-
-Seedance 2.5 on @ImagineArt_X @imagineart_creo
-
-Prompt 👇🏻
-
-SCENE — KATEN KYŌKOTSU: KARAMATSU SHINJŪ
-DURATION: exactly 10 seconds
-FORMAT: 16:9
-STYLE: ultra-photorealistic live-action cinematic fantasy action, grounded CGI, desaturated palette, high-contrast lighting, realistic anatomy and physics, dark supernatural atmosphere, cinematic Japanese tragedy, practical environmental interaction, no digital-art appearance.
-PACE: extremely fast continuous escalation, zero pause, zero dead frame.
-
-REFERENCES
-IMAGE 1 — PAKSHUN
-Preserve facial identity, hairstyle, costume, proportions, and appearance exactly.
-
-IMAGE 2 — OPPONENT
-Preserve facial identity, hairstyle, costume, proportions, and appearance exactly.
-
-ACTION
-
-0.0–2.0 SECONDS — BANKAI
-Tight rear three-quarter shot. Opponent charges. Pakshun lowers his sword and says: 「卍解……花天狂骨枯松心中。」
-A violent pressure wave tears across the ground. Dust, leaves, debris, and hundreds of dark petals rise. The environment rapidly desaturates into black, grey, and pale tones. Camera performs a fast 360° orbit as Opponent closes in.
-
-2.0–4.0 SECONDS — SHARED WOUND
-Opponent attacks. Pakshun pivots and cuts across his torso. An identical wound instantly appears on Pakshun. A thin crimson thread connects both wounds as Opponent retreats. The ground cracks beneath it and black water erupts upward.
-
-4.0–6.5 SECONDS — THE DROWNED STAGE
-A massive wave floods the battlefield. Camera dives underwater seamlessly. Both characters struggle violently against the current, with realistic movement of soaked clothing, hair, debris, and petals. Pakshun plants his feet and pulls one hand back. The entire current suddenly freezes in turbulent suspension.
-
-6.5–8.5 SECONDS — WHITE THREADS
-Pakshun rises through the suspended water. Countless thin white threads spread behind him into a huge web. Opponent tries to escape, but threads catch his wrist, arms, torso, and legs, tightening and dragging him toward the center. Pakshun advances. Camera rapidly pulls back to reveal the full structure.
-
-8.5–10.0 SECONDS — HAKKA NO TOGAME
-Pakshun grips one primary thread and pulls once. Every thread becomes violently taut. Water erupts outward and dark petals explode across the frame. Pakshun makes a minimal sword-draw motion. One sharp white cutting line tears across the composition.
-
-SMASH CUT TO BLACK. One sharp sword-slash sound. END.
-
-VISUAL RULES
-
-- Both characters remain active throughout.
-- No teleportation, transformations, NPC behavior, or static posing.
-- No glowing anime aura or excessive energy beams.
-- All water, debris, fabric, hair, petals, and threads obey believable physics.
-- Grounded CGI integrated into live-action photography.
-- Every action directly causes the next event.
-- Continuous movement, zero pauses, zero dead frames.
-- No unnecessary movement or ending hero pose. #ImagineArt
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-this-ai-is-just-cooking-it-755e0fc25962?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 海难巨女沉睡沙滩，岛民与小狗探视
 
@@ -1198,6 +1175,73 @@ A realistic handheld travel vlog filmed by a friend following the main character
 ```
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/youmind-travel-vlog-city-to-beach?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 花天狂骨枯松心中决战
+
+> This AI is just cooking it 🔥 Seedance 2.5 on @ImagineArt_X @imagineart_creo Prompt 👇🏻 SCENE — KATEN KYŌKOTSU: KARAMATSU SHINJŪ DURATION: exactly 10 seconds F…
+
+[<img src="https://media.goodcase.ai/cases/2b89a640f391.jpg" width="600" alt="花天狂骨枯松心中决战">](https://goodcase.ai/cases/seedance-this-ai-is-just-cooking-it-755e0fc25962?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @itxabdullaa | **来源:** [原帖](https://x.com/itxabdullaa/status/2102609881677107243) | **发布:** 2026-09-23 | **热度:** 82
+
+<details>
+<summary><b>完整 prompt（49 行，点开展开）</b></summary>
+
+```
+This AI is just cooking it 🔥 
+
+Seedance 2.5 on @ImagineArt_X @imagineart_creo
+
+Prompt 👇🏻
+
+SCENE — KATEN KYŌKOTSU: KARAMATSU SHINJŪ
+DURATION: exactly 10 seconds
+FORMAT: 16:9
+STYLE: ultra-photorealistic live-action cinematic fantasy action, grounded CGI, desaturated palette, high-contrast lighting, realistic anatomy and physics, dark supernatural atmosphere, cinematic Japanese tragedy, practical environmental interaction, no digital-art appearance.
+PACE: extremely fast continuous escalation, zero pause, zero dead frame.
+
+REFERENCES
+IMAGE 1 — PAKSHUN
+Preserve facial identity, hairstyle, costume, proportions, and appearance exactly.
+
+IMAGE 2 — OPPONENT
+Preserve facial identity, hairstyle, costume, proportions, and appearance exactly.
+
+ACTION
+
+0.0–2.0 SECONDS — BANKAI
+Tight rear three-quarter shot. Opponent charges. Pakshun lowers his sword and says: 「卍解……花天狂骨枯松心中。」
+A violent pressure wave tears across the ground. Dust, leaves, debris, and hundreds of dark petals rise. The environment rapidly desaturates into black, grey, and pale tones. Camera performs a fast 360° orbit as Opponent closes in.
+
+2.0–4.0 SECONDS — SHARED WOUND
+Opponent attacks. Pakshun pivots and cuts across his torso. An identical wound instantly appears on Pakshun. A thin crimson thread connects both wounds as Opponent retreats. The ground cracks beneath it and black water erupts upward.
+
+4.0–6.5 SECONDS — THE DROWNED STAGE
+A massive wave floods the battlefield. Camera dives underwater seamlessly. Both characters struggle violently against the current, with realistic movement of soaked clothing, hair, debris, and petals. Pakshun plants his feet and pulls one hand back. The entire current suddenly freezes in turbulent suspension.
+
+6.5–8.5 SECONDS — WHITE THREADS
+Pakshun rises through the suspended water. Countless thin white threads spread behind him into a huge web. Opponent tries to escape, but threads catch his wrist, arms, torso, and legs, tightening and dragging him toward the center. Pakshun advances. Camera rapidly pulls back to reveal the full structure.
+
+8.5–10.0 SECONDS — HAKKA NO TOGAME
+Pakshun grips one primary thread and pulls once. Every thread becomes violently taut. Water erupts outward and dark petals explode across the frame. Pakshun makes a minimal sword-draw motion. One sharp white cutting line tears across the composition.
+
+SMASH CUT TO BLACK. One sharp sword-slash sound. END.
+
+VISUAL RULES
+
+- Both characters remain active throughout.
+- No teleportation, transformations, NPC behavior, or static posing.
+- No glowing anime aura or excessive energy beams.
+- All water, debris, fabric, hair, petals, and threads obey believable physics.
+- Grounded CGI integrated into live-action photography.
+- Every action directly causes the next event.
+- Continuous movement, zero pauses, zero dead frames.
+- No unnecessary movement or ending hero pose. #ImagineArt
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-this-ai-is-just-cooking-it-755e0fc25962?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 地铁关门嘲笑引发的爆笑反击
 
@@ -1877,102 +1921,6 @@ Cinematic 2.35:1 or 16:9, filmic grain, dramatic contrast in first half, warm an
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-this-is-not-the-ending-you-think-it-is-4b817978c02e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 粉发女子漫步流逝的欧洲城
-
-> What if every beautiful moment disappears before we even realize it was happening? Seedance 2.5 on @TapNow_AI Prompt A cinematic fashion short film, ~20 seconds…
-
-[<img src="https://media.goodcase.ai/cases/78da937a2c39.jpg" width="600" alt="粉发女子漫步流逝的欧洲城">](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2102013620066636225) | **发布:** 2026-09-21 | **热度:** 81
-
-<details>
-<summary><b>完整 prompt（34 行，点开展开）</b></summary>
-
-```
-What if every beautiful moment disappears before we even realize it was happening?
-
-Seedance 2.5 on @TapNow_AI 
-
-Prompt
-
-A cinematic fashion short film, ~20 seconds, 24fps, anamorphic widescreen, filmic grain, teal-and-warm color grade with slightly crushed blacks and lifted highlights. Subject is a pale young woman @[Image 1](image_1)  with a short pastel pink bob and blunt bangs, cool blue eyes, wearing an oversized soft green T-shirt layered over a thin white long-sleeve, a flowing brown-orange-grey plaid skirt, and slouchy babypink knee-high boots. Mood is poetic, solitary, and slightly melancholic — time passing through a historic European city (Haussmann stone facades, colonnades, courtyards, waterfront, ornate interiors). Heavy use of motion blur, whip pans, low-angle tracking, shallow depth of field, and mixed slow/fast motion.
-**Shot sequence / visual language**
-- Opening whip-pan across a row of pale stone arches and columns, interiors glowing warm behind glass, strong horizontal motion blur.
-- Low-angle medium of the woman new version.jpeg walking toward camera through a historic courtyard; face slightly soft/out of focus at first, green shirt filling the frame, stone palace architecture behind her.
-- She @[Image 1](image_1) looks upward, profile against a pale sky and ornate upper stories; contemplative, wind in her hair.
-- Cut to a flock of pigeons exploding off a blue-shuttered historic facade, heavy motion blur, birds streaking across the frame.
-- She sits on a stone balustrade between tall columns, one black boot kicked up, plaid skirt fanned, looking directly at camera with a still, distant expression.
-- Close low-angle as she leans her head on her shoulder against a large arched window; warm interior light in the glass.
-- Fast blurred street shot: a cyan pedestrian light, traffic, reflections on glass.
-- Close tracking of her legs and slouchy black boots walking on grey stone pavement, skirt swinging.
-- Overexposed high-key medium of her walking toward camera in a bright square, buildings and flags washed almost white.
-- Profile/three-quarter as she walks along a waterfront or bridge at golden hour, city buildings and water lights behind her.
-- Interior: ornate stained-glass lunette with a helmeted warrior, zodiac/animal motifs, sun flare through the panes, hanging lantern.
-- Motion-blurred spin/whip of her turning in front of a colonnaded palace facade.
-- Low tracking of her standing on a stone pedestal/balustrade, only boots and skirt visible at first.
-- Low-angle walking shot looking up at her against grand columns and windows.
-- She sits on the dark sculpted rim of a fountain, knees drawn up, looking off-camera.
-- Extreme close-up of her hand trailing fingers through fountain water, ripples and reflections.
-- Tight frontal portrait against a dark carved wooden door with iron scrollwork; intense eye contact, almost still.
-- Abstract whip-pan of stone and sky.
-- Final aerial of a dense European city (Paris-like rooftops, a pedestrian bridge over a cut, autumn trees, traffic).
-**Voiceover (calm, slightly distant female voice, sparse, over ambient city + soft score)**  
-Everything is already leaving.
-"The dark holds what daylight drops.
-A step is a promise the ground won’t keep.
-Time doesn’t wait. It only looks back."
-**Technical / style keywords**  
-Cinematic fashion film, editorial movement, motion blur, anamorphic flares, golden-hour mixed with overcast stone, shallow DOF, low angles, tracking and whip pans, film grain, teal-orange grade, contemplative pacing, no dialogue except VO, high-end commercial look (think luxury fashion campaign meets short art film).
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 粉发女生食堂后空翻稳接餐盘
-
-> Walked past him like the backflip was the easy part of lunch. Seedance 2.5 on @FishCreativeHQ Prompt Cinematic Korean high-school drama, 22-second continuous sh…
-
-[<img src="https://media.goodcase.ai/cases/f622ac95ca08.jpg" width="600" alt="粉发女生食堂后空翻稳接餐盘">](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2100836177821483349) | **发布:** 2026-09-18 | **热度:** 81
-
-**稳定度：** 79/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (79.4 分) · [产物](https://media.goodcase.ai/retests/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（22 行，点开展开）</b></summary>
-
-```
-Walked past him like the backflip was the easy part of lunch.
-
-Seedance 2.5 on @FishCreativeHQ 
-
-Prompt
-
-Cinematic Korean high-school drama, 22-second continuous shot sequence, photoreal live-action, 24fps, shallow-to-medium depth of field, natural fluorescent cafeteria lighting mixed with window daylight, slightly warm color grade.
-Crowded Korean high-school cafeteria: long wooden tables, metal benches, tiled floor with a faint sheen, white waffle-grid ceiling, hanging fluorescent lights. Dozens of students in pastel blue short-sleeve summer uniforms with purple ties (boys) and pink ribbon bows (girls) eating from stainless-steel compartment trays.
-Heroine: early-20s Korean woman @[Image 1](image_1) styled as a high-school senior — long straight pastel pink hair with center part and face-framing layers, pale makeup, glossy lips, pastel pink short-sleeve school blouse, navy ribbon bow, pastel pink mini skirt, white crew socks, chunky white sneakers, small blue name tag on her chest. She walks the center aisle carrying a stainless 5-compartment lunch tray in both hands. Tray contents: mound of white rice, spicy red tteokbokki cylinders, a pile of kimchi, seasoned green namul, and a small metal soup bowl of red stew. Spoon and chopsticks rest on the tray.
-Shot 1 (0–1s): Medium-wide tracking shot. She walks straight toward camera down the aisle, calm expression, tray held level at waist height. Background students laugh and eat.
-Shot 2 (1s): Tight low insert of her feet. She scuffs the heel of her left white sneaker against the polished floor, then plants both feet.
-Shot 3 (2s): Medium close-up of her face as she looks up, slightly startled, hair swinging.
-Shot 4–6 (3–6s): Slow-motion VFX food sequence. She tosses the tray upward. The tray and utensils hang in mid-air. Tteokbokki pieces, kimchi, and namul lift off the compartments and float in a neat horizontal line above the tray, as if gravity paused. Cut to overhead: food settles perfectly back into each compartment; soup bowl stays upright, nothing spills.
-Shot 7 (7s): Wide. She drops into a fast back handspring / cartwheel on the cafeteria floor, skirt flipping, one sneaker kicking high. Students at nearby tables freeze and stare.
-Shot 8 (8s): She lands spinning, hair whipping, and catches the falling tray and utensils in one fluid motion without dropping food.
-Shot 9–11 (9–11s): Close-ups of hands catching chopsticks and spoon, then a hero beauty shot of the completed tray held out toward camera — rice, tteokbokki, kimchi, namul, and stew all perfectly arranged.
-Shot 12 (12s): Cut to a table of boys. Handsome dark-haired boy in white shirt and navy tie turns, mouth open in shock; friends around him gape.
-Shot 13–14 (13–14s): Tight beauty close-up of the heroine’s face, staring into camera, then a tiny knowing smirk.
-Shot 15–20 (15–20s): She walks past the shocked boy’s table, tray in her left hand, glancing down at him. Soft line of dialogue in Korean, subtitled: “Let’s eat and see.” He looks down, embarrassed. She keeps walking.
-Shot 21 (21s): Rear tracking shot as she walks away down the aisle, long hair and navy skirt, cafeteria buzzing again behind her.
-Style notes: high-end K-drama cinematography (something like a glossy teen romance / school fantasy), practical cafeteria set, subtle slow-motion only on the floating-food and flip beats, clean VFX so the food never smears or looks cartoonish, no logos, no on-screen text except optional Korean subtitle on the one line.
-Negative: messy spills, broken tray, Western cafeteria, adult office clothes, exaggerated anime faces, shaky phone footage, watermarks.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 紫发少女跃过泳池巨浪
 
 > Made with seedance 2.5 Prompt: Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gra…
@@ -2186,147 +2134,6 @@ Try GPT-6.2 Astra with the CapCut plugin and explore a new way to promote your p
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/atulkumarzz-seedance-2-5-ai-7366dd3fbedd?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seedance 2.5 机场僵尸逃生 20s
-
-> ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
-
-[<img src="https://media.goodcase.ai/cases/08e4a900c80f.jpg" width="600" alt="Seedance 2.5 机场僵尸逃生 20s">](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ElsaSofia__AI | **来源:** [原帖](https://x.com/ElsaSofia__AI/status/2119023237220942281) | **发布:** 2026-11-07 | **热度:** 80
-
-<details>
-<summary><b>完整 prompt（123 行，点开展开）</b></summary>
-
-```
-AIRPORT ZOMBIE ESCAPE — THE LAST FLIGHT
-
-Duration: 20 seconds
-Aspect Ratio: 16:9
-
-Style: Ultra-photorealistic live-action zombie survival action film, cinematic Hollywood production.
-
-1. CHARACTER CONSISTENCY
-
-Female Lead: A young adult blonde schoolgirl with long light-blonde hair, wearing a navy-blue school blazer with white trim, a white collared shirt, a large dark red ribbon bow, a dark red-and-navy plaid pleated skirt, white knee-high socks, and black school shoes. She has a frightened but determined expression. Her hair moves naturally as she runs and jumps. Preserve her exact face, hairstyle, school uniform, and body proportions throughout the video.
-
-Zombies: Several terrifying adult human zombies with pale dirty skin, messy dark hair, damaged faces, and worn brown and gray clothing. They run aggressively after the girl with their arms reaching forward. Preserve their realistic human proportions and horror makeup.
-
-Military Personnel: Male military crew members wearing dark navy military uniforms with visible yellow insignia and patches. They are positioned inside the open rear cargo entrance of the aircraft and reach out to help the girl climb aboard.
-
-2. LOCATION AND ENVIRONMENT
-
-The sequence begins inside a large modern international airport terminal. The terminal features a high glass ceiling, large floor-to-ceiling windows, polished gray flooring, blue airport seating, luggage trolleys, glass partitions, and a large open atrium with a visible lower level.
-
-The sequence then moves outside through automatic sliding glass doors onto an airport runway and aircraft service area. A large gray military cargo aircraft is parked with its rear cargo ramp fully lowered. The aircraft interior is dark, illuminated by rows of overhead lights.
-
-Maintain realistic airport architecture, natural daylight, runway markings, aircraft positioning, and consistent character appearances.
-
-3. SHOT-BY-SHOT VIDEO SEQUENCE
-
-SHOT 1 — 0–2 SECONDS: RUNNING FROM THE ZOMBIES
-
-Begin with a frontal tracking shot of the blonde schoolgirl running directly toward the camera through a modern airport terminal. Her navy blazer moves with her running motion, her blonde hair flows behind her, and her expression is frightened.
-
-A large group of zombies is chasing her from behind across the airport terminal. The glass ceiling, blue seating, luggage carts, and polished floor remain visible. The camera moves backward smoothly as she runs toward it.
-
-SHOT 2 — 2–4 SECONDS: THE ZOMBIES GET CLOSER
-
-Continue the frontal running shot. The girl runs faster while several zombies close the distance behind her. One zombie comes dangerously close to her shoulder and reaches toward her from behind.
-
-She keeps running without stopping. Use a dynamic tracking camera, natural motion blur, and realistic foot contact with the airport floor.
-
-SHOT 3 — 4–6 SECONDS: APPROACHING THE LARGE OPENING
-
-The girl runs toward a large open atrium area inside the terminal. The floor ahead reveals a wide opening overlooking the lower airport level. A zombie follows closely behind her.
-
-Use a wide side-angle shot to reveal the large architectural gap, the lower floor, glass railings, and the height of the terminal. She prepares to jump across the opening.
-
-SHOT 4 — 6–8 SECONDS: THE BIG JUMP
-
-Capture the girl performing a powerful running jump across the large opening in the airport floor. Her body becomes fully airborne, both legs extended, arms raised for balance, and blonde hair flowing behind her.
-
-A zombie lunges toward her from the opposite side but fails to catch her. Use a wide cinematic side view showing the full jump and the open space below.
-
-SHOT 5 — 8–10 SECONDS: LANDING AND FALLING
-
-The girl reaches the other side but loses her balance during the landing. She falls onto the polished terminal floor and slides forward, ending in a seated or low position.
-
-Her hands touch the floor as she tries to stop herself. The zombie remains behind her in the distance. Use a medium-wide shot with realistic momentum, body weight, and floor contact.
-
-SHOT 6 — 10–12 SECONDS: ESCAPING THROUGH THE AIRPORT EXIT
-
-Cut to the exterior-facing airport entrance. The automatic glass sliding doors open as the girl runs through them toward the outside.
-
-She moves from the bright airport terminal onto the airport service area. Keep the glass entrance and building facade visible behind her. The camera follows her from the front as she exits.
-
-SHOT 7 — 12–15 SECONDS: ZOMBIES ON THE RUNWAY
-
-Cut to a wide outdoor tracking shot. The girl runs along the airport service road with a large gray military cargo aircraft visible ahead.
-
-Several zombies chase her across the runway behind her. The zombies move aggressively, reaching toward her as she runs. The aircraft and its large rear cargo opening become increasingly visible.
-
-Use realistic airport daylight, runway markings, and cinematic motion blur.
-
-SHOT 8 — 15–18 SECONDS: REACHING THE CARGO AIRCRAFT
-
-The girl approaches the large military cargo aircraft. Its rear cargo ramp is lowered, creating an open entrance into the aircraft.
-
-She runs directly toward the ramp, looking upward at the people inside. Several military crew members in dark navy uniforms stand inside the illuminated cargo compartment. One crew member leans forward and extends his hand toward her.
-
-The zombies continue chasing her from behind. Use a low-angle shot that emphasizes the aircraft's size and the urgency of her escape.
-
-SHOT 9 — 18–20 SECONDS: CLIMBING INTO SAFETY
-
-Cut to a low-angle close shot from behind the girl as she reaches the lowered aircraft ramp. She places both hands on the ramp edge and begins climbing upward into the cargo compartment.
-
-A male military crew member in a dark navy uniform reaches down and grabs her hand or forearm to help pull her inside. Her white socks, black shoes, plaid skirt, and navy blazer remain clearly consistent.
-
-The zombies are still visible running across the runway below and behind her. End with the girl being pulled upward toward the illuminated aircraft interior.
-
-4. CAMERA AND CINEMATOGRAPHY
-
-Use realistic live-action action cinematography:
-
-- Frontal backward-tracking camera during the airport chase.
-- Wide architectural shots showing the airport atrium and open floor gap.
-- Side-angle slow-motion emphasis during the jump.
-- Medium-wide shot during the landing and fall.
-- Smooth tracking through the automatic glass doors.
-- Wide runway shot showing the military aircraft and chasing zombies.
-- Dramatic low-angle view of the aircraft cargo ramp.
-- Close-up of the military crew member reaching down to help the girl.
-
-Maintain accurate spatial continuity between the terminal, glass exit, runway, and aircraft.
-
-5. AUDIO DESIGN
-
-- Airport terminal ambience and distant announcements.
-- Rapid footsteps on polished flooring.
-- Zombie growls, screams, and heavy running footsteps.
-- Clothing movement and the girl's frightened breathing.
-- A dramatic whoosh during the jump.
-- Realistic sliding impact during her landing.
-- Automatic glass door opening sounds.
-- Wind and distant aircraft engine ambience outside.
-- Military aircraft interior mechanical hum.
-- Metal cargo ramp sounds and footsteps.
-- A brief urgent sound as the military crew member grabs her hand.
-
-No unnecessary narration. Preserve the tense zombie survival atmosphere.
-
-6. STRICT NEGATIVE PROMPT
-
-No ATM, no bank, no school classroom, no rooftop, no underground warehouse, no survivor shelter, no bathroom, no purple energy, no blue magical powers, no fighting choreography, no guns in the girl's hands, no changing blonde hair, no changing school uniform, no different female face, no duplicated girl, no extra limbs, no distorted hands, no changing airport architecture, no changing aircraft type, no helicopter, no random vehicles, no cartoon, no anime, no excessive gore, no daytime-to-nighttime transition, no random subtitles, no watermark.
-
-FINAL OUTPUT
-
-Create one coherent 20-second photorealistic zombie survival action sequence matching the reference video in exact story progression: a blonde schoolgirl in a navy school uniform runs through a modern airport while a large zombie horde chases her, jumps across a huge opening inside the terminal, loses balance and falls, escapes through the automatic glass doors, runs across the airport runway toward a large military cargo aircraft, and climbs its lowered rear ramp as military crew members reach down to pull her aboard while zombies continue chasing her.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 单人 K-POP MV · Y2K 糖果世界逐秒分镜
 
@@ -2623,6 +2430,102 @@ Negative: CGI look, plastic skin, beauty filters, exaggerated muscles, impossibl
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-f67935b7ad16?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 粉发女子漫步流逝的欧洲城
+
+> What if every beautiful moment disappears before we even realize it was happening? Seedance 2.5 on @TapNow_AI Prompt A cinematic fashion short film, ~20 seconds…
+
+[<img src="https://media.goodcase.ai/cases/78da937a2c39.jpg" width="600" alt="粉发女子漫步流逝的欧洲城">](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2102013620066636225) | **发布:** 2026-09-21 | **热度:** 80
+
+<details>
+<summary><b>完整 prompt（34 行，点开展开）</b></summary>
+
+```
+What if every beautiful moment disappears before we even realize it was happening?
+
+Seedance 2.5 on @TapNow_AI 
+
+Prompt
+
+A cinematic fashion short film, ~20 seconds, 24fps, anamorphic widescreen, filmic grain, teal-and-warm color grade with slightly crushed blacks and lifted highlights. Subject is a pale young woman @[Image 1](image_1)  with a short pastel pink bob and blunt bangs, cool blue eyes, wearing an oversized soft green T-shirt layered over a thin white long-sleeve, a flowing brown-orange-grey plaid skirt, and slouchy babypink knee-high boots. Mood is poetic, solitary, and slightly melancholic — time passing through a historic European city (Haussmann stone facades, colonnades, courtyards, waterfront, ornate interiors). Heavy use of motion blur, whip pans, low-angle tracking, shallow depth of field, and mixed slow/fast motion.
+**Shot sequence / visual language**
+- Opening whip-pan across a row of pale stone arches and columns, interiors glowing warm behind glass, strong horizontal motion blur.
+- Low-angle medium of the woman new version.jpeg walking toward camera through a historic courtyard; face slightly soft/out of focus at first, green shirt filling the frame, stone palace architecture behind her.
+- She @[Image 1](image_1) looks upward, profile against a pale sky and ornate upper stories; contemplative, wind in her hair.
+- Cut to a flock of pigeons exploding off a blue-shuttered historic facade, heavy motion blur, birds streaking across the frame.
+- She sits on a stone balustrade between tall columns, one black boot kicked up, plaid skirt fanned, looking directly at camera with a still, distant expression.
+- Close low-angle as she leans her head on her shoulder against a large arched window; warm interior light in the glass.
+- Fast blurred street shot: a cyan pedestrian light, traffic, reflections on glass.
+- Close tracking of her legs and slouchy black boots walking on grey stone pavement, skirt swinging.
+- Overexposed high-key medium of her walking toward camera in a bright square, buildings and flags washed almost white.
+- Profile/three-quarter as she walks along a waterfront or bridge at golden hour, city buildings and water lights behind her.
+- Interior: ornate stained-glass lunette with a helmeted warrior, zodiac/animal motifs, sun flare through the panes, hanging lantern.
+- Motion-blurred spin/whip of her turning in front of a colonnaded palace facade.
+- Low tracking of her standing on a stone pedestal/balustrade, only boots and skirt visible at first.
+- Low-angle walking shot looking up at her against grand columns and windows.
+- She sits on the dark sculpted rim of a fountain, knees drawn up, looking off-camera.
+- Extreme close-up of her hand trailing fingers through fountain water, ripples and reflections.
+- Tight frontal portrait against a dark carved wooden door with iron scrollwork; intense eye contact, almost still.
+- Abstract whip-pan of stone and sky.
+- Final aerial of a dense European city (Paris-like rooftops, a pedestrian bridge over a cut, autumn trees, traffic).
+**Voiceover (calm, slightly distant female voice, sparse, over ambient city + soft score)**  
+Everything is already leaving.
+"The dark holds what daylight drops.
+A step is a promise the ground won’t keep.
+Time doesn’t wait. It only looks back."
+**Technical / style keywords**  
+Cinematic fashion film, editorial movement, motion blur, anamorphic flares, golden-hour mixed with overcast stone, shallow DOF, low angles, tracking and whip pans, film grain, teal-orange grade, contemplative pacing, no dialogue except VO, high-end commercial look (think luxury fashion campaign meets short art film).
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 粉发女生食堂后空翻稳接餐盘
+
+> Walked past him like the backflip was the easy part of lunch. Seedance 2.5 on @FishCreativeHQ Prompt Cinematic Korean high-school drama, 22-second continuous sh…
+
+[<img src="https://media.goodcase.ai/cases/f622ac95ca08.jpg" width="600" alt="粉发女生食堂后空翻稳接餐盘">](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2100836177821483349) | **发布:** 2026-09-18 | **热度:** 80
+
+**稳定度：** 79/100
+
+**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (79.4 分) · [产物](https://media.goodcase.ai/retests/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（22 行，点开展开）</b></summary>
+
+```
+Walked past him like the backflip was the easy part of lunch.
+
+Seedance 2.5 on @FishCreativeHQ 
+
+Prompt
+
+Cinematic Korean high-school drama, 22-second continuous shot sequence, photoreal live-action, 24fps, shallow-to-medium depth of field, natural fluorescent cafeteria lighting mixed with window daylight, slightly warm color grade.
+Crowded Korean high-school cafeteria: long wooden tables, metal benches, tiled floor with a faint sheen, white waffle-grid ceiling, hanging fluorescent lights. Dozens of students in pastel blue short-sleeve summer uniforms with purple ties (boys) and pink ribbon bows (girls) eating from stainless-steel compartment trays.
+Heroine: early-20s Korean woman @[Image 1](image_1) styled as a high-school senior — long straight pastel pink hair with center part and face-framing layers, pale makeup, glossy lips, pastel pink short-sleeve school blouse, navy ribbon bow, pastel pink mini skirt, white crew socks, chunky white sneakers, small blue name tag on her chest. She walks the center aisle carrying a stainless 5-compartment lunch tray in both hands. Tray contents: mound of white rice, spicy red tteokbokki cylinders, a pile of kimchi, seasoned green namul, and a small metal soup bowl of red stew. Spoon and chopsticks rest on the tray.
+Shot 1 (0–1s): Medium-wide tracking shot. She walks straight toward camera down the aisle, calm expression, tray held level at waist height. Background students laugh and eat.
+Shot 2 (1s): Tight low insert of her feet. She scuffs the heel of her left white sneaker against the polished floor, then plants both feet.
+Shot 3 (2s): Medium close-up of her face as she looks up, slightly startled, hair swinging.
+Shot 4–6 (3–6s): Slow-motion VFX food sequence. She tosses the tray upward. The tray and utensils hang in mid-air. Tteokbokki pieces, kimchi, and namul lift off the compartments and float in a neat horizontal line above the tray, as if gravity paused. Cut to overhead: food settles perfectly back into each compartment; soup bowl stays upright, nothing spills.
+Shot 7 (7s): Wide. She drops into a fast back handspring / cartwheel on the cafeteria floor, skirt flipping, one sneaker kicking high. Students at nearby tables freeze and stare.
+Shot 8 (8s): She lands spinning, hair whipping, and catches the falling tray and utensils in one fluid motion without dropping food.
+Shot 9–11 (9–11s): Close-ups of hands catching chopsticks and spoon, then a hero beauty shot of the completed tray held out toward camera — rice, tteokbokki, kimchi, namul, and stew all perfectly arranged.
+Shot 12 (12s): Cut to a table of boys. Handsome dark-haired boy in white shirt and navy tie turns, mouth open in shock; friends around him gape.
+Shot 13–14 (13–14s): Tight beauty close-up of the heroine’s face, staring into camera, then a tiny knowing smirk.
+Shot 15–20 (15–20s): She walks past the shocked boy’s table, tray in her left hand, glancing down at him. Soft line of dialogue in Korean, subtitled: “Let’s eat and see.” He looks down, embarrassed. She keeps walking.
+Shot 21 (21s): Rear tracking shot as she walks away down the aisle, long hair and navy skirt, cafeteria buzzing again behind her.
+Style notes: high-end K-drama cinematography (something like a glossy teen romance / school fantasy), practical cafeteria set, subtle slow-motion only on the floating-food and flip beats, clean VFX so the food never smears or looks cartoonish, no logos, no on-screen text except optional Korean subtitle on the one line.
+Negative: messy spills, broken tray, Western cafeteria, adult office clothes, exaggerated anime faces, shaky phone footage, watermarks.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 青柠西装女子静立躁动人群
 
@@ -3441,6 +3344,147 @@ Overall Mood: Mysterious, haunting, supernatural, gothic, emotionally intense, v
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-030a28e5ff04?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Seedance 2.5 机场僵尸逃生 20s
+
+> ElsaSofia__AI：机场僵尸逃生 20s，完整 Prompt 在作者自回复。
+
+[<img src="https://media.goodcase.ai/cases/08e4a900c80f.jpg" width="600" alt="Seedance 2.5 机场僵尸逃生 20s">](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ElsaSofia__AI | **来源:** [原帖](https://x.com/ElsaSofia__AI/status/2119023237220942281) | **发布:** 2026-11-07 | **热度:** 79
+
+<details>
+<summary><b>完整 prompt（123 行，点开展开）</b></summary>
+
+```
+AIRPORT ZOMBIE ESCAPE — THE LAST FLIGHT
+
+Duration: 20 seconds
+Aspect Ratio: 16:9
+
+Style: Ultra-photorealistic live-action zombie survival action film, cinematic Hollywood production.
+
+1. CHARACTER CONSISTENCY
+
+Female Lead: A young adult blonde schoolgirl with long light-blonde hair, wearing a navy-blue school blazer with white trim, a white collared shirt, a large dark red ribbon bow, a dark red-and-navy plaid pleated skirt, white knee-high socks, and black school shoes. She has a frightened but determined expression. Her hair moves naturally as she runs and jumps. Preserve her exact face, hairstyle, school uniform, and body proportions throughout the video.
+
+Zombies: Several terrifying adult human zombies with pale dirty skin, messy dark hair, damaged faces, and worn brown and gray clothing. They run aggressively after the girl with their arms reaching forward. Preserve their realistic human proportions and horror makeup.
+
+Military Personnel: Male military crew members wearing dark navy military uniforms with visible yellow insignia and patches. They are positioned inside the open rear cargo entrance of the aircraft and reach out to help the girl climb aboard.
+
+2. LOCATION AND ENVIRONMENT
+
+The sequence begins inside a large modern international airport terminal. The terminal features a high glass ceiling, large floor-to-ceiling windows, polished gray flooring, blue airport seating, luggage trolleys, glass partitions, and a large open atrium with a visible lower level.
+
+The sequence then moves outside through automatic sliding glass doors onto an airport runway and aircraft service area. A large gray military cargo aircraft is parked with its rear cargo ramp fully lowered. The aircraft interior is dark, illuminated by rows of overhead lights.
+
+Maintain realistic airport architecture, natural daylight, runway markings, aircraft positioning, and consistent character appearances.
+
+3. SHOT-BY-SHOT VIDEO SEQUENCE
+
+SHOT 1 — 0–2 SECONDS: RUNNING FROM THE ZOMBIES
+
+Begin with a frontal tracking shot of the blonde schoolgirl running directly toward the camera through a modern airport terminal. Her navy blazer moves with her running motion, her blonde hair flows behind her, and her expression is frightened.
+
+A large group of zombies is chasing her from behind across the airport terminal. The glass ceiling, blue seating, luggage carts, and polished floor remain visible. The camera moves backward smoothly as she runs toward it.
+
+SHOT 2 — 2–4 SECONDS: THE ZOMBIES GET CLOSER
+
+Continue the frontal running shot. The girl runs faster while several zombies close the distance behind her. One zombie comes dangerously close to her shoulder and reaches toward her from behind.
+
+She keeps running without stopping. Use a dynamic tracking camera, natural motion blur, and realistic foot contact with the airport floor.
+
+SHOT 3 — 4–6 SECONDS: APPROACHING THE LARGE OPENING
+
+The girl runs toward a large open atrium area inside the terminal. The floor ahead reveals a wide opening overlooking the lower airport level. A zombie follows closely behind her.
+
+Use a wide side-angle shot to reveal the large architectural gap, the lower floor, glass railings, and the height of the terminal. She prepares to jump across the opening.
+
+SHOT 4 — 6–8 SECONDS: THE BIG JUMP
+
+Capture the girl performing a powerful running jump across the large opening in the airport floor. Her body becomes fully airborne, both legs extended, arms raised for balance, and blonde hair flowing behind her.
+
+A zombie lunges toward her from the opposite side but fails to catch her. Use a wide cinematic side view showing the full jump and the open space below.
+
+SHOT 5 — 8–10 SECONDS: LANDING AND FALLING
+
+The girl reaches the other side but loses her balance during the landing. She falls onto the polished terminal floor and slides forward, ending in a seated or low position.
+
+Her hands touch the floor as she tries to stop herself. The zombie remains behind her in the distance. Use a medium-wide shot with realistic momentum, body weight, and floor contact.
+
+SHOT 6 — 10–12 SECONDS: ESCAPING THROUGH THE AIRPORT EXIT
+
+Cut to the exterior-facing airport entrance. The automatic glass sliding doors open as the girl runs through them toward the outside.
+
+She moves from the bright airport terminal onto the airport service area. Keep the glass entrance and building facade visible behind her. The camera follows her from the front as she exits.
+
+SHOT 7 — 12–15 SECONDS: ZOMBIES ON THE RUNWAY
+
+Cut to a wide outdoor tracking shot. The girl runs along the airport service road with a large gray military cargo aircraft visible ahead.
+
+Several zombies chase her across the runway behind her. The zombies move aggressively, reaching toward her as she runs. The aircraft and its large rear cargo opening become increasingly visible.
+
+Use realistic airport daylight, runway markings, and cinematic motion blur.
+
+SHOT 8 — 15–18 SECONDS: REACHING THE CARGO AIRCRAFT
+
+The girl approaches the large military cargo aircraft. Its rear cargo ramp is lowered, creating an open entrance into the aircraft.
+
+She runs directly toward the ramp, looking upward at the people inside. Several military crew members in dark navy uniforms stand inside the illuminated cargo compartment. One crew member leans forward and extends his hand toward her.
+
+The zombies continue chasing her from behind. Use a low-angle shot that emphasizes the aircraft's size and the urgency of her escape.
+
+SHOT 9 — 18–20 SECONDS: CLIMBING INTO SAFETY
+
+Cut to a low-angle close shot from behind the girl as she reaches the lowered aircraft ramp. She places both hands on the ramp edge and begins climbing upward into the cargo compartment.
+
+A male military crew member in a dark navy uniform reaches down and grabs her hand or forearm to help pull her inside. Her white socks, black shoes, plaid skirt, and navy blazer remain clearly consistent.
+
+The zombies are still visible running across the runway below and behind her. End with the girl being pulled upward toward the illuminated aircraft interior.
+
+4. CAMERA AND CINEMATOGRAPHY
+
+Use realistic live-action action cinematography:
+
+- Frontal backward-tracking camera during the airport chase.
+- Wide architectural shots showing the airport atrium and open floor gap.
+- Side-angle slow-motion emphasis during the jump.
+- Medium-wide shot during the landing and fall.
+- Smooth tracking through the automatic glass doors.
+- Wide runway shot showing the military aircraft and chasing zombies.
+- Dramatic low-angle view of the aircraft cargo ramp.
+- Close-up of the military crew member reaching down to help the girl.
+
+Maintain accurate spatial continuity between the terminal, glass exit, runway, and aircraft.
+
+5. AUDIO DESIGN
+
+- Airport terminal ambience and distant announcements.
+- Rapid footsteps on polished flooring.
+- Zombie growls, screams, and heavy running footsteps.
+- Clothing movement and the girl's frightened breathing.
+- A dramatic whoosh during the jump.
+- Realistic sliding impact during her landing.
+- Automatic glass door opening sounds.
+- Wind and distant aircraft engine ambience outside.
+- Military aircraft interior mechanical hum.
+- Metal cargo ramp sounds and footsteps.
+- A brief urgent sound as the military crew member grabs her hand.
+
+No unnecessary narration. Preserve the tense zombie survival atmosphere.
+
+6. STRICT NEGATIVE PROMPT
+
+No ATM, no bank, no school classroom, no rooftop, no underground warehouse, no survivor shelter, no bathroom, no purple energy, no blue magical powers, no fighting choreography, no guns in the girl's hands, no changing blonde hair, no changing school uniform, no different female face, no duplicated girl, no extra limbs, no distorted hands, no changing airport architecture, no changing aircraft type, no helicopter, no random vehicles, no cartoon, no anime, no excessive gore, no daytime-to-nighttime transition, no random subtitles, no watermark.
+
+FINAL OUTPUT
+
+Create one coherent 20-second photorealistic zombie survival action sequence matching the reference video in exact story progression: a blonde schoolgirl in a navy school uniform runs through a modern airport while a large zombie horde chases her, jumps across a huge opening inside the terminal, loses balance and falls, escapes through the automatic glass doors, runs across the airport runway toward a large military cargo aircraft, and climbs its lowered rear ramp as military crew members reach down to pull her aboard while zombies continue chasing her.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 韩国惊悚片电梯恐怖续写提示词
 

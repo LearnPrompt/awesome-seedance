@@ -17,7 +17,7 @@
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [动作连续性编排](#action-continuity-choreography) | 122 | 10 |
+| [动作连续性编排](#action-continuity-choreography) | 123 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
 | [体育与极限运动](#sports-extreme-stunts) | 80 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-122 个案例，来自 75 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+123 个案例，来自 76 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 

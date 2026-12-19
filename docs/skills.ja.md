@@ -17,7 +17,7 @@
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 122 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 123 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 80 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-75 人のクリエイターによる 122 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+76 人のクリエイターによる 123 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
