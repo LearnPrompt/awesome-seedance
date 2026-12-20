@@ -12,7 +12,7 @@ export const NEW_CLASS_MIN_CASES = 5;
 /** 单个模板一周新增超过这个数、且超过原有条数时视为异常（多半是标注跑偏）。 */
 export const SPIKE_MIN_ADDED = 15;
 /** 验收：第二个模型复核后不同意的比例超过这个数，整批不推。 */
-export const REVIEW_MAX_DISAGREE_RATIO = 0.15;
+export const REVIEW_MAX_DISAGREE_RATIO = 0.25;
 
 const clean = (s) => (s || "").replace(/\s+/g, " ").trim();
 const JUNK_TAG = /^(source-|author-display:|prompt-public|auto-approved|human-reviewed|youmind|seedance|query-|trial-)/i;

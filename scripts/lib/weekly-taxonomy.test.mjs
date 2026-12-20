@@ -112,7 +112,7 @@ test("applyReview drops disagreed and uncovered cases from the write set and the
   assert.deepEqual(out.assign, { a: "food-asmr", d: null }, "null stays, agreed stays, disagreed and uncovered go");
   assert.deepEqual(out.deferred.map((x) => [x.slug, x.reason]), [["b", "reviewer disagrees → handheld-ugc-vlog"], ["c", "reviewer did not cover"]]);
   assert.equal(out.disagreed.length, 1);
-  assert.equal(reviewGate(2, out.disagreed, ["c"]).pass, false, "2 of 3 problematic is way over 15%");
+  assert.equal(reviewGate(2, out.disagreed, ["c"]).pass, false, "2 of 3 problematic is way over 25%");
   assert.equal(reviewGate(20, [out.disagreed[0]], []).pass, true);
 });
 
