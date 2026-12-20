@@ -352,7 +352,7 @@ Sequence:
 
 ## E8 · A shop clerk presents headphones and a speaker in a game store
 
-- Seedance 2.5 · creator: @Alifkhanzxx · heat: 69
+- Seedance 2.5 · creator: @Alifkhanzxx · heat: 68
 - Evidence: [GoodCase](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082) · [finished media](https://media.goodcase.ai/cases/517c0be9ca4d.mp4) · [poster](https://media.goodcase.ai/cases/514b46557ffd.jpg) · [original source](https://x.com/Alifkhanzxx/status/2124942301915177307)
 - Summary: This might be the most unexpected product placement in GTA 6. A digital camera sitting in a virtual shop, with an NPC doing the selling. I wanted to see how AI …
 

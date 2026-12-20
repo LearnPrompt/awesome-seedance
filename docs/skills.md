@@ -17,9 +17,9 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 123 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 124 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 80 | 3 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 85 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-123 cases from 76 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+124 cases from 77 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 43 tested, 37 passed
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-80 cases from 67 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+85 cases from 72 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 

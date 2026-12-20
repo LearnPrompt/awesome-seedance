@@ -17,9 +17,9 @@
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [动作连续性编排](#action-continuity-choreography) | 123 | 10 |
+| [动作连续性编排](#action-continuity-choreography) | 124 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 80 | 3 |
+| [体育与极限运动](#sports-extreme-stunts) | 85 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 76 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-123 个案例，来自 76 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+124 个案例，来自 77 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-80 个案例，来自 67 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+85 个案例，来自 72 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
