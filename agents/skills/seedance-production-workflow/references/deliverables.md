@@ -32,3 +32,26 @@ Minimal `plan.json` shape:
 ```
 
 The script checks timeline arithmetic, numbering, required fields and reference IDs. The agent must still verify semantic handoff and visual continuity. Use `audio: "silent"` when the brief calls for silence.
+
+
+## Recover an interrupted generation
+
+For an async job, write the task ID and the provider entry point to `run-manifest.json` as soon as the creation receipt arrives. Keep that record after closing the client or passing the job to another operator. Example manifest excerpt (the ID is illustrative):
+
+```json
+{
+  "provider": "Ace Data Cloud Seedance API",
+  "task_id": "example-task-id",
+  "state": "submitted"
+}
+```
+
+| What the provider returns | What to record or do |
+| --- | --- |
+| In progress | Keep `submitted`. Check the same task later according to the provider's polling instructions. |
+| Success with a usable video | Save the output path and mark `generated`. Run shot-level QA before marking `reviewed`. |
+| Success with no usable output | Keep the original task ID and log the missing or inaccessible result. Check the provider's task detail or history before scheduling a replacement. |
+| Explicit terminal failure | Record the error. Fix the input and make a new attempt only under the existing approval and retry budget. |
+| Request timed out and no ID was returned | Look for a matching job in provider history or the original client logs. If the status is still unknown, surface it before spending another generation. |
+
+The lookup must use the same provider as the creation receipt. For example, the [Ace Data Cloud Seedance task API](https://docs.acedata.cloud/en/guides/seedance/seedance_tasks) documents `action: "retrieve"` with the original `id`. Other entry points use their own identifiers, authentication and response fields. Never store a credential or a private response body in a manifest shared for review.
