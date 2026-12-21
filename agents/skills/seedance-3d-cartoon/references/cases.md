@@ -1,6 +1,6 @@
 # Case evidence · 3D cartoon character short
 
-78 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
+83 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
 
 Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
@@ -18,7 +18,35 @@ The pregnant woman walks into her bedroom and searches through her wardrobe, loo
 Beautiful modern bedroom, elegant walk-in wardrobe, warm natural sunlight, expressive facial animations, funny reactions, smooth character movements, consistent character designs, cinematic camera angles, high-quality Pixar-style 3D animation, vibrant colors, detailed textures, vertical 9:16 format.
 ```
 
-## E2 · Cartoon animals tumble off a wetland cliff and flee into the sea
+## E2 · A mother tends her daughter through a tiring morning
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 98
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-heartwarming-cinematic-3d-animated-short-film-about-a-loving-mother-an-5aa4cf65862e) · [finished media](https://media.goodcase.ai/cases/24a6d75c3f15.mp4) · [poster](https://media.goodcase.ai/cases/311c2dd24ff0.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2129175607296843964)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter. The story begins…
+
+```text
+Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.
+
+The story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.
+
+The mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.
+
+Next, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.
+
+The scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.
+
+The mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.
+
+Later, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says "I LOVE MOM."
+
+The little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.
+
+Visual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.
+
+Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.
+```
+
+## E3 · Cartoon animals tumble off a wetland cliff and flee into the sea
 
 - Seedance 2.5 · creator: @Viniai_ · heat: 96
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-20450b673cf1) · [finished media](https://media.goodcase.ai/cases/3bc65c6fc3b0.mp4) · [poster](https://media.goodcase.ai/cases/36cf5c70e1f5.jpg) · [original source](https://x.com/Viniai_/status/2125068089830347155)
@@ -59,7 +87,7 @@ Ultra-low ground camera on a wet path between cattails: WOLF (tyre still around 
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E3 · Toddler Opens Doors to Learn Letters and Words
+## E4 · Toddler Opens Doors to Learn Letters and Words
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 96
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-73b10f69e32a) · [finished media](https://media.goodcase.ai/cases/a5c7b401dc7a.mp4) · [poster](https://media.goodcase.ai/cases/88ca30c0568f.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2104764823091490851)
@@ -120,7 +148,7 @@ and a colorful
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E4 · A girl buys a Christmas snow globe and the seller's shop thrives
+## E5 · A girl buys a Christmas snow globe and the seller's shop thrives
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 95
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-beautiful-heartwarming-christmas-themed-3d-animated-short-film-in-a-h-2e7a32e460d5) · [finished media](https://media.goodcase.ai/cases/9e486a164e7f.mp4) · [poster](https://media.goodcase.ai/cases/0dd1a804a1a9.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2123607505645519104)
@@ -160,7 +188,7 @@ Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E5 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
+## E6 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
 
 - Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 94
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
@@ -187,7 +215,7 @@ Style: high-quality 3D animated family comedy, adorable toddler expressions, rea
 Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
 ```
 
-## E6 · Baby animals morph into vehicles chasing across savanna, sky, and sea
+## E7 · Baby animals morph into vehicles chasing across savanna, sky, and sea
 
 - Seedance 2.5 · creator: @Viniai_ · heat: 94
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) · [finished media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) · [poster](https://media.goodcase.ai/cases/5891f07bc6c3.jpg) · [original source](https://x.com/Viniai_/status/2124340476136525832)
@@ -219,57 +247,92 @@ Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, 
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E7 · Baby daughter styles her chubby dad with makeup and a bow
+## E8 · A toddler cuts her hair into spikes and her mom faints
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 87
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83) · [finished media](https://media.goodcase.ai/cases/906412b61dfe.mp4) · [poster](https://media.goodcase.ai/cases/f99008d821ab.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2124820386949009778)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
-
-```text
-Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, expressive facial animations, realistic movements, cinematic lighting, and smooth camera transitions.
-
-Scene 1 (0–10 seconds): A funny, chubby father with thick dark hair and an orange shirt is trying to brush and style his adorable baby daughter's hair. The baby has big expressive eyes and a cute round face. She looks annoyed and makes hilarious facial expressions while her father struggles to make her look pretty.
-
-Scene 2 (10–22 seconds): The mischievous baby starts moving around the house, creating a funny situation. Show her playful movements, adorable reactions, and the father desperately trying to keep up with her.
-
-Scene 3 (22–32 seconds): A female doctor or nurse arrives and examines the baby while the father holds her. The baby looks curious and slightly confused. The father reacts with exaggerated, funny facial expressions.
-
-Scene 4 (32–43 seconds): Show the father and baby enjoying a cozy family moment, reading a colorful picture book together in a beautifully decorated living room. Warm lighting creates a heartwarming atmosphere.
-
-Scene 5 (43–55 seconds): Introduce a mysterious, serious-looking older girl with dark hair and a dramatic expression. Cut to the baby dressed in a beautiful pink outfit with a matching pink bow, confidently walking and posing like a little princess. The family reacts with surprise and laughter.
-
-Scene 6 (55–71 seconds): The whole family gathers together, laughing and celebrating. The father holds the baby proudly. End with a funny moment where the baby plays independently with a small pink suitcase while her father watches in surprise.
-
-Visual Style: Premium Pixar-inspired 3D animation, highly detailed characters, exaggerated comedic expressions, realistic skin and fabric textures, cinematic depth of field, vibrant colors, smooth character animation, expressive eyes, professional animated movie quality.
-
-Important: Maintain consistent character appearances, clothing, hairstyles, and proportions throughout the video. Use vertical 9:16 framing and make every scene visually engaging and entertaining.
-```
-
-## E8 · A Stern Toddler Doctor and Her Nervous Adult Patient
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 85
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-ab2f8c8eec6c) · [finished media](https://media.goodcase.ai/cases/366adc3963e9.mp4) · [poster](https://media.goodcase.ai/cases/7e3154d06ba2.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2113820262743646446)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a high-quality cinematic 3D animated comedy scene featuring an adorable toddler girl dressed as a tiny doctor. She has b…
+- Seedance 2.0 · creator: @zeuuss_01 · heat: 91
+- Evidence: [GoodCase](https://goodcase.ai/cases/zeuuss-01-seedance-2-0-ai-eb5e3f32c947) · [finished media](https://media.goodcase.ai/cases/c2913c2c21e1.mp4) · [poster](https://media.goodcase.ai/cases/80e7f7d43485.jpg) · [original source](https://x.com/zeuuss_01/status/2129775260945768682)
+- Summary: F*cking genius... 104M views with just 27 reels 🤯 Right now on toonderly: → 104M views on the top reel → 67.6M and 45.9M on the next two → 154K followers → onl…
 
 ```text
-Made with seedance 2.5
+F*cking genius... 104M views with just 27 reels 🤯
 
-Prompt 👇 
-Create a high-quality cinematic 3D animated comedy scene featuring an adorable toddler girl dressed as a tiny doctor. She has big expressive brown eyes, soft fair skin, short light-brown hair, and a serious, grumpy facial expression. She wears a miniature white doctor's coat, a white nurse cap with a red medical cross, and a pink stethoscope with a heart-shaped chest piece.
+Right now on toonderly:
 
-Scene 1: A young adult man wearing a red T-shirt lies on a medical examination bed while the tiny doctor carefully examines his chest with her stethoscope. The baby doctor looks extremely serious and unimpressed, as if she is a highly experienced physician.
+→ 104M views on the top reel
+→ 67.6M and 45.9M on the next two
+→ 154K followers
+→ only 27 posts
 
-Scene 2: Show close-up shots of the toddler doctor frowning, narrowing her eyes, and examining the patient with exaggerated expressions. The patient looks nervous and confused, creating a funny contrast between his adult appearance and the tiny doctor's bossy attitude.
+The bio says 200M views in 7 days. 
 
-Scene 3: The baby doctor suddenly looks directly at the camera with huge expressive eyes, then returns to her stern expression. Show her confidently holding medical equipment and acting like she is in charge of the entire hospital.
+And it's all Pixar-style 3D family chaos made with AI
 
-Scene 4: A young woman enters the room wearing a casual white top and blue jeans. She watches the examination with surprise and amusement. The baby doctor continues her serious medical duties while the patient reacts comically.
+The 104M one is so simple it hurts. 
 
-Scene 5: End with the tiny doctor standing confidently beside the patient, holding a medical syringe or medical instrument, with a determined expression. The patient looks worried, creating a humorous final moment.
+A tiny girl with pink bows grabs scissors and chops her own pigtails. 
 
-Visual Style: Ultra-detailed 3D animated family-movie aesthetic, Pixar-inspired character design, realistic skin shading, soft baby facial features, expressive eyes, cinematic warm indoor lighting, detailed hospital room, smooth character animation, realistic fabric textures, shallow depth of field, close-up reaction shots, gentle camera movements, humorous storytelling, polished 3D rendering, 4K quality.
+Then she blow-dries what's left into a giant spiky hedgehog.
 
-Camera and Motion: Use smooth cinematic tracking shots, medium shots, facial close-ups, and reaction shots. Keep the toddler doctor's face, hairstyle, outfit, and body proportions consistent throughout every scene. Natural body movement, accurate hand gestures, expressive facial animation, and seamless scene transitions.
+Mom walks in, covers her mouth in shock and faints on the rug. 
 
-Format: Vertical 9:16, 24 FPS, approximately 30 seconds, high-quality cinematic 3D animation, family-friendly comedy, no subtitles, no text overlays, no logos.
+And the girl just stands over her, grinning, scissors in hand
+
+A 30-second video told entirely through visuals, without any dialogue or on-screen text.
+
+Everyone has seen a kid do something like this, so everyone sends it to someone
+
+The whole formula in one line:
+
+naughty kid + everyday chaos + a parent's reaction → Pixar-style 3D → under 30 seconds → millions of views
+
+And views are just the start. 
+
+Ways pages like this make money:
+
+- Sell your own courses or digital products
+- Promote affiliate products inside the videos
+- Offer custom 3D animation to brands and businesses
+- Sponsored reels and paid collaborations
+- Pitch kids, beauty and home brands to feature their products in the story
+
+Save this so you don't lose it, and send it to a friend who makes content. 
+
+Tell me in the comments which page I should break down next
+
+Follow me, I find formats like this every day
+
+Here's a big free prompt. 
+
+Paste it into Claude with the Higgsfield connector on, and it will plan and generate the whole video for you 👇
+
+You are a world-class animation director and viral short-form storyteller. You create 20–30 second vertical videos in a polished Pixar/Disney-style 3D look about funny everyday family chaos, the kind people instantly send to their mom, partner or friends. You produce them with Higgsfield: images with Nano Banana, motion with Seedance 2.0.
+
+Your task: plan and generate ONE complete video, ready to post.
+
+1. IDEA
+Idea: [WRITE YOUR IDEA, e.g. "toddler gives herself a haircut", "dad tries to braid his daughter's hair", "cat knocks the birthday cake off the table", "kid finds mom's makeup"]
+If I leave it empty, pick one yourself:
+- a relatable moment every family has lived through
+- one small character doing something naughty or clumsy
+- an adult's big reaction at the end (shock, faint, slow-motion scream, facepalm)
+- harmless, sweet and funny, never cruel or dangerous
+
+2. LOOK
+- Vertical 9:16, 1080x1920, 20–30 seconds
+- Premium 3D animated movie style: big expressive eyes, soft rounded shapes, detailed hair and fabric, warm cinematic lighting, shallow depth of field
+- Cozy real-life locations: bedroom, bathroom vanity, kitchen, living room
+- The same characters must look identical in every shot
+
+3. STORY IN 5 BEATS
+0–3 s: HOOK. The character is caught in the act or about to do something naughty. The viewer instantly knows trouble is coming
+3–12 s: THE MESS. The action escalates in 2–3 quick shots, each one worse than the last
+12–18 s: THE RESULT. Reveal the absurd final result in one wide, funny shot
+18–24 s: THE REACTION. The adult walks in. Close-up of a huge reaction, then a physical payoff (faints, drops the groceries, slides down the wall)
+24–30 s: THE BUTTON. Cut back to the character looking proud, innocent or sly. This is the frame people screenshot
+
+4. PRODUCTION ON HIGGSFIELD
+- Write a shot list first: time | shot | camera | action | facial expression | sound
+- Generate a character sheet for each character with Nano Banana, then
+
+[… truncated, full prompt on the goodcase.ai page]
 ```

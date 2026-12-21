@@ -1,6 +1,6 @@
 # Case evidence · Twist-ending comedy skit
 
-46 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
+49 source-checked cases are filed under this template in awesome-seedance; the 8 hottest are below, full prompts included. Pick one as the anchor before drafting.
 
 Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
@@ -22,7 +22,40 @@ She leans toward him and says, "Don't mess around." She then calmly walks away w
 Maintain identical faces, hairstyles, outfits, and location throughout. Include realistic physics, expressive reactions, cinematic close-ups, subway ambience, and clear white subtitles. Keep the action non-gory, the coffee spill visible, and the final dustbin landing unmistakable.
 ```
 
-## E2 · Pink paint chaos in a Korean school art classroom
+## E2 · Anime characters unwrap ironic Christmas gifts
+
+- Seedance 2.5 · creator: @Nabilidosoo · heat: 96
+- Evidence: [GoodCase](https://goodcase.ai/cases/nabilidosoo-seedance-25-ai-82f58caa74d5) · [finished media](https://media.goodcase.ai/cases/743e26f1149e.mp4) · [poster](https://media.goodcase.ai/cases/b15556cca076.jpg) · [original source](https://x.com/Nabilidosoo/status/2131849908822974700)
+- Summary: Navidad en el Multiverso: versión ANIME 🎄🎅 Vegeta finally got a medal… the usual one 🥈 Saitama got shampoo. All he's missing is the hair 🧴 Zoro has a brand …
+
+```text
+Navidad en el Multiverso: versión ANIME 🎄🎅
+
+Vegeta finally got a medal… the usual one 🥈
+Saitama got shampoo. All he's missing is the hair 🧴
+Zoro has a brand new compass. Still lost 🧭
+Light got a notebook. Not the one he wanted 🦄
+Gaara can finally do his eyebrows. Once he grows some 😶
+Edward got milk to help him grow 🥛
+Shiryu got a new T-shirt. It lasted 3 seconds 👕
+And Nezuko got a toothbrush. Bad idea 🎋
+
+Which one got you? Want part 3?
+.
+.
+How I made it in CapCut 👇
+1️⃣ Go to "Generate" → AI Image → Nano Banana 3
+2️⃣ Create your reference images (3 credits per image)
+3️⃣ Open "AI Video", upload the image and write a prompt with what you want to happen
+4️⃣ Select HappyWan, 1080p, 6 seconds, 9:16, and hit generate (120 credits)
+5️⃣ With 6 videos your clip is ready to edit in CapCut and export in 1080p
+
+@capcutapp
+
+#christmas #CapCut #CapCutMX #capcutseedance25
+```
+
+## E3 · Pink paint chaos in a Korean school art classroom
 
 - Seedance 2.5 · creator: @ElsaSofia__AI · heat: 91
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-main-girl-black-haired-student-850fb2e4f990) · [finished media](https://media.goodcase.ai/cases/825c0715a267.mp4) · [poster](https://media.goodcase.ai/cases/4c89196588cb.jpg) · [original source](https://x.com/ElsaSofia__AI/status/2121784335347171622)
@@ -106,7 +139,7 @@ The pink paint bucket falls and s
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E3 · Woman Pulls Laughing Man Out Through a Shattered Subway Window
+## E4 · Woman Pulls Laughing Man Out Through a Shattered Subway Window
 
 - Seedance 2.5 · creator: @AIwithkhan · heat: 89
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-30-second-1080p-ultra-realistic-korean-subway-action-comedy-scene-usi-93b40e9db5b1) · [finished media](https://media.goodcase.ai/cases/93018061e73f.mp4) · [poster](https://media.goodcase.ai/cases/c07aff74d745.jpg) · [original source](https://x.com/AIwithkhan/status/2097168171367338428)
@@ -128,7 +161,7 @@ Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion 
 No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
 ```
 
-## E4 · Tiny Skateboarder Crosses a Giant at Sunset
+## E5 · Tiny Skateboarder Crosses a Giant at Sunset
 
 - Seedance 2.5 · creator: @Just_sharon7 · heat: 86
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-pov-your-crush-is-the-landscape-and-you-re-late-for-work-9cab76396089) · [finished media](https://media.goodcase.ai/cases/04133376ac7d.mp4) · [poster](https://media.goodcase.ai/cases/7b93f99dd303.jpg) · [original source](https://x.com/Just_sharon7/status/2103420922376163808)
@@ -148,7 +181,7 @@ A tiny man (normal human scale relative to her) skateboards along her body. He h
 Camera is extremely low and close, starting at her legs and tracking forward and slightly upward with the skateboarder. Strong motion blur on the nearest skin and fabric in the foreground. Shallow depth of field, warm rim light on her face and hair, slight wind in her hair and the robe. Photorealistic, high-end commercial look, 9:16 vertical, smooth continuous camera move, no cuts.
 ```
 
-## E5 · Woman Splashes Attacker with Coffee and Bins Him in Seoul Subway
+## E6 · Woman Splashes Attacker with Coffee and Bins Him in Seoul Subway
 
 - Seedance 2.5 · creator: @AIwithkhan · heat: 85
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-ultra-realistic-live-action-revenge-comedy-scene-inside-a-seoul-subway-9029fc876a3a) · [finished media](https://media.goodcase.ai/cases/8c85e8b4f989.mp4) · [poster](https://media.goodcase.ai/cases/86aa94cd154a.jpg) · [original source](https://x.com/AIwithkhan/status/2113841913065615450)
@@ -176,7 +209,7 @@ SOUND DESIGN: Authentic Seoul subway announcements in the background, footsteps,
 VISUAL REQUIREMENTS: Maintain consistent faces, hairstyles, outfits, and location throughout. Show the phone falling clearly before the revenge begins. The coffee must visibly hit his face before she throws him into the bin. Make the entire throw readable in one continuous shot, with believable momentum and a comedic landing. The lid must close completely over him. Non-gory action, realistic skin texture, natural movement, restrained cinematic color grading, and authentic live-action footage. No supernatural powers, no excessive slow motion, no cartoon physics, and no scene transitions that skip the key actions.
 ```
 
-## E6 · Baby Dragon Magically Gives a Young Woman a Golden Afro by the Fire
+## E7 · Baby Dragon Magically Gives a Young Woman a Golden Afro by the Fire
 
 - Seedance 2.5 · creator: @mehwishkiran07 · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-video-prompt-95f4064ef712) · [finished media](https://media.goodcase.ai/cases/512f2038c1a2.mp4) · [poster](https://media.goodcase.ai/cases/2825fa597430.jpg) · [original source](https://x.com/mehwishkiran07/status/2113088659658612746)
@@ -202,7 +235,7 @@ Quality: 4K, 24fps, highly detailed textures, smooth motion, consistent characte
 Audio: gentle fireplace crackling, soft dragon chirps, a magical sparkling sound during the transformation, playful laughter, and peaceful fantasy background music. No subtitles, no text, no watermark.
 ```
 
-## E7 · Monday Morning’s Upside-Down Water Ritual
+## E8 · Monday Morning’s Upside-Down Water Ritual
 
 - Seedance 2.5 · creator: @Just_sharon7 · heat: 83
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-this-is-how-it-feels-like-to-wake-up-on-monday-to-go-to-work-b0d56af4f909) · [finished media](https://media.goodcase.ai/cases/71885692ca73.mp4) · [poster](https://media.goodcase.ai/cases/d86c8eb13364.jpg) · [original source](https://x.com/Just_sharon7/status/2104544058471502330)
@@ -222,41 +255,4 @@ A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick
 An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
 
 Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
-```
-
-## E8 · A Wizard's Ten-Second Escape Plan: Become a Duck
-
-- Seedance 2.5 · creator: @AIwithNatalia · heat: 82 · stability: 73
-- Evidence: [GoodCase](https://goodcase.ai/cases/aiwithnatalia-seedance-ai-7597faa7285f) · [finished media](https://media.goodcase.ai/cases/4cabc64762f9.mp4) · [poster](https://media.goodcase.ai/cases/15792e0fa5ef.jpg) · [original source](https://x.com/AIwithNatalia/status/2089170554725265625)
-- Summary: 按秒拆成钩子、施法、倒数、魔法爆发、反转、反应、包袱七段，30 秒讲完女巫为躲怪物把自己变成鸭子的反转喜剧，Seedance 2.5 生成，逐秒分镜结构可直接套用。
-
-```text
-0–3 sec — Hook
-A young wizard stands frozen in a dark forest as a massive monster charges toward her.
-Wizard: “Ten seconds… that’s all I need!”
-
-3–8 sec — The Spell
-She raises her glowing staff and rapidly chants a magical spell. The monster gets closer and closer.
-
-8–12 sec — Countdown
-Monster: “YOU’RE TOO LATE!”
-The wizard finishes the final word: “TRANSFORMUS!”
-
-12–16 sec — Magic Burst
-A huge explosion of purple light fills the screen. Everything goes silent.
-
-16–21 sec — Twist
-The smoke clears. The monster looks confused.
-Instead of the wizard… there’s a tiny, adorable duck standing in her robes.
-
-21–26 sec — Reaction
-The duck looks down at herself, quacks angrily, and smacks the staff with her wing.
-
-26–30 sec — Punchline
-The monster slowly backs away.
-Monster: “...Honestly, I’m scared of her.”
-The duck suddenly starts chasing him.
-SFX: Quack! Quack! Quack!
-End text:
-✨ Never rush a spell. 🦆
 ```
