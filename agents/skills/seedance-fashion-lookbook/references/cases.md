@@ -158,7 +158,7 @@ Cinematic fashion film, editorial movement, motion blur, anamorphic flares, gold
 
 ## E7 · A Woman Changes Outfits on a Persian Rug Beneath a Ceiling Fan
 
-- Seedance 2.5 · creator: @Zoyavelle · heat: 78
+- Seedance 2.5 · creator: @Zoyavelle · heat: 77
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-cinematic-top-down-overhead-shot-of-a-young-asian-woman-lying-barefoot-on-an-279944014505) · [finished media](https://media.goodcase.ai/cases/6c0160709a73.mp4) · [poster](https://media.goodcase.ai/cases/8457e12426f4.jpg) · [original source](https://x.com/Zoyavelle/status/2108060187840180394)
 - Summary: Made with seedance 2.5 Prompt: A cinematic top-down overhead shot of a young Asian woman lying barefoot on an elegant vintage Persian rug in a warm, cozy living…
 

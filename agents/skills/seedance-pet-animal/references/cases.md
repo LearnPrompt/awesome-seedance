@@ -195,7 +195,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 
 ## E6 · Underwater Animal Orchestra
 
-- Seedance 2.5 · creator: @thisismariaa25 · heat: 70 · stability: 80
+- Seedance 2.5 · creator: @thisismariaa25 · heat: 69 · stability: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/underwater-animal-orchestra) · [finished media](https://media.goodcase.ai/media/video/underwater-animal-orchestra.mp4) · [poster](https://media.goodcase.ai/cases/650742381d92.jpg) · [original source](https://x.com/thisismariaa25/status/2087112692809060493)
 - Summary: A creative cinematic prompt for Seedance 2.5 depicting an orchestra of sea animals like octopuses and dolphins performing deep underwater.
 
@@ -255,7 +255,7 @@ Maintain consistent animal appearances throughout the entire video.
 
 ## E8 · Woman rescues a rain-soaked kitten, then they share spaghetti
 
-- Seedance 2.5 · creator: @Aiwithmaha · heat: 66
+- Seedance 2.5 · creator: @Aiwithmaha · heat: 65
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-emotional-short-film-in-vertical-9-020b16110b31) · [finished media](https://media.goodcase.ai/cases/184bd993e72a.mp4) · [poster](https://media.goodcase.ai/cases/9568bce8bc64.jpg) · [original source](https://x.com/Aiwithmaha/status/2118903281280020855)
 - Summary: A little kindness can turn a rainy day into a beautiful story. Sometimes, saving a tiny life means everything! Made using Seedance 2.5 on @CuddlerAI #CuddlerHal…
 
