@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Futuristic Highway Chase with Motorcycles and Supercar
 
-- Seedance 2.5 · creator: @itsSaira_1 · heat: 87
+- Seedance 2.5 · creator: @itsSaira_1 · heat: 86
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) · [finished media](https://media.goodcase.ai/cases/750a092b1670.mp4) · [poster](https://media.goodcase.ai/cases/1917351d85cd.jpg) · [original source](https://x.com/itsSaira_1/status/2104064261005709551)
 - Summary: ⚡This machine wasn't built to race — it was built to hunt." Made with Seedance 2.5 on @supercool_hq Prompt: Cinematic photorealistic sci-fi action sequence, moo…
 
@@ -39,7 +39,7 @@ Negative prompt: blurry, low quality, distorted proportions, extra limbs, deform
 
 ## E2 · Urban Police Chase and Explosive Getaway
 
-- Seedance 2.0 · creator: @Aria_Nawi · heat: 83
+- Seedance 2.0 · creator: @Aria_Nawi · heat: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-police-chase-621254905333) · [finished media](https://media.goodcase.ai/cases/166c1a2a5127.mp4) · [poster](https://media.goodcase.ai/cases/dcc163d4e56d.jpg) · [original source](https://x.com/Aria_Nawi/status/2098461817555374451)
 - Summary: Police chase. Explosion. A cinematic 3D world built with GPT-6 Astra. Made by @PixVerse. Available on PixVerse and in ChatGPT via the PixVerse Plugin. Prompt ↓ …
 

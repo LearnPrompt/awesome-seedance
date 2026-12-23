@@ -19,7 +19,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Action continuity choreography](#action-continuity-choreography) | 128 | 10 |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 128 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 85 | 3 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 78 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
@@ -27,7 +27,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 57 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 42 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 43 | 1 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
 | [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-85 cases from 72 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+87 cases from 73 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-42 cases from 30 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+43 cases from 31 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 22 tested, 19 passed
 

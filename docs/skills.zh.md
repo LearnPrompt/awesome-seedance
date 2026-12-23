@@ -19,7 +19,7 @@
 | [动作连续性编排](#action-continuity-choreography) | 128 | 10 |
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 128 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 108 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 85 | 3 |
+| [体育与极限运动](#sports-extreme-stunts) | 87 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 78 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 76 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
@@ -27,7 +27,7 @@
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 57 | 1 |
 | [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
-| [反转搞笑短片](#twist-comedy-skit) | 42 | 1 |
+| [反转搞笑短片](#twist-comedy-skit) | 43 | 1 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 40 | 0 |
 | [美食特写与吃播 ASMR](#food-asmr) | 39 | 0 |
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-85 个案例，来自 72 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+87 个案例，来自 73 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
 
 > 所有节拍都为一个笑点服务，笑点落在看得见的东西上，荒诞设定配一本正经的镜头。
 
-42 个案例，来自 30 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+43 个案例，来自 31 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 22 条例证实测，19 条通过
 

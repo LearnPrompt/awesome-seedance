@@ -133,7 +133,7 @@ Create a 12-second 16:9 animated croissant-making sequence that follows the 8-sh
 
 ## E3 · Santa opens a golden perfume and flies over a snowy night city
 
-- Seedance 2.5 · creator: @Xaroon_x · heat: 71
+- Seedance 2.5 · creator: @Xaroon_x · heat: 70
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6) · [finished media](https://media.goodcase.ai/cases/b28cd61114e8.mp4) · [poster](https://media.goodcase.ai/cases/5f6125f159eb.jpg) · [original source](https://x.com/Xaroon_x/status/2130312395847238038)
 - Summary: Santa's got a magical Christmas surprise 🎅✨ Watch the festive magic come alive with Seedance 2.5 on @WizstarAI Pure Christmas wonder 🎄 #WizstarChristmas #Wizs…
 

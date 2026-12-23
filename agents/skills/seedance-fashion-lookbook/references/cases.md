@@ -35,7 +35,7 @@ Photorealistic live-action quality, cinematic composition, natural human movemen
 
 ## E2 · Close-up shifting from a closed eye to glossy red lips and fingers
 
-- Seedance 2.0 · creator: @bobolv235824 · heat: 95
+- Seedance 2.0 · creator: @bobolv235824 · heat: 94
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-9-00-9-16-720-1280-30-270-374b0bb133cc) · [finished media](https://media.goodcase.ai/cases/11514a9ccff0.mp4) · [poster](https://media.goodcase.ai/cases/f0b41cecabdf.jpg) · [original source](https://x.com/bobolv235824/status/2128119887948329117)
 - Summary: 我宣布，Muse就是世界上最好的视频生成模型！ 它对皮肤细节的处理太棒了，它已经超过Seedance了！ AI人物和真实人物未来将很难看出区别！ 4000字的提示词放评论区了！大家随便用！
 
@@ -92,7 +92,7 @@ AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, o
 
 ## E5 · Woman Playing Tennis on a Skateboard on a Pink Court at Night
 
-- Seedance 2.5 · creator: @AIwithNatalia · heat: 84
+- Seedance 2.5 · creator: @AIwithNatalia · heat: 83
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-cinematic-fashion-sports-video-set-on-a-pink-tennis-cou-b27f2c8361f5) · [finished media](https://media.goodcase.ai/cases/6d94ac862edd.mp4) · [poster](https://media.goodcase.ai/cases/322498c2ac13.jpg) · [original source](https://x.com/AIwithNatalia/status/2107056982163402833)
 - Summary: Too glam to play by the rules🖤🎾🛹 Created with Seedance 2.5 on @TapNow_AI PROMPT: Create a photorealistic cinematic fashion-sports video set on a pink tennis …
 
@@ -113,7 +113,7 @@ Negative prompt: distorted face, changing identity, extra fingers, extra limbs, 
 
 ## E6 · Pink-Haired Woman Wandering Through a Fading European City
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 80
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 79
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692) · [finished media](https://media.goodcase.ai/cases/0440b58f61c0.mp4) · [poster](https://media.goodcase.ai/cases/78da937a2c39.jpg) · [original source](https://x.com/Just_sharon7/status/2102013620066636225)
 - Summary: What if every beautiful moment disappears before we even realize it was happening? Seedance 2.5 on @TapNow_AI Prompt A cinematic fashion short film, ~20 seconds…
 

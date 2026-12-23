@@ -19,7 +19,7 @@
 | [Action continuity choreography](#action-continuity-choreography) | 128 | 10 |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 128 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 85 | 3 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 78 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
@@ -27,7 +27,7 @@
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 57 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 42 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 43 | 1 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
 | [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-72 人のクリエイターによる 85 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+73 人のクリエイターによる 87 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 17 件を再テスト、14 件が合格
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-30 人のクリエイターによる 42 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+31 人のクリエイターによる 43 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 22 件を再テスト、19 件が合格
 

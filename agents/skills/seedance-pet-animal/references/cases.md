@@ -62,7 +62,7 @@ The camera naturally lowers a little as he walks further along the path beside t
 
 ## E3 · A small rooster leaves giant tracks on wet concrete
 
-- Seedance 2.5 · creator: @Ambani_Wessley · heat: 84
+- Seedance 2.5 · creator: @Ambani_Wessley · heat: 83
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-small-rooster-walks-on-wet-concrete-leaving-giant-chicken-tracks-25b16f13a3fb) · [finished media](https://media.goodcase.ai/cases/4f0fa1f89cf3.mp4) · [poster](https://media.goodcase.ai/cases/6f8b5d0e802a.jpg) · [original source](https://x.com/Ambani_Wessley/status/2120560736804245591)
 - Summary: A rooster walked across my fresh cement and left the biggest chicken tracks I've ever seen 💀 Made this with Pika" "Seedance 2.5 4K. Look at the cement texture …
 
