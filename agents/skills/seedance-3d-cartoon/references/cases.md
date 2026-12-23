@@ -188,34 +188,7 @@ Camera Direction: Smooth cinematic tracking shots, medium shots, emotional close
 [… truncated, full prompt on the goodcase.ai page]
 ```
 
-## E6 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
-
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 94
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
-- Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format. Scene: A cute little toddl…
-
-```text
-Made with seedance 2.5
-
-Prompt 👇 
-Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format.
-
-Scene: A cute little toddler boy is sitting on the bathroom floor in front of a dark blue liquid soap dispenser. His father is standing behind him in front of a large bathroom mirror, shaving his own face with a razor.
-
-The toddler curiously watches his father and decides to imitate him. He presses the soap dispenser and playfully covers his eyebrows, cheeks, upper lip, and chin with thick white shaving foam, creating a funny oversized Santa-style beard and eyebrows.
-
-The father notices what the child has done and looks surprised and amused. The toddler proudly stands up, grabs a wooden floor broom, and walks toward the bathroom doorway as if he is going to help clean.
-
-The mother appears at the doorway holding folded white towels. She looks at the toddler, realizes what happened, and starts laughing. The father also looks at his little son and bursts into laughter.
-
-End with the toddler standing proudly between his laughing parents, still covered in shaving foam, smiling innocently at the camera.
-
-Style: high-quality 3D animated family comedy, adorable toddler expressions, realistic body movement, detailed facial animation, warm bathroom lighting, cinematic depth of field, soft shadows, realistic textures, natural camera movement, expressive reactions, wholesome family humor.
-
-Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
-```
-
-## E7 · Baby animals morph into vehicles chasing across savanna, sky, and sea
+## E6 · Baby animals morph into vehicles chasing across savanna, sky, and sea
 
 - Seedance 2.5 · creator: @Viniai_ · heat: 94
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) · [finished media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) · [poster](https://media.goodcase.ai/cases/5891f07bc6c3.jpg) · [original source](https://x.com/Viniai_/status/2124340476136525832)
@@ -245,6 +218,33 @@ CLIP 3 (19–31s): Cliff jump and the car becomes a jet
 Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, blue b
 
 [… truncated, full prompt on the goodcase.ai page]
+```
+
+## E7 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
+
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 93
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
+- Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format. Scene: A cute little toddl…
+
+```text
+Made with seedance 2.5
+
+Prompt 👇 
+Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format.
+
+Scene: A cute little toddler boy is sitting on the bathroom floor in front of a dark blue liquid soap dispenser. His father is standing behind him in front of a large bathroom mirror, shaving his own face with a razor.
+
+The toddler curiously watches his father and decides to imitate him. He presses the soap dispenser and playfully covers his eyebrows, cheeks, upper lip, and chin with thick white shaving foam, creating a funny oversized Santa-style beard and eyebrows.
+
+The father notices what the child has done and looks surprised and amused. The toddler proudly stands up, grabs a wooden floor broom, and walks toward the bathroom doorway as if he is going to help clean.
+
+The mother appears at the doorway holding folded white towels. She looks at the toddler, realizes what happened, and starts laughing. The father also looks at his little son and bursts into laughter.
+
+End with the toddler standing proudly between his laughing parents, still covered in shaving foam, smiling innocently at the camera.
+
+Style: high-quality 3D animated family comedy, adorable toddler expressions, realistic body movement, detailed facial animation, warm bathroom lighting, cinematic depth of field, soft shadows, realistic textures, natural camera movement, expressive reactions, wholesome family humor.
+
+Keep the characters consistent throughout the entire video. Preserve the toddler's hairstyle, clothing, facial features, and proportions. Smooth motion, believable hand movements, natural eye direction, cinematic composition, highly detailed animation, no text, no subtitles, no watermark.
 ```
 
 ## E8 · A toddler cuts her hair into spikes and her mom faints

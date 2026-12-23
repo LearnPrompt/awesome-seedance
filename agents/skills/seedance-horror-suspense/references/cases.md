@@ -112,7 +112,7 @@ The group reaches temporary safety behind the storefront. The guard slowly looks
 
 ## E3 · Infected Attack on a Japanese Highway Bus
 
-- Seedance 2.5 · creator: @auqibhabib · heat: 90 · stability: 76
+- Seedance 2.5 · creator: @auqibhabib · heat: 89 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-horror-action-short-film-set-aboard-a-japanese-highway-bus-during-the-5bc85c0e13d8) · [finished media](https://media.goodcase.ai/cases/167033959b74.mp4) · [poster](https://media.goodcase.ai/cases/f5434503545d.jpg) · [original source](https://x.com/auqibhabib/status/2102265619416768799)
 - Summary: Bus driver and conductor stop sudden attack, all passengers safe. Seedance 2.5 Prompt: Cinematic horror-action short film set aboard a Japanese highway bus duri…
 
@@ -218,7 +218,7 @@ NEGATIVE: Excessive gore, graphic dismemberment, graphic eye gore, anime, cartoo
 
 ## E5 · A Woman Turns Zombie and Hunts Survivors in a Parking Garage
 
-- Seedance 2.5 · creator: @AIwithSynthia · heat: 86
+- Seedance 2.5 · creator: @AIwithSynthia · heat: 85
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-0-3s-a-young-korean-woman-in-a-fitted-blue-crop-top-and-white-shorts-walks-thr-3c95ae30346a) · [finished media](https://media.goodcase.ai/cases/4188ecfb268c.mp4) · [poster](https://media.goodcase.ai/cases/d1ba7a99ee62.jpg) · [original source](https://x.com/AIwithSynthia/status/2113840061104206005)
 - Summary: AI can do extraordinary things . 👇is one such example Made using Seedance 2.5 Prompt : 0–3s: A young Korean woman in a fitted blue crop top and white shorts wa…
 
@@ -240,31 +240,7 @@ NEGATIVE: Excessive gore, graphic dismemberment, graphic eye gore, anime, cartoo
 STYLE: Photorealistic Korean horror, creepy laughter, milky-white eyes, realistic blood smears, sudden jerky movements, flickering lights, handheld camera shake, dark humor, cinematic 4K. No cartoon, anime, excessive gore, subtitles, or watermark.
 ```
 
-## E6 · 韩国惊悚片电梯恐怖续写提示词
-
-- Seedance 2.5 · creator: @navi_Ai2 · heat: 79
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-5be984665a55) · [finished media](https://media.goodcase.ai/cases/3740eeb93988.mp4) · [poster](https://media.goodcase.ai/cases/bd59842ddacc.jpg) · [original source](https://x.com/navi_Ai2/status/2115811148796678209)
-- Summary: 使用 Seedance 2.5 生成的悬疑续写提示词，讲述一名男子在电梯中通过手机屏幕看到自己分身（doppelganger）的韩国真人惊悚故事。
-
-```text
-Create an original 30-second continuation of Part 1, in 16:9 widescreen, 4K photorealistic Korean live-action thriller.
-
-Continue from the exact final frame of Part 1. Use the same Korean man, identical face, hairstyle, dark jacket, backpack, and apartment building.
-
-0–8 seconds: He enters the dark elevator and shines his phone flashlight around. The walls are covered with handwritten notes bearing tomorrow's date. One note reads, “You never left.”
-
-8–16 seconds: His phone suddenly displays live footage of the corridor. In the video, another version of him stands directly behind him. He turns around immediately, but the real corridor is empty.
-
-16–23 seconds: The phone screen glitches. His double moves close to the camera and whispers, “You're watching the wrong side.” The screen goes black, leaving only his reflection.
-
-23–30 seconds: In the dark phone screen, his reflection begins smiling while he remains terrified. The reflection slowly raises its hand and points behind him. He hears a metallic click and turns sharply. The elevator doors begin closing, but a smiling version of him is visible in the narrowing gap. Cut to black with a final heavy metallic sound.
-
-Ultra-realistic Korean cinema, consistent character identity, natural acting, suspenseful pacing, detailed environments, realistic reflections, cinematic lighting, and professional sound design.
-
-No existing movie references, no copyrighted characters, no logos, no watermarks, no random transitions, no distorted anatomy. Exactly 30 seconds, horizontal 16:9.
-```
-
-## E7 · Seedance 2.5 机场僵尸逃生 20s
+## E6 · Seedance 2.5 机场僵尸逃生 20s
 
 - Seedance 2.5 · creator: @ElsaSofia__AI · heat: 79
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-20s-c842741f416a) · [finished media](https://media.goodcase.ai/cases/8a2acbf2be65.mp4) · [poster](https://media.goodcase.ai/cases/08e4a900c80f.jpg) · [original source](https://x.com/ElsaSofia__AI/status/2119023237220942281)
@@ -319,6 +295,30 @@ SHOT 4 — 6–8 SECONDS: THE BIG JUMP
 Capture the girl performing a powerful running jump across the large opening in the airport floor. Her body becomes fully airborne, both legs extended, arms raised for balance, and blonde hair flowing behind her.
 
 [… truncated, full prompt on the goodcase.ai page]
+```
+
+## E7 · 韩国惊悚片电梯恐怖续写提示词
+
+- Seedance 2.5 · creator: @navi_Ai2 · heat: 78
+- Evidence: [GoodCase](https://goodcase.ai/cases/case-5be984665a55) · [finished media](https://media.goodcase.ai/cases/3740eeb93988.mp4) · [poster](https://media.goodcase.ai/cases/bd59842ddacc.jpg) · [original source](https://x.com/navi_Ai2/status/2115811148796678209)
+- Summary: 使用 Seedance 2.5 生成的悬疑续写提示词，讲述一名男子在电梯中通过手机屏幕看到自己分身（doppelganger）的韩国真人惊悚故事。
+
+```text
+Create an original 30-second continuation of Part 1, in 16:9 widescreen, 4K photorealistic Korean live-action thriller.
+
+Continue from the exact final frame of Part 1. Use the same Korean man, identical face, hairstyle, dark jacket, backpack, and apartment building.
+
+0–8 seconds: He enters the dark elevator and shines his phone flashlight around. The walls are covered with handwritten notes bearing tomorrow's date. One note reads, “You never left.”
+
+8–16 seconds: His phone suddenly displays live footage of the corridor. In the video, another version of him stands directly behind him. He turns around immediately, but the real corridor is empty.
+
+16–23 seconds: The phone screen glitches. His double moves close to the camera and whispers, “You're watching the wrong side.” The screen goes black, leaving only his reflection.
+
+23–30 seconds: In the dark phone screen, his reflection begins smiling while he remains terrified. The reflection slowly raises its hand and points behind him. He hears a metallic click and turns sharply. The elevator doors begin closing, but a smiling version of him is visible in the narrowing gap. Cut to black with a final heavy metallic sound.
+
+Ultra-realistic Korean cinema, consistent character identity, natural acting, suspenseful pacing, detailed environments, realistic reflections, cinematic lighting, and professional sound design.
+
+No existing movie references, no copyrighted characters, no logos, no watermarks, no random transitions, no distorted anatomy. Exactly 30 seconds, horizontal 16:9.
 ```
 
 ## E8 · Neighbors Fight Back Against an Infected Attack at Dusk

@@ -16,21 +16,21 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [动作连续性编排](#action-continuity-choreography) | 124 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 127 | 10 |
+| [动作连续性编排](#action-continuity-choreography) | 126 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 107 | 12 |
 | [体育与极限运动](#sports-extreme-stunts) | 85 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 77 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 76 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
-| [动画风格与角色一致性](#animation-style-consistency) | 67 | 2 |
+| [动画风格与角色一致性](#animation-style-consistency) | 68 | 2 |
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 54 | 1 |
-| [恐怖悬疑短片](#horror-suspense-short) | 48 | 3 |
+| [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
 | [反转搞笑短片](#twist-comedy-skit) | 41 | 1 |
+| [汽车与载具速度片](#vehicles-at-speed) | 40 | 0 |
 | [美食特写与吃播 ASMR](#food-asmr) | 39 | 0 |
-| [汽车与载具速度片](#vehicles-at-speed) | 39 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 34 | 0 |
 | [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
 | [舞台表演与舞蹈 MV](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-126 个案例，来自 86 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+127 个案例，来自 86 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-124 个案例，来自 77 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+126 个案例，来自 79 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 
@@ -207,7 +207,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > 在多镜头动画中固定角色造型、运动语言和材质画风。
 
-67 个案例，来自 54 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+68 个案例，来自 55 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 38 条例证实测，34 条通过
 
@@ -244,7 +244,7 @@ npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait
 
 > 每一镜带自己的时间码，身上只发生一个看得见的变化；吓人的地方在于变化一环扣一环，结尾把门关上不了结。
 
-48 个案例，来自 26 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/horror-suspense-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+49 个案例，来自 26 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/horror-suspense-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 21 条例证实测，15 条通过
 
@@ -254,7 +254,7 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 
 | 创作者 | 方法 | 案例 | 安装 | 页面 |
 | --- | --- | --- | --- | --- |
-| doctorwasif | 恐怖悬疑短片<br><sub>4 条例证实测，2 条通过</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1jqwyww` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1jqwyww?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| doctorwasif | 恐怖悬疑短片<br><sub>4 条例证实测，2 条通过</sub> | 9 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1jqwyww` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1jqwyww?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AIwithSynthia | 恐怖悬疑短片<br><sub>4 条例证实测，1 条通过</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1ktgmlf` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1ktgmlf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | auqibhabib | 恐怖悬疑短片<br><sub>稳定复现 · 3 条例证实测，3 条通过</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-43hd7f` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-43hd7f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
@@ -312,6 +312,22 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 | --- | --- | --- | --- | --- |
 | Ciri_ai | 反转搞笑短片<br><sub>4 条例证实测，3 条通过</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill twist-comedy-skit-by-1en62on` | [goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit-by-1en62on?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="vehicles-at-speed"></a>
+
+### 汽车与载具速度片
+
+> 机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。
+
+40 个案例，来自 28 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 13 条例证实测，12 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
+```
+
+暂时还没有创作者方法。
+
 <a id="food-asmr"></a>
 
 ### 美食特写与吃播 ASMR
@@ -324,22 +340,6 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill food-asmr
-```
-
-暂时还没有创作者方法。
-
-<a id="vehicles-at-speed"></a>
-
-### 汽车与载具速度片
-
-> 机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。
-
-39 个案例，来自 27 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 13 条例证实测，12 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
 ```
 
 暂时还没有创作者方法。

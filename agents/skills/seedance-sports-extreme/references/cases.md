@@ -46,7 +46,7 @@ You’re trying this pose or just watching in disbelief?
 
 ## E2 · Seedance 2.5 Dance Clip Real Enough to Fool You
 
-- Seedance 2.5 · creator: @johnAGI168 · heat: 88 · stability: 51
+- Seedance 2.5 · creator: @johnAGI168 · heat: 87 · stability: 51
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-269d1fc95820) · [finished media](https://media.goodcase.ai/media/video/seedance-269d1fc95820.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-269d1fc95820.jpg) · [original source](https://x.com/johnAGI168/status/2095025524586193105)
 - Summary: 不会有人认为这是真的吧？😄 Seedance 2.5 也过于逼真了啊🫠连影子都那么真实 上传自己的图片，加上下面的提示词，你也能这么跳😂 Seedance 2.5 prompt 👇 Duration: 10秒 Aspect rati
 
@@ -220,7 +220,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 
 ## E5 · Sports-ad montage of sprint, boxing, basketball, and surfing
 
-- Seedance 2.5 · creator: @iam_mian7 · heat: 72
+- Seedance 2.5 · creator: @iam_mian7 · heat: 71
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755) · [finished media](https://media.goodcase.ai/cases/301e359ed019.mp4) · [poster](https://media.goodcase.ai/cases/734b08194857.jpg) · [original source](https://x.com/iam_mian7/status/2125519396420432258)
 - Summary: Put 3 AI models to the same prompt test. Now I'm curious to know which one nailed it. What's your pick ?? 1- Seedance 2.5 2- Minimax 3- Gemini Omni Flash Made w…
 

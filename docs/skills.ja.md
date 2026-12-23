@@ -16,21 +16,21 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 126 | 10 |
-| [Action continuity choreography](#action-continuity-choreography) | 124 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 127 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 126 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 107 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 85 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 77 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
-| [Animation style and character consistency](#animation-style-consistency) | 67 | 2 |
+| [Animation style and character consistency](#animation-style-consistency) | 68 | 2 |
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 54 | 1 |
-| [Horror and suspense short](#horror-suspense-short) | 48 | 3 |
+| [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
 | [Twist-ending comedy skit](#twist-comedy-skit) | 41 | 1 |
+| [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
 | [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
-| [Cars and vehicles at speed](#vehicles-at-speed) | 39 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 34 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-86 人のクリエイターによる 126 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+86 人のクリエイターによる 127 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-77 人のクリエイターによる 124 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+79 人のクリエイターによる 126 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
@@ -207,7 +207,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-54 人のクリエイターによる 67 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+55 人のクリエイターによる 68 ケース · クリエイターメソッド 2 件 · [goodcase.ai で開く](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 38 件を再テスト、34 件が合格
 
@@ -244,7 +244,7 @@ npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait
 
 > Every shot carries its own timecode and one visible change on a body; dread comes from the chain, and the ending seals a door without settling anything.
 
-26 人のクリエイターによる 48 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/horror-suspense-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+26 人のクリエイターによる 49 ケース · クリエイターメソッド 3 件 · [goodcase.ai で開く](https://goodcase.ai/skills/horror-suspense-short?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 21 件を再テスト、15 件が合格
 
@@ -254,7 +254,7 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 
 | クリエイター | メソッド | ケース | インストール | ページ |
 | --- | --- | --- | --- | --- |
-| doctorwasif | Horror and suspense short<br><sub>実例 4 件を再テスト、2 件が合格</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1jqwyww` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1jqwyww?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| doctorwasif | Horror and suspense short<br><sub>実例 4 件を再テスト、2 件が合格</sub> | 9 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1jqwyww` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1jqwyww?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AIwithSynthia | Horror and suspense short<br><sub>実例 4 件を再テスト、1 件が合格</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1ktgmlf` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1ktgmlf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | auqibhabib | Horror and suspense short<br><sub>安定再現 · 実例 3 件を再テスト、3 件が合格</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-43hd7f` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-43hd7f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
@@ -312,6 +312,22 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 | --- | --- | --- | --- | --- |
 | Ciri_ai | Twist-ending comedy skit<br><sub>実例 4 件を再テスト、3 件が合格</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill twist-comedy-skit-by-1en62on` | [goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit-by-1en62on?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
+<a id="vehicles-at-speed"></a>
+
+### Cars and vehicles at speed
+
+> One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.
+
+28 人のクリエイターによる 40 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+安定再現 · 実例 13 件を再テスト、12 件が合格
+
+```bash
+npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
+```
+
+クリエイターメソッドはまだありません。
+
 <a id="food-asmr"></a>
 
 ### Food close-ups and eating ASMR
@@ -324,22 +340,6 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill food-asmr
-```
-
-クリエイターメソッドはまだありません。
-
-<a id="vehicles-at-speed"></a>
-
-### Cars and vehicles at speed
-
-> One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.
-
-27 人のクリエイターによる 39 ケース · クリエイターメソッド 0 件 · [goodcase.ai で開く](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-安定再現 · 実例 13 件を再テスト、12 件が合格
-
-```bash
-npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
 ```
 
 クリエイターメソッドはまだありません。
