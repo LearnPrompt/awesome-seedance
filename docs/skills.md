@@ -16,15 +16,15 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Action continuity choreography](#action-continuity-choreography) | 128 | 10 |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 128 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 130 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 129 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
-| [Cinematic travel montage](#travel-city-walk) | 78 | 5 |
+| [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 69 | 2 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 57 | 1 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 58 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Twist-ending comedy skit](#twist-comedy-skit) | 43 | 1 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-128 cases from 79 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+130 cases from 80 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 43 tested, 37 passed
 
@@ -54,7 +54,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 | Creator | Method | Cases | Install | Page |
 | --- | --- | --- | --- | --- |
-| itsSaira_1 | Action continuity choreography<br><sub>Awaiting tests</sub> | 7 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| itsSaira_1 | Action continuity choreography<br><sub>Awaiting tests</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Xaroon_x | Action continuity choreography | 7 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-cle9yv` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-cle9yv?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Just_sharon7 | Action continuity choreography<br><sub>Awaiting tests</sub> | 6 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1wr1qau` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1wr1qau?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | itxabdullaa | Action continuity choreography<br><sub>Awaiting tests</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-15zo1bq` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-15zo1bq?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-128 cases from 87 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+129 cases from 87 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 59 tested, 55 passed
 
@@ -82,8 +82,8 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 | Creator | Method | Cases | Install | Page |
 | --- | --- | --- | --- | --- |
 | Zyrellix | Epic fantasy and sci-fi spectacle<br><sub>Stable · 6 tested, 6 passed</sub> | 6 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1r2e570` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1r2e570?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| itsSaira_1 | Epic fantasy and sci-fi spectacle<br><sub>Awaiting tests</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | laviniavelle | Epic fantasy and sci-fi spectacle<br><sub>Stable · 3 tested, 3 passed</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1napzjr` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1napzjr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| itsSaira_1 | Epic fantasy and sci-fi spectacle<br><sub>Awaiting tests</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AvelyrahnAI | Epic fantasy and sci-fi spectacle<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1g5goov` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1g5goov?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Aiwithmaha | Epic fantasy and sci-fi spectacle<br><sub>Awaiting tests</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1picsey` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1picsey?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Strength04_X | Epic fantasy and sci-fi spectacle<br><sub>3 tested, 2 passed</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1sduwzc` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1sduwzc?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
@@ -147,7 +147,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > One traveller moves through a place scene by scene, each with its own timecode, location and one short line; polish comes from film grain and golden-hour light.
 
-78 cases from 49 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+79 cases from 50 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 31 tested, 29 passed
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-57 cases from 42 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+58 cases from 43 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 

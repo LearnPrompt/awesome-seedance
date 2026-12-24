@@ -16,15 +16,15 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Action continuity choreography](#action-continuity-choreography) | 128 | 10 |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 128 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 130 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 129 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
-| [Cinematic travel montage](#travel-city-walk) | 78 | 5 |
+| [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 76 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 69 | 2 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 57 | 1 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 58 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Twist-ending comedy skit](#twist-comedy-skit) | 43 | 1 |
@@ -44,7 +44,7 @@
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-79 人のクリエイターによる 128 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+80 人のクリエイターによる 130 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
@@ -54,7 +54,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 | クリエイター | メソッド | ケース | インストール | ページ |
 | --- | --- | --- | --- | --- |
-| itsSaira_1 | Action continuity choreography<br><sub>テスト待ち</sub> | 7 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| itsSaira_1 | Action continuity choreography<br><sub>テスト待ち</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Xaroon_x | Action continuity choreography | 7 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-cle9yv` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-cle9yv?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Just_sharon7 | Action continuity choreography<br><sub>テスト待ち</sub> | 6 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-1wr1qau` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-1wr1qau?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | itxabdullaa | Action continuity choreography<br><sub>テスト待ち</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill action-continuity-choreography-by-15zo1bq` | [goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography-by-15zo1bq?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-87 人のクリエイターによる 128 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+87 人のクリエイターによる 129 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -82,8 +82,8 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 | クリエイター | メソッド | ケース | インストール | ページ |
 | --- | --- | --- | --- | --- |
 | Zyrellix | Epic fantasy and sci-fi spectacle<br><sub>安定再現 · 実例 6 件を再テスト、6 件が合格</sub> | 6 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1r2e570` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1r2e570?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| itsSaira_1 | Epic fantasy and sci-fi spectacle<br><sub>テスト待ち</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | laviniavelle | Epic fantasy and sci-fi spectacle<br><sub>安定再現 · 実例 3 件を再テスト、3 件が合格</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1napzjr` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1napzjr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| itsSaira_1 | Epic fantasy and sci-fi spectacle<br><sub>テスト待ち</sub> | 4 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | AvelyrahnAI | Epic fantasy and sci-fi spectacle<br><sub>テスト待ち</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1g5goov` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1g5goov?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Aiwithmaha | Epic fantasy and sci-fi spectacle<br><sub>テスト待ち</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1picsey` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1picsey?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | Strength04_X | Epic fantasy and sci-fi spectacle<br><sub>実例 3 件を再テスト、2 件が合格</sub> | 3 | `npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1sduwzc` | [goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1sduwzc?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
@@ -147,7 +147,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > One traveller moves through a place scene by scene, each with its own timecode, location and one short line; polish comes from film grain and golden-hour light.
 
-49 人のクリエイターによる 78 ケース · クリエイターメソッド 5 件 · [goodcase.ai で開く](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+50 人のクリエイターによる 79 ケース · クリエイターメソッド 5 件 · [goodcase.ai で開く](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 31 件を再テスト、29 件が合格
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-42 人のクリエイターによる 57 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+43 人のクリエイターによる 58 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 19 件を再テスト、15 件が合格
 

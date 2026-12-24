@@ -1,39 +1,10 @@
 # Seedance 2.5 — 全量案例（第 4/11 页）
 
-Seedance 2.5 全部 868 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 871 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 236–327 条，共 868 条。
+本页：第 236–326 条，共 871 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md) · [Part 11](./gallery-seedance-2-5-part-11.zh.md)
-
-### 曼哈顿街头重力翻转的出租车追逐
-
-> When gravity breaks, the chase begins. Experience mind-blowing cinematic action with Seedance 2.5 on @frameo_ai. Turning imagination into Hollywood-level visual…
-
-[<img src="https://media.goodcase.ai/cases/9476e05b7446.jpg" width="600" alt="曼哈顿街头重力翻转的出租车追逐">](https://goodcase.ai/cases/seedance-2-5-create-a-26-second-ultra-realistic-hollywood-action-sequence-featuring-as-the-p-2b25365eb96d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2124806317655138351) | **发布:** 2026-11-23 | **热度:** 69
-
-<details>
-<summary><b>完整 prompt（11 行，点开展开）</b></summary>
-
-```
-Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 as the protagonist and @image2 as the antagonist. Use the uploaded character references to preserve both characters’ facial identity, hairstyle, body proportions, and appearance throughout the entire video.
-
-SCENE 1 — THE CHASE (0–6s): A crowded Manhattan street filled with yellow taxis, towering skyscrapers, and pedestrians. @image1, wearing a tailored black suit and white shirt, sprints through traffic as @image2, dressed in a black hooded outfit, pursues him. Low-angle tracking shots follow their movements. A massive truck passes between them as they narrowly avoid a collision.
-
-SCENE 2 — GRAVITY BREAKS (6–13s): The street suddenly tilts sideways. Yellow taxis lift into the air, rotating slowly as gravity shifts. @image1 slides beneath a moving vehicle and leaps onto the side of a taxi. @image2 runs across the tilted street, jumping between suspended cars. Dust, shattered glass, and debris fill the environment. Use dynamic camera rotations and realistic vehicle physics.
-
-SCENE 3 — THE CITY TURNS UPSIDE DOWN (13–20s): Buildings rotate around the characters as the urban environment transforms into a vertical canyon. @image1 leaps through the open rear doors of a moving delivery truck, then launches himself toward a nearby rooftop. @image2 follows, jumping across floating vehicles and narrowly avoiding falling debris. Show breathtaking aerial perspectives, dramatic close-ups, and a dizzying sense of height.
-
-SCENE 4 — THE ROOFTOP CLIMAX (20–26s): @image1 lands hard on a rooftop, rolls, and rises into a crouched defensive stance. @image2 appears across the shifting city canyon, gripping a fire escape as the buildings continue rotating. Suspended yellow taxis and debris drift through the background. End with a dramatic wide shot of both characters facing each other across the impossible cityscape.
-
-VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 widescreen, ARRI Alexa 65, 35mm anamorphic lens, realistic skin textures, physically accurate lighting, volumetric dust, cinematic motion blur, natural character movement, detailed urban architecture, high-contrast daylight, and seamless action continuity. Maintain consistent character identity and wardrobe. No cartoon effects, no extra protagonists, no identity changes, no text, no logos, no watermarks.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-26-second-ultra-realistic-hollywood-action-sequence-featuring-as-the-p-2b25365eb96d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 粉发少女黄昏港口逃脱武装追击
 
@@ -267,6 +238,33 @@ An orchestra, but 3,000 feet underwater. Octopuses on piano, squid on strings, d
 ```
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/underwater-animal-orchestra?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 湿冷地铁站台格斗
+
+> When the subway platform turns into a full-blown action scene. 🥊🚇🎬 Created with Seedance 2.5 Prompt:Create a 10-second cinematic action sequence set inside a…
+
+[<img src="https://media.goodcase.ai/cases/19cf0f9fde2b.jpg" width="600" alt="湿冷地铁站台格斗">](https://goodcase.ai/cases/seedance-create-a-10-second-cinematic-action-sequence-set-inside-a-gritty-modern-subway-82a998c1a0e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Elvorya | **来源:** [原帖](https://x.com/Elvorya/status/2104450675656835476) | **发布:** 2026-09-28 | **热度:** 69
+
+<details>
+<summary><b>完整 prompt（9 行，点开展开）</b></summary>
+
+```
+Create a 10-second cinematic action sequence set inside a gritty modern subway station, featuring a determined young woman confronting a larger male attacker on a wet underground platform. Maintain the same character appearance, facial features, body proportions, hairstyle, clothing, and accessories throughout the entire sequence.
+
+Begin with a cinematic medium shot of the woman standing on the subway platform beside a stopped silver train, looking alert and focused as the male opponent approaches her from the side → transition into a sudden close-range confrontation as the man attempts to attack, while she quickly reacts and raises her arms defensively → cut into a dynamic action sequence as the woman delivers a powerful side kick toward the man's torso, with realistic body mechanics and believable impact → transition to fast handheld-style camera movement as both characters exchange rapid punches, blocks, dodges, and defensive movements across the platform → capture the woman's controlled fighting technique as she remains balanced and focused while the larger man struggles to keep up → cut to a dramatic low-angle shot as she delivers a final powerful strike, causing the man to lose his balance and fall heavily onto the wet platform → show him lying on the ground while the woman stands above him, breathing steadily and watching him cautiously → transition to a wider cinematic shot as she turns away and begins walking down the subway platform while the defeated man remains motionless in the foreground → final shot follows behind the woman as she walks away beside the stationary train, creating a stylish action-movie ending.
+
+Visual style: high-end cinematic action filmmaking, realistic human movement, gritty underground subway atmosphere, wet reflective floor, dramatic overhead fluorescent lighting, realistic train details, natural clothing movement, subtle motion blur, dynamic handheld camera, low-angle action shots, fast cinematic cuts, believable martial-arts choreography, realistic impact physics, strong facial expressions, shallow depth of field, atmospheric urban tension, polished color grading, intense but grounded action tone.
+
+Character consistency: preserve the woman's exact facial identity, hairstyle, body proportions, black outfit, and overall appearance throughout every shot. Preserve the man's appearance, clothing, hairstyle, and body proportions throughout the entire sequence. No character morphing or identity drift.
+
+Negative prompt: distorted faces, changing faces, character morphing, extra limbs, missing limbs, extra fingers, broken hands, unnatural anatomy, floating bodies, unrealistic physics, cartoon movement, exaggerated CGI, duplicated characters, clothing changes, hairstyle changes, inconsistent characters, warped train, flickering background, excessive motion blur, text, subtitles, logos, watermark.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-10-second-cinematic-action-sequence-set-inside-a-gritty-modern-subway-82a998c1a0e0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 模特与穿搭单品同步旋转展示
 
@@ -563,6 +561,35 @@ Give GPT-6.2 Astra a try through the CapCut plugin. CapCut Pro is 90% off your f
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 曼哈顿街头重力翻转的出租车追逐
+
+> When gravity breaks, the chase begins. Experience mind-blowing cinematic action with Seedance 2.5 on @frameo_ai. Turning imagination into Hollywood-level visual…
+
+[<img src="https://media.goodcase.ai/cases/9476e05b7446.jpg" width="600" alt="曼哈顿街头重力翻转的出租车追逐">](https://goodcase.ai/cases/seedance-2-5-create-a-26-second-ultra-realistic-hollywood-action-sequence-featuring-as-the-p-2b25365eb96d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2124806317655138351) | **发布:** 2026-11-23 | **热度:** 68
+
+<details>
+<summary><b>完整 prompt（11 行，点开展开）</b></summary>
+
+```
+Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 as the protagonist and @image2 as the antagonist. Use the uploaded character references to preserve both characters’ facial identity, hairstyle, body proportions, and appearance throughout the entire video.
+
+SCENE 1 — THE CHASE (0–6s): A crowded Manhattan street filled with yellow taxis, towering skyscrapers, and pedestrians. @image1, wearing a tailored black suit and white shirt, sprints through traffic as @image2, dressed in a black hooded outfit, pursues him. Low-angle tracking shots follow their movements. A massive truck passes between them as they narrowly avoid a collision.
+
+SCENE 2 — GRAVITY BREAKS (6–13s): The street suddenly tilts sideways. Yellow taxis lift into the air, rotating slowly as gravity shifts. @image1 slides beneath a moving vehicle and leaps onto the side of a taxi. @image2 runs across the tilted street, jumping between suspended cars. Dust, shattered glass, and debris fill the environment. Use dynamic camera rotations and realistic vehicle physics.
+
+SCENE 3 — THE CITY TURNS UPSIDE DOWN (13–20s): Buildings rotate around the characters as the urban environment transforms into a vertical canyon. @image1 leaps through the open rear doors of a moving delivery truck, then launches himself toward a nearby rooftop. @image2 follows, jumping across floating vehicles and narrowly avoiding falling debris. Show breathtaking aerial perspectives, dramatic close-ups, and a dizzying sense of height.
+
+SCENE 4 — THE ROOFTOP CLIMAX (20–26s): @image1 lands hard on a rooftop, rolls, and rises into a crouched defensive stance. @image2 appears across the shifting city canyon, gripping a fire escape as the buildings continue rotating. Suspended yellow taxis and debris drift through the background. End with a dramatic wide shot of both characters facing each other across the impossible cityscape.
+
+VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 widescreen, ARRI Alexa 65, 35mm anamorphic lens, realistic skin textures, physically accurate lighting, volumetric dust, cinematic motion blur, natural character movement, detailed urban architecture, high-contrast daylight, and seamless action continuity. Maintain consistent character identity and wardrobe. No cartoon effects, no extra protagonists, no identity changes, no text, no logos, no watermarks.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-26-second-ultra-realistic-hollywood-action-sequence-featuring-as-the-p-2b25365eb96d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 女骑手在海岸公路伸手触碰黑豹
 
@@ -1202,60 +1229,6 @@ Format: 9:16 vertical, approximately 20–22 seconds, no dialogue, no subtitles,
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-2ff9862a313d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 满月下浮空神殿的双武士对决
-
-> From imagination to cinematic anime action. Explore stunning character animation, dynamic sword combat and spectacular VFX with Seedance 2.5 on @WizstarAI. #Wiz…
-
-[<img src="https://media.goodcase.ai/cases/360f933d9283.jpg" width="600" alt="满月下浮空神殿的双武士对决">](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2117623327179280408) | **发布:** 2026-11-03 | **热度:** 67
-
-<details>
-<summary><b>完整 prompt（36 行，点开展开）</b></summary>
-
-```
-THE LAST BLADE — EPIC ANIME SWORD BATTLE
-
-Duration: Exactly 30 seconds | 16:9 | Premium cinematic anime | 60 FPS target.
-
-REFERENCES:
-@image1 = Protagonist. Preserve exact recognizable face, curly brown hair, beard and body proportions in anime style. Outfit: black samurai coat, silver dragon shoulder armor, charcoal kimono, crimson waist sash, black trousers and armored boots. Weapon: Kurogane, a silver katana with blue energy.
-
-@image2 = Akuma, the Void Emperor. Tall muscular supernatural samurai, pale grey skin, glowing violet eyes, long silver hair, black obsidian armor, crimson cape and purple-energy katana named Void Reaver.
-
-@image3 = Sky Temple of Eternal Moon. Floating Japanese temple, circular cracked stone battlefield, cherry blossoms, golden lanterns, waterfalls, floating mountains and enormous full moon.
-
-TIMELINE:
-
-00:00–00:03: Epic wide reveal of the moonlit temple. Both warriors face each other, swords ready. Camera slowly pushes forward.
-
-00:03–00:06: Both dash forward. Horizontal slash, diagonal counter and overhead block. Swords collide, releasing blue and purple energy explosions.
-
-00:06–00:09: Akuma performs five rapid sword attacks. Protagonist blocks, dodges and slides underneath the final strike. Sparks fly.
-
-00:09–00:12: Protagonist activates blue dragon energy and performs three spinning katana cuts, forcing Akuma backward.
-
-00:12–00:15: Akuma unleashes a massive purple crescent energy slash that tears through the stone battlefield. Protagonist blocks defensively.
-
-00:15–00:18: Intense multi-angle sword duel. Protagonist performs sliding attacks, spinning slashes and an aerial backflip while Akuma counters aggressively.
-
-00:18–00:21: Akuma delivers a devastating overhead strike. Protagonist blocks as the platform cracks and a purple shockwave spreads.
-
-00:21–00:24: Protagonist activates his ultimate blue dragon technique, deflects Akuma's sword and unleashes three lightning-fast strikes followed by a gigantic dragon-shaped energy wave.
-
-00:24–00:27: Akuma's sword flies away. His purple energy disappears and he falls defeated. Protagonist lands victoriously. No gore.
-
-00:27–00:30: Epic final wide shot. Protagonist sheathes his glowing katana beneath the full moon. Cherry blossoms swirl as the camera rises to reveal the floating temple.
-
-AUDIO: Epic Japanese orchestral music, shakuhachi flute, taiko drums, metallic sword clashes, blade whooshes, magical explosions and synchronized impact sounds.
-
-FINAL RULES: Exactly 30 seconds, continuous anime sequence, fluid sakuga animation, spectacular blue and violet VFX, dynamic cinematic camera angles, consistent character identity, costumes, weapons and location. Protagonist MUST win. No photorealism, dialogue, subtitles or watermarks.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 白色超跑飞越首尔江面降落楼顶
 
 > A futuristic supercar, a fearless driver, and an unbelievable ride through the city. When luxury meets imagination, anything becomes possible. Created on seedan…
@@ -1687,6 +1660,60 @@ CONSISTENCY and QUALITY RULES: seven distinct people at all times, always exactl
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-audio-instruction-highest-priority-use-only-the-attached-audio-file-song-pa-7c326cef4000?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 满月下浮空神殿的双武士对决
+
+> From imagination to cinematic anime action. Explore stunning character animation, dynamic sword combat and spectacular VFX with Seedance 2.5 on @WizstarAI. #Wiz…
+
+[<img src="https://media.goodcase.ai/cases/360f933d9283.jpg" width="600" alt="满月下浮空神殿的双武士对决">](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2117623327179280408) | **发布:** 2026-11-03 | **热度:** 66
+
+<details>
+<summary><b>完整 prompt（36 行，点开展开）</b></summary>
+
+```
+THE LAST BLADE — EPIC ANIME SWORD BATTLE
+
+Duration: Exactly 30 seconds | 16:9 | Premium cinematic anime | 60 FPS target.
+
+REFERENCES:
+@image1 = Protagonist. Preserve exact recognizable face, curly brown hair, beard and body proportions in anime style. Outfit: black samurai coat, silver dragon shoulder armor, charcoal kimono, crimson waist sash, black trousers and armored boots. Weapon: Kurogane, a silver katana with blue energy.
+
+@image2 = Akuma, the Void Emperor. Tall muscular supernatural samurai, pale grey skin, glowing violet eyes, long silver hair, black obsidian armor, crimson cape and purple-energy katana named Void Reaver.
+
+@image3 = Sky Temple of Eternal Moon. Floating Japanese temple, circular cracked stone battlefield, cherry blossoms, golden lanterns, waterfalls, floating mountains and enormous full moon.
+
+TIMELINE:
+
+00:00–00:03: Epic wide reveal of the moonlit temple. Both warriors face each other, swords ready. Camera slowly pushes forward.
+
+00:03–00:06: Both dash forward. Horizontal slash, diagonal counter and overhead block. Swords collide, releasing blue and purple energy explosions.
+
+00:06–00:09: Akuma performs five rapid sword attacks. Protagonist blocks, dodges and slides underneath the final strike. Sparks fly.
+
+00:09–00:12: Protagonist activates blue dragon energy and performs three spinning katana cuts, forcing Akuma backward.
+
+00:12–00:15: Akuma unleashes a massive purple crescent energy slash that tears through the stone battlefield. Protagonist blocks defensively.
+
+00:15–00:18: Intense multi-angle sword duel. Protagonist performs sliding attacks, spinning slashes and an aerial backflip while Akuma counters aggressively.
+
+00:18–00:21: Akuma delivers a devastating overhead strike. Protagonist blocks as the platform cracks and a purple shockwave spreads.
+
+00:21–00:24: Protagonist activates his ultimate blue dragon technique, deflects Akuma's sword and unleashes three lightning-fast strikes followed by a gigantic dragon-shaped energy wave.
+
+00:24–00:27: Akuma's sword flies away. His purple energy disappears and he falls defeated. Protagonist lands victoriously. No gore.
+
+00:27–00:30: Epic final wide shot. Protagonist sheathes his glowing katana beneath the full moon. Cherry blossoms swirl as the camera rises to reveal the floating temple.
+
+AUDIO: Epic Japanese orchestral music, shakuhachi flute, taiko drums, metallic sword clashes, blade whooshes, magical explosions and synchronized impact sounds.
+
+FINAL RULES: Exactly 30 seconds, continuous anime sequence, fluid sakuga animation, spectacular blue and violet VFX, dynamic cinematic camera angles, consistent character identity, costumes, weapons and location. Protagonist MUST win. No photorealism, dialogue, subtitles or watermarks.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-protagonist-c124d946274c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 韩国女子在公寓尸潮中逃入电梯
 
@@ -2296,32 +2323,6 @@ Shot 22 (27.5–30s): Survivors huddle against the far wall, breathing hard and 
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/case-3b1796c66ab4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 爸爸在服装店举起粉色背心逗宝宝
-
-> Try directing a toddler, a dad, and a retail product shot in the same take. @seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grin…
-
-[<img src="https://media.goodcase.ai/cases/0cb248b26c5f.jpg" width="600" alt="爸爸在服装店举起粉色背心逗宝宝">](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2135423874628243635) | **发布:** 2026-12-22 | **热度:** 65
-
-<details>
-<summary><b>完整 prompt（8 行，点开展开）</b></summary>
-
-```
-Try directing a toddler, a dad, and a retail product shot in the same take.
-
-@seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grinning baby grabbing the soft fabric—keeping both faces, outfits, and the store bokeh completely consistent.
-
-Native 4K. Multi-angle 3D choreography. Single-prompt sequences. Up to 50 reference assets (30 images, 10 videos, 10 audio).
-
-Available now on the BytePlus API.
-Seedance 2.6 flash arrives within a week. @BytePlusGlobal
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 第一视角跃入火山峡谷碧泉
 
 > omg...Seedance 2.5 can do real POV physics now one prompt on @FishCreativeHQ.. bookmark this 👇 Prompt: SEEDANCE 2.5 | TEXT TO VIDEO | SINGLE CONTINUOUS TAKE | …
@@ -2597,6 +2598,116 @@ Keep the Mickey Mouse ears headband clearly visible and consistent throughout th
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-a-young-woman-wearing-a-cute-stylish-amusement-park-outfit-with-a-clearly-visi-6b964aaecca8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 逃婚新娘在车内撞见同样逃婚的新郎
+
+> Watch closely from the very first second. Seedance 2.5 on @FishCreativeHQ Prompt Create a 30-second ultra-realistic cinematic romantic comedy video with Hollywo…
+
+[<img src="https://media.goodcase.ai/cases/5d9512e7dfd2.jpg" width="600" alt="逃婚新娘在车内撞见同样逃婚的新郎">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-4b195417e141?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2135782830781182030) | **发布:** 2026-12-23 | **热度:** 64
+
+<details>
+<summary><b>完整 prompt（92 行，点开展开）</b></summary>
+
+```
+Watch closely from the very first second.
+
+Seedance 2.5 on @FishCreativeHQ 
+
+Prompt
+
+Create a 30-second ultra-realistic cinematic romantic comedy video with Hollywood-level production quality, natural acting, realistic facial expressions, charming romantic chemistry, and an unexpected comedic twist. All dialogues must be spoken in English with authentic British accents and accurate natural lip-sync.
+
+Scene 1 – Runaway Bride (0–5 seconds)
+
+Outside a magnificent European Gothic church during autumn, a beautiful blonde bride wearing a luxurious white wedding gown and a long flowing bridal veil is running away from her wedding. Wedding guests desperately chase after her, trying to stop her.
+
+She quickly opens the rear passenger door of a black vintage Rolls-Royce and climbs inside, breathless and panicked.
+
+Important continuity: The groom is already sitting on the right side of the rear passenger seat before the bride opens the door. He must be clearly visible inside the car as she enters from the left side and sits beside him. Maintain their seating positions throughout the entire video.
+
+Bride (panicked): “Drive! I'm not getting married!”
+
+Scene 2 – Unexpected Stranger (5–10 seconds)
+
+The car accelerates away from the church. The bride turns toward the handsome young man sitting beside her. He has slightly messy black hair, round glasses, and wears a luxurious black embroidered wedding suit.
+
+He looks at her with a calm, slightly amused expression.
+
+Groom: “Neither am I.”
+
+Bride (surprised): “Wait, you're running away from your own wedding too?”
+
+Groom: “As of ten minutes ago.”
+
+Scene 3 – Unexpected Connection (10–17 seconds)
+
+They exchange surprised and curious glances. Warm golden sunlight streams through the car windows, illuminating their faces. The camera alternates between cinematic close-ups, capturing their subtle expressions and growing romantic chemistry.
+
+Bride: “My parents arranged the whole thing.”
+
+Groom: “So did mine.”
+
+Bride: “I don't even know what he looks like.”
+
+Groom: “That makes two of us.”
+
+Scene 4 – Celebration (17–22 seconds)
+
+They burst into genuine laughter and enthusiastically high-five each other. Their playful interaction creates a charming and spontaneous romantic moment.
+
+Bride (excited): “Congratulations! We've escaped!”
+
+Still laughing, the groom reaches into his inner jacket pocket and pulls out an elegant ivory wedding invitation with an intricate golden border.
+
+Groom: “Look at this ridiculous wedding invitation.”
+
+Scene 5 – The Plot Twist (22–30 seconds)
+
+The camera cuts to an over-the-shoulder shot from behind the couple, revealing the front of the wedding invitation from their perspective. A smooth cinematic zoom reveals beautifully embossed golden lettering that reads exactly:
+
+THE WEDDING OF
+DRACONIA
+&
+POTTER
+The invitation's printed front must face the couple. The reverse side must remain completely blank. The text must be correctly spelled, clearly readable, stable, and never mirrored.
+The bride's smile suddenly disappears. She slowly turns toward the groom with a shocked expression. The background music dramatically pauses.
+Bride (shocked): “I'm Draconia.”
+
+The groom looks down at the invitation again, then slowly turns toward her in complete disbelief.
+
+Groom (confused): “I'm Potter.”
+
+They stare at each other in stunned silence, suddenly realizing they have accidentally escaped from their own wedding together.
+
+Hold their awkward eye contact for a brief comedic moment, followed by a playful musical sting and a smooth fade to black.
+
+Visual & Audio Settings
+
+Ultra-realistic 4K cinematic quality.
+
+Hollywood romantic comedy aesthetic.
+
+Warm golden sunlight and beautiful autumn scenery.
+
+Smooth cinematic tracking shots and expressive close-ups.
+Consistent character identities, facial features, hairstyles, and outfits.
+Natural human movements and realistic body language.
+Authentic British English accents.
+Accurate dialogue synchronization and natural lip movements.
+Playful romantic background music.
+Realistic footsteps, wedding guests, car door, engine, and tyre sound effects.
+16:9 landscape aspect ratio.
+Exactly 30 seconds.
+No watermark, subtitles, or additional text except the wedding invitation.
+Negative Prompt & Continuity Instructions
+No empty rear seat before the bride enters, no sudden character appearances, no disappearing groom, no switching seating positions, no wardrobe changes, no facial inconsistencies, no artificial blur, no split-screen effects, no visible compositing seams, no distorted hands, no unnatural movements, no incorrect dialogue assignment, no overlapping voices, no mirrored text, no writing on the back of the invitation, no misspelled names, no excessive camera shaking, and no unrealistic transitions.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-4b195417e141?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 吃披萨时偷捏腰，遭平底锅回击
 
@@ -2937,39 +3048,6 @@ No exaggerated electronic gaming sound effects.
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 罪恶城电器店里角色拿起橙色产品
-
-> Imagine scrolling through GTA 6 and seeing an NPC recommend your product. That's a pretty fun way to make a brand stand out. 👀 For this concept, I turned an or…
-
-[<img src="https://media.goodcase.ai/cases/121c3c44a493.jpg" width="600" alt="罪恶城电器店里角色拿起橙色产品">](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @viipin8 | **来源:** [原帖](https://x.com/viipin8/status/2124909560129523752) | **发布:** 2026-11-23 | **热度:** 64
-
-<details>
-<summary><b>完整 prompt（15 行，点开展开）</b></summary>
-
-```
-Imagine scrolling through GTA 6 and seeing an NPC recommend your product. 
-
-That's a pretty fun way to make a brand stand out. 👀
-
-For this concept, I turned an ordinary digital camera into a virtual in-game product. 
-
-I opened CapCut Web, went to Video Editor, and clicked the plugin icon and copied the setup prompt into ChatGPT, then used ChatGPT and the CapCut plugin to call Seedance 2.5 and create the game-style advertisement.
-
-Give GPT-6.2 Astra a go through the CapCut plugin and experiment with your own product ideas. 
-
-CapCut is offering 90% off your first month of Pro this Black Friday!
-
-https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
-
-#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 冬夜沙发上的抢毯大战
 
@@ -3342,6 +3420,32 @@ NEGATIVE: Cartoon, artificial CGI appearance, plastic skin, face changes, incons
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-crimson-flashpoint-48-seconds-16-9-12-shots-4-seconds-eaef000addde?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 爸爸在服装店举起粉色背心逗宝宝
+
+> Try directing a toddler, a dad, and a retail product shot in the same take. @seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grin…
+
+[<img src="https://media.goodcase.ai/cases/0cb248b26c5f.jpg" width="600" alt="爸爸在服装店举起粉色背心逗宝宝">](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2135423874628243635) | **发布:** 2026-12-22 | **热度:** 64
+
+<details>
+<summary><b>完整 prompt（8 行，点开展开）</b></summary>
+
+```
+Try directing a toddler, a dad, and a retail product shot in the same take.
+
+@seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grinning baby grabbing the soft fabric—keeping both faces, outfits, and the store bokeh completely consistent.
+
+Native 4K. Multi-angle 3D choreography. Single-prompt sequences. Up to 50 reference assets (30 images, 10 videos, 10 audio).
+
+Available now on the BytePlus API.
+Seedance 2.6 flash arrives within a week. @BytePlusGlobal
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-6-ai-bd573d624ac0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 迷你厨师的煎饼大冒险
 
@@ -3807,121 +3911,6 @@ Quality requirements: Realistic fabric textures, consistent product identity, pr
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 怀表里的微缩城市随时间演化
-
-> Centuries of civilization inside a single pocket watch. Time has never looked this unreal. Created with Seedance 2.5 @ImagineArt_X @imagineart_creo Prompt: { "t…
-
-[<img src="https://media.goodcase.ai/cases/1eb3f1d24d21.jpg" width="600" alt="怀表里的微缩城市随时间演化">](https://goodcase.ai/cases/seedance-2-5-type-video-prompt-163c0d6987ca?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @itxabdullaa | **来源:** [原帖](https://x.com/itxabdullaa/status/2125206906918838398) | **发布:** 2026-11-24 | **热度:** 63
-
-<details>
-<summary><b>完整 prompt（97 行，点开展开）</b></summary>
-
-```
-{
-  "type": "video_prompt",
-  "title": "THE CLOCKMAKER OF TIME",
-  "duration": "10 seconds",
-  "aspect_ratio": "16:9",
-  "resolution": "4K",
-  "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
-  "camera": {
-    "style": "Macro tilt-shift photography",
-    "depth_of_field": "Very shallow",
-    "focus": "Sharp miniature details, realistic bokeh",
-    "movement": "Smooth continuous motion"
-  },
-  "environment": {
-    "surface": "Dark walnut workbench with brass gears and precision tools",
-    "world": "Living miniature civilization inside an antique brass pocket watch",
-    "materials": "Aged brass, copper, glass and realistic miniature textures"
-  },
-  "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
-  "timeline": [
-    {
-      "time": "0-2s",
-      "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
-      "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
-      "camera": "Extreme macro tracking shot."
-    },
-    {
-      "time": "2-4s",
-      "scene": "The medieval civilization accelerates through centuries.",
-      "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
-      "camera": "Smooth clockwise orbit."
-    },
-    {
-      "time": "4-6s",
-      "scene": "The civilization evolves into a futuristic metropolis.",
-      "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
-      "camera": "Continuous macro push-in."
-    },
-    {
-      "time": "6-8s",
-      "scene": "The giant fingertip touches the brass rim, reversing time.",
-      "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
-      "camera": "Smooth cinematic pull-back."
-    },
-    {
-      "time": "8-10s",
-      "scene": "The hand closes the transparent watch cover.",
-      "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
-      "camera": "Continuous macro-to-wide hero shot."
-    }
-  ],
-  "lighting": {
-    "style": "Cinematic volumetric lighting",
-    "effects": [
-      "Warm amber reflections",
-      "Electric-blue energy",
-      "Realistic glass refraction",
-      "Illuminated windows",
-      "Atmospheric dust"
-    ]
-  },
-  "hand_details": {
-    "appearance": "Photorealistic human hand",
-    "skin": "Natural pores and wrinkles",
-    "interaction": "Physically believable contact",
-    "continuity": "Identical hand throughout"
-  },
-  "motion": {
-    "style": "Satisfying mechanical transformations",
-    "physics": "Realistic gravity and gear rotation",
-    "feel": "Cinematic ASMR",
-    "transitions": "Seamless transformations without cuts"
-  },
-  "final_frame": {
-    "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
-    "composition": "Symmetrical nested-scale illusion",
-    "hold": "Brief cinematic hold"
-  },
-  "audio": {
-    "style": "Mechanical ASMR",
-    "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
-    "music": "Mysterious orchestral ambience",
-    "dialogue": "None"
-  },
-  "negative_prompt": [
-    "Cartoon visuals",
-    "Plastic textures",
-    "Extra fingers",
-    "Broken anatomy",
-    "Inconsistent watch design",
-    "Random cuts",
-    "Camera shaking",
-    "Blurry subjects",
-    "Text overlays",
-    "Watermarks"
-  ]
-}
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-type-video-prompt-163c0d6987ca?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 黑衣女剑士街头迎战巨型角兽
 
 > A breathtaking urban fantasy battle with cinematic action and stunning VFX a fearless warrior dark energy and a monster unleashed. Made with Seedance 2.5 Prompt…
@@ -3935,6 +3924,39 @@ High budget live-action urban fantasy action sequence set on a wide city interse
 ```
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-high-budget-live-action-urban-fantasy-action-sequence-set-on-a-wide-city-inters-9e18128a4591?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 罪恶城电器店里角色拿起橙色产品
+
+> Imagine scrolling through GTA 6 and seeing an NPC recommend your product. That's a pretty fun way to make a brand stand out. 👀 For this concept, I turned an or…
+
+[<img src="https://media.goodcase.ai/cases/121c3c44a493.jpg" width="600" alt="罪恶城电器店里角色拿起橙色产品">](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @viipin8 | **来源:** [原帖](https://x.com/viipin8/status/2124909560129523752) | **发布:** 2026-11-23 | **热度:** 63
+
+<details>
+<summary><b>完整 prompt（15 行，点开展开）</b></summary>
+
+```
+Imagine scrolling through GTA 6 and seeing an NPC recommend your product. 
+
+That's a pretty fun way to make a brand stand out. 👀
+
+For this concept, I turned an ordinary digital camera into a virtual in-game product. 
+
+I opened CapCut Web, went to Video Editor, and clicked the plugin icon and copied the setup prompt into ChatGPT, then used ChatGPT and the CapCut plugin to call Seedance 2.5 and create the game-style advertisement.
+
+Give GPT-6.2 Astra a go through the CapCut plugin and experiment with your own product ideas. 
+
+CapCut is offering 90% off your first month of Pro this Black Friday!
+
+https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
+
+#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 咖啡厅蛋糕洒落后西装男血泊倒地
 
@@ -4154,30 +4176,120 @@ Natural Seoul neighborhood ambience only — footsteps, children chatting, bicyc
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-b300f1e6166d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 巨龙飞行奇幻冒险提示词
+### 怀表里的微缩城市随时间演化
 
-> 为 Seedance 2.5 优化的详细提示词，用于生成骑龙飞越阿尔卑斯山景观的超写实电影感奇幻视频。
+> Centuries of civilization inside a single pocket watch. Time has never looked this unreal. Created with Seedance 2.5 @ImagineArt_X @imagineart_creo Prompt: { "t…
 
-[<img src="https://media.goodcase.ai/cases/0a6768196c2a.jpg" width="600" alt="巨龙飞行奇幻冒险提示词">](https://goodcase.ai/cases/case-d02ac7570ed8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/1eb3f1d24d21.jpg" width="600" alt="怀表里的微缩城市随时间演化">](https://goodcase.ai/cases/seedance-2-5-type-video-prompt-163c0d6987ca?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @xnouraya | **来源:** [原帖](https://x.com/xnouraya/status/2126173280969331071) | **发布:** 2026-11-27 | **热度:** 62
+**作者:** @itxabdullaa | **来源:** [原帖](https://x.com/itxabdullaa/status/2125206906918838398) | **发布:** 2026-11-24 | **热度:** 62
 
 <details>
-<summary><b>完整 prompt（7 行，点开展开）</b></summary>
+<summary><b>完整 prompt（97 行，点开展开）</b></summary>
 
 ```
-Ultra-realistic cinematic fantasy adventure, first-person POV of a fearless rider flying on the back of a massive, ancient dragon over a breathtaking alpine mountain landscape. The rider's hands firmly grip the worn leather saddle, with long brown hair and rugged medieval leather sleeves visible in the foreground. The dragon has enormous textured wings, dark bronze and golden scales, sharp spines running along its neck and back, and powerful muscular shoulders.
-
-Below lies a spectacular turquoise alpine lake surrounded by towering snow-capped mountains, steep green valleys, dense pine forests, winding mountain roads, and tiny lakeside villages. The dragon glides smoothly through the mountain valley, occasionally tilting its head and adjusting its wings as cool clouds and mist pass by.
-
-The camera captures an immersive over-the-shoulder first-person perspective, with subtle natural camera movement, realistic dragon wing motion, atmospheric depth, detailed environmental textures, and breathtaking aerial cinematography.
-
-Bright natural daylight, volumetric clouds, realistic shadows, photorealistic water reflections, epic fantasy film aesthetics, Hollywood-level CGI, Unreal Engine 5 quality, 4K detail, cinematic color grading, seamless movement, vertical 9:16 format. No text, no logos, no watermark.
+{
+  "type": "video_prompt",
+  "title": "THE CLOCKMAKER OF TIME",
+  "duration": "10 seconds",
+  "aspect_ratio": "16:9",
+  "resolution": "4K",
+  "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
+  "camera": {
+    "style": "Macro tilt-shift photography",
+    "depth_of_field": "Very shallow",
+    "focus": "Sharp miniature details, realistic bokeh",
+    "movement": "Smooth continuous motion"
+  },
+  "environment": {
+    "surface": "Dark walnut workbench with brass gears and precision tools",
+    "world": "Living miniature civilization inside an antique brass pocket watch",
+    "materials": "Aged brass, copper, glass and realistic miniature textures"
+  },
+  "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
+      "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
+      "camera": "Extreme macro tracking shot."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The medieval civilization accelerates through centuries.",
+      "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
+      "camera": "Smooth clockwise orbit."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The civilization evolves into a futuristic metropolis.",
+      "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
+      "camera": "Continuous macro push-in."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The giant fingertip touches the brass rim, reversing time.",
+      "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
+      "camera": "Smooth cinematic pull-back."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The hand closes the transparent watch cover.",
+      "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
+      "camera": "Continuous macro-to-wide hero shot."
+    }
+  ],
+  "lighting": {
+    "style": "Cinematic volumetric lighting",
+    "effects": [
+      "Warm amber reflections",
+      "Electric-blue energy",
+      "Realistic glass refraction",
+      "Illuminated windows",
+      "Atmospheric dust"
+    ]
+  },
+  "hand_details": {
+    "appearance": "Photorealistic human hand",
+    "skin": "Natural pores and wrinkles",
+    "interaction": "Physically believable contact",
+    "continuity": "Identical hand throughout"
+  },
+  "motion": {
+    "style": "Satisfying mechanical transformations",
+    "physics": "Realistic gravity and gear rotation",
+    "feel": "Cinematic ASMR",
+    "transitions": "Seamless transformations without cuts"
+  },
+  "final_frame": {
+    "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
+    "composition": "Symmetrical nested-scale illusion",
+    "hold": "Brief cinematic hold"
+  },
+  "audio": {
+    "style": "Mechanical ASMR",
+    "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
+    "music": "Mysterious orchestral ambience",
+    "dialogue": "None"
+  },
+  "negative_prompt": [
+    "Cartoon visuals",
+    "Plastic textures",
+    "Extra fingers",
+    "Broken anatomy",
+    "Inconsistent watch design",
+    "Random cuts",
+    "Camera shaking",
+    "Blurry subjects",
+    "Text overlays",
+    "Watermarks"
+  ]
+}
 ```
 
 </details>
 
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/case-d02ac7570ed8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-type-video-prompt-163c0d6987ca?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 背包男子在罪恶都市商店看手表
 
@@ -4249,110 +4361,6 @@ A 15-second ultra-realistic cinematic martial arts battle inspired by classic Ho
 ```
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-15-second-ultra-realistic-cinematic-martial-arts-battle-inspired-by-classic-h-bf44f11cdc60?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 古罗马角斗士在竞技场逆转获胜
-
-> One warrior, one arena, one fight for glory. Experience epic gladiator battles, cinematic action, and realistic visuals with Seedance 2.5 on @ImagineArt_X Promp…
-
-[<img src="https://media.goodcase.ai/cases/f88a396431c5.jpg" width="600" alt="古罗马角斗士在竞技场逆转获胜">](https://goodcase.ai/cases/seedance-2-5-scene-ancient-roman-amphitheater-at-golden-hour-packed-with-50-000-cheering-s-989ccb2d8ac8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2108921521142141421) | **发布:** 2026-10-10 | **热度:** 62
-
-<details>
-<summary><b>完整 prompt（33 行，点开展开）</b></summary>
-
-```
-ROMAN GLADIATOR: FIGHT FOR GLORY
-
-Duration: 30 seconds | Format: 16:9, 24 FPS | Style: Photorealistic Hollywood cinema, ARRI ALEXA LF, anamorphic lenses, realistic physics, natural skin texture, fine film grain.
-
-SCENE: Ancient Roman amphitheater at golden hour, packed with 50,000 cheering spectators. A king and queen watch from a shaded imperial box. Golden sunlight comes consistently from screen-left, illuminating dusty sand, bronze armor, and flying particles.
-
-CHARACTERS:
-
-- Main character (@image1): Preserve 100% the reference face, hairstyle, skin tone, and athletic build. Dark-red wool tunic, leather chest harness, bronze shoulder guard, bracers, greaves, sandals, gladius in right hand, round bronze shield on left arm.
-- ENEMY: One-and-a-half heads taller, heavily muscled, scarred torso, polished bronze helmet with crimson crest, iron arm guard, broad sword, rectangular wooden shield with faded red emblem.
-- KING & QUEEN: King with grey-streaked beard, laurel wreath, purple-and-gold toga. Queen with dark braided updo, ivory-and-gold stola, gold jewelry.
-
-TIMED MULTISHOT — SIX SHOTS, HARD CUTS ONLY AT 5, 10, 15, 20, AND 25 SECONDS.
-
-SHOT 1 | 0–5s | REAL-TIME: High crane descends into the arena. The king raises his hand, then signals the duel with a horn blast. The hero and enemy raise their shields and approach from opposite sides.
-
-SHOT 2 | 5–10s | 2× SPEED: Ground-level handheld orbit. Both warriors charge and clash swords, producing sparks. The hero parries, ducks, sidesteps, and counters. The enemy lands a powerful shield bash, forcing the hero backward.
-
-SHOT 3 | 10–15s | 40% SLOW MOTION: The enemy smashes the hero's shield, splintering it. The hero drops his gladius and falls onto the sand. The enemy steps over him and raises his sword for the finishing strike. Rack focus from the fallen weapon to the hero's determined face.
-
-SHOT 4 | 15–20s | REAL-TIME: The enemy swings downward. The hero catches his forearm, stopping the blade inches from his throat. He strikes the enemy's ribs with an elbow, headbutts the bronze visor, then punches him hard. The enemy staggers backward and drops his shield.
-
-SHOT 5 | 20–25s | 40% SLOW MOTION, CLIMAX: The hero retrieves his gladius, rises, and charges. He slides beneath the enemy's horizontal sword swing, slashes across his torso, and drives his shoulder into the enemy's chest. The giant flies backward three meters, his sword spinning away, then crashes onto the sand in a dramatic dust explosion.
-
-SHOT 6 | 25–30s | REAL-TIME: The exhausted, bloodied hero stands over the motionless enemy and raises his gladius toward the imperial box, roaring triumphantly. The king rises in approval, the queen smiles, and the camera cranes upward and pulls back to reveal the roaring amphitheater.
-
-CAMERA & PHYSICS: Distinct cinematic framing for every shot, controlled camera movement, realistic sword impacts, natural body weight, flying sparks, falling wood splinters, authentic sand displacement, consistent contact shadows, stable faces and anatomy.
-
-LIGHTING & COLOR: Low golden sun from screen-left, bronze highlights, ochre sand, deep blue shadows, crimson accents, purple royal toga, volumetric dust, cinematic HDR and filmic highlights.
-
-AUDIO: Continuous crowd roar, horn blast, metallic sword clashes, shield impacts, grunts, accelerating taiko percussion, dramatic strings and choir at the climax, triumphant brass ending.
-
-CONTINUITY LOCKS: @image1 remains identical in every shot. Maintain the same outfits, faces, weapons, lighting direction, and arena layout. Shield intact until 10s, broken afterward. Enemy's shield drops by 20s; he retains his helmet and sword until the climax, then lies motionless from 25–30s. Only two fighters on the arena floor. Every shot fills its full five seconds with one consistent playback speed.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-scene-ancient-roman-amphitheater-at-golden-hour-packed-with-50-000-cheering-s-989ccb2d8ac8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 夕阳下黑色轿车的追逐与枪战
-
-> Action 🔥 Fast cars, cinematic shots, and intense action. All brought to life with Seedance 2.5. Exploring the next level of AI video generation with @ImagineAr…
-
-[<img src="https://media.goodcase.ai/cases/6170bf3f7274.jpg" width="600" alt="夕阳下黑色轿车的追逐与枪战">](https://goodcase.ai/cases/seedance-2-5-characters-hero-exact-character-from-same-face-hair-build-clothing-i-4fc9b091c2ab?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **来源:** [原帖](https://x.com/Xaroon_x/status/2107838928992489968) | **发布:** 2026-10-07 | **热度:** 62
-
-<details>
-<summary><b>完整 prompt（35 行，点开展开）</b></summary>
-
-```
-*30 seconds | 16:9 | image1 = Main Character
-
-STYLE:** Hollywood blockbuster action. Photorealistic live-action, anamorphic ARRI ALEXA LF look, real stunt photography, natural motion blur, light film grain. Golden-hour sun from camera-left throughout. Slow motion only at the two crashes.
-
-**CHARACTERS:** Hero = exact character from @image1 (same face, hair, build, clothing in every shot). His car: black modern Mercedes sports sedan. Chasers: red sports coupe and matte-grey SUV. Black rifle on the passenger seat.
-
-**LOCATION:** Packed city road with buses, trucks and overpasses, opening onto a long highway at golden hour.
-
-**00:00–00:03** Low rear-quarter chase shot, 28mm, fast tracking. The Mercedes weaves at high speed through dense traffic, overtaking cars, buses and trucks. The red coupe and grey SUV are both clearly visible behind it, also overtaking through traffic. Hero faintly visible through the rear windshield.
-
-**00:03–00:05** Close-up, 85mm, handheld push-in. @image1 hero grips the wheel, jaw tense, eyes flick to the mirror.
-
-**00:05–00:08** Low front-quarter tracking, 28mm. The Mercedes slips through a gap between a bus and a box truck by inches, then whip pan.
-
-**00:08–00:11** Side-profile tracking, 35mm. The Mercedes launches off a raised ramp, goes airborne and lands in a shower of sparks, cones scattering.
-
-**00:11–00:14** SLOW MOTION, low rear three-quarter, 35mm, slow orbit. The hero swerves clear and the red coupe clips a truck, spins and rolls once. The whole crash stays fully in frame, clear and sharp, with glass and debris glittering in the sun. Rack focus from the Mercedes to the wreck.
-
-**00:14–00:16** Extreme close-up, 100mm macro. His eyes in the mirror, the grey SUV small in the reflection. Smash cut.
-
-**00:16–00:18** Wide crane-style rise, 24mm. The Mercedes bursts onto an open highway, the SUV closing in.
-
-**00:18–00:20** Interior insert, 35mm. He steers with his left hand and grabs the rifle from the passenger seat with his right.
-
-**00:20–00:23** Over-the-shoulder, 50mm Steadicam. He leans out of the window and aims at the SUV's front tire, with a single muzzle flash.
-
-**00:23–00:26** SLOW MOTION, low side angle, 35mm. The tire bursts and the SUV flips and rolls across the highway in sparks and dust, fully visible. Mercedes sharp in the foreground.
-
-**00:26–00:28** Close-up, 85mm, slow push-in. @image1 hero gives a slow, confident victory smile and a small nod.
-
-**00:28–00:30** High-angle drone rise, 24mm. The Mercedes speeds toward the sunset, smoke rising from the wreck far behind. Fade out.
-
-**AUDIO:** Realistic engines, tire squeal, wind and impacts. Dark hybrid orchestral score with bass pulse, cellos and percussion building to a triumphant finish. Near-silence during both slow-motion crashes.
-
-**NEGATIVE:** No cartoon look, no CGI look, no plastic skin, no distorted anatomy, no face different from @image1, no face drift, no wardrobe change, no duplicated cars, no teleporting vehicles, no hidden or cropped crash, no impossible physics, no jitter, no flickering, no deformed hands or rifle, no text, no watermark, no logos.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-characters-hero-exact-character-from-same-face-hair-build-clothing-i-4fc9b091c2ab?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 韩国女孩的雨天街巷与小店之旅
 

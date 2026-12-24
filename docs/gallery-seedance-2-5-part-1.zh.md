@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 1/11 页）
 
-Seedance 2.5 全部 868 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 871 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 1–80 条，共 868 条。
+本页：第 1–80 条，共 871 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md) · [Part 11](./gallery-seedance-2-5-part-11.zh.md)
 
@@ -3019,49 +3019,6 @@ IMPORTANT CONSISTENCY INSTRUCTIONS
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-60-second-ultra-realistic-cinematic-korean-action-thriller-scene-featu-f31c9f4b3fc8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 狐狸在森林溪流边自拍漫游
-
-> Curious Fox & Mountain Stream Vlog with Seedance 2.5 Prompt: Create a single continuous self-filmed vlog recorded on a h
-
-[<img src="https://media.goodcase.ai/media/poster/mrdasonx-seedance-ai-ccaa50150259.jpg" width="600" alt="狐狸在森林溪流边自拍漫游">](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @MrDasOnX | **来源:** [原帖](https://x.com/MrDasOnX/status/2089969922617266257) | **发布:** 2026-08-19 | **热度:** 88
-
-**稳定度：** 75/100
-
-**复测：** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ 降级 (74.5 分) · [产物](https://media.goodcase.ai/retests/mrdasonx-seedance-ai-ccaa50150259/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（21 行，点开展开）</b></summary>
-
-```
-Create a single continuous self-filmed vlog recorded on a handheld action camera in 16:9 aspect ratio. The camera is always held by the anthropomorphic fox, creating a natural first-person selfie perspective with light wind-induced shake, occasional soft lens flares from sunlight filtering through trees, realistic focus pulls, and dynamic walking/leaning motion. No cuts, transitions, or cinematic effects. Include a subtle realistic digital timestamp in the bottom-right corner that progresses naturally throughout the video.
-Visual Style: Bright modern 4K digital look with vibrant yet soft natural colors, warm late-afternoon golden sunlight mixed with dappled shade, gentle water reflections and soft mist rising from the stream, subtle water droplets or mist on the lens near the water, and crisp details on fur and leaves. Slight handheld energy but smooth enough for casual vlogging. Widescreen 16:9 framing.
-Character: Ember, a 24-year-old anthropomorphic red fox (bipedal, human-like proportions) with soft fluffy reddish-orange fur, white chest and muzzle, bright amber eyes, pointed ears, and a long bushy tail that sways naturally. He wears a simple light denim jacket with rolled sleeves over a soft cream t-shirt and comfortable cargo shorts. Personality: curious, warm, slightly playful and soft-spoken.
-Location: Starts on a wooden footbridge over a clear mountain stream in a lush temperate forest, surrounded by mossy rocks, ferns, wildflowers, and overhanging maple and pine branches. Soft green and golden foliage, clear water with gentle ripples and small fish darting below.
-Sequence (exactly 30 seconds, continuous take with timestamps):
-0:00 – 0:05
-Ember lifts the camera, smiles softly at the lens with his ears perking up, and says in a warm, slightly raspy voice:
-“Hey friends… you won’t believe this spot I found.”
-0:05 – 0:13
-He walks slowly along the wooden bridge, lowering the camera slightly to show the clear stream and small fish swimming just below the surface while continuing:
-“The water is so clear… I can see every little fish moving around.”
-0:13 – 0:20
-He crouches carefully at the edge, reaches one paw toward the water without touching it, and watches the fish dart past, laughing lightly:
-“They’re swimming right up to me. Hi little guys.”
-0:20 – 0:26
-He turns the camera to capture both his face and the stream, then sits on a flat mossy rock at the water’s edge, letting his tail curl beside him. He gazes at the water for a few seconds and says quietly:
-“Moments like this make everything feel peaceful.”
-0:26 – 0:30
-He stands up, waves one paw at the camera with a gentle smile, and says:
-“Thanks for exploring with me. See you next time.”
-The camera naturally lowers a little as he walks further along the path beside the stream.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 大地香水广告：玻璃瓶、喷雾与模特
 
 > Same Terre d'Hermès perfume ad prompt, two totally different commercial vibes (audio on). ·HappyWan: faster pacing, upbeat music that feels a bit too light for …
@@ -3087,41 +3044,6 @@ Next week’s new Seedance release has set a seriously high bar for commercial v
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/caromuffet-seedance-2-5-ai-fa50c37d4ed9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 萌娃给胖爸爸涂妆扎蝴蝶结
-
-> Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
-
-[<img src="https://media.goodcase.ai/cases/f99008d821ab.jpg" width="600" alt="萌娃给胖爸爸涂妆扎蝴蝶结">](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zarnab_with_Ai | **来源:** [原帖](https://x.com/Zarnab_with_Ai/status/2124820386949009778) | **发布:** 2026-11-23 | **热度:** 87
-
-<details>
-<summary><b>完整 prompt（17 行，点开展开）</b></summary>
-
-```
-Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, expressive facial animations, realistic movements, cinematic lighting, and smooth camera transitions.
-
-Scene 1 (0–10 seconds): A funny, chubby father with thick dark hair and an orange shirt is trying to brush and style his adorable baby daughter's hair. The baby has big expressive eyes and a cute round face. She looks annoyed and makes hilarious facial expressions while her father struggles to make her look pretty.
-
-Scene 2 (10–22 seconds): The mischievous baby starts moving around the house, creating a funny situation. Show her playful movements, adorable reactions, and the father desperately trying to keep up with her.
-
-Scene 3 (22–32 seconds): A female doctor or nurse arrives and examines the baby while the father holds her. The baby looks curious and slightly confused. The father reacts with exaggerated, funny facial expressions.
-
-Scene 4 (32–43 seconds): Show the father and baby enjoying a cozy family moment, reading a colorful picture book together in a beautifully decorated living room. Warm lighting creates a heartwarming atmosphere.
-
-Scene 5 (43–55 seconds): Introduce a mysterious, serious-looking older girl with dark hair and a dramatic expression. Cut to the baby dressed in a beautiful pink outfit with a matching pink bow, confidently walking and posing like a little princess. The family reacts with surprise and laughter.
-
-Scene 6 (55–71 seconds): The whole family gathers together, laughing and celebrating. The father holds the baby proudly. End with a funny moment where the baby plays independently with a small pink suitcase while her father watches in surprise.
-
-Visual Style: Premium Pixar-inspired 3D animation, highly detailed characters, exaggerated comedic expressions, realistic skin and fabric textures, cinematic depth of field, vibrant colors, smooth character animation, expressive eyes, professional animated movie quality.
-
-Important: Maintain consistent character appearances, clothing, hairstyles, and proportions throughout the video. Use vertical 9:16 framing and make every scene visually engaging and entertaining.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 阳台俯瞰雾中高桥与飞艇
 
@@ -3610,6 +3532,49 @@ Negative prompt: No subtitles, text, logos, watermarks, identity changes, outfit
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-use-the-uploaded-reference-image-as-the-exact-character-reference-214303ebc4cf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 狐狸在森林溪流边自拍漫游
+
+> Curious Fox & Mountain Stream Vlog with Seedance 2.5 Prompt: Create a single continuous self-filmed vlog recorded on a h
+
+[<img src="https://media.goodcase.ai/media/poster/mrdasonx-seedance-ai-ccaa50150259.jpg" width="600" alt="狐狸在森林溪流边自拍漫游">](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @MrDasOnX | **来源:** [原帖](https://x.com/MrDasOnX/status/2089969922617266257) | **发布:** 2026-08-19 | **热度:** 87
+
+**稳定度：** 75/100
+
+**复测：** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ 降级 (74.5 分) · [产物](https://media.goodcase.ai/retests/mrdasonx-seedance-ai-ccaa50150259/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（21 行，点开展开）</b></summary>
+
+```
+Create a single continuous self-filmed vlog recorded on a handheld action camera in 16:9 aspect ratio. The camera is always held by the anthropomorphic fox, creating a natural first-person selfie perspective with light wind-induced shake, occasional soft lens flares from sunlight filtering through trees, realistic focus pulls, and dynamic walking/leaning motion. No cuts, transitions, or cinematic effects. Include a subtle realistic digital timestamp in the bottom-right corner that progresses naturally throughout the video.
+Visual Style: Bright modern 4K digital look with vibrant yet soft natural colors, warm late-afternoon golden sunlight mixed with dappled shade, gentle water reflections and soft mist rising from the stream, subtle water droplets or mist on the lens near the water, and crisp details on fur and leaves. Slight handheld energy but smooth enough for casual vlogging. Widescreen 16:9 framing.
+Character: Ember, a 24-year-old anthropomorphic red fox (bipedal, human-like proportions) with soft fluffy reddish-orange fur, white chest and muzzle, bright amber eyes, pointed ears, and a long bushy tail that sways naturally. He wears a simple light denim jacket with rolled sleeves over a soft cream t-shirt and comfortable cargo shorts. Personality: curious, warm, slightly playful and soft-spoken.
+Location: Starts on a wooden footbridge over a clear mountain stream in a lush temperate forest, surrounded by mossy rocks, ferns, wildflowers, and overhanging maple and pine branches. Soft green and golden foliage, clear water with gentle ripples and small fish darting below.
+Sequence (exactly 30 seconds, continuous take with timestamps):
+0:00 – 0:05
+Ember lifts the camera, smiles softly at the lens with his ears perking up, and says in a warm, slightly raspy voice:
+“Hey friends… you won’t believe this spot I found.”
+0:05 – 0:13
+He walks slowly along the wooden bridge, lowering the camera slightly to show the clear stream and small fish swimming just below the surface while continuing:
+“The water is so clear… I can see every little fish moving around.”
+0:13 – 0:20
+He crouches carefully at the edge, reaches one paw toward the water without touching it, and watches the fish dart past, laughing lightly:
+“They’re swimming right up to me. Hi little guys.”
+0:20 – 0:26
+He turns the camera to capture both his face and the stream, then sits on a flat mossy rock at the water’s edge, letting his tail curl beside him. He gazes at the water for a few seconds and says quietly:
+“Moments like this make everything feel peaceful.”
+0:26 – 0:30
+He stands up, waves one paw at the camera with a gentle smile, and says:
+“Thanks for exploring with me. See you next time.”
+The camera naturally lowers a little as he walks further along the path beside the stream.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/mrdasonx-seedance-ai-ccaa50150259?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 深夜空荡健身房的哑铃训练
 
 > Just her, the gym, and unstoppable energy 🔥 Created using Seedance 2.5 Prompt: Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adul…
@@ -3703,6 +3668,41 @@ Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24f
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/aqsahere-seedance-2-5-ai-963769c91eff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 萌娃给胖爸爸涂妆扎蝴蝶结
+
+> Made with seedance 2.5 Prompt 👇 Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, exp…
+
+[<img src="https://media.goodcase.ai/cases/f99008d821ab.jpg" width="600" alt="萌娃给胖爸爸涂妆扎蝴蝶结">](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zarnab_with_Ai | **来源:** [原帖](https://x.com/Zarnab_with_Ai/status/2124820386949009778) | **发布:** 2026-11-23 | **热度:** 86
+
+<details>
+<summary><b>完整 prompt（17 行，点开展开）</b></summary>
+
+```
+Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, expressive facial animations, realistic movements, cinematic lighting, and smooth camera transitions.
+
+Scene 1 (0–10 seconds): A funny, chubby father with thick dark hair and an orange shirt is trying to brush and style his adorable baby daughter's hair. The baby has big expressive eyes and a cute round face. She looks annoyed and makes hilarious facial expressions while her father struggles to make her look pretty.
+
+Scene 2 (10–22 seconds): The mischievous baby starts moving around the house, creating a funny situation. Show her playful movements, adorable reactions, and the father desperately trying to keep up with her.
+
+Scene 3 (22–32 seconds): A female doctor or nurse arrives and examines the baby while the father holds her. The baby looks curious and slightly confused. The father reacts with exaggerated, funny facial expressions.
+
+Scene 4 (32–43 seconds): Show the father and baby enjoying a cozy family moment, reading a colorful picture book together in a beautifully decorated living room. Warm lighting creates a heartwarming atmosphere.
+
+Scene 5 (43–55 seconds): Introduce a mysterious, serious-looking older girl with dark hair and a dramatic expression. Cut to the baby dressed in a beautiful pink outfit with a matching pink bow, confidently walking and posing like a little princess. The family reacts with surprise and laughter.
+
+Scene 6 (55–71 seconds): The whole family gathers together, laughing and celebrating. The father holds the baby proudly. End with a funny moment where the baby plays independently with a small pink suitcase while her father watches in surprise.
+
+Visual Style: Premium Pixar-inspired 3D animation, highly detailed characters, exaggerated comedic expressions, realistic skin and fabric textures, cinematic depth of field, vibrant colors, smooth character animation, expressive eyes, professional animated movie quality.
+
+Important: Maintain consistent character appearances, clothing, hairstyles, and proportions throughout the video. Use vertical 9:16 framing and make every scene visually engaging and entertaining.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-high-quality-3d-animated-family-comedy-video-in-a-colorful-pixar-inspi-7b25cf5b0f83?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 雨夜赛博天台银焰与晶刃对决
 

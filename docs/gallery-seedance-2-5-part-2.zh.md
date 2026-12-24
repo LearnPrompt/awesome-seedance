@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 2/11 页）
 
-Seedance 2.5 全部 868 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 871 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 81–162 条，共 868 条。
+本页：第 81–162 条，共 871 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · **Part 2** · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md) · [Part 11](./gallery-seedance-2-5-part-11.zh.md)
 
@@ -356,49 +356,6 @@ No animation, anime, cartoon, CGI look, duplicate woman, distorted faces, morphi
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-an-ultra-realistic-cinematic-fashion-music-video-using-the-uploaded-refe-60dc2791a093?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 东亚年轻女性面部特写与自然眼神
-
-> Midjourney V9 × Nano Banana 3 × Seedance 2.5 — how real can AI video get? 👀 No dramatic camera movements. No fancy transitions. Just a 9-second close-up. Look …
-
-[<img src="https://media.goodcase.ai/cases/62f52dcc08c6.jpg" width="600" alt="东亚年轻女性面部特写与自然眼神">](https://goodcase.ai/cases/imastudio-ai-seedance-2-5-ai-4acb195915b1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ImaStudio_ai | **来源:** [原帖](https://x.com/ImaStudio_ai/status/2135211887034056990) | **发布:** 2026-12-22 | **热度:** 84
-
-<details>
-<summary><b>完整 prompt（25 行，点开展开）</b></summary>
-
-```
-Midjourney V9 × Nano Banana 3 × Seedance 2.5 — how real can AI video get? 👀
-
-No dramatic camera movements. No fancy transitions. Just a 9-second close-up.
-
-Look closely at the natural skin texture, individual eyelashes, delicate hair strands, subtle eye movements, and effortless blinking.
-
-What amazes me isn't just the visual detail. It's how natural those tiny movements feel.
-
-AI realism is no longer just about creating a beautiful face. It's about making every little expression feel human.
-
-▼ Video Prompt
-
-Create an exactly 9-second photorealistic video in 9:16, 24fps, 216 frames, 720 × 1280.
-A continuous extreme close-up of a young adult East Asian woman, captured with a fixed camera.
-She looks near the camera, gently shifts her gaze to the right, briefly closes her eyes, slowly turns into a side profile, looks upward, and gradually returns her gaze toward the camera.
-Preserve facial identity, natural skin pores, individual eyelashes, iris details, facial moles, realistic lip texture, and delicate strands of black hair.
-Soft natural window lighting, realistic eye reflections, subtle breathing, and consistent exposure.
-No cuts. No exaggerated expressions. Every movement should feel subtle, natural, and human.
-
-Could you tell this was AI-generated without being told?
-
-Try Seedance 2.5 on Ima Studio 👇
-https://t.co/lOcJipR8Yx
-
-#Midjourney #NanoBanana3 #Seedance25 #AIVideo #AIRealism #Photorealism #ImaStudio
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/imastudio-ai-seedance-2-5-ai-4acb195915b1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 举手、夜路与酒吧的三版过场对照
 
@@ -884,6 +841,49 @@ Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A ma
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 东亚年轻女性面部特写与自然眼神
+
+> Midjourney V9 × Nano Banana 3 × Seedance 2.5 — how real can AI video get? 👀 No dramatic camera movements. No fancy transitions. Just a 9-second close-up. Look …
+
+[<img src="https://media.goodcase.ai/cases/62f52dcc08c6.jpg" width="600" alt="东亚年轻女性面部特写与自然眼神">](https://goodcase.ai/cases/imastudio-ai-seedance-2-5-ai-4acb195915b1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ImaStudio_ai | **来源:** [原帖](https://x.com/ImaStudio_ai/status/2135211887034056990) | **发布:** 2026-12-22 | **热度:** 83
+
+<details>
+<summary><b>完整 prompt（25 行，点开展开）</b></summary>
+
+```
+Midjourney V9 × Nano Banana 3 × Seedance 2.5 — how real can AI video get? 👀
+
+No dramatic camera movements. No fancy transitions. Just a 9-second close-up.
+
+Look closely at the natural skin texture, individual eyelashes, delicate hair strands, subtle eye movements, and effortless blinking.
+
+What amazes me isn't just the visual detail. It's how natural those tiny movements feel.
+
+AI realism is no longer just about creating a beautiful face. It's about making every little expression feel human.
+
+▼ Video Prompt
+
+Create an exactly 9-second photorealistic video in 9:16, 24fps, 216 frames, 720 × 1280.
+A continuous extreme close-up of a young adult East Asian woman, captured with a fixed camera.
+She looks near the camera, gently shifts her gaze to the right, briefly closes her eyes, slowly turns into a side profile, looks upward, and gradually returns her gaze toward the camera.
+Preserve facial identity, natural skin pores, individual eyelashes, iris details, facial moles, realistic lip texture, and delicate strands of black hair.
+Soft natural window lighting, realistic eye reflections, subtle breathing, and consistent exposure.
+No cuts. No exaggerated expressions. Every movement should feel subtle, natural, and human.
+
+Could you tell this was AI-generated without being told?
+
+Try Seedance 2.5 on Ima Studio 👇
+https://t.co/lOcJipR8Yx
+
+#Midjourney #NanoBanana3 #Seedance25 #AIVideo #AIRealism #Photorealism #ImaStudio
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/imastudio-ai-seedance-2-5-ai-4acb195915b1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 雪夜末班，乘客向老站长挥手告别
 
 > #ElevenLabsAmbassador For 40 years he waved goodbye to every train. On his last night, the train came back to say goodbye to him 🚂✨ Made with @ElevenCreative b…
@@ -1228,146 +1228,6 @@ Format: Vertical 9:16, 1080p, approximately 40 seconds. No subtitles, no text, n
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-40-second-high-quality-cinematic-3d-animated-short-film-with-expressiv-15f39719d652?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 红敞篷车上欢笑唱歌的公路情侣
-
-> #ElevenLabsAmbassador Just two hearts, one open road, endless laughter, and a song we'll never stop singing. ❤️🚗☀️ Created with Seedance 2.5 on @ElevenLabs @El…
-
-[<img src="https://media.goodcase.ai/cases/649335dcbac8.jpg" width="600" alt="红敞篷车上欢笑唱歌的公路情侣">](https://goodcase.ai/cases/seedance-2-5-pacing-moderately-fast-smooth-transitions-energetic-but-not-rushed-5592afeeb633?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AIwithNatalia | **来源:** [原帖](https://x.com/AIwithNatalia/status/2119757627689431448) | **发布:** 2026-11-09 | **热度:** 82
-
-<details>
-<summary><b>完整 prompt（122 行，点开展开）</b></summary>
-
-```
-"JUST YOU, ME & THE OPEN ROAD" ❤️
-
-Aspect Ratio: 16:9 (Landscape)
-Style: Cinematic, romantic, playful, youthful road-trip montage
-Pacing: Moderately fast, smooth transitions, energetic but not rushed
-Lighting: Warm natural daylight transitioning into golden hour
-Mood: Fun, carefree, romantic, spontaneous and full of chemistry.
-CHARACTER & VEHICLE CONSISTENCY
-Use the provided character sheets of both people and the car as the EXACT visual references throughout the entire video.
-Maintain identical facial features, hairstyles, skin tones, body proportions and outfits.
-Do not change their identities or appearances between shots.
-
-Maintain the exact same car model, color, interior, seats and design.
-
-The car must ALWAYS be a convertible with its roof completely down.
-
-Never introduce a different vehicle.
-Maintain consistent visual details across every scene.
-SCENE 1 — THE ROAD TRIP BEGINS
-Duration: 0–4 seconds
-Open with a cinematic wide shot of the convertible cruising along a beautiful scenic highway.
-Camera: Low-angle tracking shot from the front-left side of the car, showing the vehicle moving smoothly along the road.
-
-Cut to a medium interior shot of the couple sitting together, smiling and chatting.
-
-The atmosphere feels spontaneous and exciting, like they're escaping for a fun day together.
-
-SCENE 2 — MUSIC ON, WORLD OFF
-
-Duration: 4–9 seconds
-
-The music starts playing.
-
-Show the couple getting excited as their favourite upbeat, feel-good song comes on.
-
-The girl starts singing along enthusiastically, moving her shoulders to the rhythm. The boy laughs, joins in and playfully sings along.
-
-Camera angles:
-
-Front dashboard camera capturing both of them vibing.
-
-Close-up of the girl's happy expression as she sings.
-
-Side-angle shot of the boy smiling and glancing at her.
-
-Quick exterior tracking shot showing the convertible cruising with the top down.
-Keep their movements natural, expressive and synchronized loosely with the music.
-SCENE 3 — PURE CHAOS & LAUGHTER
-Duration: 9–14 seconds
-The couple starts laughing uncontrollably over something silly.
-
-The girl playfully teases him while he smiles and shakes his head.
-
-Show her dancing lightly in her seat, both singing together and exchanging playful looks.
-
-Camera: Handheld-style passenger-side shot, followed by a quick close-up of their laughing faces.
-
-Add a brief candid moment where they look at each other and burst into laughter again.
-
-SCENE 4 — WIND IN OUR HAIR
-
-Duration: 14–19 seconds
-
-Show a beautiful side-tracking shot of the convertible driving along the open road.
-
-The girl's hair flows naturally in the wind. Both are smiling and enjoying the music.
-
-Cut to an overhead drone shot showing the convertible travelling along a scenic winding highway.
-
-Then transition to a rear-following shot, capturing the beautiful road stretching ahead.
-
-SCENE 5 — A LITTLE ROMANCE
-
-Duration: 19–24 seconds
-
-The music continues.
-
-Show a close-up of their hands briefly holding each other near the center console while the car is safely cruising.
-
-Cut to the girl looking at him with a warm smile.
-
-He smiles back, then both laugh again.
-
-Use soft golden sunlight, natural expressions and gentle cinematic camera movement.
-
-SCENE 6 — THE PERFECT ENDING
-
-Duration: 24–30 seconds
-
-Finish with a wide cinematic drone shot of the convertible driving into a beautiful golden-hour sunset.
-
-Cut briefly to an interior shot of both laughing and singing together.
-
-End with a rear wide shot of the car disappearing into the scenic open road.
-
-Fade out naturally with the music.
-
-CAMERA & EDITING DIRECTION
-
-Use a combination of wide establishing shots, medium two-shots, close-ups, side tracking shots, dashboard shots and aerial drone shots.
-
-Use smooth camera tracking and subtle handheld movement for candid moments.
-
-Keep cuts rhythmic and moderately fast, following the beat of the music.
-
-Use occasional short transitions, but avoid excessive flashy effects.
-
-Maintain natural motion blur and realistic wind movement.
-Use cinematic depth of field without losing character consistency.
-Keep the couple and car visually recognizable in every shot.
-MUSIC & SOUND
-Use an upbeat, feel-good romantic road-trip song with a catchy rhythm.
-The music should feel like something a young couple would happily sing along to while driving.
-Include natural laughter, playful chatter and subtle environmental road sounds.
-
-The music should remain the emotional backbone of the montage.
-
-NEGATIVE PROMPT
-
-No character redesigns, no face changes, no hairstyle changes, no outfit changes, no inconsistent car models, no changing car colors, no closed convertible roof, no distorted hands, no extra fingers, no duplicated characters, no unnatural facial expressions, no robotic movements, no abrupt camera jumps, no excessive slow motion, no overly dramatic romantic acting, no flickering, no visual glitches, no unrealistic vehicle movement.
-
-FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love, singing at the top of their lungs, laughing at absolutely nothing and enjoying every second together. Make it feel alive, natural and cinematic.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-pacing-moderately-fast-smooth-transitions-energetic-but-not-rushed-5592afeeb633?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 青蛙帽宝宝溜出婴儿床吓到爸爸
 
@@ -1789,6 +1649,146 @@ Keep MILA's face, proportions, outfit, hairstyle, lighting and surroundings cons
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-dv-16mm-tape-camcorder-handheld-feel-2220cc5e7adc?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 红敞篷车上欢笑唱歌的公路情侣
+
+> #ElevenLabsAmbassador Just two hearts, one open road, endless laughter, and a song we'll never stop singing. ❤️🚗☀️ Created with Seedance 2.5 on @ElevenLabs @El…
+
+[<img src="https://media.goodcase.ai/cases/649335dcbac8.jpg" width="600" alt="红敞篷车上欢笑唱歌的公路情侣">](https://goodcase.ai/cases/seedance-2-5-pacing-moderately-fast-smooth-transitions-energetic-but-not-rushed-5592afeeb633?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @AIwithNatalia | **来源:** [原帖](https://x.com/AIwithNatalia/status/2119757627689431448) | **发布:** 2026-11-09 | **热度:** 81
+
+<details>
+<summary><b>完整 prompt（122 行，点开展开）</b></summary>
+
+```
+"JUST YOU, ME & THE OPEN ROAD" ❤️
+
+Aspect Ratio: 16:9 (Landscape)
+Style: Cinematic, romantic, playful, youthful road-trip montage
+Pacing: Moderately fast, smooth transitions, energetic but not rushed
+Lighting: Warm natural daylight transitioning into golden hour
+Mood: Fun, carefree, romantic, spontaneous and full of chemistry.
+CHARACTER & VEHICLE CONSISTENCY
+Use the provided character sheets of both people and the car as the EXACT visual references throughout the entire video.
+Maintain identical facial features, hairstyles, skin tones, body proportions and outfits.
+Do not change their identities or appearances between shots.
+
+Maintain the exact same car model, color, interior, seats and design.
+
+The car must ALWAYS be a convertible with its roof completely down.
+
+Never introduce a different vehicle.
+Maintain consistent visual details across every scene.
+SCENE 1 — THE ROAD TRIP BEGINS
+Duration: 0–4 seconds
+Open with a cinematic wide shot of the convertible cruising along a beautiful scenic highway.
+Camera: Low-angle tracking shot from the front-left side of the car, showing the vehicle moving smoothly along the road.
+
+Cut to a medium interior shot of the couple sitting together, smiling and chatting.
+
+The atmosphere feels spontaneous and exciting, like they're escaping for a fun day together.
+
+SCENE 2 — MUSIC ON, WORLD OFF
+
+Duration: 4–9 seconds
+
+The music starts playing.
+
+Show the couple getting excited as their favourite upbeat, feel-good song comes on.
+
+The girl starts singing along enthusiastically, moving her shoulders to the rhythm. The boy laughs, joins in and playfully sings along.
+
+Camera angles:
+
+Front dashboard camera capturing both of them vibing.
+
+Close-up of the girl's happy expression as she sings.
+
+Side-angle shot of the boy smiling and glancing at her.
+
+Quick exterior tracking shot showing the convertible cruising with the top down.
+Keep their movements natural, expressive and synchronized loosely with the music.
+SCENE 3 — PURE CHAOS & LAUGHTER
+Duration: 9–14 seconds
+The couple starts laughing uncontrollably over something silly.
+
+The girl playfully teases him while he smiles and shakes his head.
+
+Show her dancing lightly in her seat, both singing together and exchanging playful looks.
+
+Camera: Handheld-style passenger-side shot, followed by a quick close-up of their laughing faces.
+
+Add a brief candid moment where they look at each other and burst into laughter again.
+
+SCENE 4 — WIND IN OUR HAIR
+
+Duration: 14–19 seconds
+
+Show a beautiful side-tracking shot of the convertible driving along the open road.
+
+The girl's hair flows naturally in the wind. Both are smiling and enjoying the music.
+
+Cut to an overhead drone shot showing the convertible travelling along a scenic winding highway.
+
+Then transition to a rear-following shot, capturing the beautiful road stretching ahead.
+
+SCENE 5 — A LITTLE ROMANCE
+
+Duration: 19–24 seconds
+
+The music continues.
+
+Show a close-up of their hands briefly holding each other near the center console while the car is safely cruising.
+
+Cut to the girl looking at him with a warm smile.
+
+He smiles back, then both laugh again.
+
+Use soft golden sunlight, natural expressions and gentle cinematic camera movement.
+
+SCENE 6 — THE PERFECT ENDING
+
+Duration: 24–30 seconds
+
+Finish with a wide cinematic drone shot of the convertible driving into a beautiful golden-hour sunset.
+
+Cut briefly to an interior shot of both laughing and singing together.
+
+End with a rear wide shot of the car disappearing into the scenic open road.
+
+Fade out naturally with the music.
+
+CAMERA & EDITING DIRECTION
+
+Use a combination of wide establishing shots, medium two-shots, close-ups, side tracking shots, dashboard shots and aerial drone shots.
+
+Use smooth camera tracking and subtle handheld movement for candid moments.
+
+Keep cuts rhythmic and moderately fast, following the beat of the music.
+
+Use occasional short transitions, but avoid excessive flashy effects.
+
+Maintain natural motion blur and realistic wind movement.
+Use cinematic depth of field without losing character consistency.
+Keep the couple and car visually recognizable in every shot.
+MUSIC & SOUND
+Use an upbeat, feel-good romantic road-trip song with a catchy rhythm.
+The music should feel like something a young couple would happily sing along to while driving.
+Include natural laughter, playful chatter and subtle environmental road sounds.
+
+The music should remain the emotional backbone of the montage.
+
+NEGATIVE PROMPT
+
+No character redesigns, no face changes, no hairstyle changes, no outfit changes, no inconsistent car models, no changing car colors, no closed convertible roof, no distorted hands, no extra fingers, no duplicated characters, no unnatural facial expressions, no robotic movements, no abrupt camera jumps, no excessive slow motion, no overly dramatic romantic acting, no flickering, no visual glitches, no unrealistic vehicle movement.
+
+FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love, singing at the top of their lungs, laughing at absolutely nothing and enjoying every second together. Make it feel alive, natural and cinematic.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-pacing-moderately-fast-smooth-transitions-energetic-but-not-rushed-5592afeeb633?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 女高中生紫电觉醒反击走廊霸凌
 
@@ -2627,50 +2627,6 @@ Cinematic 2.35:1 or 16:9, filmic grain, dramatic contrast in first half, warm an
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-this-is-not-the-ending-you-think-it-is-4b817978c02e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 粉发女生食堂后空翻稳接餐盘
-
-> Walked past him like the backflip was the easy part of lunch. Seedance 2.5 on @FishCreativeHQ Prompt Cinematic Korean high-school drama, 22-second continuous sh…
-
-[<img src="https://media.goodcase.ai/cases/f622ac95ca08.jpg" width="600" alt="粉发女生食堂后空翻稳接餐盘">](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2100836177821483349) | **发布:** 2026-09-18 | **热度:** 80
-
-**稳定度：** 79/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (79.4 分) · [产物](https://media.goodcase.ai/retests/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（22 行，点开展开）</b></summary>
-
-```
-Walked past him like the backflip was the easy part of lunch.
-
-Seedance 2.5 on @FishCreativeHQ 
-
-Prompt
-
-Cinematic Korean high-school drama, 22-second continuous shot sequence, photoreal live-action, 24fps, shallow-to-medium depth of field, natural fluorescent cafeteria lighting mixed with window daylight, slightly warm color grade.
-Crowded Korean high-school cafeteria: long wooden tables, metal benches, tiled floor with a faint sheen, white waffle-grid ceiling, hanging fluorescent lights. Dozens of students in pastel blue short-sleeve summer uniforms with purple ties (boys) and pink ribbon bows (girls) eating from stainless-steel compartment trays.
-Heroine: early-20s Korean woman @[Image 1](image_1) styled as a high-school senior — long straight pastel pink hair with center part and face-framing layers, pale makeup, glossy lips, pastel pink short-sleeve school blouse, navy ribbon bow, pastel pink mini skirt, white crew socks, chunky white sneakers, small blue name tag on her chest. She walks the center aisle carrying a stainless 5-compartment lunch tray in both hands. Tray contents: mound of white rice, spicy red tteokbokki cylinders, a pile of kimchi, seasoned green namul, and a small metal soup bowl of red stew. Spoon and chopsticks rest on the tray.
-Shot 1 (0–1s): Medium-wide tracking shot. She walks straight toward camera down the aisle, calm expression, tray held level at waist height. Background students laugh and eat.
-Shot 2 (1s): Tight low insert of her feet. She scuffs the heel of her left white sneaker against the polished floor, then plants both feet.
-Shot 3 (2s): Medium close-up of her face as she looks up, slightly startled, hair swinging.
-Shot 4–6 (3–6s): Slow-motion VFX food sequence. She tosses the tray upward. The tray and utensils hang in mid-air. Tteokbokki pieces, kimchi, and namul lift off the compartments and float in a neat horizontal line above the tray, as if gravity paused. Cut to overhead: food settles perfectly back into each compartment; soup bowl stays upright, nothing spills.
-Shot 7 (7s): Wide. She drops into a fast back handspring / cartwheel on the cafeteria floor, skirt flipping, one sneaker kicking high. Students at nearby tables freeze and stare.
-Shot 8 (8s): She lands spinning, hair whipping, and catches the falling tray and utensils in one fluid motion without dropping food.
-Shot 9–11 (9–11s): Close-ups of hands catching chopsticks and spoon, then a hero beauty shot of the completed tray held out toward camera — rice, tteokbokki, kimchi, namul, and stew all perfectly arranged.
-Shot 12 (12s): Cut to a table of boys. Handsome dark-haired boy in white shirt and navy tie turns, mouth open in shock; friends around him gape.
-Shot 13–14 (13–14s): Tight beauty close-up of the heroine’s face, staring into camera, then a tiny knowing smirk.
-Shot 15–20 (15–20s): She walks past the shocked boy’s table, tray in her left hand, glancing down at him. Soft line of dialogue in Korean, subtitled: “Let’s eat and see.” He looks down, embarrassed. She keeps walking.
-Shot 21 (21s): Rear tracking shot as she walks away down the aisle, long hair and navy skirt, cafeteria buzzing again behind her.
-Style notes: high-end K-drama cinematography (something like a glossy teen romance / school fantasy), practical cafeteria set, subtle slow-motion only on the floating-food and flip beats, clean VFX so the food never smears or looks cartoonish, no logos, no on-screen text except optional Korean subtitle on the one line.
-Negative: messy spills, broken tray, Western cafeteria, adult office clothes, exaggerated anime faces, shaky phone footage, watermarks.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 紫发少女跃过泳池巨浪
 
 > Made with seedance 2.5 Prompt: Cinematic photorealistic scene inside an indoor swimming pool. A young woman with short lavender-purple hair, wearing a light gra…
@@ -3328,6 +3284,50 @@ Cinematic fashion film, editorial movement, motion blur, anamorphic flares, gold
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-what-if-every-beautiful-moment-disappears-before-we-even-realize-it-was-happeni-e781d14cb692?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 粉发女生食堂后空翻稳接餐盘
+
+> Walked past him like the backflip was the easy part of lunch. Seedance 2.5 on @FishCreativeHQ Prompt Cinematic Korean high-school drama, 22-second continuous sh…
+
+[<img src="https://media.goodcase.ai/cases/f622ac95ca08.jpg" width="600" alt="粉发女生食堂后空翻稳接餐盘">](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2100836177821483349) | **发布:** 2026-09-18 | **热度:** 79
+
+**稳定度：** 79/100
+
+**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (79.4 分) · [产物](https://media.goodcase.ai/retests/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（22 行，点开展开）</b></summary>
+
+```
+Walked past him like the backflip was the easy part of lunch.
+
+Seedance 2.5 on @FishCreativeHQ 
+
+Prompt
+
+Cinematic Korean high-school drama, 22-second continuous shot sequence, photoreal live-action, 24fps, shallow-to-medium depth of field, natural fluorescent cafeteria lighting mixed with window daylight, slightly warm color grade.
+Crowded Korean high-school cafeteria: long wooden tables, metal benches, tiled floor with a faint sheen, white waffle-grid ceiling, hanging fluorescent lights. Dozens of students in pastel blue short-sleeve summer uniforms with purple ties (boys) and pink ribbon bows (girls) eating from stainless-steel compartment trays.
+Heroine: early-20s Korean woman @[Image 1](image_1) styled as a high-school senior — long straight pastel pink hair with center part and face-framing layers, pale makeup, glossy lips, pastel pink short-sleeve school blouse, navy ribbon bow, pastel pink mini skirt, white crew socks, chunky white sneakers, small blue name tag on her chest. She walks the center aisle carrying a stainless 5-compartment lunch tray in both hands. Tray contents: mound of white rice, spicy red tteokbokki cylinders, a pile of kimchi, seasoned green namul, and a small metal soup bowl of red stew. Spoon and chopsticks rest on the tray.
+Shot 1 (0–1s): Medium-wide tracking shot. She walks straight toward camera down the aisle, calm expression, tray held level at waist height. Background students laugh and eat.
+Shot 2 (1s): Tight low insert of her feet. She scuffs the heel of her left white sneaker against the polished floor, then plants both feet.
+Shot 3 (2s): Medium close-up of her face as she looks up, slightly startled, hair swinging.
+Shot 4–6 (3–6s): Slow-motion VFX food sequence. She tosses the tray upward. The tray and utensils hang in mid-air. Tteokbokki pieces, kimchi, and namul lift off the compartments and float in a neat horizontal line above the tray, as if gravity paused. Cut to overhead: food settles perfectly back into each compartment; soup bowl stays upright, nothing spills.
+Shot 7 (7s): Wide. She drops into a fast back handspring / cartwheel on the cafeteria floor, skirt flipping, one sneaker kicking high. Students at nearby tables freeze and stare.
+Shot 8 (8s): She lands spinning, hair whipping, and catches the falling tray and utensils in one fluid motion without dropping food.
+Shot 9–11 (9–11s): Close-ups of hands catching chopsticks and spoon, then a hero beauty shot of the completed tray held out toward camera — rice, tteokbokki, kimchi, namul, and stew all perfectly arranged.
+Shot 12 (12s): Cut to a table of boys. Handsome dark-haired boy in white shirt and navy tie turns, mouth open in shock; friends around him gape.
+Shot 13–14 (13–14s): Tight beauty close-up of the heroine’s face, staring into camera, then a tiny knowing smirk.
+Shot 15–20 (15–20s): She walks past the shocked boy’s table, tray in her left hand, glancing down at him. Soft line of dialogue in Korean, subtitled: “Let’s eat and see.” He looks down, embarrassed. She keeps walking.
+Shot 21 (21s): Rear tracking shot as she walks away down the aisle, long hair and navy skirt, cafeteria buzzing again behind her.
+Style notes: high-end K-drama cinematography (something like a glossy teen romance / school fantasy), practical cafeteria set, subtle slow-motion only on the floating-food and flip beats, clean VFX so the food never smears or looks cartoonish, no logos, no on-screen text except optional Korean subtitle on the one line.
+Negative: messy spills, broken tray, Western cafeteria, adult office clothes, exaggerated anime faces, shaky phone footage, watermarks.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-walked-past-him-like-the-backflip-was-the-easy-part-of-lunch-b79fce6dfd39?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 青柠西装女子静立躁动人群
 
@@ -4518,25 +4518,6 @@ Photorealistic cinematic comedy, realistic water behavior, natural human movemen
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-a-young-man-is-taking-a-normal-shower-in-a-modern-apartment-when-his-phone-sudd-af3385936722?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 废墟卧室中的白发女子与巨型黑猫
-
-> She thought she was in control until the darkness awakened. Made with seedance 2.5 Prompt: Create a 30-second ultra-cinematic supernatural fantasy sequence, pho…
-
-[<img src="https://media.goodcase.ai/cases/70fd0a62397d.jpg" width="600" alt="废墟卧室中的白发女子与巨型黑猫">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Zyrellix | **来源:** [原帖](https://x.com/Zyrellix/status/2097594855946113177) | **发布:** 2026-09-09 | **热度:** 78
-
-**稳定度：** 83/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (83.4 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3/video-grok-imagine-20261003-phase1/generated.mp4)
-
-```
-Create a 30-second ultra-cinematic supernatural fantasy sequence, photorealistic, high-end Hollywood VFX quality.A young woman with long straight black hair and bangs sits in a warm, dimly lit bedroom at night, wearing elegant white pajamas. Start with an intimate close-up of her looking down, then slowly push the camera toward her face. She suddenly senses something strange and looks directly toward the camera.She raises both hands as if controlling an invisible supernatural force. The atmosphere becomes intense, subtle particles and dark energy begin swirling around her. Suddenly, a mysterious white-haired female character appears in the room at incredible speed. She has pale skin, short silver-white hair, sharp expressive eyes, and wears a white outfit. She moves with supernatural agility, rushing toward the camera while reaching forward.The room begins shaking violently. Furniture and objects vibrate, dust and debris float through the air. The ceiling suddenly cracks open with a powerful burst of brilliant white-blue supernatural light. Walls fracture dramatically, creating a huge opening that reveals the dark night sky https://t.co/WPqc9zA0ZI the dust settles, the white-haired character stands in the destroyed room, illuminated by the strange light. Cut to an extreme close-up of her face as she looks shocked and breathes heavily.Then slowly reveal a gigantic mysterious black cat standing in the darkness behind her. The cat is unnaturally large, extremely fluffy, with glowing yellow eyes and an intimidating supernatural presence.End on a dramatic close-up of the giant black cat staring directly into the camera.
-Smooth cinematic camera movement, realistic facial expressions, detailed hair physics, realistic cloth movement, volumetric lighting, floating dust particles, dynamic debris, dramatic shadows, shallow depth of field, realistic VFX, film-quality color grading, seamless transitions, highly detailed environment, photorealistic, 4K, cinematic masterpiece.
-```
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Seedance 六十秒健身日常 day-in-life vlog
 
 > Come spend a gym day with me 🎥🤍 Created with Seedance 2.5 on @Flovaai Prompt: Create a 60-second realistic day-in-the-
@@ -4932,6 +4913,25 @@ NO MUSIC.
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-pace-extremely-fast-continuous-combat-zero-pauses-zero-idle-moments-action-f9513a8db08a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 废墟卧室中的白发女子与巨型黑猫
+
+> She thought she was in control until the darkness awakened. Made with seedance 2.5 Prompt: Create a 30-second ultra-cinematic supernatural fantasy sequence, pho…
+
+[<img src="https://media.goodcase.ai/cases/70fd0a62397d.jpg" width="600" alt="废墟卧室中的白发女子与巨型黑猫">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Zyrellix | **来源:** [原帖](https://x.com/Zyrellix/status/2097594855946113177) | **发布:** 2026-09-09 | **热度:** 77
+
+**稳定度：** 83/100
+
+**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (83.4 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3/video-grok-imagine-20261003-phase1/generated.mp4)
+
+```
+Create a 30-second ultra-cinematic supernatural fantasy sequence, photorealistic, high-end Hollywood VFX quality.A young woman with long straight black hair and bangs sits in a warm, dimly lit bedroom at night, wearing elegant white pajamas. Start with an intimate close-up of her looking down, then slowly push the camera toward her face. She suddenly senses something strange and looks directly toward the camera.She raises both hands as if controlling an invisible supernatural force. The atmosphere becomes intense, subtle particles and dark energy begin swirling around her. Suddenly, a mysterious white-haired female character appears in the room at incredible speed. She has pale skin, short silver-white hair, sharp expressive eyes, and wears a white outfit. She moves with supernatural agility, rushing toward the camera while reaching forward.The room begins shaking violently. Furniture and objects vibrate, dust and debris float through the air. The ceiling suddenly cracks open with a powerful burst of brilliant white-blue supernatural light. Walls fracture dramatically, creating a huge opening that reveals the dark night sky https://t.co/WPqc9zA0ZI the dust settles, the white-haired character stands in the destroyed room, illuminated by the strange light. Cut to an extreme close-up of her face as she looks shocked and breathes heavily.Then slowly reveal a gigantic mysterious black cat standing in the darkness behind her. The cat is unnaturally large, extremely fluffy, with glowing yellow eyes and an intimidating supernatural presence.End on a dramatic close-up of the giant black cat staring directly into the camera.
+Smooth cinematic camera movement, realistic facial expressions, detailed hair physics, realistic cloth movement, volumetric lighting, floating dust particles, dynamic debris, dramatic shadows, shallow depth of field, realistic VFX, film-quality color grading, seamless transitions, highly detailed environment, photorealistic, 4K, cinematic masterpiece.
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-cinematic-supernatural-fantasy-sequence-photorealisti-6d87ff7834d3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 首尔夏夜的树叶小插曲
 
