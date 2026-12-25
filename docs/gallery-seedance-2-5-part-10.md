@@ -1,8 +1,8 @@
 # Seedance 2.5 — Full Gallery (Part 10/11)
 
-All 871 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 872 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 787–859 of 871.
+This page: cases 788–860 of 872.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · [Part 4](./gallery-seedance-2-5-part-4.md) · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · **Part 10** · [Part 11](./gallery-seedance-2-5-part-11.md)
 
@@ -3200,20 +3200,6 @@ Use karakter sheet - location 1 - location 2 (image)
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/cupang1997-seedance-ai-ab735378c9e2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Shirtless suited fighter side-kicks in a rainy temple courtyard
-
-> Silence before the storm chaos after the strike. Made with seedance 2.5 Prompt: Cinematic slow-motion martial arts action shot set in pouring rain outside a tra…
-
-[<img src="https://media.goodcase.ai/cases/fc55f7b25ce1.jpg" width="600" alt="Shirtless suited fighter side-kicks in a rainy temple courtyard">](https://goodcase.ai/cases/seedance-2-5-cinematic-slow-motion-martial-arts-action-shot-set-in-pouring-rain-outside-a-tr-621f59d0d250?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AyeshaEvie | **Source:** [Original](https://x.com/AyeshaEvie/status/2125965504036982938) | **Published:** 2026-11-26 | **Heat:** 17
-
-```
-Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttoned black suit jacket with rolled sleeves (no shirt) and black pants leaps horizontally into a mid-air side kick, sending a burst of mist and water droplets flying. He lands hard in a wide, low combat stance, holding a sleek metal blade back in his right hand with his left arm extended forward as a massive explosion of water spray, mist, and small debris erupts beside him. Cool moody lighting, dramatic rain streaks, water dripping from his jacket and arm, high-speed action cinematography, shallow depth of field, fading to black at the end.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-cinematic-slow-motion-martial-arts-action-shot-set-in-pouring-rain-outside-a-tr-621f59d0d250?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Seedance 2.5 Realistic Cycling Vlog: 30-Second Action Cam + Front Camera + Tracking Shot Edit
 
 > A 30-second vertical cycling vlog cutting between action cam, phone front camera and a chase bike. 4K photoreal, overcast light, sweat and pores, no beauty filter, every cut hard-coded.
@@ -3599,6 +3585,20 @@ Seedance 2.5 prompt 👇
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/johnagi168-seedance-ai-556a7495c74b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Shirtless suited fighter side-kicks in a rainy temple courtyard
+
+> Silence before the storm chaos after the strike. Made with seedance 2.5 Prompt: Cinematic slow-motion martial arts action shot set in pouring rain outside a tra…
+
+[<img src="https://media.goodcase.ai/cases/fc55f7b25ce1.jpg" width="600" alt="Shirtless suited fighter side-kicks in a rainy temple courtyard">](https://goodcase.ai/cases/seedance-2-5-cinematic-slow-motion-martial-arts-action-shot-set-in-pouring-rain-outside-a-tr-621f59d0d250?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @AyeshaEvie | **Source:** [Original](https://x.com/AyeshaEvie/status/2125965504036982938) | **Published:** 2026-11-26 | **Heat:** 16
+
+```
+Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttoned black suit jacket with rolled sleeves (no shirt) and black pants leaps horizontally into a mid-air side kick, sending a burst of mist and water droplets flying. He lands hard in a wide, low combat stance, holding a sleek metal blade back in his right hand with his left arm extended forward as a massive explosion of water spray, mist, and small debris erupts beside him. Cool moody lighting, dramatic rain streaks, water dripping from his jacket and arm, high-speed action cinematography, shallow depth of field, fading to black at the end.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-cinematic-slow-motion-martial-arts-action-shot-set-in-pouring-rain-outside-a-tr-621f59d0d250?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seedance 2.5 Pineapple Pizza Raid in One Bodycam Take
 

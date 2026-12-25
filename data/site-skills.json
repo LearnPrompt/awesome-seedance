@@ -7,7 +7,7 @@
   },
   "siteWide": {
     "total": 122,
-    "stable": 50
+    "stable": 52
   },
   "skills": [
     {
@@ -24,8 +24,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 130,
-      "creatorCount": 80,
+      "caseCount": 131,
+      "creatorCount": 81,
       "install": "npx skills add LearnPrompt/goodcase --skill action-continuity-choreography",
       "url": "https://goodcase.ai/skills/action-continuity-choreography",
       "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",

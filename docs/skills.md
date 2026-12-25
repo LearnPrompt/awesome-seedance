@@ -16,7 +16,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Action continuity choreography](#action-continuity-choreography) | 130 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 131 | 10 |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 129 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-130 cases from 80 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+131 cases from 81 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 43 tested, 37 passed
 

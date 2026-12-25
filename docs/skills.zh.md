@@ -16,7 +16,7 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [动作连续性编排](#action-continuity-choreography) | 130 | 10 |
+| [动作连续性编排](#action-continuity-choreography) | 131 | 10 |
 | [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 129 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 108 | 12 |
 | [体育与极限运动](#sports-extreme-stunts) | 87 | 3 |
@@ -44,7 +44,7 @@
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-130 个案例，来自 80 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+131 个案例，来自 81 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 

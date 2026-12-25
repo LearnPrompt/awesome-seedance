@@ -16,7 +16,7 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Action continuity choreography](#action-continuity-choreography) | 130 | 10 |
+| [Action continuity choreography](#action-continuity-choreography) | 131 | 10 |
 | [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 129 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 87 | 3 |
@@ -44,7 +44,7 @@
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-80 人のクリエイターによる 130 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+81 人のクリエイターによる 131 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
