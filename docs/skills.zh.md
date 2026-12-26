@@ -17,11 +17,11 @@
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
 | [动作连续性编排](#action-continuity-choreography) | 131 | 10 |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 129 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 130 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 108 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 87 | 3 |
+| [体育与极限运动](#sports-extreme-stunts) | 90 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 79 | 5 |
-| [产品广告镜头](#product-ad-shot-design) | 76 | 2 |
+| [产品广告镜头](#product-ad-shot-design) | 77 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 69 | 2 |
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 58 | 1 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-129 个案例，来自 87 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+130 个案例，来自 88 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-87 个案例，来自 73 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+90 个案例，来自 75 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -169,7 +169,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > 从产品卖点出发，编排开场钩子、使用场景和品牌收束镜头。
 
-76 个案例，来自 50 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+77 个案例，来自 51 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 44 条例证实测，43 条通过
 
