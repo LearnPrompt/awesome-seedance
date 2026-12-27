@@ -1,8 +1,8 @@
 # Seedance 2.0 — 全量案例（第 1/4 页）
 
-Seedance 2.0 全部 319 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.0 全部 321 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 1–91 条，共 319 条。
+本页：第 1–91 条，共 321 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · **Part 1** · [Part 2](./gallery-seedance-2-0-part-2.zh.md) · [Part 3](./gallery-seedance-2-0-part-3.zh.md) · [Part 4](./gallery-seedance-2-0-part-4.zh.md)
 
@@ -680,7 +680,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 
 [<img src="https://media.goodcase.ai/cases/353dfd3facbf.jpg" width="600" alt="不要生成音乐，不要生成字幕。">](https://goodcase.ai/cases/seedance-91adc46c8167?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @EianLu | **来源:** [原帖](https://x.com/EianLu/status/2124843353774735472) | **发布:** 2026-11-23 | **热度:** 88
+**作者:** @EianLu | **来源:** [原帖](https://x.com/EianLu/status/2124843353774735472) | **发布:** 2026-11-23 | **热度:** 89
 
 ```
 不要生成音乐，不要生成字幕。
@@ -2880,189 +2880,6 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-created-a-cinematic-fashion-transformation-video-featuring-a-beautiful-young-wo-c7588dbea707?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 艾莉克莎穿行五重时尚世界
-
-> PROMPT SHARE: Fashion videos get much more interesting when you treat the character like the center of a campaign, not just someone walking in front of a camera…
-
-[<img src="https://media.goodcase.ai/cases/fc58dd11e312.jpg" width="600" alt="艾莉克莎穿行五重时尚世界">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @MonetizationDon | **来源:** [原帖](https://x.com/MonetizationDon/status/2099864906392559847) | **发布:** 2026-09-15 | **热度:** 69
-
-**稳定度：** 67/100
-
-**复测：** Grok Imagine · 2026-10-03 · ⚠️ 降级 (67.4 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119/video-grok-imagine-20261003-phase1/generated.mp4)
-
-<details>
-<summary><b>完整 prompt（161 行，点开展开）</b></summary>
-
-```
-Create a 30-second ultra-photorealistic cinematic fashion film featuring Alexa Grey as the exact same recurring character throughout the entire video.
-
-CHARACTER CONSISTENCY IS CRITICAL.
-
-Maintain Alexa Grey's exact recognizable face, warm brown skin tone, facial proportions, eyes, nose, lips, body proportions and overall identity throughout every scene.
-
-Alexa is confident, elegant, natural and effortlessly fashionable.
-
-Create a continuous fashion walk where the environment, hairstyle, outfit and fashion mood change FIVE TIMES while Alexa remains unmistakably the same person.
-
-LOOK 01 — MINIMAL / Y2K STREET
-00:00–00:06
-
-Environment: minimal white industrial wall with subtle horizontal panel lines.
-
-Hair: large, voluminous halo of tight dark-brown curls with natural individual ringlets.
-
-Outfit: fitted black short-sleeve cropped T-shirt layered over a fitted white long-sleeve shirt, relaxed low-rise medium-wash blue jeans, chunky gold rings.
-
-Alexa walks directly toward camera with a relaxed runway-inspired stride.
-
-Add elegant editorial typography:
-"ALEXA GREY"
-"CHARACTER STUDY 01"
-"Y2K / CASUAL / CONFIDENT"
-
-Add realistic fashion-photographer camera flashes from both sides.
-
-LOOK 02 — MODERN CITY / BUSINESS CHIC
-00:06–00:12
-
-Transform the environment seamlessly into a sophisticated modern city street with glass architecture and concrete.
-
-Hair changes into a sleek high ponytail.
-
-Outfit changes to a cream oversized tailored blazer, fitted black top, high-waisted black wide-leg trousers, pointed black heels and structured black handbag.
-
-Alexa continues walking without breaking stride.
-
-Typography:
-"LOOK 02"
-"CITY / TAILORED / POWER"
-
-Use rapid paparazzi-style camera flashes and a low-angle tracking shot followed by a side tracking shot.
-
-LOOK 03 — CASUAL LUXURY / SUNSET
-00:12–00:18
-
-Transform the city into a luxury rooftop overlooking a modern skyline during golden hour.
-
-Hair changes into long loose natural beach waves.
-
-Outfit changes to a fitted white sleeveless crop top, relaxed light-blue denim jeans, white sneakers and small black shoulder bag.
-
-Wind naturally moves her hair and clothing.
-
-Typography:
-"LOOK 03"
-"CASUAL LUXURY"
-"EFFORTLESS. NATURAL. FREE."
-
-Use a wide establishing shot, lateral tracking shot and close three-quarter portrait.
-
-Add one strong realistic camera flash as Alexa turns toward camera.
-
-LOOK 04 — EVENING GLAM
-00:18–00:24
-
-Transform the rooftop into an elegant luxury hotel entrance at night with warm architectural lighting and polished stone floors.
-
-Hair changes into a sleek low bun with soft face-framing strands.
-
-Outfit changes into an elegant deep-red satin evening gown with sophisticated thigh-high slit, delicate gold jewelry and metallic clutch.
-
-Alexa walks toward camera like she is entering a major fashion event.
-
-Typography:
-"LOOK 04"
-"EVENING GLAM"
-"AFTER DARK"
-
-Use multiple paparazzi flashes from different directions. Flashes should realistically illuminate Alexa, the satin fabric and surrounding surfaces.
-
-LOOK 05 — FUTURE FASHION
-00:24–00:30
-
-Transform the hotel into a futuristic minimalist architectural environment with geometric structures, reflective black flooring and soft vertical lights.
-
-Hair changes into long sleek straight hair.
-
-Outfit changes into a high-fashion structured black-and-white outfit with sculpted black blazer, fitted white top, tailored black trousers and futuristic pointed heels.
-
-Alexa walks directly toward camera and stops.
-
-Typography:
-"LOOK 05"
-"FUTURE FORM"
-"ALEXA GREY / FASHION STUDY"
-
-Camera slowly pushes toward her face.
-
-Final flash.
-
-The frame briefly becomes almost completely white.
-
-As the exposure returns, reveal:
-
-"ONE CHARACTER."
-"FIVE WORLDS."
-
-Then:
-
-"ALEXA GREY"
-"SAME IDENTITY. ENDLESS STORIES."
-
-CAMERA & CINEMATOGRAPHY:
-
-Use premium fashion-film cinematography throughout: low-angle tracking shots, side tracking, three-quarter portraits, smooth camera orbits, wide establishing shots, slow push-ins and dramatic close-ups.
-
-The camera should always be moving with purpose.
-
-Alexa must be walking throughout the film.
-
-Use match cuts, whip transitions, environmental morphing, hair movement and fabric movement to make every transformation feel like one continuous fashion walk.
-
-TYPOGRAPHY:
-
-Use sophisticated luxury-fashion typography combining high-contrast serif, minimalist sans-serif and elegant editorial script.
-
-Typography should animate with the camera using subtle slides, tracking expansion, kinetic scaling, fades and sharp editorial cuts.
-
-All typography must be spelled correctly and remain readable.
-
-FLASH PHOTOGRAPHY:
-
-Make the flashes look like real professional fashion photographers surrounding Alexa.
-
-Use flashes from different directions, varying intensity, brief exposure changes, realistic reflections on skin, hair and clothing, subtle lens flare and occasional rapid 2–3 flash bursts.
-
-The flashes should physically affect the scene rather than appearing as random white overlays.
-
-VISUAL STYLE:
-
-Ultra-photorealistic luxury fashion editorial.
-
-Natural skin texture.
-Realistic hair physics.
-Realistic fabric movement.
-Natural facial expressions.
-Realistic walking mechanics.
-Subtle film grain.
-Sophisticated color grading.
-Premium commercial photography.
-
-Avoid plastic skin, facial morphing, identity drift, CGI appearance, exaggerated body proportions, excessive retouching, random accessories or static posing.
-
-CORE CONCEPT:
-
-ONE ALEXA.
-FIVE LOOKS.
-FIVE WORLDSrt AI.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 地铁站破墙现身的武打女主
 
 > A quiet station, a fearless girl, and a sudden entrance that changes everything. One powerful moment turns an ordinary night into a cinematic adventure. Created…
@@ -3368,6 +3185,189 @@ Overall feeling: playful troublemaker + luxury fashion campaign + cinematic mugs
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-15-second-fast-paced-smooth-luxury-fashion-editorial-video-using-the-86b7f97bc9d3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 艾莉克莎穿行五重时尚世界
+
+> PROMPT SHARE: Fashion videos get much more interesting when you treat the character like the center of a campaign, not just someone walking in front of a camera…
+
+[<img src="https://media.goodcase.ai/cases/fc58dd11e312.jpg" width="600" alt="艾莉克莎穿行五重时尚世界">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @MonetizationDon | **来源:** [原帖](https://x.com/MonetizationDon/status/2099864906392559847) | **发布:** 2026-09-15 | **热度:** 68
+
+**稳定度：** 67/100
+
+**复测：** Grok Imagine · 2026-10-03 · ⚠️ 降级 (67.4 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119/video-grok-imagine-20261003-phase1/generated.mp4)
+
+<details>
+<summary><b>完整 prompt（161 行，点开展开）</b></summary>
+
+```
+Create a 30-second ultra-photorealistic cinematic fashion film featuring Alexa Grey as the exact same recurring character throughout the entire video.
+
+CHARACTER CONSISTENCY IS CRITICAL.
+
+Maintain Alexa Grey's exact recognizable face, warm brown skin tone, facial proportions, eyes, nose, lips, body proportions and overall identity throughout every scene.
+
+Alexa is confident, elegant, natural and effortlessly fashionable.
+
+Create a continuous fashion walk where the environment, hairstyle, outfit and fashion mood change FIVE TIMES while Alexa remains unmistakably the same person.
+
+LOOK 01 — MINIMAL / Y2K STREET
+00:00–00:06
+
+Environment: minimal white industrial wall with subtle horizontal panel lines.
+
+Hair: large, voluminous halo of tight dark-brown curls with natural individual ringlets.
+
+Outfit: fitted black short-sleeve cropped T-shirt layered over a fitted white long-sleeve shirt, relaxed low-rise medium-wash blue jeans, chunky gold rings.
+
+Alexa walks directly toward camera with a relaxed runway-inspired stride.
+
+Add elegant editorial typography:
+"ALEXA GREY"
+"CHARACTER STUDY 01"
+"Y2K / CASUAL / CONFIDENT"
+
+Add realistic fashion-photographer camera flashes from both sides.
+
+LOOK 02 — MODERN CITY / BUSINESS CHIC
+00:06–00:12
+
+Transform the environment seamlessly into a sophisticated modern city street with glass architecture and concrete.
+
+Hair changes into a sleek high ponytail.
+
+Outfit changes to a cream oversized tailored blazer, fitted black top, high-waisted black wide-leg trousers, pointed black heels and structured black handbag.
+
+Alexa continues walking without breaking stride.
+
+Typography:
+"LOOK 02"
+"CITY / TAILORED / POWER"
+
+Use rapid paparazzi-style camera flashes and a low-angle tracking shot followed by a side tracking shot.
+
+LOOK 03 — CASUAL LUXURY / SUNSET
+00:12–00:18
+
+Transform the city into a luxury rooftop overlooking a modern skyline during golden hour.
+
+Hair changes into long loose natural beach waves.
+
+Outfit changes to a fitted white sleeveless crop top, relaxed light-blue denim jeans, white sneakers and small black shoulder bag.
+
+Wind naturally moves her hair and clothing.
+
+Typography:
+"LOOK 03"
+"CASUAL LUXURY"
+"EFFORTLESS. NATURAL. FREE."
+
+Use a wide establishing shot, lateral tracking shot and close three-quarter portrait.
+
+Add one strong realistic camera flash as Alexa turns toward camera.
+
+LOOK 04 — EVENING GLAM
+00:18–00:24
+
+Transform the rooftop into an elegant luxury hotel entrance at night with warm architectural lighting and polished stone floors.
+
+Hair changes into a sleek low bun with soft face-framing strands.
+
+Outfit changes into an elegant deep-red satin evening gown with sophisticated thigh-high slit, delicate gold jewelry and metallic clutch.
+
+Alexa walks toward camera like she is entering a major fashion event.
+
+Typography:
+"LOOK 04"
+"EVENING GLAM"
+"AFTER DARK"
+
+Use multiple paparazzi flashes from different directions. Flashes should realistically illuminate Alexa, the satin fabric and surrounding surfaces.
+
+LOOK 05 — FUTURE FASHION
+00:24–00:30
+
+Transform the hotel into a futuristic minimalist architectural environment with geometric structures, reflective black flooring and soft vertical lights.
+
+Hair changes into long sleek straight hair.
+
+Outfit changes into a high-fashion structured black-and-white outfit with sculpted black blazer, fitted white top, tailored black trousers and futuristic pointed heels.
+
+Alexa walks directly toward camera and stops.
+
+Typography:
+"LOOK 05"
+"FUTURE FORM"
+"ALEXA GREY / FASHION STUDY"
+
+Camera slowly pushes toward her face.
+
+Final flash.
+
+The frame briefly becomes almost completely white.
+
+As the exposure returns, reveal:
+
+"ONE CHARACTER."
+"FIVE WORLDS."
+
+Then:
+
+"ALEXA GREY"
+"SAME IDENTITY. ENDLESS STORIES."
+
+CAMERA & CINEMATOGRAPHY:
+
+Use premium fashion-film cinematography throughout: low-angle tracking shots, side tracking, three-quarter portraits, smooth camera orbits, wide establishing shots, slow push-ins and dramatic close-ups.
+
+The camera should always be moving with purpose.
+
+Alexa must be walking throughout the film.
+
+Use match cuts, whip transitions, environmental morphing, hair movement and fabric movement to make every transformation feel like one continuous fashion walk.
+
+TYPOGRAPHY:
+
+Use sophisticated luxury-fashion typography combining high-contrast serif, minimalist sans-serif and elegant editorial script.
+
+Typography should animate with the camera using subtle slides, tracking expansion, kinetic scaling, fades and sharp editorial cuts.
+
+All typography must be spelled correctly and remain readable.
+
+FLASH PHOTOGRAPHY:
+
+Make the flashes look like real professional fashion photographers surrounding Alexa.
+
+Use flashes from different directions, varying intensity, brief exposure changes, realistic reflections on skin, hair and clothing, subtle lens flare and occasional rapid 2–3 flash bursts.
+
+The flashes should physically affect the scene rather than appearing as random white overlays.
+
+VISUAL STYLE:
+
+Ultra-photorealistic luxury fashion editorial.
+
+Natural skin texture.
+Realistic hair physics.
+Realistic fabric movement.
+Natural facial expressions.
+Realistic walking mechanics.
+Subtle film grain.
+Sophisticated color grading.
+Premium commercial photography.
+
+Avoid plastic skin, facial morphing, identity drift, CGI appearance, exaggerated body proportions, excessive retouching, random accessories or static posing.
+
+CORE CONCEPT:
+
+ONE ALEXA.
+FIVE LOOKS.
+FIVE WORLDSrt AI.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-photorealistic-cinematic-fashion-film-featuring-alexa-6ffd42d43119?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 末日龙背跃斩巨甲战士
 
@@ -4255,20 +4255,6 @@ Create a 30-second 16:9 ultra-photorealistic cinematic action scene. A Western w
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/nawalsehar-seedance-ai-17a3b09d9fac?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 韩国职场女性疲惫的一天
-
-> Behind every working woman is a tired soul trying to keep going. Created on seedance 2.0 Prompt: Create a 24-second ultra-realistic cinematic video of a young K…
-
-[<img src="https://media.goodcase.ai/cases/5f8a51079e07.jpg" width="600" alt="韩国职场女性疲惫的一天">](https://goodcase.ai/cases/seedance-2-0-create-a-24-second-ultra-realistic-cinematic-video-of-a-young-korean-office-wom-debdbc6fee27?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Aiwithmaha | **来源:** [原帖](https://x.com/Aiwithmaha/status/2110206983999726004) | **发布:** 2026-10-14 | **热度:** 60
-
-```
-Create a 24-second ultra-realistic cinematic video of a young Korean office woman experiencing an exhausting day in her corporate life. Show her brushing her teeth in front of a bathroom mirror, getting ready for work, walking through a crowded Korean city crosswalk in a navy business suit, and carrying a black handbag. Then show her sitting tiredly on a crowded subway with her eyes closed, working silently at a busy office desk surrounded by computers and paperwork, and eating lunch in a crowded company cafeteria while looking emotionally drained. Capture close-up shots of her exhausted face, realistic skin texture, and subtle sadness in her eyes. End with her standing tiredly inside the subway before transitioning to her lying motionless on a couch at home, still wearing her office clothes and employee ID badge. Maintain consistent facial features, hairstyle, outfit, and body proportions throughout the video. Use realistic Korean environments, natural lighting, smooth cinematic camera movements, detailed facial expressions, and a muted color palette to convey the emotional weight of a demanding work routine. Make the entire video photorealistic, with no text, subtitles, or watermarks.
-```
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-0-create-a-24-second-ultra-realistic-cinematic-video-of-a-young-korean-office-wom-debdbc6fee27?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 银发女战士挥舞烈焰长矛冲锋
 
 > Unleash the power of the fiery warrior! One battle, endless flames, and unstoppable strength. Created on seedance 2.0 Prompt: Created a 15-second ultra-realisti…
@@ -4402,6 +4388,20 @@ STYLE: Natural influencer delivery, conversational tone, subtle facial expressio
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/sophiaparkerr-seedance-ai-51ad3cc85989?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 韩国职场女性疲惫的一天
+
+> Behind every working woman is a tired soul trying to keep going. Created on seedance 2.0 Prompt: Create a 24-second ultra-realistic cinematic video of a young K…
+
+[<img src="https://media.goodcase.ai/cases/5f8a51079e07.jpg" width="600" alt="韩国职场女性疲惫的一天">](https://goodcase.ai/cases/seedance-2-0-create-a-24-second-ultra-realistic-cinematic-video-of-a-young-korean-office-wom-debdbc6fee27?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Aiwithmaha | **来源:** [原帖](https://x.com/Aiwithmaha/status/2110206983999726004) | **发布:** 2026-10-14 | **热度:** 59
+
+```
+Create a 24-second ultra-realistic cinematic video of a young Korean office woman experiencing an exhausting day in her corporate life. Show her brushing her teeth in front of a bathroom mirror, getting ready for work, walking through a crowded Korean city crosswalk in a navy business suit, and carrying a black handbag. Then show her sitting tiredly on a crowded subway with her eyes closed, working silently at a busy office desk surrounded by computers and paperwork, and eating lunch in a crowded company cafeteria while looking emotionally drained. Capture close-up shots of her exhausted face, realistic skin texture, and subtle sadness in her eyes. End with her standing tiredly inside the subway before transitioning to her lying motionless on a couch at home, still wearing her office clothes and employee ID badge. Maintain consistent facial features, hairstyle, outfit, and body proportions throughout the video. Use realistic Korean environments, natural lighting, smooth cinematic camera movements, detailed facial expressions, and a muted color palette to convey the emotional weight of a demanding work routine. Make the entire video photorealistic, with no text, subtitles, or watermarks.
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-0-create-a-24-second-ultra-realistic-cinematic-video-of-a-young-korean-office-wom-debdbc6fee27?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 女子梳妆后戴上粉色墨镜回眸
 

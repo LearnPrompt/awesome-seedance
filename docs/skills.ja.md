@@ -16,9 +16,9 @@
 
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
-| [Action continuity choreography](#action-continuity-choreography) | 131 | 10 |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 130 | 10 |
-| [POV and vlog presence](#pov-vlog-presence) | 108 | 12 |
+| [Action continuity choreography](#action-continuity-choreography) | 132 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 131 | 10 |
+| [POV and vlog presence](#pov-vlog-presence) | 110 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 90 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 77 | 2 |
@@ -27,7 +27,7 @@
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 58 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 43 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 44 | 1 |
 | [Process and transformation story](#process-transformation-story) | 42 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
 | [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
@@ -44,7 +44,7 @@
 
 > Make action reproducible by specifying character, direction, rhythm, and shot continuity.
 
-81 人のクリエイターによる 131 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+82 人のクリエイターによる 132 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 43 件を再テスト、37 件が合格
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-88 人のクリエイターによる 130 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+89 人のクリエイターによる 131 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 
@@ -98,7 +98,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > Create credible presence through first-person framing, handheld movement, and lived-in detail.
 
-57 人のクリエイターによる 108 ケース · クリエイターメソッド 12 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pov-vlog-presence?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+59 人のクリエイターによる 110 ケース · クリエイターメソッド 12 件 · [goodcase.ai で開く](https://goodcase.ai/skills/pov-vlog-presence?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 実例 64 件を再テスト、51 件が合格
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-31 人のクリエイターによる 43 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+32 人のクリエイターによる 44 ケース · クリエイターメソッド 1 件 · [goodcase.ai で開く](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 22 件を再テスト、19 件が合格
 

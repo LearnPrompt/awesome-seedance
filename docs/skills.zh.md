@@ -16,9 +16,9 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [动作连续性编排](#action-continuity-choreography) | 131 | 10 |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 130 | 10 |
-| [POV / Vlog 临场感](#pov-vlog-presence) | 108 | 12 |
+| [动作连续性编排](#action-continuity-choreography) | 132 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 131 | 10 |
+| [POV / Vlog 临场感](#pov-vlog-presence) | 110 | 12 |
 | [体育与极限运动](#sports-extreme-stunts) | 90 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 79 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 77 | 2 |
@@ -27,7 +27,7 @@
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 58 | 1 |
 | [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
-| [反转搞笑短片](#twist-comedy-skit) | 43 | 1 |
+| [反转搞笑短片](#twist-comedy-skit) | 44 | 1 |
 | [过程与变换叙事](#process-transformation-story) | 42 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 40 | 0 |
 | [美食特写与吃播 ASMR](#food-asmr) | 39 | 0 |
@@ -44,7 +44,7 @@
 
 > 把角色、运动方向、节奏和镜头衔接写成可复现的动作序列。
 
-131 个案例，来自 81 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+132 个案例，来自 82 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/action-continuity-choreography?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 43 条例证实测，37 条通过
 
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-130 个案例，来自 88 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+131 个案例，来自 89 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -98,7 +98,7 @@ npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle
 
 > 用第一视角、手持运动和生活化细节制造可信的在场感。
 
-108 个案例，来自 57 位创作者 · 12 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pov-vlog-presence?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+110 个案例，来自 59 位创作者 · 12 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pov-vlog-presence?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 64 条例证实测，51 条通过
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
 
 > 所有节拍都为一个笑点服务，笑点落在看得见的东西上，荒诞设定配一本正经的镜头。
 
-43 个案例，来自 31 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+44 个案例，来自 32 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 22 条例证实测，19 条通过
 

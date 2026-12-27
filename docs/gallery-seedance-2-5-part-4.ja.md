@@ -1,10 +1,81 @@
 # Seedance 2.5 — 全ケース（Part 4/11）
 
-Seedance 2.5 の全 872 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
+Seedance 2.5 の全 875 ケースをヒートスコア順に掲載。data/cases.json から生成、手編集不可。
 
-このページ: 872 件中 233–320 件目。
+このページ: 875 件中 230–316 件目。
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · [Part 1](./gallery-seedance-2-5-part-1.ja.md) · [Part 2](./gallery-seedance-2-5-part-2.ja.md) · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md) · [Part 11](./gallery-seedance-2-5-part-11.ja.md)
+
+### Apocalypse Survivor and the Infected Dog
+
+> A moving multi-shot cinematic sequence in which a survivor meets an infected dog inside an abandoned mansion, followed by a hopeful turn.
+
+[<img src="https://media.goodcase.ai/media/poster/case-44b9dbf5729c.jpg" width="600" alt="Apocalypse Survivor and the Infected Dog">](https://goodcase.ai/cases/case-44b9dbf5729c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @AIwithkhan | **出典:** [元投稿](https://x.com/AIwithkhan/status/2095351192054595892) | **公開日:** 2026-09-03 | **ヒート:** 70
+
+**安定度:** 80/100
+
+**再テスト:** Grok Imagine · 2026-10-02 · ✅ 再現 (スコア 80.2) · [出力](https://media.goodcase.ai/retests/case-44b9dbf5729c/video-grok-imagine-20261002-phase1/generated.mp4)
+
+```
+Multi-shot sequence with hard cuts between shots. Keep the same characters and visual style throughout. No music or score — only natural diegetic sound.\n\nSHOT 1 \nA dirty, exhausted 18-year-old girl with dark auburn-brown hair in a messy low ponytail, warm brown eyes, faded olive-green military jacket, backpack and gloves, aims a bolt-action rifle inside an abandoned ornate mansion. Sweat, dirt, a cheek scrape and tears cover her face. Her hands tremble. She closes her eyes as a tear rolls down, then hears something and lowers the rifle, visibly heartbroken.\n\nSHOT 2\nOver her shoulder, an infected golden-coated Golden Retriever sits on the debris-covered parquet floor. Matted fur, cloudy white eyes, wounds and dark veins. He trembles while softly whimpering and growling.\n\nSHOT 3 \nShe slowly crouches, places the rifle on the floor, wipes her tears and gives the dog a small broken smile. She quietly speaks to him, pulls a worn yellow-green tennis ball from her jacket and gently rolls it toward him.\n\nSHOT 4\nExtreme low-angle close-up of the tennis ball rolling through dust across the cracked parquet floor. It stops directly in front of the dog's paws. Hold on the still ball.\n\nHARD CUT / TRANSFORMATION\n\nSHOT 5\nSame low camera angle and ball position, but now on a clean sunny residential basketball court. A healthy golden-coated Golden Retriever suddenly grabs the ball. His eyes are clear and warm brown, fur clean, playful and energetic. He shakes and plays with the ball.\n\nSHOT 6\nWide shot of the basketball court. The woman throws the ball and the happy dog sprints after it, catches it, runs back and drops it at her feet, ready to play.\n\nSHOT 7\nClose-up of the clean, unharmed woman laughing while affectionately ruffling the dog's neck and chest. The dog happily pants beside her.\n\nSHOT 8\nWide peaceful shot. The woman and dog sit together in a pristine dark-green vintage convertible beside the court. She shares food from a tin can with him. He gently takes it and licks her fingers.\n\nCONSISTENCY\nSame woman throughout: dark auburn-brown hair, loose low ponytail, warm brown eyes, olive-green military jacket, khaki cargo pants and brown boots.\nSame Golden Retriever: infected and injured in the mansion, healthy and playful after the transformation.\n\nMansion: abandoned ornate interior, tall arched windows, torn dark-red curtains, peeling damask wallpaper, shattered gilt mirror, broken furniture, debris, ceiling hole and strong sunlight beams.\n\nCourt: clean residential basketball court, white lines, iron fence, flowering shrubs, stone townhouses, warm late-afternoon sunlight and soft shadows. Dark-green vintage convertible with chrome trim.\n\nVisual style: ultra-realistic, photorealistic, natural human and animal movement, handheld camera, shallow depth of field, ARRI Alexa 35 look, warm cinematic grade, subtle grain.\n\nAudio: ONLY natural breathing, house ambience, dog sounds, foots
+```
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-44b9dbf5729c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Classic Mustang Golden Hour Drive
+
+> A cinematic commercial-style prompt of a woman driving a vintage Mustang through a city at sunset, featuring elegant lighting and tracking shots.
+
+[<img src="https://media.goodcase.ai/cases/5144aead9488.jpg" width="600" alt="Classic Mustang Golden Hour Drive">](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2085277106960007654) | **公開日:** 2026-08-06 | **ヒート:** 70
+
+**安定度:** 81/100
+
+**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ✅ 再現 (スコア 81.3) · [出力](https://media.goodcase.ai/retests/classic-mustang-golden-hour-drive/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>プロンプト全文（9 行、クリックで展開）</b></summary>
+
+```
+Cinematic 30-second video of a glamorous blonde woman driving a classic dark-green 1960s Ford Mustang coupe through a tree-lined city avenue at golden hour. She wears a patterned silk headscarf, large brown sunglasses, a brown blazer, and large statement rings (one yellow diamond, one emerald).
+
+Stylish slow-motion tracking shots of the car speeding past buildings and traffic. Close-up of her focused face, sunglasses catching the golden light. Close-up of her hands on the wooden steering wheel, rings glinting. Rear-view mirror reflection of her eyes. Her jeweled hand resting on the car door, wind catching a loose strand of hair from the headscarf.
+
+A red traffic light glowing as the Mustang idles, engine humming, heat shimmer off the hood. A motorcycle with a passenger weaves through traffic beside her. Wide low-angle shot of the Mustang's grille and headlights as it accelerates past camera. A bearded man in a black beanie stands on the sidewalk, watching the Mustang drive away into the sunlit street, his gaze lingering.
+
+New scenes: A brief shot of pedestrians and café awnings blurring past in the background bokeh. An aerial/drone-style shot pulling back to reveal the full tree-lined avenue as the Mustang weaves gently between light and shadow from the trees. A final slow-motion hero shot — the Mustang turning a corner into direct sunset flare, silhouette and lens flare dominating the frame, her profile briefly lit gold before the light overtakes the frame.
+
+Warm sunset lighting, lens flares, motion blur, elegant and mysterious atmosphere, high-end commercial style, anamorphic lens feel, shallow depth of field, watermark-free.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/classic-mustang-golden-hour-drive?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Infection Terror Aboard a Night Sleeper Train
+
+> One passenger woke up. Everyone paid the price. 👀 Made using Seedance 2.5 on @wavespeed_ai Prompt : Preserve the exact face, hairstyle, golden-cream dress, tat…
+
+[<img src="https://media.goodcase.ai/cases/86a341e46f5f.jpg" width="600" alt="Infection Terror Aboard a Night Sleeper Train">](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @AIwithSynthia | **出典:** [元投稿](https://x.com/AIwithSynthia/status/2100803982197502368) | **公開日:** 2026-09-18 | **ヒート:** 70
+
+**安定度:** 66/100
+
+**再テスト:** Grok Imagine · 2026-10-03 · ⚠️ 劣化 (スコア 66.1) · [出力](https://media.goodcase.ai/retests/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e/video-grok-imagine-20261003-phase1/generated.mp4)
+
+```
+Preserve the exact face, hairstyle, golden-cream dress, tattoos, necklace, and overall appearance. She lies feverish and restless in the upper bunk of a dark sleeper train, slowly waking as her fingers tremble and dark veins appear. Her eyes turn cloudy white, her expression becomes unnaturally blank, and a dark drop falls onto the passenger below. She suddenly leans over, drops onto the lower bunk, and attacks the sleeping passenger non-graphically. Dark veins spread across him as he convulses, his eyes turn white, and he releases an inhuman scream.
+
+The infected passenger rushes into the corridor, awakening others and triggering chaos throughout the carriage. Curtains fly open, luggage falls, passengers scramble to escape, and more people become infected. A conductor grabs a fire extinguisher and blasts the approaching infected with white foam, giving survivors time to reach the connecting door. They slam it shut and barricade it with luggage and a fold-down seat as infected hands pound against the glass. Cracks begin spreading while terrified passengers retreat.
+
+End with survivors huddled together beneath flashing red emergency lights, protecting two children as the sealed door violently shakes behind them. Cut to an exterior wide shot of the train speeding through the dark countryside, sleeper-car windows flickering with red emergency light and chaotic silhouettes inside. Ultra-realistic cinematic zombie horror, authentic sleeper-train interior, blue night lighting, red emergency lights, realistic characters, handheld camera during chaos, practical effects, atmospheric shadows, tense sound design, no background music, no excessive gore, no subtitles, no watermark, no anime or cartoon style.
+```
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-preserve-the-exact-face-hairstyle-golden-cream-dress-tattoos-necklace-and-8ff953bfc56e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Magic Pen Street Transport Vlog, 2D Over Live Action
 
@@ -281,53 +352,6 @@ SOUND DESIGN: Thunderous helicopter rotor blades, aggressive cinematic percussio
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-an-extremely-intense-photorealistic-high-budget-hollywood-action-seque-58578af4be40?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Young Woman and a White Dragon Cook in a Medieval Village
-
-> A dragon joining the cooking session? Things just got a lot more interesting 🐉🔥✨ Made with Seedance 2.5 Prompt below ⤵️ AI Video Prompt 👇 Create a 30-second …
-
-[<img src="https://media.goodcase.ai/cases/b699a6c105d8.jpg" width="600" alt="A Young Woman and a White Dragon Cook in a Medieval Village">](https://goodcase.ai/cases/seedance-2-5-a-dragon-joining-the-cooking-session-ad39ae8242ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ZoyaAi_ | **出典:** [元投稿](https://x.com/ZoyaAi_/status/2113998714842779948) | **公開日:** 2026-10-24 | **ヒート:** 69
-
-<details>
-<summary><b>プロンプト全文（29 行、クリックで展開）</b></summary>
-
-```
-A dragon joining the cooking session? Things just got a lot more interesting 🐉🔥✨
-
-Made with Seedance 2.5
-
-Prompt below ⤵️
-
-AI Video Prompt 👇
-
-Create a 30-second ultra-realistic cinematic fantasy video set in a rustic medieval village kitchen, featuring a young blonde woman with braided hair, wearing a cream blouse and a dark brown apron, alongside a magnificent white dragon with pale pink spikes, glowing amber eyes, and highly detailed scales.
-
-Scene 1 (0–5 seconds): A wide establishing shot of the woman preparing food at a rustic wooden table outside a medieval cottage. A giant white dragon slowly approaches her from behind, curiously observing the food. Warm golden sunlight streams through the village, creating a magical atmosphere.
-
-Scene 2 (5–10 seconds): Close-up of the dragon's glowing amber eye as it opens its mouth and breathes a powerful burst of fire toward the cooking area. The woman reacts with shock and quickly moves away from the flames. Sparks, smoke, and realistic fire effects fill the scene.
-
-Scene 3 (10–15 seconds): The woman uses a metal pan to control the cooking fire while the dragon watches with curiosity. Smoke rises dramatically as the dragon lowers its enormous head beside her, creating a funny yet cinematic moment.
-
-Scene 4 (15–20 seconds): Inside a cozy medieval kitchen illuminated by flickering candlelight, the woman carefully prepares a piece of roasted meat on a wooden table. The giant white dragon rests its head beside her, watching every movement with intense curiosity. Use intimate close-ups and warm amber lighting.
-
-Scene 5 (20–25 seconds): The woman holds a small flame near the dragon's snout. Capture an extreme close-up of its beautiful golden eye reflecting the firelight. She tastes the freshly cooked meat, smiles, and gestures approvingly toward the dragon.
-
-Scene 6 (25–30 seconds): The woman and the dragon share a playful, heartwarming moment beside the dinner table. The dragon gently lowers its enormous head toward her while she continues eating. End with a wide cinematic shot of the medieval kitchen, warm candlelight, rustic wooden furniture, and the dragon curling around the room.
-
-Visual Style: Photorealistic fantasy, Hollywood-level CGI, cinematic composition, realistic dragon anatomy, highly detailed skin and scales, natural facial expressions, physically accurate fire and smoke, volumetric lighting, shallow depth of field, smooth camera movements, dramatic close-ups, warm golden color grading, realistic textures, 4K quality.
-
-Camera: Smooth tracking shots, wide establishing shots, extreme close-ups, slow cinematic push-ins, and seamless transitions.
-
-Audio: Natural kitchen ambience, crackling fire, subtle dragon breathing and growls, sizzling meat, and cinematic fantasy background music.
-
-Format: 16:9 widescreen, 30 seconds, 24 FPS, consistent character design, consistent dragon appearance, no text, no subtitles, no logos, no watermarks.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-dragon-joining-the-cooking-session-ad39ae8242ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Baby and Dog Make a Kitchen Mess as Dad Slips on a Banana Peel
 
@@ -654,36 +678,155 @@ Keep the entire sequence fast, casual, spontaneous, and realistic, with natural 
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/zarairahh-seedance-ai-b7601661378a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A shop clerk presents headphones and a speaker in a game store
+### A girl helps a lost baby reindeer find Santa on Christmas Eve
 
-> This might be the most unexpected product placement in GTA 6. A digital camera sitting in a virtual shop, with an NPC doing the selling. I wanted to see how AI …
+> Created on seedance 2.5 Prompt: The Little Reindeer Who Lost His Way Video Duration: Exactly 45 Seconds Aspect Ratio: 16:9 Landscape Animation Style: High-quali…
 
-[<img src="https://media.goodcase.ai/cases/514b46557ffd.jpg" width="600" alt="A shop clerk presents headphones and a speaker in a game store">](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/3df4cc7fc7c2.jpg" width="600" alt="A girl helps a lost baby reindeer find Santa on Christmas Eve">](https://goodcase.ai/cases/seedance-2-5-the-little-reindeer-who-lost-his-way-94491501c54d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @Alifkhanzxx | **出典:** [元投稿](https://x.com/Alifkhanzxx/status/2124942301915177307) | **公開日:** 2026-11-23 | **ヒート:** 68
+**作者:** @ItsAnayaNoor | **出典:** [元投稿](https://x.com/ItsAnayaNoor/status/2136693904502325548) | **公開日:** 2026-12-26 | **ヒート:** 68
 
 <details>
-<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（132 行、クリックで展開）</b></summary>
 
 ```
-This might be the most unexpected product placement in GTA 6.
+The Little Reindeer Who Lost His Way
 
-A digital camera sitting in a virtual shop, with an NPC doing the selling.
+Video Duration: Exactly 45 Seconds
+Aspect Ratio: 16:9 Landscape
+Animation Style: High-quality cinematic 3D animated movie
+Theme: Christmas Magic, Friendship, Kindness and Adventure
+Language: English dialogue with natural character voices.
 
-I wanted to see how AI could turn a regular product into an in-game advertisement.
+Character Design and Consistency
 
-So I opened CapCut Web's Video Editor, clicked the plugin icon, and copied the setup prompt into ChatGPT. Once the plugin was ready, I described the scene and asked ChatGPT to generate the video with Seedance 2.5.
+Main Girl: A beautiful 8-year-old animated girl with big expressive brown eyes, long wavy brown hair, rosy cheeks, and a cheerful personality. She wears a bright blue winter coat with white fur edges, a white knitted scarf, matching gloves, and brown winter boots.
 
-Give GPT-6.2 Astra a try through the CapCut plugin. CapCut Pro is 90% off your first month this Black Friday!
+Baby Reindeer: An adorable small brown baby reindeer with big shiny eyes, a tiny red nose, small antlers, soft fluffy fur, and a little red Christmas bell around its neck.
 
-➪ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
+Santa Claus: A friendly elderly man with a long white beard, round glasses, a traditional red Christmas suit, and a warm smiling face.
 
-#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
+Keep all characters visually identical throughout the entire video. Maintain consistent facial features, clothing, body proportions, and colors.
+
+Scene 1: A Mysterious Sound in the Snow (0–7 Seconds)
+
+Open with a beautiful cinematic aerial view of a magical snowy forest during Christmas Eve. Tall pine trees are covered with white snow, colorful lights decorate nearby wooden cottages, and snowflakes gently fall under the moonlight.
+
+A little girl wearing a blue winter coat walks through a snowy forest path, carrying a small glowing lantern.
+
+Suddenly, she hears a tiny sound coming from behind a snow-covered tree.
+
+Girl (curiously): "Hello? Is somebody there?"
+
+She slowly turns toward the tree and notices two little eyes glowing in the darkness.
+
+Scene 2: Meeting the Baby Reindeer (7–14 Seconds)
+
+The camera moves closer to reveal an adorable baby reindeer sitting alone in the snow. It looks cold, frightened, and confused.
+
+The girl gently kneels beside it and smiles.
+
+Girl (softly): "Oh! You're all alone. Where is your family?"
+
+Baby Reindeer (sadly): "I lost my way. I can't find Santa!"
+
+The girl looks surprised and gently touches its head.
+
+Girl: "Don't worry. I'll help you find him!"
+
+Scene 3: A Magical Journey Begins (14–22 Seconds)
+
+The girl and baby reindeer begin walking together through the beautiful snowy forest.
+
+They cross a tiny wooden bridge over a frozen river. Glowing Christmas lanterns hang from the trees. Small birds sit on snowy branches, and magical glowing butterflies fly around them.
+
+The baby reindeer suddenly notices a trail of sparkling golden footprints in the snow.
+
+Baby Reindeer (excitedly): "Look! These are Santa's magic footprints!"
+
+Girl (happily): "Then let's follow them!"
+
+Show a smooth tracking shot as they follow the glowing trail.
+
+Scene 4: The Christmas Miracle (22–30 Seconds)
+
+They arrive at a magical clearing where a giant Christmas tree stands surrounded by beautiful snow-covered pine trees.
+
+Suddenly, the golden star on top of the tree begins glowing brightly.
+
+A magical golden beam rises into the sky, creating a beautiful sparkling Christmas signal.
+
+The baby reindeer jumps with excitement.
+
+Baby Reindeer: "That's Santa's Christmas signal!"
+
+Girl (excitedly): "He will find us now!"
+
+The camera slowly moves upward as magical golden particles spread across the night sky.
+
+Scene 5: Santa Arrives (30–38 Seconds)
+
+A beautiful red sleigh appears in the sky, pulled by several flying reindeer.
+
+Santa Claus gently lands beside the Christmas tree.
+
+He sees the baby reindeer and opens his arms happily.
+
+Santa Claus (joyfully): "There you are, my little friend! I've been looking everywhere for you!"
+
+Baby Reindeer (happily): "Santa! I found my way back!"
+
+Santa gently hugs the baby reindeer and turns toward the little girl.
+
+Santa Claus: "Thank you for helping my little friend. You have a very kind heart!"
+
+Scene 6: The Best Christmas Gift (38–45 Seconds)
+
+Santa gives the little girl a beautiful glowing golden Christmas gift box.
+
+The baby reindeer happily stands beside her and rings its little red bell.
+
+The girl smiles and looks at Santa.
+
+Girl (happily): "This is the best Christmas ever!"
+
+Santa laughs warmly.
+
+Show a breathtaking final wide shot of Santa's sleigh flying into the starry sky while the little girl waves goodbye. Beautiful fireworks illuminate the snowy forest and magical Christmas lights glow everywhere.
+
+End with a heartwarming cinematic Christmas atmosphere.
+
+Voice and Dialogue Instructions
+
+- All spoken dialogue must be in natural English.
+- Use a sweet, expressive young female voice for the little girl.
+- Use a cute, gentle, slightly playful voice for the baby reindeer.
+- Use a warm, deep, friendly elderly male voice for Santa Claus.
+- Accurate lip synchronization with every spoken sentence.
+- Characters should move their mouths naturally while speaking.
+- Use clear pronunciation and emotionally expressive delivery.
+- Do not overlap different characters' dialogue.
+- Include natural pauses between conversations.
+- Background music must remain soft during dialogue so every word is clearly audible.
+
+Visual Quality and Animation
+
+Premium cinematic 3D animated movie quality, adorable character designs, expressive eyes, detailed fluffy fur, realistic snow particles, beautiful winter lighting, magical glowing effects, smooth character movements, natural facial expressions, cinematic camera angles, and seamless scene transitions.
+
+Audio
+
+Magical Christmas orchestral background music, soft sleigh bells, gentle snowfall ambience, forest sounds, character voices, and emotional sound effects.
+
+Negative Instructions
+
+No character redesign, no changing outfits, no distorted faces, no unnatural mouth movements, no incorrect lip sync, no extra limbs, no blurry backgrounds, no subtitles, no captions, no watermark, and no logos.
+
+Final Output: Exactly 45 seconds, 16:9 landscape, high-quality 3D animated Christmas short film with English dialogue and accurate lip synchronization.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-the-little-reindeer-who-lost-his-way-94491501c54d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Manhattan taxi chase as gravity flips the city
 
@@ -840,6 +983,53 @@ Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set i
 ```
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-ultra-detailed-3d-animated-fantasy-adventure-set-bca3505d38d6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A Young Woman and a White Dragon Cook in a Medieval Village
+
+> A dragon joining the cooking session? Things just got a lot more interesting 🐉🔥✨ Made with Seedance 2.5 Prompt below ⤵️ AI Video Prompt 👇 Create a 30-second …
+
+[<img src="https://media.goodcase.ai/cases/b699a6c105d8.jpg" width="600" alt="A Young Woman and a White Dragon Cook in a Medieval Village">](https://goodcase.ai/cases/seedance-2-5-a-dragon-joining-the-cooking-session-ad39ae8242ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ZoyaAi_ | **出典:** [元投稿](https://x.com/ZoyaAi_/status/2113998714842779948) | **公開日:** 2026-10-24 | **ヒート:** 68
+
+<details>
+<summary><b>プロンプト全文（29 行、クリックで展開）</b></summary>
+
+```
+A dragon joining the cooking session? Things just got a lot more interesting 🐉🔥✨
+
+Made with Seedance 2.5
+
+Prompt below ⤵️
+
+AI Video Prompt 👇
+
+Create a 30-second ultra-realistic cinematic fantasy video set in a rustic medieval village kitchen, featuring a young blonde woman with braided hair, wearing a cream blouse and a dark brown apron, alongside a magnificent white dragon with pale pink spikes, glowing amber eyes, and highly detailed scales.
+
+Scene 1 (0–5 seconds): A wide establishing shot of the woman preparing food at a rustic wooden table outside a medieval cottage. A giant white dragon slowly approaches her from behind, curiously observing the food. Warm golden sunlight streams through the village, creating a magical atmosphere.
+
+Scene 2 (5–10 seconds): Close-up of the dragon's glowing amber eye as it opens its mouth and breathes a powerful burst of fire toward the cooking area. The woman reacts with shock and quickly moves away from the flames. Sparks, smoke, and realistic fire effects fill the scene.
+
+Scene 3 (10–15 seconds): The woman uses a metal pan to control the cooking fire while the dragon watches with curiosity. Smoke rises dramatically as the dragon lowers its enormous head beside her, creating a funny yet cinematic moment.
+
+Scene 4 (15–20 seconds): Inside a cozy medieval kitchen illuminated by flickering candlelight, the woman carefully prepares a piece of roasted meat on a wooden table. The giant white dragon rests its head beside her, watching every movement with intense curiosity. Use intimate close-ups and warm amber lighting.
+
+Scene 5 (20–25 seconds): The woman holds a small flame near the dragon's snout. Capture an extreme close-up of its beautiful golden eye reflecting the firelight. She tastes the freshly cooked meat, smiles, and gestures approvingly toward the dragon.
+
+Scene 6 (25–30 seconds): The woman and the dragon share a playful, heartwarming moment beside the dinner table. The dragon gently lowers its enormous head toward her while she continues eating. End with a wide cinematic shot of the medieval kitchen, warm candlelight, rustic wooden furniture, and the dragon curling around the room.
+
+Visual Style: Photorealistic fantasy, Hollywood-level CGI, cinematic composition, realistic dragon anatomy, highly detailed skin and scales, natural facial expressions, physically accurate fire and smoke, volumetric lighting, shallow depth of field, smooth camera movements, dramatic close-ups, warm golden color grading, realistic textures, 4K quality.
+
+Camera: Smooth tracking shots, wide establishing shots, extreme close-ups, slow cinematic push-ins, and seamless transitions.
+
+Audio: Natural kitchen ambience, crackling fire, subtle dragon breathing and growls, sizzling meat, and cinematic fantasy background music.
+
+Format: 16:9 widescreen, 30 seconds, 24 FPS, consistent character design, consistent dragon appearance, no text, no subtitles, no logos, no watermarks.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-dragon-joining-the-cooking-session-ad39ae8242ae?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Schoolgirl Destroys a Tank Assault with Supernatural Power
 
@@ -1276,6 +1466,37 @@ Photorealistic cinematic commercial, consistent character and outfit in every sh
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-winter-jacket-commercial-closely-following-the-or-580ff177e350?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### A shop clerk presents headphones and a speaker in a game store
+
+> This might be the most unexpected product placement in GTA 6. A digital camera sitting in a virtual shop, with an NPC doing the selling. I wanted to see how AI …
+
+[<img src="https://media.goodcase.ai/cases/514b46557ffd.jpg" width="600" alt="A shop clerk presents headphones and a speaker in a game store">](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Alifkhanzxx | **出典:** [元投稿](https://x.com/Alifkhanzxx/status/2124942301915177307) | **公開日:** 2026-11-23 | **ヒート:** 67
+
+<details>
+<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
+
+```
+This might be the most unexpected product placement in GTA 6.
+
+A digital camera sitting in a virtual shop, with an NPC doing the selling.
+
+I wanted to see how AI could turn a regular product into an in-game advertisement.
+
+So I opened CapCut Web's Video Editor, clicked the plugin icon, and copied the setup prompt into ChatGPT. Once the plugin was ready, I described the scene and asked ChatGPT to generate the video with Seedance 2.5.
+
+Give GPT-6.2 Astra a try through the CapCut plugin. CapCut Pro is 90% off your first month this Black Friday!
+
+➪ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_campaign=gta620261124web
+
+#CapCutDidThat #ChatGPT #GTA6 #CapCutChatGPTPlugin
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A rider reaches to touch a black panther on a coastal highway
 
 > A moment of unexpected connection between two wild souls. ⚡ Made with Seedance 2.5 Prompt: Create a hyper-realistic cinematic 4K video in 16:9 aspect ratio, 24 …
@@ -1660,123 +1881,6 @@ Use as the exact facial reference. Preserve her identity and natural facial feat
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/codewithhajra-seedance-2-5-ai-61ad98e9fa8f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A camper on a foggy stone pillar leaps and opens a parachute
-
-> Epic Mountain Adventure From Camping to Parachute Escape. Made with seedance 2.5 Prompt: STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIO…
-
-[<img src="https://media.goodcase.ai/cases/b2e1b50231f2.jpg" width="600" alt="A camper on a foggy stone pillar leaps and opens a parachute">](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @noorlewisx | **出典:** [元投稿](https://x.com/noorlewisx/status/2122179957447438525) | **公開日:** 2026-11-16 | **ヒート:** 66
-
-<details>
-<summary><b>プロンプト全文（99 行、クリックで展開）</b></summary>
-
-```
-STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIONS, BACKGROUND MUSIC, AND TIMING FROM [video]! ONLY REPLACE THE MOUNTAIN ENVIRONMENT, CHARACTERS, COSTUMES, CAMPING EQUIPMENT, AND PROPS!
-
-OVERALL SETTINGS
-
-15 seconds, 16:9 horizontal format, cinematic photorealistic cinematography. The camera rapidly pushes forward from a tourist observation platform toward a campsite on the opposite mountain summit, follows the man as he picks up his backpack, runs, and jumps off the cliff, then returns to a distant observation-platform viewpoint to capture the parachute opening. The shot sequence, camera movement speed, and character actions must strictly follow [video]. Do not introduce separate close-ups or unrelated shots. 35mm film texture, low saturation, low brightness, reduced sharpness, and fine film grain. Overall color grading strictly references the mountain [image]: overcast weather, heavy gray-white cloud cover, cool gray-blue tones, muted dark blue-green mountain vegetation, and gray-brown rock faces. Dense mist permeates the mountain landscape. Nearby rocks remain clearly visible, while distant mountains gradually disappear into thick fog. The campfire and campsite lighting retain small accents of warm orange. No direct sunlight and no sunset lighting. Maintain physically realistic movement, consistent human proportions, and continuous spatial relationships. No mesh intersections, teleportation, or object deformation.
-
-SCENE SETTINGS
-
-1. Mountain Landscape and Canyon | Reference Mountain [image]
-
-The overall mountain formations, rock shapes, vegetation, waterfall, canyon, and color palette must strictly follow the mountain [image], completely replacing the mountain environment in the original video. At the center stands an enormous isolated stone pillar mountain rising almost vertically from a deep canyon. Near the waterfall side of its summit, a natural rock platform extends outward, serving as the campsite. The platform is relatively flat, preserving natural rock fissures and sparse vegetation. Its outer edge connects directly to a sheer vertical cliff, without any guardrails. A waterfall plunges vertically from the summit and continues downward along the rock face, disappearing into the fog deep inside the canyon. Surrounding the central mountain are numerous stone pillars of varying heights, while distant mountains fade into successive layers of dense mist. The sky is heavily overcast. Large volumes of gray-white fog drift between the mountains and throughout the canyon. The fog immediately in front of the campsite is thinner, allowing the rock platform, waterfall, and seemingly bottomless canyon to remain visible.
-
-2. Foreground Tourist Observation Platform
-
-The observation platform is located along the edge of a mountain opposite the central stone pillar, separated from the campsite by a wide canyon. The platform has a stone-paved surface and gray stone railings along the cliff edge. Replace the four original tourists with two young Asian women and two young Asian men. All four stand near the railing, with some holding smartphones to photograph the distant mountain. Their positions, actions, and composition must follow the original video.
-
-3. Summit Campsite | Spatial Layout
-
-The campsite occupies the natural rock platform at the summit. The spatial layout must remain consistent: Left side of the frame: a large campfire, a golden roasted suckling pig, and two vertically stacked black outdoor loudspeakers behind the fire. Center of the frame: a white plastic round table holding beverages, bottles, cups, and food. Behind the table is a pink-and-white circular inflatable pool, with a blue-haired woman sitting in the water. Right side of the frame: a vintage white camper van based on [image], parked on the inner portion of the platform. A black mountaineering backpack lies between the camper van and the white table. A white adventure cat approaches from near the camper van. Beyond the outer edge of the platform lies the sheer cliff beside the waterfall. The man's movement path must remain continuous and unobstructed, beginning at the table, continuing toward the backpack, and ending with a run toward the cliff.
-
-4. Campfire, Roasted Suckling Pig, and Speakers
-
-The campfire consists of several thick wooden logs stacked in an interlocking arrangement, surrounded at the base by gray stones. Some logs are partially charred. Bright orange-yellow flames burn vigorously, while a column of dark gray smoke rises and leans slightly in the mountain wind. In front of the fire, a horizontal metal roasting spit is supported at both ends by metal stands. A whole suckling pig is mounted on the spit, with its head, ears, and all four legs intact. Its skin is golden, glossy, and lightly coated with rendered fat, with localized dark-brown roasted patches. Behind the campfire stand two black square outdoor speakers stacked vertically. They feature black protective grilles, visible speaker drivers, and metal supporting structure, facing toward the campsite.
-
-5. White Table and Inflatable Pool
-
-At the center stands an ordinary white plastic round table, supported by four legs resting securely on the rocky ground. The tabletop holds several dark-brown glass bottles, transparent beverage bottles, white paper cups, metal cups, plates, and small portions of grilled meat. All items are arranged naturally. The man must be able to pick up and place the beverage bottle accurately. Behind the table is a small circular inflatable pool made from pale pink, creamy white, and pale yellow inflatable rings. The pool contains clear, light-blue water. The woman sits inside the pool with her lower body submerged. Her shoulders and both arms remain above the water. Her back rests lightly against the pool wall, and her arms rest naturally along the inflatable rim. She occasionally turns her head toward the man, creating gentle ripples on the water surface.
-
-6. Vintage Camper Van | Reference [image]
-
-The camper van's overall shape, proportions, aged white body, red horizontal stripe, roof-mounted equipment, awning, string lights, and Dreamina icon must strictly match Image 1. The camper van is parked on the right side of the campsite, with its side facing toward the camping area. All four wheels maintain contact with the rocky ground. The vehicle should be slightly reduced in scale, leaving sufficient open space for movement and running.
-
-CHARACTER SETTINGS
-
-1. Parachuting Man | [image]
-
-His face, short orange hair, and earrings must match [image]. His clothing must strictly follow the dark gray-green technical outdoor outfit shown in [image], including headwear, sunglasses, hooded jacket, tactical straps, technical trousers, gloves, and mountaineering boots. Action sequence: drinking a beverage, putting it down, approaching the backpack, putting it on, crouching to pet the cat, running, and jumping off the cliff.
-
-2. Woman in the Pool | Reference [image]
-
-Her face and low blue-gray ponytail must match [image]. She wears a light off-white athletic tank top and light-colored athletic shorts. She sits comfortably in the inflatable pool, relaxing in the water and occasionally looking toward the man.
-
-3. White Adventure Cat | Reference [image]
-
-The cat's appearance, long white fur, protective goggles, black-and-white outdoor outfit, backpack, and Dreamina icon must strictly match Image 2. The cat walks from near the camper van toward the backpack, stops, and looks up at the man. When the man crouches, the cat briefly allows him to pet its head. Maintain realistic quadrupedal locomotion throughout.
-
-4. Black Mountaineering Backpack | Reference [image]
-
-The backpack's shape, black material, storage compartments, side pockets, straps, and carrying system must strictly match [image]. Initially, the backpack rests on the rocky ground between the white table and the camper van. The man picks it up and wears it on his back. The backpack sways naturally with his body movements. It contains the parachute system.
-
-5. Foreground Tourists | Two Women and Two Men
-
-Four young Asian tourists, approximately 20-30 years old, wearing contemporary casual outdoor clothing. Woman A: First from the right. Medium-length black hair, cropped off-white windbreaker, light khaki cargo pants, and a crossbody bag. She holds up a smartphone to take photos. Woman B: Second from the right. Long dark-brown hair, pale gray-blue jacket, white inner shirt, dark-gray trousers, and a beige bucket hat. Man A: First from the left. Short black hair, dark brick-red outdoor jacket, dark-gray cargo trousers. He holds a smartphone to take photos. Man B: Second from the left. Short dark hair, loose charcoal-gray outdoor shell jacket, black casual trousers, and a small backpack. All four tourists must strictly maintain the positions and actions shown in [video].
-
-6. Parachute | Reference [image]
-
-The white curved ram-air parachute canopy, suspension lines, black harness system, colorful Dreamina icon, and the exact text “Dreamina AI” must strictly match Image 5. When deployed, the canopy must be fully inflated. The man hangs securely beneath the parachute. The logo must remain accurate and clearly recognizable.
-
-SHOT BREAKDOWN / TIMELINE
-
-0-3 seconds | Distant View from Observation Platform - Rapid Push-In
-
-The camera is positioned behind the four Asian tourists on the observation platform. The tourists occupy the foreground, with some raising smartphones to photograph the distant mountains. The camera looks between their shoulders and backs toward the enormous isolated stone pillar mountain across the canyon. A waterfall plunges vertically from the summit. On the summit platform, a faint column of campfire smoke and a white camper van are barely visible. Following [video], the camera rapidly pushes forward continuously toward the opposite mountain. The tourists leave the frame as the distant campsite becomes progressively larger.
-
-3-6.5 seconds | Close View of Campsite - Campfire and Drinking
-
-The camera advances toward the summit rock platform. On the left, the campfire burns vigorously, with flames curling upward and a column of gray-black smoke rising into the air. A golden roasted suckling pig is mounted in front of the fire, with two vertically stacked black speakers behind it. The man stands between the campfire and the white table. He raises a beverage bottle with his right hand, tilts his head backward, and drinks. Behind the table, the blue-haired woman relaxes in the inflatable pool. The camper van remains visible on the right. Maintain the telephoto observational perspective of the original video. Do not introduce additional close-ups.
-
-6.5-11.5 seconds | Putting Down the Drink - Activity Beside the Table
-
-The man finishes drinking and lowers his arm. He approaches the round table and places the beverage bottle back onto its surface. He leans slightly forward and adjusts items on the tabletop with his right hand. His clothing and tactical straps move naturally. The campfire continues burning. The woman rests against the pool wall and occasionally looks toward the man. Small ripples appear on the water surface. At 7-8 seconds, the woman raises the cup in her hand, brings it to her mouth, takes a drink, and lowers the cup again. The camera slowly adjusts its framing toward the right, revealing the spatial relationship between the table, inflatable pool, and camper van.
-
-11.5-15.5 seconds | Approaching the Camper Van - Discovering the Backpack and Cat
-
-The man leaves the table and walks toward the camper van on the right. A black mountaineering backpack rests on the rocky ground beside the van. The white adventure cat walks out from the side of the camper van, stops near the backpack, and looks up at the man. The man reaches the backpack, bends forward, and grasps its top carrying handle. Maintain the side-on observational camera angle of the original video. The table remains on the left, the camper van on the right, and the cat and backpack between them.
-
-15.5-19.5 seconds | Putting On the Backpack - Crouching to Pet the Cat
-
-The man lifts the black mountaineering backpack and swings it behind his body. He threads both arms through the shoulder straps and secures the backpack firmly on his back. Noticing the cat near his feet, he bends his knees, crouches down, and gently strokes the cat's head with his right hand. The cat raises its head, moves closer, and gently sways its tail. The man withdraws his hand, stands up, adjusts the shoulder straps, and turns toward the cliff edge. The action timing must follow [video].
-
-19.5-23.5 seconds | Accelerating into a Run - Leaping Off the Cliff
-
-The man suddenly accelerates, running with the backpack toward the cliff on the right side of the camper van. The camera rapidly tracks right while gradually pulling backward, revealing the entire rock platform. The man crosses the open ground beside the camper van and runs toward the cliff near the waterfall. His arms swing naturally, while the backpack bounces with the rhythm of his footsteps. Upon reaching the platform edge, he forcefully pushes off the ground with his final step. His body launches forward, and both feet leave the rocky surface completely. The camera continues pulling back as the man rapidly falls toward the deep canyon. In the distance, the campfire, camper van, smoke column, stone pillar mountain, and waterfall remain visible.
-
-23.5-27 seconds | Falling Through the Canyon - Returning to the Observation Platform
-
-Following [video], the camera rapidly pulls back. The man falls quickly beside the enormous stone pillar mountain, becoming progressively smaller in the frame. Below him lies a deep canyon filled with gray-white mist. Surrounding stone pillars fade into successive layers of fog. The camera returns to the tourist observation platform. The four tourists re-enter the foreground, continuing to watch and photograph the distant mountain. Far away, the man continues falling near the waterfall.
-
-27-30 seconds | Parachute Deployment - Final Wide Shot
-
-The camera remains at the distant observation-platform viewpoint. The four tourists, two women and two men, occupy the foreground. In the distance, while the man is falling, the parachute rapidly deploys from his backpack. The suspension lines extend and become taut. The white ram-air canopy inflates and opens completely. The canopy clearly displays the colorful Dreamina icon and the exact black lettering “Dreamina AI” shown in Image 5. The man's descent slows. He hangs securely beneath the suspension lines and glides smoothly into the canyon. The white parachute remains clearly visible against the cool gray-blue canyon and waterfall. The film ends with the same distant wide-shot composition as the original reference video.
-
-MUSIC AND SOUND EFFECTS
-
-The music and timing must strictly follow [video]. Preserve the sounds of mountain wind, the waterfall, crackling campfire flames, popping wood, beverage bottles clinking, backpack fabric rubbing, footsteps, and parachute deployment. The wind sound intensifies as the man jumps off the cliff. When the parachute opens, add the realistic sound of fabric rapidly inflating and becoming taut. No character dialogue.
-
-KEY EXECUTION REQUIREMENTS
-
-Strictly replicate the overall actions, shot sequence, composition, camera movement speed, and music from [video]. Do not introduce additional independent shots. The mountain formations, waterfall, canyon, fog, and color grading must strictly follow the mountain [image]. All other reference-based elements, including characters, clothing, cat, camper van, backpack, and parachute, must accurately match their corresponding reference images. The campsite layout must remain fixed throughout: Left: campfire and roasted suckling pig. Center: white table and inflatable pool. Right: vintage camper van. Between the table and camper van: black mountaineering backpack and white adventure cat. The man's movement path must remain continuous. All props and environmental elements must maintain consistent positions. Emphasize the dramatic scale contrast between the enormous stone pillar mountain, the bottomless canyon, the dense atmospheric fog, and the tiny campsite. Maintain an overcast, cool gray-blue color palette, with the campfire providing only a small amount of warm color contrast. ALL CHARACTER ACTIONS, CAMERA MOVEMENTS, SHOT COMPOSITIONS, MOVEMENT SPEEDS, AND MUSICAL TIMING MUST STRICTLY FOLLOW [video].
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seven-member girl group sync-dances on a hot-pink neon stage
 
@@ -2165,37 +2269,6 @@ Natural location sound only:
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-format-30-seconds-16-9-ultra-photorealistic-live-action-continuous-handh-9260ed6474c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Midnight at a Christmas masquerade reveals inhuman eyes
-
-> Behind every mask lies a secret… An elegant Christmas masquerade takes a dark and unexpected turn when midnight reveals that not everyone in the ballroom is hum…
-
-[<img src="https://media.goodcase.ai/cases/13d5506dd869.jpg" width="600" alt="Midnight at a Christmas masquerade reveals inhuman eyes">](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @miiarosee7 | **出典:** [元投稿](https://x.com/miiarosee7/status/2133506354749063636) | **公開日:** 2026-12-17 | **ヒート:** 65
-
-<details>
-<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
-
-```
-Behind every mask lies a secret…
-
-An elegant Christmas masquerade takes a dark and unexpected turn when midnight reveals that not everyone in the ballroom is human. But the biggest secret is yet to be uncovered.
-
-Some mysteries are better left behind the mask.
-
-Made with @MigooAI
-Prompt⤵️
-Tell me in the replies which idea I should turn into a full video next 👇
-0 credit cost, so I could keep testing ideas.
-Create with Unlimited Seedance 2.5 on Migoo for up to 28 days.
-https://t.co/E1xdTL9qTG
-#migooXmas #Migoo #MadewithMigoo #migooai
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 黑暗中世纪骑士动画提示词
 
 > 一个结构化提示词，用于创作黑暗中世纪奇幻动画，描绘骑士拯救小女孩的场景，包含分镜拆解、视觉质量及音频指导。
@@ -2241,6 +2314,123 @@ Low quality, blurry visuals, distorted faces, extra fingers, extra limbs, incons
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-1f52d26f0cc2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A camper on a foggy stone pillar leaps and opens a parachute
+
+> Epic Mountain Adventure From Camping to Parachute Escape. Made with seedance 2.5 Prompt: STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIO…
+
+[<img src="https://media.goodcase.ai/cases/b2e1b50231f2.jpg" width="600" alt="A camper on a foggy stone pillar leaps and opens a parachute">](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @noorlewisx | **出典:** [元投稿](https://x.com/noorlewisx/status/2122179957447438525) | **公開日:** 2026-11-16 | **ヒート:** 65
+
+<details>
+<summary><b>プロンプト全文（99 行、クリックで展開）</b></summary>
+
+```
+STRICTLY REPLICATE THE SHOT SEQUENCE, CAMERA MOVEMENTS, CHARACTER ACTIONS, BACKGROUND MUSIC, AND TIMING FROM [video]! ONLY REPLACE THE MOUNTAIN ENVIRONMENT, CHARACTERS, COSTUMES, CAMPING EQUIPMENT, AND PROPS!
+
+OVERALL SETTINGS
+
+15 seconds, 16:9 horizontal format, cinematic photorealistic cinematography. The camera rapidly pushes forward from a tourist observation platform toward a campsite on the opposite mountain summit, follows the man as he picks up his backpack, runs, and jumps off the cliff, then returns to a distant observation-platform viewpoint to capture the parachute opening. The shot sequence, camera movement speed, and character actions must strictly follow [video]. Do not introduce separate close-ups or unrelated shots. 35mm film texture, low saturation, low brightness, reduced sharpness, and fine film grain. Overall color grading strictly references the mountain [image]: overcast weather, heavy gray-white cloud cover, cool gray-blue tones, muted dark blue-green mountain vegetation, and gray-brown rock faces. Dense mist permeates the mountain landscape. Nearby rocks remain clearly visible, while distant mountains gradually disappear into thick fog. The campfire and campsite lighting retain small accents of warm orange. No direct sunlight and no sunset lighting. Maintain physically realistic movement, consistent human proportions, and continuous spatial relationships. No mesh intersections, teleportation, or object deformation.
+
+SCENE SETTINGS
+
+1. Mountain Landscape and Canyon | Reference Mountain [image]
+
+The overall mountain formations, rock shapes, vegetation, waterfall, canyon, and color palette must strictly follow the mountain [image], completely replacing the mountain environment in the original video. At the center stands an enormous isolated stone pillar mountain rising almost vertically from a deep canyon. Near the waterfall side of its summit, a natural rock platform extends outward, serving as the campsite. The platform is relatively flat, preserving natural rock fissures and sparse vegetation. Its outer edge connects directly to a sheer vertical cliff, without any guardrails. A waterfall plunges vertically from the summit and continues downward along the rock face, disappearing into the fog deep inside the canyon. Surrounding the central mountain are numerous stone pillars of varying heights, while distant mountains fade into successive layers of dense mist. The sky is heavily overcast. Large volumes of gray-white fog drift between the mountains and throughout the canyon. The fog immediately in front of the campsite is thinner, allowing the rock platform, waterfall, and seemingly bottomless canyon to remain visible.
+
+2. Foreground Tourist Observation Platform
+
+The observation platform is located along the edge of a mountain opposite the central stone pillar, separated from the campsite by a wide canyon. The platform has a stone-paved surface and gray stone railings along the cliff edge. Replace the four original tourists with two young Asian women and two young Asian men. All four stand near the railing, with some holding smartphones to photograph the distant mountain. Their positions, actions, and composition must follow the original video.
+
+3. Summit Campsite | Spatial Layout
+
+The campsite occupies the natural rock platform at the summit. The spatial layout must remain consistent: Left side of the frame: a large campfire, a golden roasted suckling pig, and two vertically stacked black outdoor loudspeakers behind the fire. Center of the frame: a white plastic round table holding beverages, bottles, cups, and food. Behind the table is a pink-and-white circular inflatable pool, with a blue-haired woman sitting in the water. Right side of the frame: a vintage white camper van based on [image], parked on the inner portion of the platform. A black mountaineering backpack lies between the camper van and the white table. A white adventure cat approaches from near the camper van. Beyond the outer edge of the platform lies the sheer cliff beside the waterfall. The man's movement path must remain continuous and unobstructed, beginning at the table, continuing toward the backpack, and ending with a run toward the cliff.
+
+4. Campfire, Roasted Suckling Pig, and Speakers
+
+The campfire consists of several thick wooden logs stacked in an interlocking arrangement, surrounded at the base by gray stones. Some logs are partially charred. Bright orange-yellow flames burn vigorously, while a column of dark gray smoke rises and leans slightly in the mountain wind. In front of the fire, a horizontal metal roasting spit is supported at both ends by metal stands. A whole suckling pig is mounted on the spit, with its head, ears, and all four legs intact. Its skin is golden, glossy, and lightly coated with rendered fat, with localized dark-brown roasted patches. Behind the campfire stand two black square outdoor speakers stacked vertically. They feature black protective grilles, visible speaker drivers, and metal supporting structure, facing toward the campsite.
+
+5. White Table and Inflatable Pool
+
+At the center stands an ordinary white plastic round table, supported by four legs resting securely on the rocky ground. The tabletop holds several dark-brown glass bottles, transparent beverage bottles, white paper cups, metal cups, plates, and small portions of grilled meat. All items are arranged naturally. The man must be able to pick up and place the beverage bottle accurately. Behind the table is a small circular inflatable pool made from pale pink, creamy white, and pale yellow inflatable rings. The pool contains clear, light-blue water. The woman sits inside the pool with her lower body submerged. Her shoulders and both arms remain above the water. Her back rests lightly against the pool wall, and her arms rest naturally along the inflatable rim. She occasionally turns her head toward the man, creating gentle ripples on the water surface.
+
+6. Vintage Camper Van | Reference [image]
+
+The camper van's overall shape, proportions, aged white body, red horizontal stripe, roof-mounted equipment, awning, string lights, and Dreamina icon must strictly match Image 1. The camper van is parked on the right side of the campsite, with its side facing toward the camping area. All four wheels maintain contact with the rocky ground. The vehicle should be slightly reduced in scale, leaving sufficient open space for movement and running.
+
+CHARACTER SETTINGS
+
+1. Parachuting Man | [image]
+
+His face, short orange hair, and earrings must match [image]. His clothing must strictly follow the dark gray-green technical outdoor outfit shown in [image], including headwear, sunglasses, hooded jacket, tactical straps, technical trousers, gloves, and mountaineering boots. Action sequence: drinking a beverage, putting it down, approaching the backpack, putting it on, crouching to pet the cat, running, and jumping off the cliff.
+
+2. Woman in the Pool | Reference [image]
+
+Her face and low blue-gray ponytail must match [image]. She wears a light off-white athletic tank top and light-colored athletic shorts. She sits comfortably in the inflatable pool, relaxing in the water and occasionally looking toward the man.
+
+3. White Adventure Cat | Reference [image]
+
+The cat's appearance, long white fur, protective goggles, black-and-white outdoor outfit, backpack, and Dreamina icon must strictly match Image 2. The cat walks from near the camper van toward the backpack, stops, and looks up at the man. When the man crouches, the cat briefly allows him to pet its head. Maintain realistic quadrupedal locomotion throughout.
+
+4. Black Mountaineering Backpack | Reference [image]
+
+The backpack's shape, black material, storage compartments, side pockets, straps, and carrying system must strictly match [image]. Initially, the backpack rests on the rocky ground between the white table and the camper van. The man picks it up and wears it on his back. The backpack sways naturally with his body movements. It contains the parachute system.
+
+5. Foreground Tourists | Two Women and Two Men
+
+Four young Asian tourists, approximately 20-30 years old, wearing contemporary casual outdoor clothing. Woman A: First from the right. Medium-length black hair, cropped off-white windbreaker, light khaki cargo pants, and a crossbody bag. She holds up a smartphone to take photos. Woman B: Second from the right. Long dark-brown hair, pale gray-blue jacket, white inner shirt, dark-gray trousers, and a beige bucket hat. Man A: First from the left. Short black hair, dark brick-red outdoor jacket, dark-gray cargo trousers. He holds a smartphone to take photos. Man B: Second from the left. Short dark hair, loose charcoal-gray outdoor shell jacket, black casual trousers, and a small backpack. All four tourists must strictly maintain the positions and actions shown in [video].
+
+6. Parachute | Reference [image]
+
+The white curved ram-air parachute canopy, suspension lines, black harness system, colorful Dreamina icon, and the exact text “Dreamina AI” must strictly match Image 5. When deployed, the canopy must be fully inflated. The man hangs securely beneath the parachute. The logo must remain accurate and clearly recognizable.
+
+SHOT BREAKDOWN / TIMELINE
+
+0-3 seconds | Distant View from Observation Platform - Rapid Push-In
+
+The camera is positioned behind the four Asian tourists on the observation platform. The tourists occupy the foreground, with some raising smartphones to photograph the distant mountains. The camera looks between their shoulders and backs toward the enormous isolated stone pillar mountain across the canyon. A waterfall plunges vertically from the summit. On the summit platform, a faint column of campfire smoke and a white camper van are barely visible. Following [video], the camera rapidly pushes forward continuously toward the opposite mountain. The tourists leave the frame as the distant campsite becomes progressively larger.
+
+3-6.5 seconds | Close View of Campsite - Campfire and Drinking
+
+The camera advances toward the summit rock platform. On the left, the campfire burns vigorously, with flames curling upward and a column of gray-black smoke rising into the air. A golden roasted suckling pig is mounted in front of the fire, with two vertically stacked black speakers behind it. The man stands between the campfire and the white table. He raises a beverage bottle with his right hand, tilts his head backward, and drinks. Behind the table, the blue-haired woman relaxes in the inflatable pool. The camper van remains visible on the right. Maintain the telephoto observational perspective of the original video. Do not introduce additional close-ups.
+
+6.5-11.5 seconds | Putting Down the Drink - Activity Beside the Table
+
+The man finishes drinking and lowers his arm. He approaches the round table and places the beverage bottle back onto its surface. He leans slightly forward and adjusts items on the tabletop with his right hand. His clothing and tactical straps move naturally. The campfire continues burning. The woman rests against the pool wall and occasionally looks toward the man. Small ripples appear on the water surface. At 7-8 seconds, the woman raises the cup in her hand, brings it to her mouth, takes a drink, and lowers the cup again. The camera slowly adjusts its framing toward the right, revealing the spatial relationship between the table, inflatable pool, and camper van.
+
+11.5-15.5 seconds | Approaching the Camper Van - Discovering the Backpack and Cat
+
+The man leaves the table and walks toward the camper van on the right. A black mountaineering backpack rests on the rocky ground beside the van. The white adventure cat walks out from the side of the camper van, stops near the backpack, and looks up at the man. The man reaches the backpack, bends forward, and grasps its top carrying handle. Maintain the side-on observational camera angle of the original video. The table remains on the left, the camper van on the right, and the cat and backpack between them.
+
+15.5-19.5 seconds | Putting On the Backpack - Crouching to Pet the Cat
+
+The man lifts the black mountaineering backpack and swings it behind his body. He threads both arms through the shoulder straps and secures the backpack firmly on his back. Noticing the cat near his feet, he bends his knees, crouches down, and gently strokes the cat's head with his right hand. The cat raises its head, moves closer, and gently sways its tail. The man withdraws his hand, stands up, adjusts the shoulder straps, and turns toward the cliff edge. The action timing must follow [video].
+
+19.5-23.5 seconds | Accelerating into a Run - Leaping Off the Cliff
+
+The man suddenly accelerates, running with the backpack toward the cliff on the right side of the camper van. The camera rapidly tracks right while gradually pulling backward, revealing the entire rock platform. The man crosses the open ground beside the camper van and runs toward the cliff near the waterfall. His arms swing naturally, while the backpack bounces with the rhythm of his footsteps. Upon reaching the platform edge, he forcefully pushes off the ground with his final step. His body launches forward, and both feet leave the rocky surface completely. The camera continues pulling back as the man rapidly falls toward the deep canyon. In the distance, the campfire, camper van, smoke column, stone pillar mountain, and waterfall remain visible.
+
+23.5-27 seconds | Falling Through the Canyon - Returning to the Observation Platform
+
+Following [video], the camera rapidly pulls back. The man falls quickly beside the enormous stone pillar mountain, becoming progressively smaller in the frame. Below him lies a deep canyon filled with gray-white mist. Surrounding stone pillars fade into successive layers of fog. The camera returns to the tourist observation platform. The four tourists re-enter the foreground, continuing to watch and photograph the distant mountain. Far away, the man continues falling near the waterfall.
+
+27-30 seconds | Parachute Deployment - Final Wide Shot
+
+The camera remains at the distant observation-platform viewpoint. The four tourists, two women and two men, occupy the foreground. In the distance, while the man is falling, the parachute rapidly deploys from his backpack. The suspension lines extend and become taut. The white ram-air canopy inflates and opens completely. The canopy clearly displays the colorful Dreamina icon and the exact black lettering “Dreamina AI” shown in Image 5. The man's descent slows. He hangs securely beneath the suspension lines and glides smoothly into the canyon. The white parachute remains clearly visible against the cool gray-blue canyon and waterfall. The film ends with the same distant wide-shot composition as the original reference video.
+
+MUSIC AND SOUND EFFECTS
+
+The music and timing must strictly follow [video]. Preserve the sounds of mountain wind, the waterfall, crackling campfire flames, popping wood, beverage bottles clinking, backpack fabric rubbing, footsteps, and parachute deployment. The wind sound intensifies as the man jumps off the cliff. When the parachute opens, add the realistic sound of fabric rapidly inflating and becoming taut. No character dialogue.
+
+KEY EXECUTION REQUIREMENTS
+
+Strictly replicate the overall actions, shot sequence, composition, camera movement speed, and music from [video]. Do not introduce additional independent shots. The mountain formations, waterfall, canyon, fog, and color grading must strictly follow the mountain [image]. All other reference-based elements, including characters, clothing, cat, camper van, backpack, and parachute, must accurately match their corresponding reference images. The campsite layout must remain fixed throughout: Left: campfire and roasted suckling pig. Center: white table and inflatable pool. Right: vintage camper van. Between the table and camper van: black mountaineering backpack and white adventure cat. The man's movement path must remain continuous. All props and environmental elements must maintain consistent positions. Emphasize the dramatic scale contrast between the enormous stone pillar mountain, the bottomless canyon, the dense atmospheric fog, and the tiny campsite. Maintain an overcast, cool gray-blue color palette, with the campfire providing only a small amount of warm color contrast. ALL CHARACTER ACTIONS, CAMERA MOVEMENTS, SHOT COMPOSITIONS, MOVEMENT SPEEDS, AND MUSICAL TIMING MUST STRICTLY FOLLOW [video].
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-15-seconds-16-9-horizontal-format-cinematic-photorealistic-cinematography-ea243b1329ff?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Anxious father at a prenatal checkup and a backpack baby
 
@@ -2842,6 +3032,37 @@ No empty rear seat before the bride enters, no sudden character appearances, no 
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-4b195417e141?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Midnight at a Christmas masquerade reveals inhuman eyes
+
+> Behind every mask lies a secret… An elegant Christmas masquerade takes a dark and unexpected turn when midnight reveals that not everyone in the ballroom is hum…
+
+[<img src="https://media.goodcase.ai/cases/13d5506dd869.jpg" width="600" alt="Midnight at a Christmas masquerade reveals inhuman eyes">](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @miiarosee7 | **出典:** [元投稿](https://x.com/miiarosee7/status/2133506354749063636) | **公開日:** 2026-12-17 | **ヒート:** 64
+
+<details>
+<summary><b>プロンプト全文（13 行、クリックで展開）</b></summary>
+
+```
+Behind every mask lies a secret…
+
+An elegant Christmas masquerade takes a dark and unexpected turn when midnight reveals that not everyone in the ballroom is human. But the biggest secret is yet to be uncovered.
+
+Some mysteries are better left behind the mask.
+
+Made with @MigooAI
+Prompt⤵️
+Tell me in the replies which idea I should turn into a full video next 👇
+0 credit cost, so I could keep testing ideas.
+Create with Unlimited Seedance 2.5 on Migoo for up to 28 days.
+https://t.co/E1xdTL9qTG
+#migooXmas #Migoo #MadewithMigoo #migooai
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/miiarosee7-seedance-2-5-ai-d5a22380b193?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### He pinches her waist over pizza and she hits him with a pan
 
 > Made with Seedance 2.5 on @Wivyai for $0.04 a second. Crazy PROMPT ⬇️ 15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with tw…
@@ -2906,265 +3127,6 @@ Quiet room tone, faint indistinct television ambience, chewing, the little tap o
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-15-seconds-7c9898be00bf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Mosquito survival-game HUD on a model in a yellow gown
-
-> Mosquitos can't leave you alone anywhere! Seedance 2.5 on @FishCreativeHQ Prompt THE MOSQUITO HEIST — MISSION IMPOSSIBLE Style: Ultra-photorealistic live-action…
-
-[<img src="https://media.goodcase.ai/cases/cc900b7a152e.jpg" width="600" alt="Mosquito survival-game HUD on a model in a yellow gown">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2128309430689382602) | **公開日:** 2026-12-03 | **ヒート:** 64
-
-<details>
-<summary><b>プロンプト全文（241 行、クリックで展開）</b></summary>
-
-```
-Mosquitos can't leave you alone anywhere!
-
-Seedance 2.5 on @FishCreativeHQ 
-
-Prompt
-
-THE MOSQUITO HEIST — MISSION IMPOSSIBLE
-
-Style: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.
-MAIN CHARACTER — FEMALE LEAD
-An extremely beautiful 24-year-old young fashion model <<<image_1>>>. Preserve her exact facial identity, facial proportions, eye color, body proportions, hairstyle, and natural skin texture throughout the entire video.
-Dress: A luxurious pastel butter-yellow corset-style gown featuring a fitted square-neckline bodice, intricate 3D white daisy appliqués, miniature pearls, shimmering sequins, golden embroidery, and delicate floral vines. Long, translucent tulle balloon sleeves and a flowing, layered tulle skirt with an elegant open-front design reveal her left leg and bare feet.
-
-Hairstyle: Long, voluminous, wavy blonde hair styled in an elegant half-up hairstyle, decorated with miniature white daisies and golden butterfly hairpins.
-
-Makeup: Luminous natural skin, champagne-gold eyeshadow, peach blush, long eyelashes, and glossy rose-pink lipstick.
-
-Accessories: Golden butterfly earrings, a delicate pearl necklace, a floral bracelet, and a delicate golden anklet around her left ankle.
-
-FEMALE LEAD — SITTING POSITION
-
-The young woman <<<image_1>>> is sitting comfortably on an ivory velvet chaise lounge in a naturally relaxed position.
-
-Her left leg is naturally extended, while her right leg is slightly bent. Both feet are barefoot. Her left foot extends slightly beyond the edge of the lounge cushion, allowing its toes, heel, arch, and sole to remain naturally visible from different camera perspectives.
-
-The flowing yellow tulle layers are naturally arranged along both sides of her legs. The dress must not unnecessarily cover her feet. The delicate golden anklet around her left ankle reflects the natural sunlight.
-
-Her body language is relaxed, confident, playful, and naturally expressive.
-
-LOCATION AND ENVIRONMENT
-
-An elegant, sunlit sitting room inside a traditional Korean residential property, featuring:
-
-Ivory velvet chaise lounge.
-
-Natural marble flooring.
-
-Large windows with soft sunlight.
-
-Lightweight curtains moving gently in the breeze.
-Vintage wooden furniture and ordinary household objects.
-Small decorative flower arrangements.
-Authentic early-2000s residential interior details.
-Natural shadows and imperfect environmental lighting.
-The environment should feel genuinely lived-in rather than artificially constructed for a fashion commercial.
-MOSQUITO — MAIN GAME CHARACTER
-A tiny, anatomically accurate, photorealistic mosquito with translucent wings, slender legs, a segmented body, and realistic antennae.
-
-The mosquito remains visually consistent throughout the video. Its wings move at a believable frequency, and its flight includes natural hovering, sudden directional changes, brief landings, rapid escapes, and realistic reactions to human movement.
-
-The mosquito behaves like the playable character in a humorous insect survival video game.
-
-DYNAMIC CAMERA ANGLES
-
-The camera must not maintain a repetitive top-down perspective. It dynamically changes angles while following the mosquito's flight.
-
-Ground-level FPV: The camera flies extremely close to the marble floor, revealing both feet and the surrounding environment.
-
-Side-profile tracking: Capture the natural shape of the entire foot from toes to heel.
-
-180-degree orbital shot: Follow the mosquito as it flies around the left foot.
-
-Low frontal angle: Reveal both feet and the woman's complete sitting position.
-Macro tracking: Clearly capture the mosquito's landings, takeoffs, and bite attempts.
-Rear three-quarter perspective: Reveal the heel and natural foot position.
-Wide-angle reveal: Capture the woman's face, embroidered bodice, legs, and both feet within the same frame.
-Camera movements should feel imperfect and spontaneous, combining immersive insect-following perspectives with authentic consumer camcorder characteristics.
-SCENE BREAKDOWN
-0–4 Seconds — The First Attack
-
-The video begins extremely close to the marble floor. The camera follows behind the mosquito as it rapidly approaches the woman's bare feet.
-
-The mosquito performs a semicircular flight around her left foot. The camera naturally transitions between frontal, lateral, heel, and sole perspectives.
-
-The mosquito attempts to land, but the woman unexpectedly moves her foot. The mosquito narrowly avoids a collision at the last moment and rapidly changes direction.
-
-HUD: “TARGET ACQUIRED — LEFT FOOT”
-Reward: +150 XP
-
-4–8 Seconds — Heel Checkpoint
-
-The mosquito flies alongside the woman's left foot and approaches her heel.
-
-The camera maintains a low-angle tracking perspective, capturing the complete foot and its natural position.
-The mosquito lands briefly on the side of her heel and attempts to bite. Feeling slight irritation, the woman naturally rotates her ankle and adjusts her foot position.
-
-The mosquito immediately takes off to avoid being disturbed.
-
-HUD: “CHECKPOINT — HEEL”
-HUD: “BITE INTERRUPTED”
-Reward: +250 XP
-
-8–12 Seconds — Ankle and Left Leg
-
-The mosquito circles the delicate golden anklet before flying upward alongside her left leg.
-
-The camera gradually pulls backward, revealing her extended left leg, both feet, flowing yellow gown, and intricately embroidered bodice within a single composition.
-
-The mosquito lands briefly on her lower leg. The woman notices the sensation and moves her hand toward the area.
-The mosquito rapidly escapes before her hand reaches it.
-HUD: “INCOMING HAND”
-Reward: +400 XP
-
-12–17 Seconds — The Bodice Expedition
-
-The mosquito follows the outer surface of the flowing yellow gown and approaches the fitted floral bodice.
-
-The camera captures the intricate golden embroidery, three-dimensional white daisies, miniature pearls, shimmering sequins, and delicate fabric textures in macro detail.
-
-The mosquito lands on an embroidered flower.
-
-A gaming target scanner activates, detects the fabric, and indicates that the area is inaccessible. The mosquito immediately takes flight again.
-
-HUD: “FABRIC — NO ACCESS”
-Reward: +500 XP
-17–21 Seconds — Shoulder Attack
-
-The mosquito flies past the upper edge of the bodice and lands briefly on the woman's exposed shoulder, attempting another bite.
-
-The woman casually adjusts her hair. Moving blonde hair strands create an unexpected obstacle for the mosquito.
-
-The mosquito narrowly avoids the moving strands and rapidly dives downward.
-
-The camera follows its descent, transitioning naturally from the woman's face to her embroidered gown, legs, and feet.
-
-HUD: “WARNING — HAIR TORNADO”
-Reward: +600 XP
-
-21–25 Seconds — The Final Chase
-The woman finally notices the mosquito and attempts to wave it away with her hand.
-
-The mosquito narrowly avoids her moving hand before rapidly flying downward alongside her left leg.
-
-The camera performs an imperfect orbital movement around her left foot, revealing its upper surface, side profile, and heel from different perspectives.
-
-The woman naturally adjusts the position of both feet while trying to locate the mosquito.
-
-HUD: “FINAL BOSS — HUMAN HAND”
-Reward: +1000 XP
-
-25–28 Seconds — Mission Successful
-
-The mosquito gently lands on the side of her left foot and performs a brief, realistic, non-graphic mosquito bite.
-The camera maintains a three-quarter side perspective, allowing the mosquito and complete foot to remain clearly visible.
-
-The mission progress indicator rapidly reaches 100%.
-
-HUD: “BITE SUCCESSFUL”
-HUD: “MISSION COMPLETED”
-Reward: +2000 XP
-
-28–30 Seconds — Game Over
-
-The woman suddenly feels irritation, looks toward her foot with a naturally surprised expression, and reaches forward to wave the mosquito away.
-
-The mosquito desperately attempts to escape.
-
-The camera shakes abruptly, briefly loses focus, and freezes mid-flight.
-The retro gaming interface fills the screen.
-
-GAME OVER
-
-FINAL SCORE: 4900 XP
-
-CONTINUE?
-
-CAMCORDER AESTHETIC
-
-Authentic early-2000s MiniDV consumer camcorder footage, resembling a rediscovered Korean family videotape recorded between 2002 and 2005.
-Include:
-Slight handheld camera shake.
-
-Imperfect and occasionally accidental framing.
-
-Natural autofocus hunting.
-
-Occasional automatic exposure pumping.
-
-Mildly blown highlights.
-
-Soft digital sharpness.
-
-Interlaced-looking motion characteristics.
-
-Subtle natural motion blur.
-
-Limited dynamic range.
-
-Faded, slightly warm colors.
-
-Realistic digital sensor noise.
-
-Tiny compression artifacts.
-
-Occasional accidental micro-zoom.
-Imperfect automatic white balance.
-Slight lens flare when sunlight hits the lens.
-Subtle focus breathing.
-Natural camera operator mistakes.
-Faint digital tape noise.
-Mild highlight bloom under natural indoor lighting.
-Do not make the footage excessively degraded. The woman's face, clothing, mosquito, and surrounding environment must remain clearly recognizable.
-The gaming HUD should resemble an early-2000s video game interface, featuring pixel-inspired typography, simple target scanners, XP counters, warning indicators, and mission progress bars.
-REALISM
-The most important goal is BELIEVABILITY.
-Avoid perfect symmetry, perfect lighting, perfectly smooth camera movements, hyper-sharp skin, artificial bokeh, glossy fashion photography, exaggerated facial expressions, cinematic color grading, or unnecessarily dramatic shots.
-The woman must maintain identical facial identity, hairstyle, clothing, accessories, and body proportions throughout every shot.
-Hands must remain anatomically correct, with exactly five fingers on each hand. Clothing must move naturally with her body and surrounding airflow.
-Objects must remain physically consistent throughout the entire sequence.
-The mosquito's movement must follow believable insect flight behavior rather than cartoon physics.
-AUDIO
-Raw consumer camcorder microphone audio only.
-Include realistic environmental sounds such as:
-
-Natural mosquito wing buzzing.
-
-Birds chirping outside.
-
-Distant neighborhood conversations.
-
-Subtle fabric movement.
-
-Natural breathing.
-
-Gentle footsteps in the background.
-
-Distant bicycles and occasional scooters.
-
-Faint household activity.
-
-Wind occasionally hitting the microphone.
-
-Soft furniture cushion movement.
-
-Natural hand and body movements.
-
-No music.
-No narration.
-No modern voice-over.
-No cinematic sound design.
-No exaggerated electronic gaming sound effects.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A couple's blanket tug-of-war on a cozy winter sofa
 
@@ -3237,76 +3199,6 @@ No extra voices: no narrator, voiceover, neighbor, TV dialogue you can understan
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-16-9-30s-blanket-war-korean-romantic-comedy-shor-fb00f375aa67?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Seoul street fashion of a woman in a pastel pink hoodie
-
-> Dreamy Korean fashion bringing pastel beauty to everyday street moments. Made with Seedance 2.5 Prompt: Create an ultra-photorealistic, cinematic 30-second Kore…
-
-[<img src="https://media.goodcase.ai/cases/ec31b9f58601.jpg" width="600" alt="Seoul street fashion of a woman in a pastel pink hoodie">](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-cinematic-30-second-korean-street-fashion-lifes-4c505edaba21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ZaidVex | **出典:** [元投稿](https://x.com/ZaidVex/status/2122541444124885193) | **公開日:** 2026-11-17 | **ヒート:** 64
-
-<details>
-<summary><b>プロンプト全文（52 行、クリックで展開）</b></summary>
-
-```
-Create an ultra-photorealistic, cinematic 30-second Korean street-fashion lifestyle video in vertical 9:16 format, featuring a beautiful young Korean woman with long, flowing black hair, soft natural bangs, delicate facial expressions, and silver hoop earrings.
-
-Character & Outfit (Keep Consistent):
-
-- Oversized pastel pink zip-up hoodie with distinctive navy horizontal stripe and bow-like detailing.
-- White fitted inner top.
-- Dark charcoal-grey pleated mini skirt.
-- White knee-high socks.
-- White chunky sneakers.
-- Long, naturally flowing black hair.
-
-Scene-by-Scene Sequence:
-
-Scene 1 – Beautiful Close-up: Begin with an extreme close-up of her face. She looks gently toward the camera as loose strands of hair move naturally in the breeze.
-
-Scene 2 – Fashion Portrait: Show her standing against a modern grey stone wall with her arms crossed, wearing a relaxed expression.
-
-Scene 3 – Flower Shop: Capture her looking sideways toward a beautiful storefront with warm reflections and soft pink flowers.
-
-Scene 4 – Outfit Showcase: Cinematic close-up of her pink hoodie, navy detailing, white inner top, pleated skirt, and complete outfit.
-
-Scene 5 – Walking in Seoul: Full-body tracking shot of her walking along a beautiful Korean city sidewalk with natural sunlight and urban architecture.
-
-Scene 6 – Natural Portrait: Close-up of her smiling softly while sunlight illuminates her face and hair.
-
-Scene 7 – Street Fashion: Show her walking toward the camera with both hands inside her hoodie pockets.
-
-Scene 8 – Hair Movement: Side-profile shot as she turns her head and her long black hair flows naturally.
-
-Scene 9 – Fashion Poses: She stands casually against a stone wall, changes her pose, and looks directly into the camera.
-
-Scene 10 – Sitting Portrait: Capture her sitting comfortably with her hands gently placed beneath her chin, smiling naturally.
-
-Scene 11 – Final Details: Close-up of her white sneakers walking up outdoor stone steps, followed by a shot of her holding a smartphone and capturing a photograph.
-
-CINEMATIC QUALITY:
-
-- Ultra-photorealistic 4K video.
-- Authentic Korean fashion editorial.
-- Natural daylight and soft cinematic shadows.
-- Realistic skin texture and facial details.
-- Shallow depth of field.
-- Beautiful background bokeh.
-- Smooth handheld camera movements.
-- Mix of close-ups, medium shots, and full-body shots.
-- Natural walking and realistic body movements.
-- Soft pastel pink color grading.
-- Professional DSLR cinematography.
-
-IMPORTANT: Maintain exactly the same character identity, facial features, hairstyle, outfit, and proportions throughout every scene. Avoid facial distortion, clothing changes, artificial movements, and unrealistic transitions.
-
-MOOD: Dreamy Korean street-fashion aesthetic, youthful lifestyle photography, soft romantic atmosphere, and authentic cinematic realism.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-cinematic-30-second-korean-street-fashion-lifes-4c505edaba21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A nighttime female spy switches from binoculars to a sleep mask
 
@@ -3397,152 +3289,6 @@ FINAL GOAL: A warm, nostalgic and completely believable weekend camping vlog fil
 </details>
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-vlog-30s-06f6e3783a46?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Five fashion looks in a Parisian penthouse
-
-> Had fun creating these five different looks. Which one would you wear? 🤎 Created it in seedance 2.5 in @ImagineArt_X Prompt: THE MIDNIGHT FASHION EDIT 15-secon…
-
-[<img src="https://media.goodcase.ai/cases/cb16be434502.jpg" width="600" alt="Five fashion looks in a Parisian penthouse">](https://goodcase.ai/cases/seedance-2-5-critical-the-opening-and-ending-must-be-visually-identical-and-designed-as-one-cc2fa55f1a73?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @codewithhajra | **出典:** [元投稿](https://x.com/codewithhajra/status/2117859525734674842) | **公開日:** 2026-11-04 | **ヒート:** 64
-
-<details>
-<summary><b>プロンプト全文（86 行、クリックで展開）</b></summary>
-
-```
-THE MIDNIGHT FASHION EDIT
-
-15-second seamless looping fashion reel | Vertical 9:16 | 24 FPS | 5 scenes × 3 seconds
-
-SEAMLESS OPENING & LOOP DESIGN
-
-CRITICAL: The opening and ending must be visually identical and designed as one continuous camera movement.
-
-OPENING FRAME (0.0s)
-
-Begin with an extreme low-angle shot from behind the emerald-green velvet chaise lounge. A dark, out-of-focus foreground object partially covers the lens. Only a small portion of the golden lamp and warm penthouse lighting is visible.
-
-The camera begins moving upward immediately, revealing the room as it rises toward the overhead composition.
-
-ENDING FRAME (14.5–15.0s)
-
-During the final clockwise barrel roll, rush toward the exact same dark foreground object used in the opening shot.
-
-The foreground object gradually covers the entire lens until the final frame becomes completely dark.
-
-Match the final frame to the opening frame in:
-
-Camera position and height.
-Lens angle and perspective.
-Foreground object placement.
-Darkness, exposure, and color.
-Motion direction and speed.
-Background lighting and visual composition.
-
-LOOP CONNECTION
-
-At exactly 15.0 seconds, the camera must continue the same upward movement established at 0.0 seconds. The opening rise should feel like the natural continuation of the final transition.
-
-No fade-to-black followed by a separate restart. No sudden camera reset. No visible jump cut. No change in lighting.
-
-The first and last frames must match precisely, and the motion across the cut must feel continuous.
-
-FIVE FASHION SCENES
-
-0–3s — THE CLASSIC MUSE
-
-A timeless luxury outfit. She lies diagonally across the emerald velvet chaise, holding a perfume bottle above her face, then gently turns toward the camera.
-
-3–6s — THE STREET-STYLE ICON
-
-A completely different modern fashion look. One arm behind her head, the other near her waist. She adjusts her sleeve with a relaxed, confident expression.
-
-6–9s — THE SOFT LUXURY LOOK
-
-A romantic, elegant fashion look. She gently brushes her hair back and looks toward the overhead camera with a subtle smile.
-
-9–12s — THE NIGHT OUT EDIT
-
-A bold evening look. She holds an open fashion magazine above her chest, turns one page, and lowers it slightly.
-
-12–15s — THE FINAL STATEMENT
-
-A striking statement-fashion look. She rests one hand near her face, crosses her ankles, and gives the camera a subtle confident smile. The camera then performs the final clockwise barrel roll toward the dark foreground object.
-
-ENVIRONMENT & CINEMATOGRAPHY
-
-Maintain the same luxurious Parisian penthouse throughout: emerald-green velvet chaise, marble flooring, glowing city skyline, golden sculptural lamps, flowers, fashion magazines, vintage mirror, and candlelight.
-
-Warm cinematic lighting, realistic fabric movement, subtle film grain, rich shadows, premium editorial color grading.
-
-AUDIO
-
-130 BPM laid-back luxury deep-house groove.
-Consistent rhythm across all 15 seconds.
-Bass impact and airy whoosh on each transition.
-Natural fabric rustles and scene-specific foley.
-No dialogue, no vocals.
-
-FINAL TECHNICAL REQUIREMENTS
-
-Duration: exactly 15 seconds.
-Frame rate: 24 FPS.
-Aspect ratio: 9:16.
-Five scenes, exactly 3 seconds each.
-Continuous visual environment.
-Smooth camera movement.
-No black-frame pause at the loop point.
-No captions, logos, or watermarks.
-Photorealistic live-action quality.
-
-MOST IMPORTANT: Design the reel as a continuous circular camera journey. The final camera movement must return to the precise opening composition so viewers cannot tell where the video ends and begins. The loop must feel natural even when replayed repeatedly.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-critical-the-opening-and-ending-must-be-visually-identical-and-designed-as-one-cc2fa55f1a73?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Werewolf Transformation and Behemoth Duel in a Dusk Rainforest
-
-> Enter the jungle. Unleash the beast. Witness the battle. FANGS OF THE EMERALD DUSK, made with Seedance 2.5 on @WizstarAI Create your next cinematic masterpiece …
-
-[<img src="https://media.goodcase.ai/cases/1db67b16bf03.jpg" width="600" alt="Werewolf Transformation and Behemoth Duel in a Dusk Rainforest">](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-creature-action-film-f3d3687d73c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Xaroon_x | **出典:** [元投稿](https://x.com/Xaroon_x/status/2116895635114717388) | **公開日:** 2026-11-01 | **ヒート:** 64
-
-<details>
-<summary><b>プロンプト全文（24 行、クリックで展開）</b></summary>
-
-```
-FANGS OF THE EMERALD DUSK
-
-[ENGINE DIRECTIVE]
-Create an exactly 30-second, 16:9 photorealistic Hollywood creature-action film. 60fps where supported, realistic textures, cinematic lighting, volumetric mist and natural motion blur.
-
-CHARACTER LOCK: @image1 is the human hero. Preserve his exact face, skin tone, hair, beard, body, black outfit and props. @image2 is his werewolf form; match its fur, muzzle, eyes, ears, claws and proportions exactly in every shot. No human features or clothing remain in werewolf form. One consistent creature, no identity drift. Antagonist: a 4-meter muscular jungle behemoth with moss-covered bark armor, cracked antler-like skull crest, curved tusks and massive arms.
-
-LOCATION: Rain-soaked ancient jungle clearing at dusk, giant buttress-root trees, hanging vines, fallen mossy log on the left, rocky muddy center and golden light shafts through mist. Fixed geography; hero enters from left, behemoth from right. Broken trees and environmental damage persist.
-
-[30-SECOND TIMELINE]
-
-00–05s | STANDOFF: Wide establishing shot, hero left and behemoth right, 30 meters apart. Boot and eye close-ups, beast eye close-up, chest heaving. They roar and sprint toward each other, splashing mud.
-
-05–10s | TRANSFORMATION: Fast tracking shot. Both leap. In dramatic slow motion, the hero transforms completely into @image2: bones shift, muscles expand, fur erupts, face forms a wolf muzzle, claws extend, clothes vanish. They collide mid-air, blasting mist and leaves outward, then crash into mud.
-
-10–15s | BRAWL: Werewolf claws the beast's shoulder and dodges its swing. The beast backhands him into a tree, cracking the trunk. The werewolf rebounds, lunges with both claws, and the beast slams the ground, spraying mud.
-
-15–20s | REVERSAL: The beast pins the werewolf and thrusts its tusks downward. Werewolf catches its jaw, braces against its chest and kicks it into the fallen log. He rises and roars.
-
-20–25s | FINAL COMBO: The beast charges. Werewolf runs up the broken leaning trunk, leaps over it, slashes its back mid-spin, then lands a knee strike and spinning kick. The beast staggers, knees buckling.
-
-25–30s | FINISH: Slow motion: werewolf leaps and smashes both fists onto the beast's skull, driving it into cracked mud. The beast collapses motionless. Werewolf breathes heavily; in close-up, fur recedes, muzzle shortens, and he becomes exactly @image1 with original outfit restored. He smiles calmly and walks into golden mist. Hard cut at 30 seconds.
-
-AUDIO: Original tribal orchestral score, war drums, low strings, taiko percussion, choir swell during transformation, synchronized bone cracks, fabric tearing, claws, roars, splintering wood and heavy impacts. Brief silence before final blow, thunderous kill impact, then warm strings and rain fading at exactly 30 seconds.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-creature-action-film-f3d3687d73c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Korean Woman’s Autumn Forest Hike and Mountain Summit Journey
 
@@ -3845,24 +3591,6 @@ Two young attractive East Asian women working out together in a small indoor gym
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/noorlewisx-seedance-ai-90bc76157819?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Blue-Haired Girl Battles a Dual-Dagger Rival
-
-> with Seedance 2.5, 30 seconds of pure, unstopped cinematic action Created with Seedance 2.5 Prompt: Cinematic action seq
-
-[<img src="https://media.goodcase.ai/media/poster/avelyrahnai-seedance-ai-50f8f8d3144f.jpg" width="600" alt="Blue-Haired Girl Battles a Dual-Dagger Rival">](https://goodcase.ai/cases/avelyrahnai-seedance-ai-50f8f8d3144f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AvelyrahnAI | **出典:** [元投稿](https://x.com/AvelyrahnAI/status/2093540453261946900) | **公開日:** 2026-08-29 | **ヒート:** 64
-
-**安定度:** 76/100
-
-**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ✅ 再現 (スコア 75.8) · [出力](https://media.goodcase.ai/retests/avelyrahnai-seedance-ai-50f8f8d3144f/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-```
-Cinematic action sequence, dynamic tracking shot in a modern glass-and-concrete architectural hall. A stylish anime-inspired girl with vibrant light-blue bob hair and cute blue/white hair clips wields a handgun and a katana, engaging in intense hand-to-hand combat against a nimble blonde rival armed with dual daggers. High-speed bullet-time perspective, dramatic close-ups, flying wood splinters, dynamic smoke effects, volumetric lighting, photorealistic skin texture, dramatic cinematic framing, 8k resolution, highly detailed martial arts choreography.
-```
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/avelyrahnai-seedance-ai-50f8f8d3144f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Seedance 2.5 The Machine That Sees Ten Seconds Ahead
 
 > He built a machine that could see 10 seconds into the future. Then he saw himself standing behind him. Create your versi
@@ -3918,67 +3646,6 @@ No subtitles, no logos, no watermark, no cartoon style."
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/iam-nafisahmed-seedance-ai-b462f981ffa8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Cozy pastel blanket collection in a lifestyle motion ad
-
-> This is what a blanket commercial looks like when softness becomes motion. Seedance 2.5 on @FishCreativeHQ prompt Create a premium 15-second motion graphics com…
-
-[<img src="https://media.goodcase.ai/cases/abfab4c3a1ea.jpg" width="600" alt="Cozy pastel blanket collection in a lifestyle motion ad">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2132454965176152273) | **公開日:** 2026-12-14 | **ヒート:** 63
-
-<details>
-<summary><b>プロンプト全文（43 行、クリックで展開）</b></summary>
-
-```
-This is what a blanket commercial looks like when softness becomes motion.
-
-Seedance 2.5 on @FishCreativeHQ 
-
-prompt
-
-Create a premium 15-second motion graphics commercial for a luxury blanket collection, combining photorealistic textile photography with playful pastel editorial design, sophisticated kinetic typography and seamless animated transitions.
-
-Style: Minimalist, cozy, playful, contemporary lifestyle advertising.
-0–2.4s — The Opening
-Four beautifully folded blankets float into the frame from different corners against a warm ivory background. Soft animated floral elements rotate gently while pastel color swatches appear with satisfying spring physics.
-Elegant serif typography reveals:
-
-“Four ways to get cosy.”
-
-2.4–4.8s — Blush Cable Knit
-A flowing pink wave sweeps across the screen, revealing a luxurious blush-pink chunky knitted blanket with realistic braided textures and delicate tassels.
-The blanket floats inside an animated scalloped cream frame surrounded by moving embroidered stitches and miniature flowers.
-
-“Blush Cable Knit”
-For slow Sundays.
-
-4.8–7.2s — Mint Gingham
-A mint-green fabric-inspired transition introduces a beautifully folded mint and ivory gingham blanket. Highlight its breathable cotton texture, natural folds and fringed edges.
-“Mint Gingham”
-For garden picnics.
-7.2–9.6s — Lilac Fleece
-
-A lavender wave reveals a fluffy lilac blanket with an ivory sherpa lining. Emphasize its softness through realistic fibers, gentle floating movement and soft dimensional shadows.
-“Lilac Fleece”
-For movie nights.
-9.6–12s — Butter Stripe
-Introduce a rolled butter-yellow striped blanket with delicate fringes. Animated golden flowers and flowing graphic elements complement the warm pastel background.
-
-“Butter Stripe”
-For sunny mornings.
-12–15s — Final Collection Reveal
-All four blankets gracefully assemble into a beautifully arranged collection. Animated stitching travels around the frame while a small flower blooms above the final typography.
-“Find your soft spot.”
-
-THE BLANKET EDIT
-Sound design: Gentle instrumental music, delicate plucked notes, soft fabric-inspired whooshes and subtle synchronized transitions.
-Quality requirements: Realistic fabric textures, consistent product identity, premium studio lighting, smooth easing, precise typography, natural shadows, seamless transitions and polished commercial motion design. No people, no unnecessary objects, no distorted text.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Woman sells her ex’s idle SUV through a Cars24 inspection
 
 > THE EX-BOYFRIEND'S CAR 😂🚗 #cars24 #ElevenCreativeCPP Seedance 2.5 on @ElevenCreative Prompt : A stylish young woman discovers a message from her ex-boyfriend …
@@ -3994,6 +3661,265 @@ Hyper-realistic live-action comedy advertisement, expressive acting, natural dia
 ```
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-stylish-young-woman-discovers-a-message-from-her-ex-boyfriend-asking-to-colle-816cb1dd1064?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Mosquito survival-game HUD on a model in a yellow gown
+
+> Mosquitos can't leave you alone anywhere! Seedance 2.5 on @FishCreativeHQ Prompt THE MOSQUITO HEIST — MISSION IMPOSSIBLE Style: Ultra-photorealistic live-action…
+
+[<img src="https://media.goodcase.ai/cases/cc900b7a152e.jpg" width="600" alt="Mosquito survival-game HUD on a model in a yellow gown">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2128309430689382602) | **公開日:** 2026-12-03 | **ヒート:** 63
+
+<details>
+<summary><b>プロンプト全文（241 行、クリックで展開）</b></summary>
+
+```
+Mosquitos can't leave you alone anywhere!
+
+Seedance 2.5 on @FishCreativeHQ 
+
+Prompt
+
+THE MOSQUITO HEIST — MISSION IMPOSSIBLE
+
+Style: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.
+MAIN CHARACTER — FEMALE LEAD
+An extremely beautiful 24-year-old young fashion model <<<image_1>>>. Preserve her exact facial identity, facial proportions, eye color, body proportions, hairstyle, and natural skin texture throughout the entire video.
+Dress: A luxurious pastel butter-yellow corset-style gown featuring a fitted square-neckline bodice, intricate 3D white daisy appliqués, miniature pearls, shimmering sequins, golden embroidery, and delicate floral vines. Long, translucent tulle balloon sleeves and a flowing, layered tulle skirt with an elegant open-front design reveal her left leg and bare feet.
+
+Hairstyle: Long, voluminous, wavy blonde hair styled in an elegant half-up hairstyle, decorated with miniature white daisies and golden butterfly hairpins.
+
+Makeup: Luminous natural skin, champagne-gold eyeshadow, peach blush, long eyelashes, and glossy rose-pink lipstick.
+
+Accessories: Golden butterfly earrings, a delicate pearl necklace, a floral bracelet, and a delicate golden anklet around her left ankle.
+
+FEMALE LEAD — SITTING POSITION
+
+The young woman <<<image_1>>> is sitting comfortably on an ivory velvet chaise lounge in a naturally relaxed position.
+
+Her left leg is naturally extended, while her right leg is slightly bent. Both feet are barefoot. Her left foot extends slightly beyond the edge of the lounge cushion, allowing its toes, heel, arch, and sole to remain naturally visible from different camera perspectives.
+
+The flowing yellow tulle layers are naturally arranged along both sides of her legs. The dress must not unnecessarily cover her feet. The delicate golden anklet around her left ankle reflects the natural sunlight.
+
+Her body language is relaxed, confident, playful, and naturally expressive.
+
+LOCATION AND ENVIRONMENT
+
+An elegant, sunlit sitting room inside a traditional Korean residential property, featuring:
+
+Ivory velvet chaise lounge.
+
+Natural marble flooring.
+
+Large windows with soft sunlight.
+
+Lightweight curtains moving gently in the breeze.
+Vintage wooden furniture and ordinary household objects.
+Small decorative flower arrangements.
+Authentic early-2000s residential interior details.
+Natural shadows and imperfect environmental lighting.
+The environment should feel genuinely lived-in rather than artificially constructed for a fashion commercial.
+MOSQUITO — MAIN GAME CHARACTER
+A tiny, anatomically accurate, photorealistic mosquito with translucent wings, slender legs, a segmented body, and realistic antennae.
+
+The mosquito remains visually consistent throughout the video. Its wings move at a believable frequency, and its flight includes natural hovering, sudden directional changes, brief landings, rapid escapes, and realistic reactions to human movement.
+
+The mosquito behaves like the playable character in a humorous insect survival video game.
+
+DYNAMIC CAMERA ANGLES
+
+The camera must not maintain a repetitive top-down perspective. It dynamically changes angles while following the mosquito's flight.
+
+Ground-level FPV: The camera flies extremely close to the marble floor, revealing both feet and the surrounding environment.
+
+Side-profile tracking: Capture the natural shape of the entire foot from toes to heel.
+
+180-degree orbital shot: Follow the mosquito as it flies around the left foot.
+
+Low frontal angle: Reveal both feet and the woman's complete sitting position.
+Macro tracking: Clearly capture the mosquito's landings, takeoffs, and bite attempts.
+Rear three-quarter perspective: Reveal the heel and natural foot position.
+Wide-angle reveal: Capture the woman's face, embroidered bodice, legs, and both feet within the same frame.
+Camera movements should feel imperfect and spontaneous, combining immersive insect-following perspectives with authentic consumer camcorder characteristics.
+SCENE BREAKDOWN
+0–4 Seconds — The First Attack
+
+The video begins extremely close to the marble floor. The camera follows behind the mosquito as it rapidly approaches the woman's bare feet.
+
+The mosquito performs a semicircular flight around her left foot. The camera naturally transitions between frontal, lateral, heel, and sole perspectives.
+
+The mosquito attempts to land, but the woman unexpectedly moves her foot. The mosquito narrowly avoids a collision at the last moment and rapidly changes direction.
+
+HUD: “TARGET ACQUIRED — LEFT FOOT”
+Reward: +150 XP
+
+4–8 Seconds — Heel Checkpoint
+
+The mosquito flies alongside the woman's left foot and approaches her heel.
+
+The camera maintains a low-angle tracking perspective, capturing the complete foot and its natural position.
+The mosquito lands briefly on the side of her heel and attempts to bite. Feeling slight irritation, the woman naturally rotates her ankle and adjusts her foot position.
+
+The mosquito immediately takes off to avoid being disturbed.
+
+HUD: “CHECKPOINT — HEEL”
+HUD: “BITE INTERRUPTED”
+Reward: +250 XP
+
+8–12 Seconds — Ankle and Left Leg
+
+The mosquito circles the delicate golden anklet before flying upward alongside her left leg.
+
+The camera gradually pulls backward, revealing her extended left leg, both feet, flowing yellow gown, and intricately embroidered bodice within a single composition.
+
+The mosquito lands briefly on her lower leg. The woman notices the sensation and moves her hand toward the area.
+The mosquito rapidly escapes before her hand reaches it.
+HUD: “INCOMING HAND”
+Reward: +400 XP
+
+12–17 Seconds — The Bodice Expedition
+
+The mosquito follows the outer surface of the flowing yellow gown and approaches the fitted floral bodice.
+
+The camera captures the intricate golden embroidery, three-dimensional white daisies, miniature pearls, shimmering sequins, and delicate fabric textures in macro detail.
+
+The mosquito lands on an embroidered flower.
+
+A gaming target scanner activates, detects the fabric, and indicates that the area is inaccessible. The mosquito immediately takes flight again.
+
+HUD: “FABRIC — NO ACCESS”
+Reward: +500 XP
+17–21 Seconds — Shoulder Attack
+
+The mosquito flies past the upper edge of the bodice and lands briefly on the woman's exposed shoulder, attempting another bite.
+
+The woman casually adjusts her hair. Moving blonde hair strands create an unexpected obstacle for the mosquito.
+
+The mosquito narrowly avoids the moving strands and rapidly dives downward.
+
+The camera follows its descent, transitioning naturally from the woman's face to her embroidered gown, legs, and feet.
+
+HUD: “WARNING — HAIR TORNADO”
+Reward: +600 XP
+
+21–25 Seconds — The Final Chase
+The woman finally notices the mosquito and attempts to wave it away with her hand.
+
+The mosquito narrowly avoids her moving hand before rapidly flying downward alongside her left leg.
+
+The camera performs an imperfect orbital movement around her left foot, revealing its upper surface, side profile, and heel from different perspectives.
+
+The woman naturally adjusts the position of both feet while trying to locate the mosquito.
+
+HUD: “FINAL BOSS — HUMAN HAND”
+Reward: +1000 XP
+
+25–28 Seconds — Mission Successful
+
+The mosquito gently lands on the side of her left foot and performs a brief, realistic, non-graphic mosquito bite.
+The camera maintains a three-quarter side perspective, allowing the mosquito and complete foot to remain clearly visible.
+
+The mission progress indicator rapidly reaches 100%.
+
+HUD: “BITE SUCCESSFUL”
+HUD: “MISSION COMPLETED”
+Reward: +2000 XP
+
+28–30 Seconds — Game Over
+
+The woman suddenly feels irritation, looks toward her foot with a naturally surprised expression, and reaches forward to wave the mosquito away.
+
+The mosquito desperately attempts to escape.
+
+The camera shakes abruptly, briefly loses focus, and freezes mid-flight.
+The retro gaming interface fills the screen.
+
+GAME OVER
+
+FINAL SCORE: 4900 XP
+
+CONTINUE?
+
+CAMCORDER AESTHETIC
+
+Authentic early-2000s MiniDV consumer camcorder footage, resembling a rediscovered Korean family videotape recorded between 2002 and 2005.
+Include:
+Slight handheld camera shake.
+
+Imperfect and occasionally accidental framing.
+
+Natural autofocus hunting.
+
+Occasional automatic exposure pumping.
+
+Mildly blown highlights.
+
+Soft digital sharpness.
+
+Interlaced-looking motion characteristics.
+
+Subtle natural motion blur.
+
+Limited dynamic range.
+
+Faded, slightly warm colors.
+
+Realistic digital sensor noise.
+
+Tiny compression artifacts.
+
+Occasional accidental micro-zoom.
+Imperfect automatic white balance.
+Slight lens flare when sunlight hits the lens.
+Subtle focus breathing.
+Natural camera operator mistakes.
+Faint digital tape noise.
+Mild highlight bloom under natural indoor lighting.
+Do not make the footage excessively degraded. The woman's face, clothing, mosquito, and surrounding environment must remain clearly recognizable.
+The gaming HUD should resemble an early-2000s video game interface, featuring pixel-inspired typography, simple target scanners, XP counters, warning indicators, and mission progress bars.
+REALISM
+The most important goal is BELIEVABILITY.
+Avoid perfect symmetry, perfect lighting, perfectly smooth camera movements, hyper-sharp skin, artificial bokeh, glossy fashion photography, exaggerated facial expressions, cinematic color grading, or unnecessarily dramatic shots.
+The woman must maintain identical facial identity, hairstyle, clothing, accessories, and body proportions throughout every shot.
+Hands must remain anatomically correct, with exactly five fingers on each hand. Clothing must move naturally with her body and surrounding airflow.
+Objects must remain physically consistent throughout the entire sequence.
+The mosquito's movement must follow believable insect flight behavior rather than cartoon physics.
+AUDIO
+Raw consumer camcorder microphone audio only.
+Include realistic environmental sounds such as:
+
+Natural mosquito wing buzzing.
+
+Birds chirping outside.
+
+Distant neighborhood conversations.
+
+Subtle fabric movement.
+
+Natural breathing.
+
+Gentle footsteps in the background.
+
+Distant bicycles and occasional scooters.
+
+Faint household activity.
+
+Wind occasionally hitting the microphone.
+
+Soft furniture cushion movement.
+
+Natural hand and body movements.
+
+No music.
+No narration.
+No modern voice-over.
+No cinematic sound design.
+No exaggerated electronic gaming sound effects.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A swordswoman faces a giant horned beast on a city street
 
@@ -4042,6 +3968,76 @@ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_c
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Seoul street fashion of a woman in a pastel pink hoodie
+
+> Dreamy Korean fashion bringing pastel beauty to everyday street moments. Made with Seedance 2.5 Prompt: Create an ultra-photorealistic, cinematic 30-second Kore…
+
+[<img src="https://media.goodcase.ai/cases/ec31b9f58601.jpg" width="600" alt="Seoul street fashion of a woman in a pastel pink hoodie">](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-cinematic-30-second-korean-street-fashion-lifes-4c505edaba21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ZaidVex | **出典:** [元投稿](https://x.com/ZaidVex/status/2122541444124885193) | **公開日:** 2026-11-17 | **ヒート:** 63
+
+<details>
+<summary><b>プロンプト全文（52 行、クリックで展開）</b></summary>
+
+```
+Create an ultra-photorealistic, cinematic 30-second Korean street-fashion lifestyle video in vertical 9:16 format, featuring a beautiful young Korean woman with long, flowing black hair, soft natural bangs, delicate facial expressions, and silver hoop earrings.
+
+Character & Outfit (Keep Consistent):
+
+- Oversized pastel pink zip-up hoodie with distinctive navy horizontal stripe and bow-like detailing.
+- White fitted inner top.
+- Dark charcoal-grey pleated mini skirt.
+- White knee-high socks.
+- White chunky sneakers.
+- Long, naturally flowing black hair.
+
+Scene-by-Scene Sequence:
+
+Scene 1 – Beautiful Close-up: Begin with an extreme close-up of her face. She looks gently toward the camera as loose strands of hair move naturally in the breeze.
+
+Scene 2 – Fashion Portrait: Show her standing against a modern grey stone wall with her arms crossed, wearing a relaxed expression.
+
+Scene 3 – Flower Shop: Capture her looking sideways toward a beautiful storefront with warm reflections and soft pink flowers.
+
+Scene 4 – Outfit Showcase: Cinematic close-up of her pink hoodie, navy detailing, white inner top, pleated skirt, and complete outfit.
+
+Scene 5 – Walking in Seoul: Full-body tracking shot of her walking along a beautiful Korean city sidewalk with natural sunlight and urban architecture.
+
+Scene 6 – Natural Portrait: Close-up of her smiling softly while sunlight illuminates her face and hair.
+
+Scene 7 – Street Fashion: Show her walking toward the camera with both hands inside her hoodie pockets.
+
+Scene 8 – Hair Movement: Side-profile shot as she turns her head and her long black hair flows naturally.
+
+Scene 9 – Fashion Poses: She stands casually against a stone wall, changes her pose, and looks directly into the camera.
+
+Scene 10 – Sitting Portrait: Capture her sitting comfortably with her hands gently placed beneath her chin, smiling naturally.
+
+Scene 11 – Final Details: Close-up of her white sneakers walking up outdoor stone steps, followed by a shot of her holding a smartphone and capturing a photograph.
+
+CINEMATIC QUALITY:
+
+- Ultra-photorealistic 4K video.
+- Authentic Korean fashion editorial.
+- Natural daylight and soft cinematic shadows.
+- Realistic skin texture and facial details.
+- Shallow depth of field.
+- Beautiful background bokeh.
+- Smooth handheld camera movements.
+- Mix of close-ups, medium shots, and full-body shots.
+- Natural walking and realistic body movements.
+- Soft pastel pink color grading.
+- Professional DSLR cinematography.
+
+IMPORTANT: Maintain exactly the same character identity, facial features, hairstyle, outfit, and proportions throughout every scene. Avoid facial distortion, clothing changes, artificial movements, and unrealistic transitions.
+
+MOOD: Dreamy Korean street-fashion aesthetic, youthful lifestyle photography, soft romantic atmosphere, and authentic cinematic realism.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-photorealistic-cinematic-30-second-korean-street-fashion-lifes-4c505edaba21?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A cafe cake spill ends with a suited man lying bloodied
 
 > They had no idea who was watching. 👀 Seedance 2.5 on @TapNow_AI Prompt Scene 1 (0–4 Seconds): Public Humiliation The scene takes place inside a modern, luxurio…
@@ -4058,69 +4054,151 @@ Final Creative Direction: Deliver a powerful, emotionally intense, ultra-realist
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-no-cartoon-physics-no-face-morphing-no-identity-changes-no-extra-limbs-no-d-b0025964c0b0?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Dragon-emblem warrior fights ninjas on a golden harbor pier
+### Five fashion looks in a Parisian penthouse
 
-> A lone Dragon Warrior faces a deadly ninja ambush at the Golden Harbor. Created with Seedance 2.5 on @WizstarAI #WizstarPartner Create your own cinematic AI vid…
+> Had fun creating these five different looks. Which one would you wear? 🤎 Created it in seedance 2.5 in @ImagineArt_X Prompt: THE MIDNIGHT FASHION EDIT 15-secon…
 
-[<img src="https://media.goodcase.ai/cases/fedc48aad8cd.jpg" width="600" alt="Dragon-emblem warrior fights ninjas on a golden harbor pier">](https://goodcase.ai/cases/seedance-2-5-engine-directive-create-an-exactly-30-second-16-9-photorealistic-hollywood-m-7a43e4f446e8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/cb16be434502.jpg" width="600" alt="Five fashion looks in a Parisian penthouse">](https://goodcase.ai/cases/seedance-2-5-critical-the-opening-and-ending-must-be-visually-identical-and-designed-as-one-cc2fa55f1a73?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @Xaroon_x | **出典:** [元投稿](https://x.com/Xaroon_x/status/2119799140611915919) | **公開日:** 2026-11-09 | **ヒート:** 63
+**作者:** @codewithhajra | **出典:** [元投稿](https://x.com/codewithhajra/status/2117859525734674842) | **公開日:** 2026-11-04 | **ヒート:** 63
 
 <details>
-<summary><b>プロンプト全文（46 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（86 行、クリックで展開）</b></summary>
 
 ```
-THE DRAGON WARRIOR — GOLDEN HARBOR AMBUSH
+THE MIDNIGHT FASHION EDIT
 
-ENGINE DIRECTIVE: Create an exactly 30-second, 16:9, photorealistic Hollywood martial-arts action sequence, targeting 60 FPS. Use @image1 as protagonist identity, @image2 as ninja antagonist and @image3 as harbor environment.
+15-second seamless looping fashion reel | Vertical 9:16 | 24 FPS | 5 scenes × 3 seconds
 
-CHARACTER CONTINUITY:
-@image1: Preserve exact face, beard, hairstyle, skin tone and body proportions. Outfit: deep-teal martial-arts tunic, black leather armor with embossed golden dragon emblem, black shoulder guards and bracers, teal trousers, black combat boots and traditional conical bamboo hat. Bare-handed fighter.
+SEAMLESS OPENING & LOOP DESIGN
 
-@image2: Eight masked black-clad ninja assassins. Their leader wears layered charcoal shinobi robes, black leather armor, reinforced guards, cross-body straps, black mask and conical hat. He carries a curved steel katana with black handle and scabbard. Maintain identical appearances.
+CRITICAL: The opening and ending must be visually identical and designed as one continuous camera movement.
 
-@image3: Ancient wooden harbor surrounded by misty mountains, traditional sailing ships, beige sails, turquoise dock posts, cargo crates and wooden market stalls. Golden sunrise, atmospheric mist and reflective water. Maintain exact geography.
+OPENING FRAME (0.0s)
 
-AUDIO: Original Asian cinematic action music with bamboo flute, strings and powerful drums. Add synchronized punches, kicks, sword swishes, footsteps, impacts, harbor ambience and ship creaks.
+Begin with an extreme low-angle shot from behind the emerald-green velvet chaise lounge. A dark, out-of-focus foreground object partially covers the lens. Only a small portion of the golden lamp and warm penthouse lighting is visible.
 
-TIMELINE
+The camera begins moving upward immediately, revealing the room as it rises toward the overhead composition.
 
-00:00–00:03 | AMBUSH
-Wide harbor reveal. Warrior walks along the narrow pier as masked ninjas emerge. Low-angle cinematic tracking.
+ENDING FRAME (14.5–15.0s)
 
-00:03–00:06 | FIRST ATTACK
-A ninja charges. Warrior blocks with his forearm and punches the attacker in the ribs, knocking him down.
+During the final clockwise barrel roll, rush toward the exact same dark foreground object used in the opening shot.
 
-00:06–00:09 | SIDE KICK
-Second ninja attacks. Warrior delivers a powerful side kick, sending him backward.
+The foreground object gradually covers the entire lens until the final frame becomes completely dark.
 
-00:09–00:12 | SURROUNDED
-Three ninjas attack together. Warrior catches a leaping enemy's leg and throws him onto the wooden pier.
+Match the final frame to the opening frame in:
 
-00:12–00:15 | SWORDS DRAWN
-Camera pushes toward the wider cargo platform. Remaining ninjas draw curved swords. Leader reveals his katana.
+Camera position and height.
+Lens angle and perspective.
+Foreground object placement.
+Darkness, exposure, and color.
+Motion direction and speed.
+Background lighting and visual composition.
 
-00:15–00:18 | BLADE COMBAT
-Leader swings at the warrior. He ducks, controls the weapon wrist and punches the attacker in the torso.
+LOOP CONNECTION
 
-00:18–00:21 | COUNTERATTACK
-Another swordsman attacks from behind. Warrior pivots, avoids the blade and throws him against a cargo crate.
+At exactly 15.0 seconds, the camera must continue the same upward movement established at 0.0 seconds. The opening rise should feel like the natural continuation of the final transition.
 
-00:21–00:24 | FINAL THROW
-Leader charges again. Warrior redirects his sword arm and performs a powerful rotational hip throw. Katana slides across the deck.
+No fade-to-black followed by a separate restart. No sudden camera reset. No visible jump cut. No change in lighting.
 
-00:24–00:27 | VICTORY
-Wide shot of unconscious ninjas across the wooden platform. Warrior stands confidently against the golden sunrise.
+The first and last frames must match precisely, and the motion across the cut must feel continuous.
 
-00:27–00:30 | FINAL STANCE
-Slow cinematic push-in. Warrior enters a low martial-arts stance, looks toward camera and says: "Watch out for this one." Dramatic drum impact, fade to black at exactly 30 seconds.
+FIVE FASHION SCENES
 
-CONTINUITY: Preserve all reference identities, costumes, weapons and environment. Realistic martial-arts physics, natural movement, cinematic lighting and consistent geography. No morphing, teleportation, duplicated limbs, gore, cartoon visuals, subtitles or watermarks.
+0–3s — THE CLASSIC MUSE
+
+A timeless luxury outfit. She lies diagonally across the emerald velvet chaise, holding a perfume bottle above her face, then gently turns toward the camera.
+
+3–6s — THE STREET-STYLE ICON
+
+A completely different modern fashion look. One arm behind her head, the other near her waist. She adjusts her sleeve with a relaxed, confident expression.
+
+6–9s — THE SOFT LUXURY LOOK
+
+A romantic, elegant fashion look. She gently brushes her hair back and looks toward the overhead camera with a subtle smile.
+
+9–12s — THE NIGHT OUT EDIT
+
+A bold evening look. She holds an open fashion magazine above her chest, turns one page, and lowers it slightly.
+
+12–15s — THE FINAL STATEMENT
+
+A striking statement-fashion look. She rests one hand near her face, crosses her ankles, and gives the camera a subtle confident smile. The camera then performs the final clockwise barrel roll toward the dark foreground object.
+
+ENVIRONMENT & CINEMATOGRAPHY
+
+Maintain the same luxurious Parisian penthouse throughout: emerald-green velvet chaise, marble flooring, glowing city skyline, golden sculptural lamps, flowers, fashion magazines, vintage mirror, and candlelight.
+
+Warm cinematic lighting, realistic fabric movement, subtle film grain, rich shadows, premium editorial color grading.
+
+AUDIO
+
+130 BPM laid-back luxury deep-house groove.
+Consistent rhythm across all 15 seconds.
+Bass impact and airy whoosh on each transition.
+Natural fabric rustles and scene-specific foley.
+No dialogue, no vocals.
+
+FINAL TECHNICAL REQUIREMENTS
+
+Duration: exactly 15 seconds.
+Frame rate: 24 FPS.
+Aspect ratio: 9:16.
+Five scenes, exactly 3 seconds each.
+Continuous visual environment.
+Smooth camera movement.
+No black-frame pause at the loop point.
+No captions, logos, or watermarks.
+Photorealistic live-action quality.
+
+MOST IMPORTANT: Design the reel as a continuous circular camera journey. The final camera movement must return to the precise opening composition so viewers cannot tell where the video ends and begins. The loop must feel natural even when replayed repeatedly.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-engine-directive-create-an-exactly-30-second-16-9-photorealistic-hollywood-m-7a43e4f446e8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-critical-the-opening-and-ending-must-be-visually-identical-and-designed-as-one-cc2fa55f1a73?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Werewolf Transformation and Behemoth Duel in a Dusk Rainforest
+
+> Enter the jungle. Unleash the beast. Witness the battle. FANGS OF THE EMERALD DUSK, made with Seedance 2.5 on @WizstarAI Create your next cinematic masterpiece …
+
+[<img src="https://media.goodcase.ai/cases/1db67b16bf03.jpg" width="600" alt="Werewolf Transformation and Behemoth Duel in a Dusk Rainforest">](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-creature-action-film-f3d3687d73c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Xaroon_x | **出典:** [元投稿](https://x.com/Xaroon_x/status/2116895635114717388) | **公開日:** 2026-11-01 | **ヒート:** 63
+
+<details>
+<summary><b>プロンプト全文（24 行、クリックで展開）</b></summary>
+
+```
+FANGS OF THE EMERALD DUSK
+
+[ENGINE DIRECTIVE]
+Create an exactly 30-second, 16:9 photorealistic Hollywood creature-action film. 60fps where supported, realistic textures, cinematic lighting, volumetric mist and natural motion blur.
+
+CHARACTER LOCK: @image1 is the human hero. Preserve his exact face, skin tone, hair, beard, body, black outfit and props. @image2 is his werewolf form; match its fur, muzzle, eyes, ears, claws and proportions exactly in every shot. No human features or clothing remain in werewolf form. One consistent creature, no identity drift. Antagonist: a 4-meter muscular jungle behemoth with moss-covered bark armor, cracked antler-like skull crest, curved tusks and massive arms.
+
+LOCATION: Rain-soaked ancient jungle clearing at dusk, giant buttress-root trees, hanging vines, fallen mossy log on the left, rocky muddy center and golden light shafts through mist. Fixed geography; hero enters from left, behemoth from right. Broken trees and environmental damage persist.
+
+[30-SECOND TIMELINE]
+
+00–05s | STANDOFF: Wide establishing shot, hero left and behemoth right, 30 meters apart. Boot and eye close-ups, beast eye close-up, chest heaving. They roar and sprint toward each other, splashing mud.
+
+05–10s | TRANSFORMATION: Fast tracking shot. Both leap. In dramatic slow motion, the hero transforms completely into @image2: bones shift, muscles expand, fur erupts, face forms a wolf muzzle, claws extend, clothes vanish. They collide mid-air, blasting mist and leaves outward, then crash into mud.
+
+10–15s | BRAWL: Werewolf claws the beast's shoulder and dodges its swing. The beast backhands him into a tree, cracking the trunk. The werewolf rebounds, lunges with both claws, and the beast slams the ground, spraying mud.
+
+15–20s | REVERSAL: The beast pins the werewolf and thrusts its tusks downward. Werewolf catches its jaw, braces against its chest and kicks it into the fallen log. He rises and roars.
+
+20–25s | FINAL COMBO: The beast charges. Werewolf runs up the broken leaning trunk, leaps over it, slashes its back mid-spin, then lands a knee strike and spinning kick. The beast staggers, knees buckling.
+
+25–30s | FINISH: Slow motion: werewolf leaps and smashes both fists onto the beast's skull, driving it into cracked mud. The beast collapses motionless. Werewolf breathes heavily; in close-up, fur recedes, muzzle shortens, and he becomes exactly @image1 with original outfit restored. He smiles calmly and walks into golden mist. Hard cut at 30 seconds.
+
+AUDIO: Original tribal orchestral score, war drums, low strings, taiko percussion, choir swell during transformation, synchronized bone cracks, fabric tearing, claws, roars, splintering wood and heavy impacts. Brief silence before final blow, thunderous kill impact, then warm strings and rain fading at exactly 30 seconds.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-photorealistic-hollywood-creature-action-film-f3d3687d73c5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Korean Woman’s Coffee Stroll Through a Coastal City
 
@@ -4328,6 +4406,85 @@ Avoid text, subtitles, logos, watermarks, distorted facial features, extra limbs
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-4cfd04335a3a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Blue-Haired Girl Battles a Dual-Dagger Rival
+
+> with Seedance 2.5, 30 seconds of pure, unstopped cinematic action Created with Seedance 2.5 Prompt: Cinematic action seq
+
+[<img src="https://media.goodcase.ai/media/poster/avelyrahnai-seedance-ai-50f8f8d3144f.jpg" width="600" alt="Blue-Haired Girl Battles a Dual-Dagger Rival">](https://goodcase.ai/cases/avelyrahnai-seedance-ai-50f8f8d3144f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @AvelyrahnAI | **出典:** [元投稿](https://x.com/AvelyrahnAI/status/2093540453261946900) | **公開日:** 2026-08-29 | **ヒート:** 63
+
+**安定度:** 76/100
+
+**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ✅ 再現 (スコア 75.8) · [出力](https://media.goodcase.ai/retests/avelyrahnai-seedance-ai-50f8f8d3144f/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+```
+Cinematic action sequence, dynamic tracking shot in a modern glass-and-concrete architectural hall. A stylish anime-inspired girl with vibrant light-blue bob hair and cute blue/white hair clips wields a handgun and a katana, engaging in intense hand-to-hand combat against a nimble blonde rival armed with dual daggers. High-speed bullet-time perspective, dramatic close-ups, flying wood splinters, dynamic smoke effects, volumetric lighting, photorealistic skin texture, dramatic cinematic framing, 8k resolution, highly detailed martial arts choreography.
+```
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/avelyrahnai-seedance-ai-50f8f8d3144f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Cozy pastel blanket collection in a lifestyle motion ad
+
+> This is what a blanket commercial looks like when softness becomes motion. Seedance 2.5 on @FishCreativeHQ prompt Create a premium 15-second motion graphics com…
+
+[<img src="https://media.goodcase.ai/cases/abfab4c3a1ea.jpg" width="600" alt="Cozy pastel blanket collection in a lifestyle motion ad">](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **出典:** [元投稿](https://x.com/Just_sharon7/status/2132454965176152273) | **公開日:** 2026-12-14 | **ヒート:** 62
+
+<details>
+<summary><b>プロンプト全文（43 行、クリックで展開）</b></summary>
+
+```
+This is what a blanket commercial looks like when softness becomes motion.
+
+Seedance 2.5 on @FishCreativeHQ 
+
+prompt
+
+Create a premium 15-second motion graphics commercial for a luxury blanket collection, combining photorealistic textile photography with playful pastel editorial design, sophisticated kinetic typography and seamless animated transitions.
+
+Style: Minimalist, cozy, playful, contemporary lifestyle advertising.
+0–2.4s — The Opening
+Four beautifully folded blankets float into the frame from different corners against a warm ivory background. Soft animated floral elements rotate gently while pastel color swatches appear with satisfying spring physics.
+Elegant serif typography reveals:
+
+“Four ways to get cosy.”
+
+2.4–4.8s — Blush Cable Knit
+A flowing pink wave sweeps across the screen, revealing a luxurious blush-pink chunky knitted blanket with realistic braided textures and delicate tassels.
+The blanket floats inside an animated scalloped cream frame surrounded by moving embroidered stitches and miniature flowers.
+
+“Blush Cable Knit”
+For slow Sundays.
+
+4.8–7.2s — Mint Gingham
+A mint-green fabric-inspired transition introduces a beautifully folded mint and ivory gingham blanket. Highlight its breathable cotton texture, natural folds and fringed edges.
+“Mint Gingham”
+For garden picnics.
+7.2–9.6s — Lilac Fleece
+
+A lavender wave reveals a fluffy lilac blanket with an ivory sherpa lining. Emphasize its softness through realistic fibers, gentle floating movement and soft dimensional shadows.
+“Lilac Fleece”
+For movie nights.
+9.6–12s — Butter Stripe
+Introduce a rolled butter-yellow striped blanket with delicate fringes. Animated golden flowers and flowing graphic elements complement the warm pastel background.
+
+“Butter Stripe”
+For sunny mornings.
+12–15s — Final Collection Reveal
+All four blankets gracefully assemble into a beautifully arranged collection. Animated stitching travels around the frame while a small flower blooms above the final typography.
+“Find your soft spot.”
+
+THE BLANKET EDIT
+Sound design: Gentle instrumental music, delicate plucked notes, soft fabric-inspired whooshes and subtle synchronized transitions.
+Quality requirements: Realistic fabric textures, consistent product identity, premium studio lighting, smooth easing, precise typography, natural shadows, seamless transitions and polished commercial motion design. No people, no unnecessary objects, no distorted text.
+```
+
+</details>
+
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-8e5e19566957?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A miniature city evolves through time inside a pocket watch
 
 > Centuries of civilization inside a single pocket watch. Time has never looked this unreal. Created with Seedance 2.5 @ImagineArt_X @imagineart_creo Prompt: { "t…
@@ -4472,175 +4629,69 @@ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_c
 
 **[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/ravikumarsahu78-seedance-2-5-ai-f3323af530b1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Close-quarters fight on a rainy Shibuya crossing at night
+### Dragon-emblem warrior fights ninjas on a golden harbor pier
 
-> Shibuya Nightmare Crossing 🌧️⚡ @prmptbio Surrounded under glowing Shibuya neon lights, operative Kenji takes on two ruthless enforcers in a non-stop 30-second …
+> A lone Dragon Warrior faces a deadly ninja ambush at the Golden Harbor. Created with Seedance 2.5 on @WizstarAI #WizstarPartner Create your own cinematic AI vid…
 
-[<img src="https://media.goodcase.ai/cases/82910607cbda.jpg" width="600" alt="Close-quarters fight on a rainy Shibuya crossing at night">](https://goodcase.ai/cases/seedance-2-5-shibuya-nightmare-crossing-1dfa2009412a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/fedc48aad8cd.jpg" width="600" alt="Dragon-emblem warrior fights ninjas on a golden harbor pier">](https://goodcase.ai/cases/seedance-2-5-engine-directive-create-an-exactly-30-second-16-9-photorealistic-hollywood-m-7a43e4f446e8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @yourPlugAI | **出典:** [元投稿](https://x.com/yourPlugAI/status/2119726983470850462) | **公開日:** 2026-11-09 | **ヒート:** 62
+**作者:** @Xaroon_x | **出典:** [元投稿](https://x.com/Xaroon_x/status/2119799140611915919) | **公開日:** 2026-11-09 | **ヒート:** 62
 
 <details>
-<summary><b>プロンプト全文（10 行、クリックで展開）</b></summary>
+<summary><b>プロンプト全文（46 行、クリックで展開）</b></summary>
 
 ```
-Shibuya Nightmare Crossing 🌧️⚡
-@prmptbio 
+THE DRAGON WARRIOR — GOLDEN HARBOR AMBUSH
 
-Surrounded under glowing Shibuya neon lights, operative Kenji takes on two ruthless enforcers in a non-stop 30-second urban CQC gauntlet.
+ENGINE DIRECTIVE: Create an exactly 30-second, 16:9, photorealistic Hollywood martial-arts action sequence, targeting 60 FPS. Use @image1 as protagonist identity, @image2 as ninja antagonist and @image3 as harbor environment.
 
-Featuring Wing Chun flurries, storefront reflection parries, bus-stop wall-run flying knees into vending machines, and a 360-degree jaw-shattering roundhouse kick finish!
+CHARACTER CONTINUITY:
+@image1: Preserve exact face, beard, hairstyle, skin tone and body proportions. Outfit: deep-teal martial-arts tunic, black leather armor with embossed golden dragon emblem, black shoulder guards and bracers, teal trousers, black combat boots and traditional conical bamboo hat. Bare-handed fighter.
 
-Generated on Prompt Bio with Seedance 2.5 featuring hyper-kinetic 2-to-3-second beats and pure SFX audio design.
+@image2: Eight masked black-clad ninja assassins. Their leader wears layered charcoal shinobi robes, black leather armor, reinforced guards, cross-body straps, black mask and conical hat. He carries a curved steel katana with black handle and scabbard. Maintain identical appearances.
 
-✨Exact workflow attached in the link attached below👇🏾
+@image3: Ancient wooden harbor surrounded by misty mountains, traditional sailing ships, beige sails, turquoise dock posts, cargo crates and wooden market stalls. Golden sunrise, atmospheric mist and reflective water. Maintain exact geography.
+
+AUDIO: Original Asian cinematic action music with bamboo flute, strings and powerful drums. Add synchronized punches, kicks, sword swishes, footsteps, impacts, harbor ambience and ship creaks.
+
+TIMELINE
+
+00:00–00:03 | AMBUSH
+Wide harbor reveal. Warrior walks along the narrow pier as masked ninjas emerge. Low-angle cinematic tracking.
+
+00:03–00:06 | FIRST ATTACK
+A ninja charges. Warrior blocks with his forearm and punches the attacker in the ribs, knocking him down.
+
+00:06–00:09 | SIDE KICK
+Second ninja attacks. Warrior delivers a powerful side kick, sending him backward.
+
+00:09–00:12 | SURROUNDED
+Three ninjas attack together. Warrior catches a leaping enemy's leg and throws him onto the wooden pier.
+
+00:12–00:15 | SWORDS DRAWN
+Camera pushes toward the wider cargo platform. Remaining ninjas draw curved swords. Leader reveals his katana.
+
+00:15–00:18 | BLADE COMBAT
+Leader swings at the warrior. He ducks, controls the weapon wrist and punches the attacker in the torso.
+
+00:18–00:21 | COUNTERATTACK
+Another swordsman attacks from behind. Warrior pivots, avoids the blade and throws him against a cargo crate.
+
+00:21–00:24 | FINAL THROW
+Leader charges again. Warrior redirects his sword arm and performs a powerful rotational hip throw. Katana slides across the deck.
+
+00:24–00:27 | VICTORY
+Wide shot of unconscious ninjas across the wooden platform. Warrior stands confidently against the golden sunrise.
+
+00:27–00:30 | FINAL STANCE
+Slow cinematic push-in. Warrior enters a low martial-arts stance, looks toward camera and says: "Watch out for this one." Dramatic drum impact, fade to black at exactly 30 seconds.
+
+CONTINUITY: Preserve all reference identities, costumes, weapons and environment. Realistic martial-arts physics, natural movement, cinematic lighting and consistent geography. No morphing, teleportation, duplicated limbs, gore, cartoon visuals, subtitles or watermarks.
 ```
 
 </details>
 
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-shibuya-nightmare-crossing-1dfa2009412a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Warrior in Black and White Battles Swordsmen in a Ruined Temple
-
-> Through the shadows of an ancient temple, where every strike tells a story of strength. Made with Seedance 2.5 on @picsartai #picsartpartner @Picsart Prompt: A …
-
-[<img src="https://media.goodcase.ai/cases/dcfa136a6184.jpg" width="600" alt="Warrior in Black and White Battles Swordsmen in a Ruined Temple">](https://goodcase.ai/cases/seedance-2-5-a-15-second-ultra-realistic-cinematic-martial-arts-battle-inspired-by-classic-h-bf44f11cdc60?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @aiwithaly | **出典:** [元投稿](https://x.com/aiwithaly/status/2112055308701053088) | **公開日:** 2026-10-19 | **ヒート:** 62
-
-```
-A 15-second ultra-realistic cinematic martial arts battle inspired by classic Hong Kong action cinema. A fearless female warrior dressed in black and white faces deadly swordsmen inside a ruined ancient temple. Broken Buddha statues, shattered roof tiles, collapsed wooden beams, and dusty stone pillars create a dramatic battlefield. Golden sunlight cuts through the damaged roof, illuminating floating dust particles in a moody amber atmosphere. Lightning-fast punches, powerful spinning kicks, precise sword deflections, sweeping leg attacks, and breathtaking airborne qinggong maneuvers unfold in seamless, high-intensity choreography. Every impact releases clouds of white dust, clashing weapons spark, and enemies crash into ancient pillars and wooden altars. Dynamic handheld tracking shots, rapid lateral movements, dramatic orbital camera angles, realistic body mechanics, flowing robes, and authentic facial skin textures enhance the immersion. Vintage 35mm film grain, deep sepia shadows, warm golden highlights, natural side lighting, and rich cinematic contrast recreate the timeless aesthetic of classic martial arts films. The warrior finishes with a powerful spinning kick, shattering an altar before landing gracefully in a fearless fighting stance. Photorealistic, intense, immersive, ultra-detailed cinematic action with traditional percussion, realistic combat sound effects, and no dialogue or on-screen text.
-```
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-a-15-second-ultra-realistic-cinematic-martial-arts-battle-inspired-by-classic-h-bf44f11cdc60?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Helicopter Tracks a Motocross Stunt Rider Through Los Angeles
-
-> Perfect AI cinematography is overrated. Sometimes you need shaky tracking, missed framing, ugly zooms and compression artifacts to make something feel REAL. 👀 …
-
-[<img src="https://media.goodcase.ai/cases/68b308e11fb0.jpg" width="600" alt="Helicopter Tracks a Motocross Stunt Rider Through Los Angeles">](https://goodcase.ai/cases/seedance-2-5-perfect-ai-cinematography-is-overrated-26e640ef7c4f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @CharaspowerAI | **出典:** [元投稿](https://x.com/CharaspowerAI/status/2111517673276240251) | **公開日:** 2026-10-17 | **ヒート:** 62
-
-<details>
-<summary><b>プロンプト全文（26 行、クリックで展開）</b></summary>
-
-```
-Perfect AI cinematography is overrated.
-Sometimes you need shaky tracking, missed framing, ugly zooms and compression artifacts to make something feel REAL. 👀
-
-This Seedance 2.5 experiment proves it.
-Full prompt below 👇
-Ultra-realistic viral helicopter pursuit footage, raw local-news style, filmed entirely from one helicopter in bright Los Angeles daylight. Long-lens aerial camera, unstable vibration, abrupt zooms, compression artifacts, heat haze, autofocus breathing, imperfect framing, rotor thump, distant radio chatter, harsh California sun, no cinematic polish, believable amateur-news realism.
-
-Main subject: one motocross rider on a dirt bike, full helmet and motocross gear, highly skilled, aggressive but controlled riding. Keep the same rider and same bike throughout.
-
-Los Angeles daytime: palm-lined boulevard, parking lots, freeway ramps, concrete flood channel, industrial blocks, overpasses, service roads and distant skyline.
-
-0-5s: Immediate viral hook The helicopter camera is already searching frantically when the rider suddenly blasts into frame between moving cars. Operator snaps into a shaky zoom. The rider jumps a curb, cuts across a parking lot and nearly disappears behind palm trees.
-
-5-10s: Chaotic tracking He rejoins a boulevard, threads through traffic, then veers up a sloped driveway and launches over a low divider. Camera over-zooms, loses him for half a second, then catches him landing cleanly.
-
-10-15s: Escalation The rider enters a concrete flood channel. Huge aerial reveal. He accelerates along the channel floor while the helicopter banks hard overhead. Dust trails behind the bike. Quick zoom on spinning rear wheel and suspension.
-
-15-20s: Viral stunt beat He rides up the angled concrete wall, holds a dramatic high line for a moment, then drops back down smoothly. Camera shakes violently trying to follow. Rotor vibration and radio chatter intensify.
-
-20-25s: Big surprise The rider exits through a service ramp, crosses beneath an overpass, then unexpectedly appears on a parallel industrial road. The operator pans late and barely recovers him. He hits a natural rise and gets long airtime in full daylight.
-
-25-30s: Iconic ending He lands, accelerates toward another overpass and vanishes into shadow underneath. The helicopter overshoots, circles, zooms wildly across multiple roads, but he is gone. Reporter voice, stunned: “We just lost him.” Hold on shaky wide aerial of Los Angeles. Hard cut.
-
-One continuous helicopter perspective, strong amateur-news authenticity, same rider throughout, realistic motocross physics, believable Los Angeles geography, harsh daylight, imperfect tracking, viral unpredictability, readable stunts, no crash, no gore, no readable text, no logos.
-
-#DreaminaCPP  @dreamina_ai
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-perfect-ai-cinematography-is-overrated-26e640ef7c4f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Cinematic Wet Market Flood Escape
-
-> A highly detailed cinematic action prompt following a woman's survival run through a flooded Asian wet market in torrential rain.
-
-[<img src="https://media.goodcase.ai/media/poster/case-198b3f3748b3.jpg" width="600" alt="Cinematic Wet Market Flood Escape">](https://goodcase.ai/cases/case-198b3f3748b3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AiwithElisia | **出典:** [元投稿](https://x.com/AiwithElisia/status/2091036019076272229) | **公開日:** 2026-08-22 | **ヒート:** 62
-
-**安定度:** 79/100
-
-**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ✅ 再現 (スコア 79.4) · [出力](https://media.goodcase.ai/retests/case-198b3f3748b3/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>プロンプト全文（17 行、クリックで展開）</b></summary>
-
-```
-Create a highly cinematic, realistic action sequence inside a crowded traditional Asian wet market during heavy rain and flooding. A young Asian woman with long dark wet hair, wearing a pink waterproof rain suit and black rubber boots, runs rapidly through the narrow market aisles while trying to escape from a massive rushing wave of water behind her.
-
-The market is packed with seafood and vegetable stalls, plastic crates, fish tanks, metal counters, hanging tarps, fluorescent ceiling lights, vendors and crowds. The floor is completely flooded with ankle-to-knee-deep dirty rainwater, creating strong reflections and splashes everywhere. Water violently rushes through the market, knocking over crates and flooding the stalls.
-
-Start with a close-up tracking shot of the frightened woman looking back over her shoulder while running. Follow her with a fast handheld camera as she runs through the narrow aisle. Use dynamic low-angle shots close to the water, capturing her boots hitting the flooded floor and creating dramatic splashes. Show water crashing through the market behind her, people running in panic, overturned crates floating in the water, and objects being swept away.
-
-Use realistic physics, natural human movement, detailed wet clothing, wet hair sticking to her face, realistic water droplets, splashes, reflections and motion blur. The camera should move dynamically with fast tracking shots, low-angle shots, side tracking shots and occasional wide shots revealing the scale of the flooding.
-
-At one point, show the woman jumping over obstacles and running across a market counter/raised surface while the floodwater continues rushing behind her. Keep her appearance, hairstyle, pink outfit and facial features consistent throughout the entire sequence.
-
-Dark cinematic atmosphere, overcast rainy lighting, cool blue-gray tones mixed with warm fluorescent market lights, dramatic contrast, realistic skin texture, photorealistic environment, volumetric lighting, atmospheric mist, cinematic depth of field, subtle film grain, high-detail textures, realistic reflections and physically accurate water simulation.
-
-The sequence should feel like a high-budget survival/action movie, extremely immersive and intense, with realistic camera shake and fast-paced movement.
-
-Add large cinematic white brush-stroke typography reading “RUN” briefly across the center of the screen during the action sequence.
-
-Photorealistic, ultra-detailed, cinematic Hollywood-style action scene, realistic physics, natural motion, 4K film quality, anamorphic lens look, dynamic composition, dramatic pacing, no cartoon look, no CGI appearance, no distorted anatomy, no extra fingers, no duplicated people, no face changes.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-198b3f3748b3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Cinematic Commercial for an Artisan Bakery
-
-> A 30-second commercial prompt for a high-end bakery, centered on the pastry-making process and product beauty shots with a luxurious aesthetic.
-
-[<img src="https://media.goodcase.ai/cases/a7f53c61f405.jpg" width="600" alt="Cinematic Commercial for an Artisan Bakery">](https://goodcase.ai/cases/case-f62d402ccdf6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AIwithAliya | **出典:** [元投稿](https://x.com/AIwithAliya/status/2090780603872624826) | **公開日:** 2026-08-21 | **ヒート:** 62
-
-**安定度:** 67/100
-
-**再テスト:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ 劣化 (スコア 66.7) · [出力](https://media.goodcase.ai/retests/case-f62d402ccdf6/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>プロンプト全文（23 行、クリックで展開）</b></summary>
-
-```
-follow the storyboard @material:149015 A 30-second cinematic spec commercial / film-style advertisement for a premium artisan bakery brand. High-end food-commercial aesthetic, luxurious and sensory, shot like a short film.
-
-Soft, warm, high-key kitchen lighting with gentle highlights on stainless steel and glossy glaze. Shallow depth of field, slow elegant camera moves, occasional slow-motion, rich color grading (soft pinks, golden dough, deep raspberry red). Ultra-clean, appetizing, almost tactile.
-
-0–6s  
-Medium shot of a striking young female pastry chef in a pale-pink chef’s jacket, matching pink toque, and pink gloves. She stands in a sleek, modern commercial kitchen. She looks down with quiet concentration and cracks a fresh egg into a stainless-steel bowl of flour. Subtle steam and flour dust in the air.
-
-6–11s  
-Tight close-up of the vivid yolk and white pouring into the flour well. Cut to the KitchenAid mixer head descending and beginning to knead. Macro of pale, elastic dough stretching, folding, and becoming silky and glossy.
-
-11–16s  
-Overhead shot of twelve perfectly formed raw ring donuts on a parchment-lined tray. Gloved hands lift the tray with precision. The camera follows as they are carried toward the fryer.
-
-16–22s  
-Donuts lowered into bubbling golden oil. Slow-motion close-up of four donuts frying, edges turning amber. A single donut is lifted on a metal skewer, oil dripping in slow motion. The full basket rises, steam rising, donuts now perfectly golden.
-
-22–26s  
-A warm donut is dipped halfway into a bowl of thick, vibrant raspberry-red glaze. Extreme close-up of the glossy glaze slowly cascading down the sides. Fine white sugar crystals rain onto the wet glaze, catching the light.
-
-26–30s  
-Product reveal. Gloved hands place the last donut into an open kraft bakery box. The camera slowly pulls back and tilts up as the lid is closed, revealing the brand name **MAISON ROSE** in elegant, minimal serif lettering on the lid, with a small rose emblem. The box sits perfectly centered, six glazed donuts visible through a brief moment before the lid settles. Soft light catches the logo. Hold on the branded box as the hero product shot.
-
-Elegant, silent except for implied kitchen sounds and a refined, understated score. Premium, filmic, commercial-grade finish.
-```
-
-</details>
-
-**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/case-f62d402ccdf6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 goodcase.ai で見る（再テスト記録 / 安定度スコア）→](https://goodcase.ai/cases/seedance-2-5-engine-directive-create-an-exactly-30-second-16-9-photorealistic-hollywood-m-7a43e4f446e8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [README に戻る](../README_ja.md) · [ギャラリー索引](./gallery.ja.md) · [Part 1](./gallery-seedance-2-5-part-1.ja.md) · [Part 2](./gallery-seedance-2-5-part-2.ja.md) · [Part 3](./gallery-seedance-2-5-part-3.ja.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.ja.md) · [Part 6](./gallery-seedance-2-5-part-6.ja.md) · [Part 7](./gallery-seedance-2-5-part-7.ja.md) · [Part 8](./gallery-seedance-2-5-part-8.ja.md) · [Part 9](./gallery-seedance-2-5-part-9.ja.md) · [Part 10](./gallery-seedance-2-5-part-10.ja.md) · [Part 11](./gallery-seedance-2-5-part-11.ja.md)
