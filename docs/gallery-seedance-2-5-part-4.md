@@ -1,120 +1,26 @@
 # Seedance 2.5 — Full Gallery (Part 4/11)
 
-All 875 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 877 Seedance 2.5 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 233–319 of 875.
+This page: cases 234–322 of 877.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md) · [Part 11](./gallery-seedance-2-5-part-11.md)
 
-### Magic Pen Street Transport Vlog, 2D Over Live Action
+### Woman in a beige blazer talks travel in a modern airport
 
-> Magic Pen Street Transport Vlog Seedance 2.5 on lovart_ai Prompt ↓ Magic Pen Street Transport Vlog · 15 Seconds · Vertical 9:16 [STYLE] Live-action + flat 2D an…
+> Glimpse of luxury travel beautiful airport vibes and exciting new adventures Made with seedance 2.5 @ElevenCreative #ElevenCreativeCPP Prompt: Create a 30-secon…
 
-[<img src="https://media.goodcase.ai/media/poster/seedance-magic-pen-street-transport-vlog-28d80bd05eda.jpg" width="600" alt="Magic Pen Street Transport Vlog, 2D Over Live Action">](https://goodcase.ai/cases/seedance-magic-pen-street-transport-vlog-28d80bd05eda?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/2679e992305e.jpg" width="600" alt="Woman in a beige blazer talks travel in a modern airport">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-luxury-airport-travel-vlog-featuri-7e25ac417e46?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Strength04_X | **Source:** [Original](https://x.com/Strength04_X/status/2095748874942263601) | **Published:** 2026-09-04 | **Heat:** 70
-
-**Stability:** 72/100
-
-**Retest:** Grok Imagine · 2026-10-02 · ⚠️ degraded (score 72.2) · [output](https://media.goodcase.ai/retests/seedance-magic-pen-street-transport-vlog-28d80bd05eda/video-grok-imagine-20261002-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (88 lines, click to expand)</b></summary>
+**Author:** @haroontechx | **Source:** [Original](https://x.com/haroontechx/status/2135375586201838043) | **Published:** 2026-12-22 | **Heat:** 69
 
 ```
-Magic Pen Street Transport Vlog 
-
-Seedance 2.5 on lovart_ai 
-
-Prompt ↓
-
-Magic Pen Street Transport Vlog · 15 Seconds · Vertical 9:16
-
-[STYLE]
-Live-action + flat 2D anime sticker compositing, first-person street transport magic vlog. 8K photorealistic detail with the authentic look of a real smartphone rear-camera recording. Strong visual contrast between the photorealistic city and flat cartoon vehicles. One continuous handheld smartphone shot. No cuts. No scene transitions.
-
-[CAMERA]
-Raw, unstabilized handheld smartphone footage throughout: natural walking shake, subtle arm movement, occasional autofocus hunting, realistic exposure shifts between bright sky and building shadows, and slight rolling-shutter jelly during fast pans. Natural smartphone HDR colors with soft, realistic tones. The camera quickly whip-pans to follow the marker and each target.
-
-[LIGHTING]
-Late-afternoon sunlight coming consistently from one direction. Every real object and every animated character casts a soft contact shadow matching the direction of the sunlight.
-
-[SETTING]
-One continuous walk through a Korean city neighborhood. A wide urban road with a pedestrian sidewalk, bicycle lane, city buses, parked scooters, and a crosswalk. Everyday street life, with background pedestrians and vehicles moving naturally.
-
-[PEN — MAGIC RULES]
-The vlogger's real hand, with photorealistic skin and visible pores, holds a black marker and remains visible throughout the entire video, serving as the visual guide connecting every beat.
-
-Every transformation follows the exact same sequence:
-
-Marker points → Vlogger says “Biu!” → blue hand-drawn sketch lines wrap around the target → ink spreads → the target transforms into a lively flat 2D cel-shaded anime character with bold cartoon outlines.
-
-The transformed character must preserve the original object's exact size, position, speed, direction, and perspective, remaining perfectly anchored to the real street environment. Characters retain flat sticker-style shading and are never relit by the real-world lighting. Anything they touch reacts with realistic physical interaction.
-
-[00:00–00:03]
-
-First-person view while walking beside a busy road. The vlogger raises the black marker into frame and points at a passing city bus.
-
-“Biu!”
-
-Blue sketch lines wrap around the bus. The bus transforms into a giant flat 2D cartoon vehicle with bold anime outlines while maintaining its exact size, speed, direction, and perspective.
-
-It continues driving normally through traffic.
-
-SFX: Bus engine + marker whoosh + soft cartoon movement sound.
-
-[00:03–00:06]
-
-The marker quickly swings downward toward a bicycle passing along the bicycle lane.
-
-“Biu!”
-
-The bicycle transforms into a cute hand-drawn cartoon bicycle. It continues moving at the same speed, its wheels spinning rapidly, with small sketch particles appearing behind it.
-
-SFX: Bicycle wheel sound + light sketch rustling.
-
-[00:06–00:10]
-
-The marker follows the bicycle toward a parked scooter near the sidewalk.
-
-“Biu!”
-
-A rapid blue sketch outline covers the scooter. It transforms into a flat 2D cartoon scooter while preserving its exact position, proportions, and perspective.
-
-Its wheels spin once and its small cartoon headlight blinks twice.
-
-SFX: Soft engine hum + tiny mechanical click.
-
-[00:10–00:12]
-
-The marker quickly swings toward a pedestrian crossing the road.
-
-“Biu!”
-
-Blue sketch lines trace around the person. The same person, in the exact same pose, proportions, and position, becomes a vibrant anime cel-shaded illustration.
-
-They continue walking naturally and briefly wave once.
-
-SFX: Fast doodling sound + soft sparkle chime.
-
-[00:12–00:15]
-
-The vlogger stops walking and gives one final, louder:
-
-“Biu—!”
-
-The marker spins upward toward the road. A swirling blue ink trail spreads across the vehicles and pavement, transforming the entire road surface into a hand-drawn anime street while the surrounding buildings remain completely photorealistic.
-
-A small handwritten “THE END!” doodle — the only text appearing anywhere in the video — pops up above the road.
-
-Freeze frame.
-
-SFX: Sharp throwing whoosh + spreading watercolor-ink bloom + felt-tip marker squeaking as it writes “THE END!”
+Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. 
+She shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.
+Maintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.
 ```
 
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-magic-pen-street-transport-vlog-28d80bd05eda?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-luxury-airport-travel-vlog-featuri-7e25ac417e46?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Nighttime CCTV of Santa delivering a girlfriend
 
@@ -2481,71 +2387,6 @@ Natural movements and ambient sounds only: spray bottle, distant TV, fabric, nai
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-image-main-subject-24bd7cacbe69?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Zombie Outbreak on a Train
-
-> A complex shot-by-shot video storyboard prompt for a horror zombie outbreak aboard a train, focused on mutation detail and chaotic action.
-
-[<img src="https://media.goodcase.ai/media/poster/case-3b1796c66ab4.jpg" width="600" alt="Zombie Outbreak on a Train">](https://goodcase.ai/cases/case-3b1796c66ab4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @doctorwasif | **Source:** [Original](https://x.com/doctorwasif/status/2094285140247896553) | **Published:** 2026-08-31 | **Heat:** 65
-
-**Stability:** 64/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 64) · [output](https://media.goodcase.ai/retests/case-3b1796c66ab4/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-<details>
-<summary><b>Full prompt (43 lines, click to expand)</b></summary>
-
-```
-Shot 1 (0–1.2s): Character A, matching reference face/outfit, sits beside a passenger on a dim train, feverish, sweating, staring strangely at him.
-
-Shot 2 (1.2–2.4s): Close-up: her trembling hand, faint dark veins appearing, shallow unnatural breathing.
-
-Shot 3 (2.4–3.6s): Her head tilts unnaturally toward him, glassy unfocused eyes, tense profile close-up.
-
-Shot 4 (3.6–4.8s): She suddenly lunges and bites his forearm, teeth breaking skin, his face frozen in shock.
-
-Shot 5 (4.8–6s): Close-up of the wound as dark veins rapidly branch outward, skin blackening.
-
-Shot 6 (6–7.2s): Veins race toward his elbow; skin pales, sweat beads on his forehead.
-
-Shot 7 (7.2–8.5s): His eyes cloud milky white, pupils dilate, breathing becomes wet and ragged.
-
-Shot 8 (8.5–9.7s): His body stiffens and twitches; black veins spread across his neck and jaw.
-
-Shot 9 (9.7–11s): He throws his head back and screams inhumanly, face covered in black veins, slow motion.
-
-Shot 10 (11–12.2s): His head snaps forward; bloodshot empty eyes and slightly unhinged jaw reveal the completed transformation.
-
-Shot 11 (12.2–13.5s): He instantly lunges at another passenger and bites them, sudden violent impact.
-
-Shot 12 (13.5–14.8s): Wider shot: nearby passengers turn, confusion becoming horror.
-
-Shot 13 (14.8–16s): The bitten passenger stumbles back, clutching the wound as dark veins spread up the arm.
-
-Shot 14 (16–17.3s): Passengers rise in panic, grabbing bags and backing away, wide cinematic shot.
-
-Shot 15 (17.3–18.5s): The new victim convulses violently in the aisle as passengers recoil; overhead lights flicker.
-
-Shot 16 (18.5–19.7s): Eyes roll back, then open bloodshot and empty; jaw twitches—the second transformation complete.
-
-Shot 17 (19.7–21s): He lunges at the nearest passenger; screams erupt as the car descends into chaos, handheld camera.
-
-Shot 18 (21–22.5s): Passengers scramble over seats and luggage toward the exit, bags spilling everywhere.
-
-Shot 19 (22.5–24s): A group rushes toward the connecting door, looking back as infection spreads behind them.
-
-Shot 20 (24–25.5s): Door slams shut; survivors barricade it with luggage and cushions as infected hands pound from behind.
-
-Shot 21 (25.5–27.5s): Close-up through the glass: infected faces press against it as cracks spread, emergency lights pulsing.
-
-Shot 22 (27.5–30s): Survivors huddle against the far wall, breathing hard and staring at the shaking door as train lights streak outside, cinematic outbreak ending.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/case-3b1796c66ab4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### POV Cliff Jump into a Turquoise Volcanic Canyon Spring
 
 > omg...Seedance 2.5 can do real POV physics now one prompt on @FishCreativeHQ.. bookmark this 👇 Prompt: SEEDANCE 2.5 | TEXT TO VIDEO | SINGLE CONTINUOUS TAKE | …
@@ -3057,78 +2898,6 @@ Quiet room tone, faint indistinct television ambience, chewing, the little tap o
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-15-seconds-7c9898be00bf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### A couple's blanket tug-of-war on a cozy winter sofa
-
-> The winter is cold, but their little love war is HOT! 🥶🔥 Sometimes romance is just fighting over a blanket… and winning a kiss. 💋😌 🎥 Made with @GlbGPT #GLO…
-
-[<img src="https://media.goodcase.ai/cases/8c1fe2ed79c4.jpg" width="600" alt="A couple's blanket tug-of-war on a cozy winter sofa">](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-16-9-30s-blanket-war-korean-romantic-comedy-shor-fb00f375aa67?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @abulu8 | **Source:** [Original](https://x.com/abulu8/status/2124523191515414643) | **Published:** 2026-11-22 | **Heat:** 64
-
-<details>
-<summary><b>Full prompt (54 lines, click to expand)</b></summary>
-
-```
-SEEDANCE 2.5 — 16:9 — 30s — "이불 전쟁 (Blanket War)" — Korean romantic-comedy short, multi-shot cinematic, Korean dialogue, natural ASMR only (no music, no BGM).
-
-REFERENCES
-Image1 — location (cozy Seoul rooftop room / 옥탑방, winter night, about 10pm: a snowy-city attic window at LEFT with thin cream curtains pulled aside and faint falling snow outside; a paper-shade floor lamp, already on, just left of the sofa; a compact white heater glowing orange on the floor at LEFT under the window; a small dark-walnut wedding frame on the back wall, faces unreadable; a cream mini-fridge and kettle out of focus behind the sofa to the left; ONE compact oatmeal bouclé two-seat sofa in the CENTER, facing camera; the brick-red / cream / mustard plaid sherpa throw draped on the RIGHT seat and backrest, one corner hanging down; a low walnut table in front of the sofa with a cream cocoa mug at LEFT, a sage-green cocoa mug at RIGHT, a mint bowl of chips, a small plate of pear wedges, a black remote and a half-eaten dark-chocolate bar; a wooden cabinet with a plant and a basket at RIGHT. The TV is off-camera in FRONT of the sofa and is never seen; only its cool-blue flicker glow lands on the sofa and on faces).
-Image2 — character sheet (Oh Seonwoo, 28, husband: tousled dark-chocolate brown bed-head with a left-swept side part; an oversized washed-sage zip hoodie worn open over a heather-navy waffle-knit henley; charcoal-grey lounge joggers; thick cream crew socks, no shoes; a plain slim polished yellow-gold wedding band, 2.5 mm wide, no stones and no engraving, on his LEFT ring finger only).
-Image3 — character sheet (Jung Yena, 26, wife: cool black hair in a slightly messy mid-high bun, no bangs; a chunky matte coral-orange claw clip at the back-right of the head; an oversized butter-yellow chunky knit sweater over a cream tee and cream pajama shorts; thick dusty-rose fuzzy socks, no shoes; a matching plain slim polished yellow-gold wedding band, 2.5 mm wide, no stones and no engraving, on her LEFT ring finger only).
-
-PROP LOCKS
-- PROP-BLANKET: exactly ONE blanket for the entire clip — the thick sherpa throw from Image1, brick-red / cream / mustard tartan windowpane check on the outer face, plain cream sherpa on the reverse, 8 cm solid brick-red binding on all edges. At 0s it is already pulled off the backrest and spread loosely across BOTH their laps (as in Image1's design, now in use), and both hold an edge. After she wins the tug it is wrapped fully around her; she later opens one side for him, then throws the same blanket over both of their heads, then pulls it down off her own head, and it stays around both of them on the sofa to the end. FIXED SIZE: a large throw about 150 × 200 cm, the SAME size and the SAME tartan check scale in every shot — big enough from the start to wrap her fully and to cover both of their heads; it never shrinks, never grows, never stretches to drape the whole sofa. The sofa itself is bare oatmeal bouclé: NO grey blanket, NO second throw, NO folded blanket on the backrest, NO cushion cover that looks like a blanket. When she yanks it, the WHOLE blanket leaves his hands and goes to her — no leftover piece, no duplicate, no phantom copy staying on his seat. Never a second blanket, never a color change, never a different pattern, never swapped for a plain duvet.
-- PROP-TABLE: the walnut table and everything on it stay exactly as in Image1 and are never touched: cream mug at LEFT, sage-green mug at RIGHT, mint chips bowl, pear plate, black remote, half-eaten chocolate. Nobody drinks, nobody eats, nothing is knocked over or moved.
-- PROP-FRAME: the wedding frame on the back wall is a SMALL 15 × 20 cm dark-walnut frame holding a LIGHT, bright wedding photo (white dress, floral arch). It stays exactly where it is in Image1, at the same size, in every shot. It never moves, never enlarges, never turns black, and never becomes a TV, monitor or dark rectangle.
-- PROP-RINGS: a plain slim polished yellow-gold wedding band, 2.5 mm, on Image2's LEFT RING FINGER (the fourth finger) only, never on the index finger, sitting cleanly on the skin, never warped or melting; a matching identical band on Image3's LEFT ring finger only. No rings on either right hand. No silver rings. No extra rings. No stones or engraving.
-- HAND ANATOMY: every hand is anatomically correct, with five fingers, the thumb on the correct side, and the right hand on the right arm and the left hand on the left arm. No morphing or fused fingers during the tug, the lip wipe or the face-cover.
-- Wardrobe and accessories exactly as in the refs: his sage hoodie stays open; her butter-yellow knit stays on; her hair accessory is ONE chunky matte coral-orange plastic CLAW CLIP (hard, toothed, about 9 cm wide, the same size and shape as in Image3) fixed at the back-right of the bun in EVERY shot, close-ups included — never a scrunchie, never fuzzy, never red, never smaller, never sliding to the side of her head — even after the blanket comes off and her hair is slightly messed; both remain in socks, no shoes.
-
-STAGING LOCK
-- Image2 is already seated on the sofa's LEFT seat, Image3 already seated on the sofa's RIGHT seat. From the main camera they are frame-LEFT and frame-RIGHT. Both stay on those seats for the entire clip, generally facing the camera / the off-camera TV in front of the sofa. No seat swap, no standing, no walking, no leaving the sofa, no shoulder lean, no sitting on each other's lap.
-- When she wins the blanket she may twist her upper body slightly toward screen-right, still seated on the RIGHT seat; she turns back to face the TV when she lets him in. When he slides under the opened blanket he stays on the LEFT seat and only shifts closer along the sofa, still on his side.
-- Camera axis: the main camera sits in front of the sofa, roughly where the unseen TV is, looking toward the couple, the window at frame-LEFT and the wooden cabinet at frame-RIGHT. Keep coverage simple and smooth: the wide two-shot from the front plus clean close-ups, with every cut matching posture, blanket position and hand placement exactly so nothing jumps. The camera NEVER goes under the blanket; every blanket moment is seen from outside, in front of the sofa. Never cross the line, and the TV / any screen must never enter the frame. Each speaker is clearly on screen and in focus when they speak.
-
-ENVIRONMENT LOCK
-The room is quietly alive, but there are no other people anywhere. Lock only this background life, consistent across shots:
-- LEFT WINDOW: a light, slow winter snow falling outside, city lights soft and still, faint condensation at the bottom of the glass.
-- LEFT FLOOR: the compact heater stays in place, coils glowing a quiet orange.
-- LAMP: the paper floor lamp stays on, unmoving, just left of the sofa.
-- TABLE: a very faint thread of steam may rise from the two untouched cocoa mugs.
-- TV GLOW: a soft cool-blue flicker, changing gently, falls on their faces and the front of the sofa only. The set itself is never seen.
-- BACKGROUND: the mini-fridge, kettle, wedding frame and the RIGHT cabinet with plant and basket stay where they are in Image1. No extra people, no pets, no hallway figures.
-
-LOOK / LIGHTING LOCK (identical in every shot)
-Winter-night 옥탑방, about 10pm, exactly as in Image1: a warm amber key from the paper floor lamp at the left of the sofa, a cool-blue TV-glow fill from off-camera in front of them, and a soft cool snow-city light from the LEFT window; the heater a small orange practical at floor-left. This single mixed lighting stays the same in every shot, INCLUDING EVERY CLOSE-UP: faces in close-up keep the same warm-amber lamp key on the side of the face nearest the lamp, with only a soft blue TV kiss on top. Close-ups are NEVER cooler, flatter, bluer or more neutral than the wide shots; it does NOT shift to daylight, does not warm into morning, does not lose the TV flicker, and no color grade changes between shots. Low saturation, intimate, filmic, cozy and a little tight. Skin stays luminous; no harsh orange-teal split, no beauty-key glamour lighting.
-
-SOUND
-Natural ASMR only, throughout: a faint muffled TV movie track with no clear words, no recognizable song and no audible dialogue from the set; the sherpa-fleece blanket rustling and sliding; the fake sneeze; a low heater hum; a soft snow-wind at the window; the short cheek-kiss sound; a muffled giggle and breath from under the blanket; sofa-cushion shifts; breaths. No passerby voices, no neighbors, no phone, no music. NO laugh track, NO studio audience, NO background chatter or crowd murmur. The only laughter is one short muffled giggle from her under the blanket.
-Music: NONE at any time. No BGM, no score, no instruments of any kind.
-Voices: ONLY these two lines, spoken by the character clearly on screen and in focus at that moment. Image2: a clearly MALE voice, low-to-mid baritone, slightly husky, soft and a little pitiful in tone but never high-pitched, never feminine, never childlike. His 「…추워.」 must sound unmistakably like a grown man, lips moving in exact sync. Image3: a cute, grumpy young adult female voice, reluctant on her line. The male and female voices never merge and never swap. No other voices: no narrator, no TV dialogue you can make out, no third person. A muffled giggle under the blanket is a laugh only, not a spoken line.
-
-PACING
-Playful and warm, with short silent pauses after the tug, after the sneeze, after the cheek kiss, and under the blanket. Let the smug wrap, the fake-innocent face, the cute grumpy glare, his subtle stunned freeze, his smirk back and her shy face-cover land. No music. No fast-forward feel, no frantic cutting.
-
-BEATS
-0–5s — REAL TUG-OF-WAR. Establishing two-shot from in front of the sofa, the snowy window at frame-left, the paper lamp glowing, the off-camera TV's cool-blue flicker on their faces: Image2 on the LEFT seat, Image3 on the RIGHT, the ONE plaid sherpa throw spread across both laps, each gripping an edge with both hands. This is a genuine back-and-forth struggle, NOT one single pull: (1) he tugs hard and the blanket slides toward him, uncovering her knees; (2) she leans back and tugs it back, it slides to her side; (3) he yanks again, both lean away from each other, the blanket stretched TAUT between them, both laughing through clenched teeth; (4) she gives one final strong yank and it rips free from his hands. Both stay seated the whole time. She wraps the whole blanket fully around herself, smug, and twists her upper body slightly toward screen-right, still on the RIGHT seat. He is left with empty hands. Fleece rustle, sofa creak.
-5–9s — Close-up of Image2, clearly on screen: he looks cold and pitiful, shoulders drawing in, then fakes a sneeze that is obviously fake but REALISTIC and restrained: a small inhale, a short "e-chwi", his head dipping once. It is not wild or theatrical, with no huge wind-up and no flailing. Right after it, mouth in sync, a little pitiful:
-   Image2: 「…추워.」
-   He looks at her with hopeful puppy eyes. A short silent beat.
-9–13s — Close-up of Image3, still wrapped, she sighs and rolls her eyes, then turns back toward him. Mouth in sync, reluctant, cute-grumpy:
-   Image3: 「…들어와.」
-   With her LEFT arm (the side nearest him) she lifts open the LEFT edge of the same blanket, the cream sherpa reverse visible for a moment. He slides along the sofa, still on the LEFT seat, and slips in close under it. Fleece rustle.
-13–17s — Two-shot: while she looks toward the TV, he leans in and sneaks a quick kiss on her LEFT cheek (the cheek nearest him). He instantly faces the TV again, pretending innocence: lips pressed, eyebrows up, eyes wide. She turns her head slowly toward him with a cute grumpy glare that is not really angry, cheeks puffed, eyes narrowed. A silent pause.
-17–22s — FORCED KISS UNDER THE BLANKET, WITH CLEAR MOVEMENT. She suddenly grabs the same blanket and throws it up over both their heads. Hold on the covered shape on the sofa: it is ACTIVELY moving, not still. Her side of the lump surges toward him; the whole shape leans and presses toward frame-LEFT as she pushes into him; his side tips back against the sofa's left arm and backrest; the fabric bunches and shifts; one of his socked feet lifts and flexes at the hem in surprise; a muffled "mmph!" from him, then a muffled giggle from her. It reads clearly as her playfully overpowering him with a lip kiss. Only the blanket, its movement and their socked feet are visible: no faces, no skin, nothing explicit, no clothes coming off. The table props stay unmoved.
-22–30s — THE ENDING. Stay in the same frontal shot from OUTSIDE the blanket (never cut underneath): she pulls the blanket down off her own head, hair slightly messed, the coral-orange claw clip still at the back-right. She looks at him with a slow, sexy, victorious smirk and wipes her lower lip once with her RIGHT thumb. Then the blanket slides off Image2's head too, in the same frontal angle, and he is revealed with his hair tousled: he is STUNNED — a subtle, realistic freeze: completely still, lips slightly parted, eyes a little wider, a slow blink. No hand over the mouth, no gasp, no exaggerated jaw drop, no cartoon reaction. Hold that stillness for about 1.5s. Then the corner of his mouth slowly lifts into a confident, knowing smirk back at her, eyes holding hers. Cut to Image3: her smirk instantly collapses, she gets shy and flustered, cheeks flushing, lets out a tiny embarrassed giggle and covers her whole face with BOTH hands, fingers together. Hold on her hiding her face, him still smirking beside her — then cut to black. No lines in this beat.
-
-NEGATIVE
-No extra voices: no narrator, voiceover, neighbor, TV dialogue you can understand, or third person. No dialogue other than the two lines; each line is spoken by the character on screen and in focus at that moment; the young male voice and the young female voice never merge or swap. No music, no BGM, no score, no instruments, no vocals, no swell. No visible TV, no visible screen, no readable image or logo in frame. No second blanket, no color-changing blanket, no duvet swap. No seat swap, no standing, no walking, no leaving the sofa, no shoulder lean, no sitting on a lap. No extra people, no pets. No rings on either right hand, no silver rings, no extra rings, no stones or engraving; gold wedding bands stay on the LEFT ring fingers only. No explicit nudity, no clothes removal, no under-blanket nudity or explicit touching; the covered-lump shot shows only the blanket, its clear pushing movement and their socked feet. No daylight, no morning, no lighting change between shots; the warm-amber lamp and the cool-blue TV-glow stay in every shot. No morphing faces or outfits; the coral-orange claw clip stays on at the back-right; the sage hoodie stays open; both stay in socks. Nobody drinks or eats or moves the table props. No grey blanket or second throw anywhere on the sofa; no blanket duplicating, shrinking, growing or changing check scale. The wedding frame never moves or turns black and no TV-like dark rectangle ever appears on the wall. No camera under the blanket. No feminine or high-pitched voice for Image2. No laugh track, audience or background chatter. No cooler or bluer lighting in close-ups. No scrunchie or fuzzy hair tie; the coral claw clip stays the same. No ring on an index finger; no warped ring. No backwards or wrong-sided hands. No theatrical sneeze. No jump cuts that break posture continuity. No text, subtitles, watermark or UI. No fast cuts, shaky handheld or fast-forward look. No screaming, no cartoon faces beyond a live-action fake sneeze and a cute grumpy glare. NO single one-pull tug: the tug-of-war must visibly go back and forth at least three times with a taut blanket. NO motionless lump under the blanket: the covered shape must visibly push, lean and shift toward his side. NO overacted surprise at the end: he does not cover his mouth, gasp, drop his jaw or widen his eyes dramatically; he freezes subtly, then smirks. She covers her face with both hands at the very end.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-16-9-30s-blanket-war-korean-romantic-comedy-shor-fb00f375aa67?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### A nighttime female spy switches from binoculars to a sleep mask
 
 > A good spy movie look is all about the details. The wrong prop, an unsuitable background, or a visual element that doesn't fit the campaign can make the agent's…
@@ -3253,6 +3022,71 @@ Aspect Ratio: 16:9 Duration: 30 seconds Audio: Natural forest ambience, gentle w
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-create-an-ultra-realistic-cinematic-travel-vlog-featuring-a-young-adult-korean-5ab099618e98?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Zombie Outbreak on a Train
+
+> A complex shot-by-shot video storyboard prompt for a horror zombie outbreak aboard a train, focused on mutation detail and chaotic action.
+
+[<img src="https://media.goodcase.ai/media/poster/case-3b1796c66ab4.jpg" width="600" alt="Zombie Outbreak on a Train">](https://goodcase.ai/cases/case-3b1796c66ab4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @doctorwasif | **Source:** [Original](https://x.com/doctorwasif/status/2094285140247896553) | **Published:** 2026-08-31 | **Heat:** 64
+
+**Stability:** 64/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ⚠️ degraded (score 64) · [output](https://media.goodcase.ai/retests/case-3b1796c66ab4/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+<details>
+<summary><b>Full prompt (43 lines, click to expand)</b></summary>
+
+```
+Shot 1 (0–1.2s): Character A, matching reference face/outfit, sits beside a passenger on a dim train, feverish, sweating, staring strangely at him.
+
+Shot 2 (1.2–2.4s): Close-up: her trembling hand, faint dark veins appearing, shallow unnatural breathing.
+
+Shot 3 (2.4–3.6s): Her head tilts unnaturally toward him, glassy unfocused eyes, tense profile close-up.
+
+Shot 4 (3.6–4.8s): She suddenly lunges and bites his forearm, teeth breaking skin, his face frozen in shock.
+
+Shot 5 (4.8–6s): Close-up of the wound as dark veins rapidly branch outward, skin blackening.
+
+Shot 6 (6–7.2s): Veins race toward his elbow; skin pales, sweat beads on his forehead.
+
+Shot 7 (7.2–8.5s): His eyes cloud milky white, pupils dilate, breathing becomes wet and ragged.
+
+Shot 8 (8.5–9.7s): His body stiffens and twitches; black veins spread across his neck and jaw.
+
+Shot 9 (9.7–11s): He throws his head back and screams inhumanly, face covered in black veins, slow motion.
+
+Shot 10 (11–12.2s): His head snaps forward; bloodshot empty eyes and slightly unhinged jaw reveal the completed transformation.
+
+Shot 11 (12.2–13.5s): He instantly lunges at another passenger and bites them, sudden violent impact.
+
+Shot 12 (13.5–14.8s): Wider shot: nearby passengers turn, confusion becoming horror.
+
+Shot 13 (14.8–16s): The bitten passenger stumbles back, clutching the wound as dark veins spread up the arm.
+
+Shot 14 (16–17.3s): Passengers rise in panic, grabbing bags and backing away, wide cinematic shot.
+
+Shot 15 (17.3–18.5s): The new victim convulses violently in the aisle as passengers recoil; overhead lights flicker.
+
+Shot 16 (18.5–19.7s): Eyes roll back, then open bloodshot and empty; jaw twitches—the second transformation complete.
+
+Shot 17 (19.7–21s): He lunges at the nearest passenger; screams erupt as the car descends into chaos, handheld camera.
+
+Shot 18 (21–22.5s): Passengers scramble over seats and luggage toward the exit, bags spilling everywhere.
+
+Shot 19 (22.5–24s): A group rushes toward the connecting door, looking back as infection spreads behind them.
+
+Shot 20 (24–25.5s): Door slams shut; survivors barricade it with luggage and cushions as infected hands pound from behind.
+
+Shot 21 (25.5–27.5s): Close-up through the glass: infected faces press against it as cracks spread, emergency lights pulsing.
+
+Shot 22 (27.5–30s): Survivors huddle against the far wall, breathing hard and staring at the shaking door as train lights streak outside, cinematic outbreak ending.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/case-3b1796c66ab4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A dad holds up a pink tank top for his toddler in a clothing store
 
@@ -3896,6 +3730,78 @@ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_c
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/viipin8-seedance-2-5-ai-96a2fbd3f75f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A couple's blanket tug-of-war on a cozy winter sofa
+
+> The winter is cold, but their little love war is HOT! 🥶🔥 Sometimes romance is just fighting over a blanket… and winning a kiss. 💋😌 🎥 Made with @GlbGPT #GLO…
+
+[<img src="https://media.goodcase.ai/cases/8c1fe2ed79c4.jpg" width="600" alt="A couple's blanket tug-of-war on a cozy winter sofa">](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-16-9-30s-blanket-war-korean-romantic-comedy-shor-fb00f375aa67?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @abulu8 | **Source:** [Original](https://x.com/abulu8/status/2124523191515414643) | **Published:** 2026-11-22 | **Heat:** 63
+
+<details>
+<summary><b>Full prompt (54 lines, click to expand)</b></summary>
+
+```
+SEEDANCE 2.5 — 16:9 — 30s — "이불 전쟁 (Blanket War)" — Korean romantic-comedy short, multi-shot cinematic, Korean dialogue, natural ASMR only (no music, no BGM).
+
+REFERENCES
+Image1 — location (cozy Seoul rooftop room / 옥탑방, winter night, about 10pm: a snowy-city attic window at LEFT with thin cream curtains pulled aside and faint falling snow outside; a paper-shade floor lamp, already on, just left of the sofa; a compact white heater glowing orange on the floor at LEFT under the window; a small dark-walnut wedding frame on the back wall, faces unreadable; a cream mini-fridge and kettle out of focus behind the sofa to the left; ONE compact oatmeal bouclé two-seat sofa in the CENTER, facing camera; the brick-red / cream / mustard plaid sherpa throw draped on the RIGHT seat and backrest, one corner hanging down; a low walnut table in front of the sofa with a cream cocoa mug at LEFT, a sage-green cocoa mug at RIGHT, a mint bowl of chips, a small plate of pear wedges, a black remote and a half-eaten dark-chocolate bar; a wooden cabinet with a plant and a basket at RIGHT. The TV is off-camera in FRONT of the sofa and is never seen; only its cool-blue flicker glow lands on the sofa and on faces).
+Image2 — character sheet (Oh Seonwoo, 28, husband: tousled dark-chocolate brown bed-head with a left-swept side part; an oversized washed-sage zip hoodie worn open over a heather-navy waffle-knit henley; charcoal-grey lounge joggers; thick cream crew socks, no shoes; a plain slim polished yellow-gold wedding band, 2.5 mm wide, no stones and no engraving, on his LEFT ring finger only).
+Image3 — character sheet (Jung Yena, 26, wife: cool black hair in a slightly messy mid-high bun, no bangs; a chunky matte coral-orange claw clip at the back-right of the head; an oversized butter-yellow chunky knit sweater over a cream tee and cream pajama shorts; thick dusty-rose fuzzy socks, no shoes; a matching plain slim polished yellow-gold wedding band, 2.5 mm wide, no stones and no engraving, on her LEFT ring finger only).
+
+PROP LOCKS
+- PROP-BLANKET: exactly ONE blanket for the entire clip — the thick sherpa throw from Image1, brick-red / cream / mustard tartan windowpane check on the outer face, plain cream sherpa on the reverse, 8 cm solid brick-red binding on all edges. At 0s it is already pulled off the backrest and spread loosely across BOTH their laps (as in Image1's design, now in use), and both hold an edge. After she wins the tug it is wrapped fully around her; she later opens one side for him, then throws the same blanket over both of their heads, then pulls it down off her own head, and it stays around both of them on the sofa to the end. FIXED SIZE: a large throw about 150 × 200 cm, the SAME size and the SAME tartan check scale in every shot — big enough from the start to wrap her fully and to cover both of their heads; it never shrinks, never grows, never stretches to drape the whole sofa. The sofa itself is bare oatmeal bouclé: NO grey blanket, NO second throw, NO folded blanket on the backrest, NO cushion cover that looks like a blanket. When she yanks it, the WHOLE blanket leaves his hands and goes to her — no leftover piece, no duplicate, no phantom copy staying on his seat. Never a second blanket, never a color change, never a different pattern, never swapped for a plain duvet.
+- PROP-TABLE: the walnut table and everything on it stay exactly as in Image1 and are never touched: cream mug at LEFT, sage-green mug at RIGHT, mint chips bowl, pear plate, black remote, half-eaten chocolate. Nobody drinks, nobody eats, nothing is knocked over or moved.
+- PROP-FRAME: the wedding frame on the back wall is a SMALL 15 × 20 cm dark-walnut frame holding a LIGHT, bright wedding photo (white dress, floral arch). It stays exactly where it is in Image1, at the same size, in every shot. It never moves, never enlarges, never turns black, and never becomes a TV, monitor or dark rectangle.
+- PROP-RINGS: a plain slim polished yellow-gold wedding band, 2.5 mm, on Image2's LEFT RING FINGER (the fourth finger) only, never on the index finger, sitting cleanly on the skin, never warped or melting; a matching identical band on Image3's LEFT ring finger only. No rings on either right hand. No silver rings. No extra rings. No stones or engraving.
+- HAND ANATOMY: every hand is anatomically correct, with five fingers, the thumb on the correct side, and the right hand on the right arm and the left hand on the left arm. No morphing or fused fingers during the tug, the lip wipe or the face-cover.
+- Wardrobe and accessories exactly as in the refs: his sage hoodie stays open; her butter-yellow knit stays on; her hair accessory is ONE chunky matte coral-orange plastic CLAW CLIP (hard, toothed, about 9 cm wide, the same size and shape as in Image3) fixed at the back-right of the bun in EVERY shot, close-ups included — never a scrunchie, never fuzzy, never red, never smaller, never sliding to the side of her head — even after the blanket comes off and her hair is slightly messed; both remain in socks, no shoes.
+
+STAGING LOCK
+- Image2 is already seated on the sofa's LEFT seat, Image3 already seated on the sofa's RIGHT seat. From the main camera they are frame-LEFT and frame-RIGHT. Both stay on those seats for the entire clip, generally facing the camera / the off-camera TV in front of the sofa. No seat swap, no standing, no walking, no leaving the sofa, no shoulder lean, no sitting on each other's lap.
+- When she wins the blanket she may twist her upper body slightly toward screen-right, still seated on the RIGHT seat; she turns back to face the TV when she lets him in. When he slides under the opened blanket he stays on the LEFT seat and only shifts closer along the sofa, still on his side.
+- Camera axis: the main camera sits in front of the sofa, roughly where the unseen TV is, looking toward the couple, the window at frame-LEFT and the wooden cabinet at frame-RIGHT. Keep coverage simple and smooth: the wide two-shot from the front plus clean close-ups, with every cut matching posture, blanket position and hand placement exactly so nothing jumps. The camera NEVER goes under the blanket; every blanket moment is seen from outside, in front of the sofa. Never cross the line, and the TV / any screen must never enter the frame. Each speaker is clearly on screen and in focus when they speak.
+
+ENVIRONMENT LOCK
+The room is quietly alive, but there are no other people anywhere. Lock only this background life, consistent across shots:
+- LEFT WINDOW: a light, slow winter snow falling outside, city lights soft and still, faint condensation at the bottom of the glass.
+- LEFT FLOOR: the compact heater stays in place, coils glowing a quiet orange.
+- LAMP: the paper floor lamp stays on, unmoving, just left of the sofa.
+- TABLE: a very faint thread of steam may rise from the two untouched cocoa mugs.
+- TV GLOW: a soft cool-blue flicker, changing gently, falls on their faces and the front of the sofa only. The set itself is never seen.
+- BACKGROUND: the mini-fridge, kettle, wedding frame and the RIGHT cabinet with plant and basket stay where they are in Image1. No extra people, no pets, no hallway figures.
+
+LOOK / LIGHTING LOCK (identical in every shot)
+Winter-night 옥탑방, about 10pm, exactly as in Image1: a warm amber key from the paper floor lamp at the left of the sofa, a cool-blue TV-glow fill from off-camera in front of them, and a soft cool snow-city light from the LEFT window; the heater a small orange practical at floor-left. This single mixed lighting stays the same in every shot, INCLUDING EVERY CLOSE-UP: faces in close-up keep the same warm-amber lamp key on the side of the face nearest the lamp, with only a soft blue TV kiss on top. Close-ups are NEVER cooler, flatter, bluer or more neutral than the wide shots; it does NOT shift to daylight, does not warm into morning, does not lose the TV flicker, and no color grade changes between shots. Low saturation, intimate, filmic, cozy and a little tight. Skin stays luminous; no harsh orange-teal split, no beauty-key glamour lighting.
+
+SOUND
+Natural ASMR only, throughout: a faint muffled TV movie track with no clear words, no recognizable song and no audible dialogue from the set; the sherpa-fleece blanket rustling and sliding; the fake sneeze; a low heater hum; a soft snow-wind at the window; the short cheek-kiss sound; a muffled giggle and breath from under the blanket; sofa-cushion shifts; breaths. No passerby voices, no neighbors, no phone, no music. NO laugh track, NO studio audience, NO background chatter or crowd murmur. The only laughter is one short muffled giggle from her under the blanket.
+Music: NONE at any time. No BGM, no score, no instruments of any kind.
+Voices: ONLY these two lines, spoken by the character clearly on screen and in focus at that moment. Image2: a clearly MALE voice, low-to-mid baritone, slightly husky, soft and a little pitiful in tone but never high-pitched, never feminine, never childlike. His 「…추워.」 must sound unmistakably like a grown man, lips moving in exact sync. Image3: a cute, grumpy young adult female voice, reluctant on her line. The male and female voices never merge and never swap. No other voices: no narrator, no TV dialogue you can make out, no third person. A muffled giggle under the blanket is a laugh only, not a spoken line.
+
+PACING
+Playful and warm, with short silent pauses after the tug, after the sneeze, after the cheek kiss, and under the blanket. Let the smug wrap, the fake-innocent face, the cute grumpy glare, his subtle stunned freeze, his smirk back and her shy face-cover land. No music. No fast-forward feel, no frantic cutting.
+
+BEATS
+0–5s — REAL TUG-OF-WAR. Establishing two-shot from in front of the sofa, the snowy window at frame-left, the paper lamp glowing, the off-camera TV's cool-blue flicker on their faces: Image2 on the LEFT seat, Image3 on the RIGHT, the ONE plaid sherpa throw spread across both laps, each gripping an edge with both hands. This is a genuine back-and-forth struggle, NOT one single pull: (1) he tugs hard and the blanket slides toward him, uncovering her knees; (2) she leans back and tugs it back, it slides to her side; (3) he yanks again, both lean away from each other, the blanket stretched TAUT between them, both laughing through clenched teeth; (4) she gives one final strong yank and it rips free from his hands. Both stay seated the whole time. She wraps the whole blanket fully around herself, smug, and twists her upper body slightly toward screen-right, still on the RIGHT seat. He is left with empty hands. Fleece rustle, sofa creak.
+5–9s — Close-up of Image2, clearly on screen: he looks cold and pitiful, shoulders drawing in, then fakes a sneeze that is obviously fake but REALISTIC and restrained: a small inhale, a short "e-chwi", his head dipping once. It is not wild or theatrical, with no huge wind-up and no flailing. Right after it, mouth in sync, a little pitiful:
+   Image2: 「…추워.」
+   He looks at her with hopeful puppy eyes. A short silent beat.
+9–13s — Close-up of Image3, still wrapped, she sighs and rolls her eyes, then turns back toward him. Mouth in sync, reluctant, cute-grumpy:
+   Image3: 「…들어와.」
+   With her LEFT arm (the side nearest him) she lifts open the LEFT edge of the same blanket, the cream sherpa reverse visible for a moment. He slides along the sofa, still on the LEFT seat, and slips in close under it. Fleece rustle.
+13–17s — Two-shot: while she looks toward the TV, he leans in and sneaks a quick kiss on her LEFT cheek (the cheek nearest him). He instantly faces the TV again, pretending innocence: lips pressed, eyebrows up, eyes wide. She turns her head slowly toward him with a cute grumpy glare that is not really angry, cheeks puffed, eyes narrowed. A silent pause.
+17–22s — FORCED KISS UNDER THE BLANKET, WITH CLEAR MOVEMENT. She suddenly grabs the same blanket and throws it up over both their heads. Hold on the covered shape on the sofa: it is ACTIVELY moving, not still. Her side of the lump surges toward him; the whole shape leans and presses toward frame-LEFT as she pushes into him; his side tips back against the sofa's left arm and backrest; the fabric bunches and shifts; one of his socked feet lifts and flexes at the hem in surprise; a muffled "mmph!" from him, then a muffled giggle from her. It reads clearly as her playfully overpowering him with a lip kiss. Only the blanket, its movement and their socked feet are visible: no faces, no skin, nothing explicit, no clothes coming off. The table props stay unmoved.
+22–30s — THE ENDING. Stay in the same frontal shot from OUTSIDE the blanket (never cut underneath): she pulls the blanket down off her own head, hair slightly messed, the coral-orange claw clip still at the back-right. She looks at him with a slow, sexy, victorious smirk and wipes her lower lip once with her RIGHT thumb. Then the blanket slides off Image2's head too, in the same frontal angle, and he is revealed with his hair tousled: he is STUNNED — a subtle, realistic freeze: completely still, lips slightly parted, eyes a little wider, a slow blink. No hand over the mouth, no gasp, no exaggerated jaw drop, no cartoon reaction. Hold that stillness for about 1.5s. Then the corner of his mouth slowly lifts into a confident, knowing smirk back at her, eyes holding hers. Cut to Image3: her smirk instantly collapses, she gets shy and flustered, cheeks flushing, lets out a tiny embarrassed giggle and covers her whole face with BOTH hands, fingers together. Hold on her hiding her face, him still smirking beside her — then cut to black. No lines in this beat.
+
+NEGATIVE
+No extra voices: no narrator, voiceover, neighbor, TV dialogue you can understand, or third person. No dialogue other than the two lines; each line is spoken by the character on screen and in focus at that moment; the young male voice and the young female voice never merge or swap. No music, no BGM, no score, no instruments, no vocals, no swell. No visible TV, no visible screen, no readable image or logo in frame. No second blanket, no color-changing blanket, no duvet swap. No seat swap, no standing, no walking, no leaving the sofa, no shoulder lean, no sitting on a lap. No extra people, no pets. No rings on either right hand, no silver rings, no extra rings, no stones or engraving; gold wedding bands stay on the LEFT ring fingers only. No explicit nudity, no clothes removal, no under-blanket nudity or explicit touching; the covered-lump shot shows only the blanket, its clear pushing movement and their socked feet. No daylight, no morning, no lighting change between shots; the warm-amber lamp and the cool-blue TV-glow stay in every shot. No morphing faces or outfits; the coral-orange claw clip stays on at the back-right; the sage hoodie stays open; both stay in socks. Nobody drinks or eats or moves the table props. No grey blanket or second throw anywhere on the sofa; no blanket duplicating, shrinking, growing or changing check scale. The wedding frame never moves or turns black and no TV-like dark rectangle ever appears on the wall. No camera under the blanket. No feminine or high-pitched voice for Image2. No laugh track, audience or background chatter. No cooler or bluer lighting in close-ups. No scrunchie or fuzzy hair tie; the coral claw clip stays the same. No ring on an index finger; no warped ring. No backwards or wrong-sided hands. No theatrical sneeze. No jump cuts that break posture continuity. No text, subtitles, watermark or UI. No fast cuts, shaky handheld or fast-forward look. No screaming, no cartoon faces beyond a live-action fake sneeze and a cute grumpy glare. NO single one-pull tug: the tug-of-war must visibly go back and forth at least three times with a taut blanket. NO motionless lump under the blanket: the covered shape must visibly push, lean and shift toward his side. NO overacted surprise at the end: he does not cover his mouth, gasp, drop his jaw or widen his eyes dramatically; he freezes subtly, then smirks. She covers her face with both hands at the very end.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-5-seedance-2-5-16-9-30s-blanket-war-korean-romantic-comedy-shor-fb00f375aa67?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seoul street fashion of a woman in a pastel pink hoodie
 
@@ -4749,6 +4655,98 @@ Elegant, silent except for implied kitchen sounds and a refined, understated sco
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/case-f62d402ccdf6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A Sweetheart Falls from the Plum Tree
+
+> She shook the plum tree for treasure 🌸 Makeup? Meh. Gold? Boring. Then a prince fell out... and suddenly she's interested 😏 Created with Seedance 2.5 on @Sjol…
+
+[<img src="https://media.goodcase.ai/cases/a5e94a86e7e4.jpg" width="600" alt="A Sweetheart Falls from the Plum Tree">](https://goodcase.ai/cases/seedance-title-what-falls-from-the-plum-tree-d602a208ed88?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Chaemate_ | **Source:** [Original](https://x.com/Chaemate_/status/2105611129867395458) | **Published:** 2026-10-01 | **Heat:** 62
+
+<details>
+<summary><b>Full prompt (41 lines, click to expand)</b></summary>
+
+```
+TITLE: "What Falls from the Plum Tree?"
+DURATION: 15 seconds | ASPECT RATIO: 16:9
+GENRE: Romantic Japanese Fantasy Comedy
+STYLE: Ultra-realistic premium Japanese drama, cinematic film quality
+
+IDENTITY LOCK:
+The woman @image1 must keep the exact same face, face shape, skin tone, hairstyle, height, body proportions, and wardrobe in every shot. The man @image2 must keep his exact face, hairstyle, and outfit as in the reference. No changes in any frame.
+
+ENVIRONMENT LOCK:
+An elegant Edo-era Japanese shrine courtyard with traditional wooden architecture, tiled rooftops, stone lanterns, and a raked gravel garden in the background. A giant ancient plum (ume) tree with dense white and pink blossoms. Its thick main branch extends horizontally above the woman's head. Soft spring daylight.
+
+SHOT BREAKDOWN:
+
+0.0–4.0s | Medium shot
+The woman stands beneath the huge horizontal branch. Blossom petals drift in the breeze. She looks up curiously, then raises both hands and shakes the branch. The branch trembles and a shower of petals falls. A lacquered cosmetic box tumbles down through the blossoms and she catches it with both hands. Close-up of her face as she peeks inside. Flat, unimpressed expression. She tosses it casually out of frame.
+
+4.0–7.5s | Medium shot
+Her curiosity grows. She shakes the branch harder and petals pour down like rain. A scatter of gold koban coins and a few silk pouches fall. She catches one pouch, raises a single eyebrow, looks bored, and tosses it away.
+
+7.5–10.5s | Slow motion
+Determined now, she grips the branch with both hands and shakes with all her strength. The branch shudders, a heavy blossom storm rains down, and the man @image2 suddenly drops from the branch. She gasps, spreads her arms, and catches him just before he hits the ground. Petals swirl around them.
+
+10.5–13.0s | Close-up, 50mm
+She looks at his face. Her eyes sparkle and a wide, delighted smile appears. He gives a charming, slightly embarrassed smile and looks back at her.
+
+13.0–15.0s | Medium-wide shot
+They turn to the camera together and make small heart shapes with their hands, laughing happily. They turn to each other, laugh, and walk out of frame side by side while petals keep falling behind them. Fade out on the falling blossoms.
+
+EMOTION ARC:
+Curious → Bored → More curious → Surprised → Smitten → Happy.
+
+SOUND:
+Soft spring breeze, rustling blossoms, creaking wood, light thud of the box, jingle of coins, warm playful Japanese rom-com music (koto, light shamisen, soft piano), cheerful laughter, fading footsteps.
+
+CAMERA & VISUALS:
+ARRI Alexa 35 look, 35mm and 50mm cinematic lenses, smooth gimbal movement, slow-motion petal shower, natural spring lighting, realistic skin pores, physically accurate shadows, HDR, subtle film grain, soft pastel color grading.
+
+NEGATIVE PROMPT:
+cartoon, anime, CGI look, low quality, blurry face, extra fingers, warped hands, duplicate objects, duplicate people, distorted body, floating objects, unrealistic physics, unnatural falling motion, overexposed lighting, oversaturated colors, AI artifacts, camera shake, abrupt cuts, warped architecture, deformed eyes
+
+#Seedance25 #AIVideo #AIFilmmaking #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-title-what-falls-from-the-plum-tree-d602a208ed88?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### A Summer Evening Stroll Through a Seoul Neighborhood
+
+> Baddie is back 🥰 Seedance 2.5 Prompt : Create a 30-second ultra-realistic personal home-video of a young Korean woman during a warm summer evening in an older …
+
+[<img src="https://media.goodcase.ai/cases/2d6299d5c5f8.jpg" width="600" alt="A Summer Evening Stroll Through a Seoul Neighborhood">](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-b300f1e6166d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @AIwithkhan | **Source:** [Original](https://x.com/AIwithkhan/status/2099849272347021541) | **Published:** 2026-09-15 | **Heat:** 62
+
+<details>
+<summary><b>Full prompt (15 lines, click to expand)</b></summary>
+
+```
+Create a 30-second ultra-realistic personal home-video of a young Korean woman during a warm summer evening in an older Seoul residential neighborhood. Use the attached image as the character reference and keep her face, long black messy side ponytail, pastel-blue fitted top, loose cream pants, black sneakers, and silver necklace consistent.
+
+She walks out of her home carrying a simple canvas tote bag, locks the door, adjusts her ponytail, and starts walking casually down the quiet street.
+
+She notices a small group of schoolchildren walking home from school and warmly smiles at them. She opens her tote bag, takes out a few individually wrapped candies, and happily offers them to the children. They thank her with cheerful smiles before continuing home.
+
+A few steps later, she notices a friendly neighborhood cat sitting beside a wall. She crouches down, gently pets the cat and scratches it behind the ears, smiling warmly before standing up.
+
+She continues walking, casually adjusts her messy ponytail, and fixes a few loose strands around her face.
+
+She then spots a small roadside drink cart and stops to buy a fresh coconut drink. She takes the drink with a straw and walks home slowly while sipping it through the straw, looking relaxed and happy.
+
+Use raw early-2000s consumer DV-camera footage: handheld shake, imperfect framing, autofocus hunting, exposure shifts, soft detail, mild noise, natural motion blur and occasional awkward zooms.
+
+Natural Seoul neighborhood ambience only — footsteps, children chatting, bicycle bells, summer insects, distant traffic, cart sounds and leaves moving in the breeze. No music, no narration, no dramatic events, no polished commercial cinematography.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-30-second-ultra-realistic-personal-home-video-of-a-young-korean-woman-b300f1e6166d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · [Part 1](./gallery-seedance-2-5-part-1.md) · [Part 2](./gallery-seedance-2-5-part-2.md) · [Part 3](./gallery-seedance-2-5-part-3.md) · **Part 4** · [Part 5](./gallery-seedance-2-5-part-5.md) · [Part 6](./gallery-seedance-2-5-part-6.md) · [Part 7](./gallery-seedance-2-5-part-7.md) · [Part 8](./gallery-seedance-2-5-part-8.md) · [Part 9](./gallery-seedance-2-5-part-9.md) · [Part 10](./gallery-seedance-2-5-part-10.md) · [Part 11](./gallery-seedance-2-5-part-11.md)

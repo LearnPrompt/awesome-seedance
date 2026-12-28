@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 6/11 页）
 
-Seedance 2.5 全部 875 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 877 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 417–507 条，共 875 条。
+本页：第 417–508 条，共 877 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · [Part 1](./gallery-seedance-2-5-part-1.zh.md) · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · **Part 6** · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md) · [Part 11](./gallery-seedance-2-5-part-11.zh.md)
 
@@ -295,6 +295,168 @@ FINAL WINNER: @image1 — THE PROTAGONIST.
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-photorealistic-live-action-hollywood-sword-battle-with-arri-alexa-cine-b796fdddd0e2?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 少女以粉色闪电激战曼哈顿巨型章鱼
+
+> When the city falls, she becomes the storm. ⚡ Made with Seedance 2.5 Prompt: Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-bro…
+
+[<img src="https://media.goodcase.ai/cases/546871e90256.jpg" width="600" alt="少女以粉色闪电激战曼哈顿巨型章鱼">](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2107349100698259868) | **发布:** 2026-10-06 | **热度:** 54
+
+```
+Photoreal overcast Manhattan street, wet asphalt, yellow taxis. A giant reddish-brown octopus with red eyes bursts from a white box truck, throws cars, and smashes traffic as people run. A young blonde woman in a messy bun, white off-shoulder sweatshirt, black pleated skirt, backpack, and sneakers fights it with pink lightning from her fists. She punches tentacles, leaps onto its head, gets knocked into a car, rises with glowing pink eyes, and blasts it back. She lands in the intersection, breathing hard, shocked. Handheld chaos, low angles, slow-motion hits. Soft male vocal of “Time in a Bottle,” crashes, electric crackle, then “Stay there.”
+Negative prompt
+cartoon, anime, plastic skin, blurry, warped face, extra limbs, bad hands, morphing identity, text, watermark, deformed octopus, mushy tentacles, broken cars, sunshine, static camera, gore
+
+#AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #Ai #Aivideo #visualart
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-photoreal-overcast-manhattan-street-wet-asphalt-yellow-taxis-a0972b6d3fa6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 郊区直升机送披萨却只收机费
+
+> The world's most premium pizza delivery. Made with seedance 2.6 on Higgsfield Prompt: Duration: Exactly 30 seconds Aspect Ratio: 16:9 Genre: Action Comedy Style…
+
+[<img src="https://media.goodcase.ai/cases/ca439707fc6d.jpg" width="600" alt="郊区直升机送披萨却只收机费">](https://goodcase.ai/cases/seedance-2-6-genre-action-comedy-527b456c895c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ChillaiKalan__ | **来源:** [原帖](https://x.com/ChillaiKalan__/status/2137088787801133057) | **发布:** 2026-12-27 | **热度:** 54
+
+<details>
+<summary><b>完整 prompt（126 行，点开展开）</b></summary>
+
+```
+Duration: Exactly 30 seconds
+Aspect Ratio: 16:9
+Genre: Action Comedy
+Style: Ultra-photorealistic live-action Hollywood comedy
+Camera: One uninterrupted continuous take. No cuts, no transitions, no time jumps.
+
+CHARACTER LOCK
+
+The Customer: A 33-year-old European man with messy brown hair, a short beard, wearing a grey hoodie, black sweatpants, and slippers. He looks relaxed and slightly sleepy.
+
+The Delivery Driver: A 28-year-old European man with short dark hair, wearing a bright red delivery uniform, black trousers, and a matching helmet. He carries a small insulated pizza bag.
+
+The Helicopter Crew: Two adult European men in dark tactical-style flight uniforms and helmets. They behave professionally.
+
+ENVIRONMENT LOCK
+
+A peaceful European suburban neighbourhood during the afternoon. A modern two-storey house with a small front garden, driveway, green lawn, and parked family car.
+
+A quiet residential street with neighbouring houses and trees.
+
+CAMERA AND CINEMATOGRAPHY
+
+Use a realistic 35mm lens.
+
+Start with the camera tracking the customer as he walks out of his front door toward the driveway.
+
+As the delivery arrives, smoothly move around the customer to reveal the enormous helicopter approaching in the background.
+
+Keep all characters and the helicopter visible in the same continuous shot.
+
+Realistic helicopter scale, rotor movement, wind physics, and cinematic natural lighting.
+
+ACTION TIMELINE
+
+00:00–00:05 — The Order
+
+The customer stands outside his house checking his phone.
+
+He looks at the delivery notification.
+
+Customer: "Finally. My pizza is here."
+
+He opens the front gate.
+
+00:05–00:10 — The Arrival
+
+A powerful helicopter sound suddenly fills the neighbourhood.
+
+The customer looks up.
+
+A large helicopter appears over the nearby trees and approaches the open field beside his house.
+
+The customer looks confused.
+
+00:10–00:15 — The Operation
+
+The helicopter lands in the nearby field, creating a powerful gust of wind.
+
+Two crew members step out and stand beside the aircraft.
+
+The delivery driver walks toward the customer carrying a small pizza bag.
+
+Driver: "Delivery for number 24?"
+
+00:15–00:20 — The Confusion
+
+The customer looks at the helicopter.
+
+Customer: "You used a helicopter... for a pizza?"
+
+The driver checks his phone.
+
+Driver: "Express delivery, sir."
+
+00:20–00:25 — The Payment
+
+The customer takes the pizza bag.
+
+Customer: "How much?"
+
+The driver looks serious.
+
+Driver: "That'll be 18 euros."
+
+00:25–00:30 — The Final Twist
+
+The customer takes out his wallet.
+
+Customer: "For the pizza?"
+
+The driver points toward the helicopter.
+
+Driver: "No. The pizza was free. That's the helicopter fee."
+
+The customer looks at the aircraft in disbelief.
+
+End with the helicopter crew calmly giving him a thumbs-up.
+
+SOUND DESIGN
+
+- Quiet suburban ambience.
+- Phone notification.
+- Helicopter engine and rotor sounds.
+- Strong wind blowing trees and clothing.
+- Footsteps on the driveway.
+- Pizza bag movement.
+- Natural dialogue with accurate lip synchronization.
+- Dramatic action music during helicopter arrival.
+- Comedic musical sting on the final line.
+
+VISUAL QUALITY
+
+Ultra-photorealistic live-action cinema, realistic helicopter physics, detailed suburban European architecture, natural clothing movement, realistic wind interaction, believable human reactions, cinematic lighting, and Hollywood-level production quality.
+
+The helicopter must look physically realistic and must not hover impossibly close to the house or cause dangerous destruction.
+
+STRICT CONTINUITY RULES
+
+- Exactly 30 seconds.
+- One uninterrupted continuous camera take.
+- No cuts or transitions.
+- All characters maintain identical appearances.
+- The same helicopter remains visible after landing.
+- The delivery driver carries the same small pizza bag.
+- The customer receives the bag naturally.
+- Wind must affect trees and clothing realistically.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-6-genre-action-comedy-527b456c895c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 穿越历史的磁悬浮列车
 
 > Journey to the past time travel video using Seedance 2.5 on Higgsfield Prompt: Create a 30-second vertical 9:16 first-pe
@@ -424,54 +586,6 @@ RED Monstro 8K, anamorphic, 165cm 47kg controlled athletic body throughout, phys
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/elsasofia-ai-seedance-ai-e087ab2aed4b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 圣诞夜视频通话后她奔入雪中相拥
-
-> She thought she'd spend Christmas alone this year. Fairy lights. Hot cocoa. A video call with the person she loves, from 6,000 miles away. "I wish you were here…
-
-[<img src="https://media.goodcase.ai/cases/61b2758af4b8.jpg" width="600" alt="圣诞夜视频通话后她奔入雪中相拥">](https://goodcase.ai/cases/marryevan999-seedance-2-5-ai-55049b8db6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @marryevan999 | **来源:** [原帖](https://x.com/marryevan999/status/2132727858049208355) | **发布:** 2026-12-15 | **热度:** 53
-
-<details>
-<summary><b>完整 prompt（30 行，点开展开）</b></summary>
-
-```
-She thought she'd spend Christmas alone this year.
-
-Fairy lights. Hot cocoa. A video call with the person she loves, from 6,000 miles away.
-
-"I wish you were here."
-
-Then he smiled and said:
-"Look outside." ❄️
-
-Watch till the end. 🎄
-
-This whole Christmas film started as one short script. I made it alone with @MigooAI:
-
-→ It turned my script into characters, a cozy apartment and a snowy street
-→ It storyboarded every shot, from the video call to the window to the run through the snow
-→ It rendered with Seedance 2.5 in cinematic 1080p
-→ It fixed the hug with Mark & Edit: select the moment, describe the change, done
-
-No crew. No camera. No snow machine.
-Just a story I wanted to tell this Christmas.
-
-Tag the person you'd run through the snow for. 👇❤️
-
-@MigooAI
-Prompt⤵️
-Tell me in the replies which idea I should turn into a full video next 👇
-
-🔗https://t.co/2Cml6t6btB
-
-#migooXmas #MadewithMigoo #migoo #migooai
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/marryevan999-seedance-2-5-ai-55049b8db6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 皮衣女子驾白玛莎拉蒂夜抵天际线
 
@@ -837,6 +951,54 @@ No CGI look, no 3D rendering, no cartoon animals, no fantasy environment, no art
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-three-besties-documenting-a-very-unserious-safari-c9c22cdfc07b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 圣诞夜视频通话后她奔入雪中相拥
+
+> She thought she'd spend Christmas alone this year. Fairy lights. Hot cocoa. A video call with the person she loves, from 6,000 miles away. "I wish you were here…
+
+[<img src="https://media.goodcase.ai/cases/61b2758af4b8.jpg" width="600" alt="圣诞夜视频通话后她奔入雪中相拥">](https://goodcase.ai/cases/marryevan999-seedance-2-5-ai-55049b8db6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @marryevan999 | **来源:** [原帖](https://x.com/marryevan999/status/2132727858049208355) | **发布:** 2026-12-15 | **热度:** 52
+
+<details>
+<summary><b>完整 prompt（30 行，点开展开）</b></summary>
+
+```
+She thought she'd spend Christmas alone this year.
+
+Fairy lights. Hot cocoa. A video call with the person she loves, from 6,000 miles away.
+
+"I wish you were here."
+
+Then he smiled and said:
+"Look outside." ❄️
+
+Watch till the end. 🎄
+
+This whole Christmas film started as one short script. I made it alone with @MigooAI:
+
+→ It turned my script into characters, a cozy apartment and a snowy street
+→ It storyboarded every shot, from the video call to the window to the run through the snow
+→ It rendered with Seedance 2.5 in cinematic 1080p
+→ It fixed the hug with Mark & Edit: select the moment, describe the change, done
+
+No crew. No camera. No snow machine.
+Just a story I wanted to tell this Christmas.
+
+Tag the person you'd run through the snow for. 👇❤️
+
+@MigooAI
+Prompt⤵️
+Tell me in the replies which idea I should turn into a full video next 👇
+
+🔗https://t.co/2Cml6t6btB
+
+#migooXmas #MadewithMigoo #migoo #migooai
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/marryevan999-seedance-2-5-ai-55049b8db6a9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 老妇与死神共做手擀面并共餐
 
@@ -1437,28 +1599,6 @@ Keep the same young South Asian woman, same face, hairstyle and clear stylish gl
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-keep-the-same-young-south-asian-woman-same-face-hairstyle-and-clear-stylish-g-0b7ca70e5347?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 雪村清晨的冬日生活
-
-> A quiet winter morning in a Japanese mountain village.Snow, warm tea, and little moments of peace. Created on seedance 2.5 Prompt: Create a 30-second photoreali…
-
-[<img src="https://media.goodcase.ai/cases/c4a0c52e5d34.jpg" width="600" alt="雪村清晨的冬日生活">](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @nawalsehar | **来源:** [原帖](https://x.com/nawalsehar/status/2097540713781371051) | **发布:** 2026-09-09 | **热度:** 52
-
-**稳定度：** 76/100
-
-**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (75.7 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702/video-grok-imagine-20261003-phase1/generated.mp4)
-
-```
-Create a 30-second photorealistic Japanese winter lifestyle vlog in a traditional mountain village at sunrise. Follow a young Japanese woman as she wakes in a wooden house, opens the shoji door, feeds small winter birds, sweeps fresh snow, makes hot green tea, and walks along a snowy village path.
-
-Show realistic snow-covered rooftops, cedar trees, stone paths, birds, footprints, chimney smoke, warm tea steam, and soft golden morning light. Use natural handheld 2026 vlog cinematography with close-ups, POV shots, walking follow shots, realistic autofocus, exposure changes, motion blur, and a gentle final village reveal.
-
-Natural environmental audio only: wind, birds, footsteps, snow, broom, tea pouring, wooden doors and distant village sounds. Natural dialogue in English. No music, narration, subtitles, CGI, animation, artificial snow, unrealistic bird behavior, floating camera, logos or watermark.
-```
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 雾夜灯塔守望者与海上光灵
 
 > What if the ocean came alive after midnight? Created with Seedance 2.5, a cinematic journey into the unknown where glowing waters and mysterious lights guide th…
@@ -1968,6 +2108,28 @@ Ultra-detailed 3D animation, cinematic rendering, 4K, high-quality global illumi
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-made-with-seedance-2-5-77a6ca7d9f28?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 雪村清晨的冬日生活
+
+> A quiet winter morning in a Japanese mountain village.Snow, warm tea, and little moments of peace. Created on seedance 2.5 Prompt: Create a 30-second photoreali…
+
+[<img src="https://media.goodcase.ai/cases/c4a0c52e5d34.jpg" width="600" alt="雪村清晨的冬日生活">](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @nawalsehar | **来源:** [原帖](https://x.com/nawalsehar/status/2097540713781371051) | **发布:** 2026-09-09 | **热度:** 51
+
+**稳定度：** 76/100
+
+**复测：** Grok Imagine · 2026-10-03 · ✅ 复现 (75.7 分) · [产物](https://media.goodcase.ai/retests/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702/video-grok-imagine-20261003-phase1/generated.mp4)
+
+```
+Create a 30-second photorealistic Japanese winter lifestyle vlog in a traditional mountain village at sunrise. Follow a young Japanese woman as she wakes in a wooden house, opens the shoji door, feeds small winter birds, sweeps fresh snow, makes hot green tea, and walks along a snowy village path.
+
+Show realistic snow-covered rooftops, cedar trees, stone paths, birds, footprints, chimney smoke, warm tea steam, and soft golden morning light. Use natural handheld 2026 vlog cinematography with close-ups, POV shots, walking follow shots, realistic autofocus, exposure changes, motion blur, and a gentle final village reveal.
+
+Natural environmental audio only: wind, birds, footsteps, snow, broom, tea pouring, wooden doors and distant village sounds. Natural dialogue in English. No music, narration, subtitles, CGI, animation, artificial snow, unrealistic bird behavior, floating camera, logos or watermark.
+```
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-create-a-30-second-photorealistic-japanese-winter-lifestyle-vlog-in-a-tradition-f4aa8ee8d702?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 教室书包爆出橙光掀飞学生
 
 > A normal school day turned into an unexpected adventure! 🔥 Created with Seedance 2.5 Prompt 👇 Create a highly realistic, cinematic Korean high-school classroo…
@@ -2404,68 +2566,6 @@ FINAL RULES: Photorealistic, authentic smartphone vlog, believable physics and b
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/vlog-867cf0ce0743?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 白衣少女化身古风女武神挥剑
-
-> From ordinary to extraordinary A stunning transformation into a fearless warrior.⚡ Made with Seedance 2.6 Prompt : Create an ultra-realistic cinematic transform…
-
-[<img src="https://media.goodcase.ai/cases/087d087f2e10.jpg" width="600" alt="白衣少女化身古风女武神挥剑">](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2135596000865828993) | **发布:** 2026-12-23 | **热度:** 50
-
-<details>
-<summary><b>完整 prompt（44 行，点开展开）</b></summary>
-
-```
-Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.
-
-SCENE 1 — ORIGINAL APPEARANCE
-
-Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.
-
-SCENE 2 — MAGICAL TRANSFORMATION
-
-She slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.
-
-SCENE 3 — WARRIOR ARMOR
-
-Her complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:
-
-- Dark metallic chest armor
-- Deep red and black layered fabric
-- Heavy detailed leather belts
-- Armored boots and shoulder protection
-- Flowing red and dark blue fabric
-- Beautifully detailed medieval warrior accessories
-
-Make the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.
-
-SCENE 4 — WARRIOR ACTION
-
-The fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.
-
-SCENE 5 — FINAL HERO SHOT
-
-End with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.
-
-VISUAL REQUIREMENTS
-
-- Photorealistic human character
-- Extremely detailed armor textures
-- Smooth and believable clothing transformation
-- Realistic fabric and hair physics
-- Dynamic cinematic camera movements
-- Dramatic lighting and realistic shadows
-- Professional Hollywood fantasy movie aesthetic
-- Consistent character identity
-- Smooth transitions between every scene
-
-#AI #VisualArt #AIart
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 暮光森林守护者与金色萤火
 
@@ -3277,38 +3377,67 @@ Keep both the girl and puppy visible while giving the outside chaos equal visual
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-1080p-ultra-realistic-live-action-zombie-apocalypse-video-8c4af4550666?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 90s Diner Time Freeze Effect
+### 白衣少女化身古风女武神挥剑
 
-> A cinematic video prompt for Seedance 2.5 featuring a high-physics diner collision where time freezes, allowing a character to interact with suspended objects before resuming in real-time.
+> From ordinary to extraordinary A stunning transformation into a fearless warrior.⚡ Made with Seedance 2.6 Prompt : Create an ultra-realistic cinematic transform…
 
-[<img src="https://media.goodcase.ai/media/poster/90s-diner-time-freeze-effect.jpg" width="600" alt="90s Diner Time Freeze Effect">](https://goodcase.ai/cases/90s-diner-time-freeze-effect?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+[<img src="https://media.goodcase.ai/cases/087d087f2e10.jpg" width="600" alt="白衣少女化身古风女武神挥剑">](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**作者:** @techhalla | **来源:** [原帖](https://x.com/techhalla/status/2085200942060691807) | **发布:** 2026-08-06 | **热度:** 49
+**作者:** @itsSaira_1 | **来源:** [原帖](https://x.com/itsSaira_1/status/2135596000865828993) | **发布:** 2026-12-23 | **热度:** 49
 
 <details>
-<summary><b>完整 prompt（15 行，点开展开）</b></summary>
+<summary><b>完整 prompt（44 行，点开展开）</b></summary>
 
 ```
-Photorealistic cinematic 1990s American diner, red vinyl booths, neon signs, chrome details, checkerboard floor, soft natural window light mixed with warm practicals, subtle handheld texture, rich lived-in period detail, heavy film grain. Shot with modern realism and precise temporal control.
+Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.
 
-Use the provided reference image as the exact character lock for the bald bearded man in black sunglasses and dark hoodie. Maintain perfect facial structure, beard, head shape, skin texture and clothing consistency at all times.
+SCENE 1 — ORIGINAL APPEARANCE
 
-0-5s: [Medium Wide] The bald man sits in a red vinyl booth. He stands up, turns, and collides hard into a waitress carrying a full breakfast tray (eggs, bacon, toast, coffee pot). Impact is sudden and physical.
+Start with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.
 
-5-12s: [Dynamic Tracking into Super Slow-Motion] Collision detonates. Tray, plate, eggs, bacon strips and coffee pot explode upward. Coffee erupts into long liquid ribbons and perfect suspended droplets. Camera orbits smoothly around the impact. Time locks completely at the peak of the spill. Every face freezes in pure shock. Only the bald man remains free to move. He freezes for one beat with a clear “I fucked up” expression, then quickly grabs two bacon strips and a fried egg from the floating debris.
+SCENE 2 — MAGICAL TRANSFORMATION
 
-12-22s: [Tracking Shot] Still inside the frozen diner, he walks toward the exit door while taking deliberate bites of bacon then egg. All patrons, waitress and flying food stay perfectly suspended in mid-air.
+She slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.
 
-22-27s: [Medium Shot] Just as he reaches the door and is about to push it open, time snaps back to normal speed. Everything that was floating crashes down at once — plates, eggs, bacon, tray and coffee slam onto the floor with a loud chaotic impact. The waitress and patrons react in sudden real-time shock.
+SCENE 3 — WARRIOR ARMOR
 
-27-30s: [Medium Close-Up] He pauses, turns slightly, raises his eyebrows and gives a small casual “it is what it is” shrug with a quiet half-smile of acceptance, still holding the remaining food.
+Her complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:
 
-Photorealistic, ultra-detailed fluid and object physics, perfect volume and surface tension on liquids, sharp motion blur only on moving elements, stable character, cinematic lighting, heavy natural film grain, no artifacts, movie-level temporal coherence, high rewatch value.
+- Dark metallic chest armor
+- Deep red and black layered fabric
+- Heavy detailed leather belts
+- Armored boots and shoulder protection
+- Flowing red and dark blue fabric
+- Beautifully detailed medieval warrior accessories
+
+Make the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.
+
+SCENE 4 — WARRIOR ACTION
+
+The fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.
+
+SCENE 5 — FINAL HERO SHOT
+
+End with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.
+
+VISUAL REQUIREMENTS
+
+- Photorealistic human character
+- Extremely detailed armor textures
+- Smooth and believable clothing transformation
+- Realistic fabric and hair physics
+- Dynamic cinematic camera movements
+- Dramatic lighting and realistic shadows
+- Professional Hollywood fantasy movie aesthetic
+- Consistent character identity
+- Smooth transitions between every scene
+
+#AI #VisualArt #AIart
 ```
 
 </details>
 
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/90s-diner-time-freeze-effect?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-6-create-an-ultra-realistic-cinematic-transformation-sequence-featuring-a-beautif-784eb00be183?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 年轻女游客的伦敦城市之旅
 
@@ -4209,6 +4338,39 @@ Negative prompt: CGI appearance, animation, fantasy snow, glowing snow, impossib
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-an-exactly-30-second-16-9-24fps-4k-ultra-photorealistic-live-action-u-62fcf5559f5a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 90s Diner Time Freeze Effect
+
+> A cinematic video prompt for Seedance 2.5 featuring a high-physics diner collision where time freezes, allowing a character to interact with suspended objects before resuming in real-time.
+
+[<img src="https://media.goodcase.ai/media/poster/90s-diner-time-freeze-effect.jpg" width="600" alt="90s Diner Time Freeze Effect">](https://goodcase.ai/cases/90s-diner-time-freeze-effect?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @techhalla | **来源:** [原帖](https://x.com/techhalla/status/2085200942060691807) | **发布:** 2026-08-06 | **热度:** 48
+
+<details>
+<summary><b>完整 prompt（15 行，点开展开）</b></summary>
+
+```
+Photorealistic cinematic 1990s American diner, red vinyl booths, neon signs, chrome details, checkerboard floor, soft natural window light mixed with warm practicals, subtle handheld texture, rich lived-in period detail, heavy film grain. Shot with modern realism and precise temporal control.
+
+Use the provided reference image as the exact character lock for the bald bearded man in black sunglasses and dark hoodie. Maintain perfect facial structure, beard, head shape, skin texture and clothing consistency at all times.
+
+0-5s: [Medium Wide] The bald man sits in a red vinyl booth. He stands up, turns, and collides hard into a waitress carrying a full breakfast tray (eggs, bacon, toast, coffee pot). Impact is sudden and physical.
+
+5-12s: [Dynamic Tracking into Super Slow-Motion] Collision detonates. Tray, plate, eggs, bacon strips and coffee pot explode upward. Coffee erupts into long liquid ribbons and perfect suspended droplets. Camera orbits smoothly around the impact. Time locks completely at the peak of the spill. Every face freezes in pure shock. Only the bald man remains free to move. He freezes for one beat with a clear “I fucked up” expression, then quickly grabs two bacon strips and a fried egg from the floating debris.
+
+12-22s: [Tracking Shot] Still inside the frozen diner, he walks toward the exit door while taking deliberate bites of bacon then egg. All patrons, waitress and flying food stay perfectly suspended in mid-air.
+
+22-27s: [Medium Shot] Just as he reaches the door and is about to push it open, time snaps back to normal speed. Everything that was floating crashes down at once — plates, eggs, bacon, tray and coffee slam onto the floor with a loud chaotic impact. The waitress and patrons react in sudden real-time shock.
+
+27-30s: [Medium Close-Up] He pauses, turns slightly, raises his eyebrows and gives a small casual “it is what it is” shrug with a quiet half-smile of acceptance, still holding the remaining food.
+
+Photorealistic, ultra-detailed fluid and object physics, perfect volume and surface tension on liquids, sharp motion blur only on moving elements, stable character, cinematic lighting, heavy natural film grain, no artifacts, movie-level temporal coherence, high rewatch value.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/90s-diner-time-freeze-effect?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 都市女生从晨起到入眠的一天
 
 > A Aesthetic Day in the Life of a Young Woman’s Daily Routine From Peaceful Morning Sunrises to Cozy Evening Wind-Downs Made with Seedance 2.5 Prompt: A cinemati…
@@ -4732,43 +4894,6 @@ No audio, no music, no subtitles, no text overlays, no watermark, no extra hands
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-title-blush-switch-heart-knit-makeup-transition-f86c54b5980f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### 2003年首尔女孩买菜浇花的日常清晨
-
-> My kind morning routine 🙂 Made using Seedance 2.5 Prompt : Create a 30-second, ultra-realistic Korean home video from around 2003, recorded casually by a frien…
-
-[<img src="https://media.goodcase.ai/cases/38a046136cab.jpg" width="600" alt="2003年首尔女孩买菜浇花的日常清晨">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-korean-home-video-from-around-2003-recorde-ae76b144ae8e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @AIwithkhan | **来源:** [原帖](https://x.com/AIwithkhan/status/2110223635667439793) | **发布:** 2026-10-14 | **热度:** 47
-
-<details>
-<summary><b>完整 prompt（19 行，点开展开）</b></summary>
-
-```
-Create a 30-second,  ultra-realistic Korean home video from around 2003, recorded casually by a friend on an early-2000s consumer DV camcorder. It must feel like raw personal footage of an ordinary morning, never a professionally directed film.
-
-CHARACTER: A young adult Korean woman in her early 20s, natural beauty, realistic skin texture, minimal makeup and long black hair loosely tied in a messy side ponytail. She wears a fitted pastel-blue short top, loose cream pajama-style pants, black sneakers and a simple silver necklace. Keep her face, hairstyle, outfit and proportions consistent throughout.
-
-STORY: She brushes her teeth in a small bathroom, rinses her face and dries it with a towel. She grabs a reusable shopping bag and leaves home to visit a nearby neighborhood shop. She buys fresh bread and a bottle of milk, then walks back home carrying the groceries.
-
-In the kitchen, she places the groceries on the counter and prepares a simple breakfast. She steps onto the balcony, casually waves to a couple of neighbors and waters her potted plants. Some water spills onto the concrete, and she laughs softly before moving a plant into the sunlight.
-
-She returns to the kitchen, pours a glass of milk and eats bread near the open window. Before the video ends, she notices her friend filming, smiles naturally, gives a small wave and says, “Have a nice day!”
-
-CAMERA & FOOTAGE: Raw personal footage casually recorded by a friend on an early-2000s consumer DV camcorder. Authentic 4:3 MiniDV recording, handheld shake, imperfect framing, late camera reactions, accidental zooms, autofocus hunting, exposure fluctuations, soft digital detail, faded colors, mild compression noise, blown highlights and natural motion blur. The operator occasionally frames things awkwardly or misses a moment. No deliberate cinematic compositions, no smooth tracking shots and no professional camera movements.
-
-SETTING: An older Seoul residential neighborhood circa 2003, modest apartment interiors, small kitchens, tiled rooftops, tangled overhead wires, narrow lanes, neighborhood shops and balconies filled with potted plants.
-
-AUDIO: Raw built-in camcorder microphone audio: toothbrush and running water, footsteps, shop door chime, coins, grocery bags rustling, birds, distant scooters, neighbors chatting, watering plants and kitchen sounds. Natural dialogue only. No music or narration.
-
-REALISM & CONTINUITY: Unposed behavior, spontaneous expressions, realistic movement and believable everyday interactions. Maintain consistent character appearance, clothing and surroundings. The entire video should feel like a forgotten home recording made by a friend who happened to capture her morning.
-
-NEGATIVE: No cinematic commercial look, professional lighting, gimbal shots, modern stabilization, artificial VHS effects, beauty filters, plastic skin, CGI, anime, cartoon, exaggerated acting, posing for the camera, changing faces, outfit changes, duplicated objects, distorted hands, morphing objects, teleportation, subtitles, captions, watermark or background music.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-korean-home-video-from-around-2003-recorde-ae76b144ae8e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 小女孩滑着滑板去搭校车
 

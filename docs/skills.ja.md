@@ -17,7 +17,7 @@
 | Skill | ケース | クリエイターメソッド |
 | --- | --- | --- |
 | [Action continuity choreography](#action-continuity-choreography) | 132 | 10 |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 131 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 132 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 110 | 12 |
 | [Sports and extreme stunts](#sports-extreme-stunts) | 90 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-89 人のクリエイターによる 131 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+89 人のクリエイターによる 132 ケース · クリエイターメソッド 10 件 · [goodcase.ai で開く](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 安定再現 · 実例 59 件を再テスト、55 件が合格
 

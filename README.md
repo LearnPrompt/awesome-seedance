@@ -7,7 +7,7 @@
 See it: [originals and reruns side by side, including the ones that did not hold up →](https://goodcase.ai/?utm_source=awesome-seedance&utm_medium=github&utm_campaign=readme-en&utm_content=hero#contrast)<br>
 Install: `npx skills add LearnPrompt/goodcase --skill <slug>`. The Skills live in [LearnPrompt/goodcase](https://github.com/LearnPrompt/goodcase); slugs are in the [video Skill list](./docs/skills.md). Stable describes re-runs of each example's original prompt; new content generated with a Skill has not been tested.
 
-**Source-checked Seedance 2.5 / 2.0 prompt library.** 1196 cases checked against their original posts, 494 cross-model retests, 27 reusable templates, and 91 installable AI-video Skills. The case library draws from goodcase.ai's 2647 source-checked AI cases across video, image, UI and copy. Case data syncs daily; new cases arrive with each sync.
+**Source-checked Seedance 2.5 / 2.0 prompt library.** 1199 cases checked against their original posts, 494 cross-model retests, 27 reusable templates, and 91 installable AI-video Skills. The case library draws from goodcase.ai's 2647 source-checked AI cases across video, image, UI and copy. Case data syncs daily; new cases arrive with each sync.
 
 [![cases](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.cases&label=cases&color=e8541e&style=flat-square)](#-all-prompts) [![cross-model retests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.retestRuns&label=cross-model%20retests&color=111111&style=flat-square)](#-cross-model-retests) [![templates](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.templates&label=templates&color=111111&style=flat-square)](#-prompt-templates-by-category) [![AI video skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.skills&label=AI%20video%20skills&color=111111&style=flat-square)](#-skills) [![updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLearnPrompt%2Fawesome-seedance%2Fmain%2Fdata%2Fstats.json&query=%24.lastUpdated&label=updated&color=555555&style=flat-square)](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=readme-en&utm_content=hero) [![npm](https://img.shields.io/npm/v/seedance-prompt-library?label=agent%20skill&color=111111&style=flat-square)](https://www.npmjs.com/package/seedance-prompt-library) [![License: MIT (code)](https://img.shields.io/badge/code-MIT-lightgrey.svg?style=flat-square)](./LICENSE) [![Content: CC BY 4.0 (curation)](https://img.shields.io/badge/curation-CC%20BY%204.0-lightgrey.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-lightgrey.svg?style=flat-square)](./contributing.md) [![Listed in Awesome Short Drama Skills](https://img.shields.io/badge/Listed_in-Awesome_Short_Drama_Skills-e8590c)](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)
 
@@ -43,7 +43,7 @@ New to AI video? Follow these five steps and you will have your own clip. Nothin
 | 4 | Send it to any AI chat (ChatGPT, Claude, Gemini) along with your reference images. You get back a finished prompt. |
 | 5 | Paste that prompt into Seedance (Dreamina / Jimeng) and generate. See the [official Seedance 2.5 model page](https://seed.bytedance.com/en/seedance2_5) for details. If it looks off, read the template's pitfalls and re-run. |
 
-**Templates or Skills?** Templates are distilled from 1196 source-checked cases. Skills can apply those structures or guide other parts of production.
+**Templates or Skills?** Templates are distilled from 1199 source-checked cases. Skills can apply those structures or guide other parts of production.
 
 |  | [Prompt templates](#-prompt-templates-by-category) | [Skills](#-skills) |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ A Skill is an installable instruction pack for coding agents (Claude Code, Codex
 
 **Stable** means at least 3 of a Skill's example cases were re-run and 80% or more of them scored 70 or higher. The re-runs use each example's original prompt, so the label does not promise that new content you generate with the Skill will be just as stable. **Awaiting tests** means fewer than 3 of a Skill's examples have been tested so far.
 
-As of 2026-12-28, 52 of the 122 Skills on goodcase.ai are Stable. This repository lists the video ones. The count changes as more examples are re-run.
+As of 2026-12-29, 52 of the 122 Skills on goodcase.ai are Stable. This repository lists the video ones. The count changes as more examples are re-run.
 
 <table>
 <tr>
@@ -294,10 +294,10 @@ Every run costs real inference money, and we publish the result whether or not i
 
 ## 🎬 All Prompts
 
-All 1196 cases, with full prompts, live in the gallery under `docs/` (sharded so GitHub renders every page). Start from the [gallery index](./docs/gallery.md), or jump to a version:
+All 1199 cases, with full prompts, live in the gallery under `docs/` (sharded so GitHub renders every page). Start from the [gallery index](./docs/gallery.md), or jump to a version:
 
-- Seedance 2.5 - 875 cases: [Part 1 (cases 1–83)](./docs/gallery-seedance-2-5-part-1.md) · [Part 2 (cases 84–159)](./docs/gallery-seedance-2-5-part-2.md) · [Part 3 (cases 160–232)](./docs/gallery-seedance-2-5-part-3.md) · [Part 4 (cases 233–319)](./docs/gallery-seedance-2-5-part-4.md) · [Part 5 (cases 320–407)](./docs/gallery-seedance-2-5-part-5.md) · [Part 6 (cases 408–501)](./docs/gallery-seedance-2-5-part-6.md) · [Part 7 (cases 502–597)](./docs/gallery-seedance-2-5-part-7.md) · [Part 8 (cases 598–698)](./docs/gallery-seedance-2-5-part-8.md) · [Part 9 (cases 699–787)](./docs/gallery-seedance-2-5-part-9.md) · [Part 10 (cases 788–858)](./docs/gallery-seedance-2-5-part-10.md) · [Part 11 (cases 859–875)](./docs/gallery-seedance-2-5-part-11.md).
-- Seedance 2.0 - 321 cases: [Part 1 (cases 1–89)](./docs/gallery-seedance-2-0-part-1.md) · [Part 2 (cases 90–203)](./docs/gallery-seedance-2-0-part-2.md) · [Part 3 (cases 204–289)](./docs/gallery-seedance-2-0-part-3.md) · [Part 4 (cases 290–321)](./docs/gallery-seedance-2-0-part-4.md).
+- Seedance 2.5 - 877 cases: [Part 1 (cases 1–83)](./docs/gallery-seedance-2-5-part-1.md) · [Part 2 (cases 84–160)](./docs/gallery-seedance-2-5-part-2.md) · [Part 3 (cases 161–233)](./docs/gallery-seedance-2-5-part-3.md) · [Part 4 (cases 234–322)](./docs/gallery-seedance-2-5-part-4.md) · [Part 5 (cases 323–411)](./docs/gallery-seedance-2-5-part-5.md) · [Part 6 (cases 412–504)](./docs/gallery-seedance-2-5-part-6.md) · [Part 7 (cases 505–600)](./docs/gallery-seedance-2-5-part-7.md) · [Part 8 (cases 601–702)](./docs/gallery-seedance-2-5-part-8.md) · [Part 9 (cases 703–791)](./docs/gallery-seedance-2-5-part-9.md) · [Part 10 (cases 792–861)](./docs/gallery-seedance-2-5-part-10.md) · [Part 11 (cases 862–877)](./docs/gallery-seedance-2-5-part-11.md).
+- Seedance 2.0 - 322 cases: [Part 1 (cases 1–89)](./docs/gallery-seedance-2-0-part-1.md) · [Part 2 (cases 90–203)](./docs/gallery-seedance-2-0-part-2.md) · [Part 3 (cases 204–290)](./docs/gallery-seedance-2-0-part-3.md) · [Part 4 (cases 291–322)](./docs/gallery-seedance-2-0-part-4.md).
 
 ## 🌐 Browse on goodcase.ai
 
@@ -319,13 +319,13 @@ This README is an index. The full experience lives at [goodcase.ai](https://good
 
 | Metric                      | Value                     |
 | --------------------------- | ------------------------- |
-| Seedance cases in this repo | 1196                      |
-| Seedance 2.5                | 875                       |
-| Seedance 2.0                | 321                       |
+| Seedance cases in this repo | 1199                      |
+| Seedance 2.5                | 877                       |
+| Seedance 2.0                | 322                       |
 | Unique authors              | 278                       |
 | Re-run on other models      | 481 cases / 494 runs      |
 | Stability score (measured)  | 478 cases / avg 78.0      |
-| Last updated                | 2026-12-28                |
+| Last updated                | 2026-12-29                |
 | goodcase.ai, all categories | 2647 cases / 695 creators |
 | goodcase.ai, AI video       | 1562 cases                |
 

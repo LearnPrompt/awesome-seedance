@@ -302,7 +302,7 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 131,
+      "caseCount": 132,
       "creatorCount": 89,
       "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
       "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",

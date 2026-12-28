@@ -1,26 +1,26 @@
 # Awesome Seedance — 画廊总览
 
-全部 1196 条案例（含完整 prompt），按 Seedance 版本分文件、超长分页以保证 GitHub 能渲染。由 data/cases.json 生成，请勿手改。
+全部 1199 条案例（含完整 prompt），按 Seedance 版本分文件、超长分页以保证 GitHub 能渲染。由 data/cases.json 生成，请勿手改。
 
 ← [返回 README](../README_zh.md)
 
 ## 分页
 
-- [Seedance 2.5 · 第 1/11 页](./gallery-seedance-2-5-part-1.zh.md) - 第 1–84 条，共 875 条.
-- [Seedance 2.5 · 第 2/11 页](./gallery-seedance-2-5-part-2.zh.md) - 第 85–161 条，共 875 条.
-- [Seedance 2.5 · 第 3/11 页](./gallery-seedance-2-5-part-3.zh.md) - 第 162–235 条，共 875 条.
-- [Seedance 2.5 · 第 4/11 页](./gallery-seedance-2-5-part-4.zh.md) - 第 236–324 条，共 875 条.
-- [Seedance 2.5 · 第 5/11 页](./gallery-seedance-2-5-part-5.zh.md) - 第 325–416 条，共 875 条.
-- [Seedance 2.5 · 第 6/11 页](./gallery-seedance-2-5-part-6.zh.md) - 第 417–507 条，共 875 条.
-- [Seedance 2.5 · 第 7/11 页](./gallery-seedance-2-5-part-7.zh.md) - 第 508–605 条，共 875 条.
-- [Seedance 2.5 · 第 8/11 页](./gallery-seedance-2-5-part-8.zh.md) - 第 606–706 条，共 875 条.
-- [Seedance 2.5 · 第 9/11 页](./gallery-seedance-2-5-part-9.zh.md) - 第 707–795 条，共 875 条.
-- [Seedance 2.5 · 第 10/11 页](./gallery-seedance-2-5-part-10.zh.md) - 第 796–863 条，共 875 条.
-- [Seedance 2.5 · 第 11/11 页](./gallery-seedance-2-5-part-11.zh.md) - 第 864–875 条，共 875 条.
-- [Seedance 2.0 · 第 1/4 页](./gallery-seedance-2-0-part-1.zh.md) - 第 1–91 条，共 321 条.
-- [Seedance 2.0 · 第 2/4 页](./gallery-seedance-2-0-part-2.zh.md) - 第 92–204 条，共 321 条.
-- [Seedance 2.0 · 第 3/4 页](./gallery-seedance-2-0-part-3.zh.md) - 第 205–293 条，共 321 条.
-- [Seedance 2.0 · 第 4/4 页](./gallery-seedance-2-0-part-4.zh.md) - 第 294–321 条，共 321 条.
+- [Seedance 2.5 · 第 1/11 页](./gallery-seedance-2-5-part-1.zh.md) - 第 1–84 条，共 877 条.
+- [Seedance 2.5 · 第 2/11 页](./gallery-seedance-2-5-part-2.zh.md) - 第 85–162 条，共 877 条.
+- [Seedance 2.5 · 第 3/11 页](./gallery-seedance-2-5-part-3.zh.md) - 第 163–236 条，共 877 条.
+- [Seedance 2.5 · 第 4/11 页](./gallery-seedance-2-5-part-4.zh.md) - 第 237–325 条，共 877 条.
+- [Seedance 2.5 · 第 5/11 页](./gallery-seedance-2-5-part-5.zh.md) - 第 326–416 条，共 877 条.
+- [Seedance 2.5 · 第 6/11 页](./gallery-seedance-2-5-part-6.zh.md) - 第 417–508 条，共 877 条.
+- [Seedance 2.5 · 第 7/11 页](./gallery-seedance-2-5-part-7.zh.md) - 第 509–605 条，共 877 条.
+- [Seedance 2.5 · 第 8/11 页](./gallery-seedance-2-5-part-8.zh.md) - 第 606–707 条，共 877 条.
+- [Seedance 2.5 · 第 9/11 页](./gallery-seedance-2-5-part-9.zh.md) - 第 708–796 条，共 877 条.
+- [Seedance 2.5 · 第 10/11 页](./gallery-seedance-2-5-part-10.zh.md) - 第 797–865 条，共 877 条.
+- [Seedance 2.5 · 第 11/11 页](./gallery-seedance-2-5-part-11.zh.md) - 第 866–877 条，共 877 条.
+- [Seedance 2.0 · 第 1/4 页](./gallery-seedance-2-0-part-1.zh.md) - 第 1–90 条，共 322 条.
+- [Seedance 2.0 · 第 2/4 页](./gallery-seedance-2-0-part-2.zh.md) - 第 91–203 条，共 322 条.
+- [Seedance 2.0 · 第 3/4 页](./gallery-seedance-2-0-part-3.zh.md) - 第 204–290 条，共 322 条.
+- [Seedance 2.0 · 第 4/4 页](./gallery-seedance-2-0-part-4.zh.md) - 第 291–322 条，共 322 条.
 
 ## 仓库里的其他入口
 

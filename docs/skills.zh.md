@@ -17,7 +17,7 @@
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
 | [动作连续性编排](#action-continuity-choreography) | 132 | 10 |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 131 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 132 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 110 | 12 |
 | [体育与极限运动](#sports-extreme-stunts) | 90 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 79 | 5 |
@@ -71,7 +71,7 @@ npx skills add LearnPrompt/goodcase --skill action-continuity-choreography
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-131 个案例，来自 89 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+132 个案例，来自 89 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
