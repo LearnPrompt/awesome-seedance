@@ -24,7 +24,7 @@ Maintain identical faces, hairstyles, outfits, and location throughout. Include 
 
 ## E2 · Anime characters unwrap ironic Christmas gifts
 
-- Seedance 2.5 · creator: @Nabilidosoo · heat: 96
+- Seedance 2.5 · creator: @Nabilidosoo · heat: 95
 - Evidence: [GoodCase](https://goodcase.ai/cases/nabilidosoo-seedance-25-ai-82f58caa74d5) · [finished media](https://media.goodcase.ai/cases/743e26f1149e.mp4) · [poster](https://media.goodcase.ai/cases/b15556cca076.jpg) · [original source](https://x.com/Nabilidosoo/status/2131849908822974700)
 - Summary: Navidad en el Multiverso: versión ANIME 🎄🎅 Vegeta finally got a medal… the usual one 🥈 Saitama got shampoo. All he's missing is the hair 🧴 Zoro has a brand …
 
@@ -141,7 +141,7 @@ The pink paint bucket falls and s
 
 ## E4 · Woman Pulls Laughing Man Out Through a Shattered Subway Window
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 89
+- Seedance 2.5 · creator: @AIwithkhan · heat: 88
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-30-second-1080p-ultra-realistic-korean-subway-action-comedy-scene-usi-93b40e9db5b1) · [finished media](https://media.goodcase.ai/cases/93018061e73f.mp4) · [poster](https://media.goodcase.ai/cases/c07aff74d745.jpg) · [original source](https://x.com/AIwithkhan/status/2097168171367338428)
 - Summary: Girl with a B **** H mode 🥵 Seedance 2.5 Prompt : Create a 30-second, 1080p ultra-realistic Korean subway action-comedy scene using the uploaded images as exac…
 

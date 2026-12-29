@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Seedance 2.5 Hyperreal AI Live Wallpaper: Outfit-Changing Heroine in One Take
 
-- Seedance 2.5 · creator: 木马人 · heat: 92
+- Seedance 2.5 · creator: 木马人 · heat: 91
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-ai-cabf3749d5b6) · [finished media](https://media.goodcase.ai/cases/4ce232c0fbe6.mp4) · [poster](https://media.goodcase.ai/cases/f16c9f956a8d.jpg) · [original source](https://x.com/cnyzgkc/status/2099029556434985065)
 - Summary: 木马人（@cnyzgkc）揭晓一条引发 29 万次浏览的 AI 动态桌面壁纸视频由 Seedance 2.5 生成。作者在 @johnAGI168 的 prompt 基础上优化加料，完整复刻效果。Prompt 描述一段 29 秒固定机位超真实 AI 动态桌面互动视频：女主坐在黑色皮沙发上，根据画外男声指令换装三套学院风造型，全程一镜连续。Prompt 极其精细地控制了字幕界面（逐字打字效果、颜色区分说话人）、服装设计（三套造型逐件描述）和逐秒表演调度（00:00-00:29），是 Seedance 2.5 写实互动类 prompt 的典型范例。
 
@@ -148,7 +148,7 @@ Inside the elevator: brushed-metal rear wall, side handrails, softly illuminated
 
 ## E3 · Dive mask launch inside a GTA-style virtual surf shop
 
-- Seedance 2.5 · creator: @atulkumarzz · heat: 79
+- Seedance 2.5 · creator: @atulkumarzz · heat: 78
 - Evidence: [GoodCase](https://goodcase.ai/cases/atulkumarzz-seedance-2-5-ai-7366dd3fbedd) · [finished media](https://media.goodcase.ai/cases/8fab307ffc19.mp4) · [poster](https://media.goodcase.ai/cases/636ba14674a9.jpg) · [original source](https://x.com/atulkumarzz/status/2125072887795384717)
 - Summary: What if your next product launch happened in GTA 6? Picture a virtual store, an NPC introducing your product, and a cinematic showcase that looks like an in-gam…
 
@@ -200,7 +200,7 @@ Strict rules: HANEUL appears only in the bottom-right fixed facecam; exactly one
 
 ## E5 · Walking into a neon game-city shop to try on sunglasses
 
-- Seedance 2.5 · creator: @nijokestu · heat: 75
+- Seedance 2.5 · creator: @nijokestu · heat: 74
 - Evidence: [GoodCase](https://goodcase.ai/cases/nijokestu-seedance-2-5-ai-855290f34827) · [finished media](https://media.goodcase.ai/cases/2c0a418ff0e9.mp4) · [poster](https://media.goodcase.ai/cases/e6fce16e1c1e.jpg) · [original source](https://x.com/nijokestu/status/2124944765581922734)
 - Summary: Imagine an NPC giving your product a full sales pitch while standing inside a GTA-style shop. That's a product ad I'd actually stop to watch. I just opened CapC…
 
@@ -215,7 +215,7 @@ https://www.capcut.com/tools/capcut-x-codex?utm_medium=social&utm_source=x&utm_c
 
 ## E6 · Schoolgirl Steals a Diamond Necklace and Escapes by Train
 
-- Seedance 2.5 · creator: @saniaspeaks_ · heat: 74
+- Seedance 2.5 · creator: @saniaspeaks_ · heat: 73
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-mission-the-great-diamond-escape-39fea191a6da) · [finished media](https://media.goodcase.ai/cases/6384d52eb319.mp4) · [poster](https://media.goodcase.ai/cases/381369ef731a.jpg) · [original source](https://x.com/saniaspeaks_/status/2099700182388801793)
 - Summary: Mission: The Great Diamond Escape Seedance 2.5 on @openart_ai Prompt 16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious …
 

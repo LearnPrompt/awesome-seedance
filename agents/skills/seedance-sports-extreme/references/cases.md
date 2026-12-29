@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Handstand on a white horse draws a bow and hits a pink balloon in snow
 
-- Seedance 2.5 · creator: @EugBass · heat: 88
+- Seedance 2.5 · creator: @EugBass · heat: 87
 - Evidence: [GoodCase](https://goodcase.ai/cases/eugbass-seedance-2-5-ai-bdd7f220ef37) · [finished media](https://media.goodcase.ai/cases/bdf7619bc73b.mp4) · [poster](https://media.goodcase.ai/cases/92b4f5559b78.jpg) · [original source](https://x.com/EugBass/status/2133177417275453805)
 - Summary: HOLY FUCK! SHE JUST NAILED A BALLOON WHILE DOING A FULL BACKBEND ON HORSEBACK She’s doing a handstand on a white horse in a snowy courtyard, bent completely bac…
 
@@ -46,7 +46,7 @@ You’re trying this pose or just watching in disbelief?
 
 ## E2 · Seedance 2.5 Dance Clip Real Enough to Fool You
 
-- Seedance 2.5 · creator: @johnAGI168 · heat: 87 · stability: 51
+- Seedance 2.5 · creator: @johnAGI168 · heat: 86 · stability: 51
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-269d1fc95820) · [finished media](https://media.goodcase.ai/media/video/seedance-269d1fc95820.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-269d1fc95820.jpg) · [original source](https://x.com/johnAGI168/status/2095025524586193105)
 - Summary: 不会有人认为这是真的吧？😄 Seedance 2.5 也过于逼真了啊🫠连影子都那么真实 上传自己的图片，加上下面的提示词，你也能这么跳😂 Seedance 2.5 prompt 👇 Duration: 10秒 Aspect rati
 
@@ -184,7 +184,7 @@ Negative:
 
 ## E3 · A Miniature Woman’s Parkour Adventure in a Convenience Store
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 85
+- Seedance 2.5 · creator: @AIwithkhan · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-cinematic-adventure-featuring-one-athletic-miniature-woman-a-f6c3d40e8edd) · [finished media](https://media.goodcase.ai/cases/e57a891dd0ed.mp4) · [poster](https://media.goodcase.ai/cases/3b9300fbc51d.jpg) · [original source](https://x.com/AIwithkhan/status/2106397932304191969)
 - Summary: Turning a convenience store run into an extreme adventure. Seedance 2.5 on @higgsfield Prompt : STYLE: Photorealistic live-action miniature-person FX, cinematic…
 
@@ -220,7 +220,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 
 ## E5 · Sports-ad montage of sprint, boxing, basketball, and surfing
 
-- Seedance 2.5 · creator: @iam_mian7 · heat: 71
+- Seedance 2.5 · creator: @iam_mian7 · heat: 70
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-explosive-sprint-start-on-professional-track-stadium-close-up-of-spikes-pushin-804378ee0755) · [finished media](https://media.goodcase.ai/cases/301e359ed019.mp4) · [poster](https://media.goodcase.ai/cases/734b08194857.jpg) · [original source](https://x.com/iam_mian7/status/2125519396420432258)
 - Summary: Put 3 AI models to the same prompt test. Now I'm curious to know which one nailed it. What's your pick ?? 1- Seedance 2.5 2- Minimax 3- Gemini Omni Flash Made w…
 

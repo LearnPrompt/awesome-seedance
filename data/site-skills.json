@@ -11,6 +11,281 @@
   },
   "skills": [
     {
+      "slug": "epic-fantasy-scifi-spectacle",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "shared",
+      "title": {
+        "en": "Epic fantasy and sci-fi spectacle",
+        "zh": "奇幻科幻大场面"
+      },
+      "description": {
+        "en": "Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.",
+        "zh": "巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 133,
+      "creatorCount": 90,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
+      "cover": "https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261020/6ad4b41e000000000c009966/poster-cover.webp",
+      "gate": {
+        "status": "stable",
+        "tested": 59,
+        "passed": 55
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-1r2e570",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "Zyrellix · Epic fantasy and sci-fi spectacle",
+        "zh": "Zyrellix · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 6 published cases by Zyrellix.",
+        "zh": "从 Zyrellix 的 6 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "Zyrellix",
+      "caseCount": 6,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1r2e570",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1r2e570",
+      "cover": "https://media.goodcase.ai/cases/46f4c2c64145.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 6,
+        "passed": 6
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-18paelt",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "itsSaira_1 · Epic fantasy and sci-fi spectacle",
+        "zh": "itsSaira_1 · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 5 published cases by itsSaira_1.",
+        "zh": "从 itsSaira_1 的 5 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "itsSaira_1",
+      "caseCount": 5,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt",
+      "cover": "https://media.goodcase.ai/cases/ce1fbc6b1c76.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-1napzjr",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "laviniavelle · Epic fantasy and sci-fi spectacle",
+        "zh": "laviniavelle · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 5 published cases by laviniavelle.",
+        "zh": "从 laviniavelle 的 5 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "laviniavelle",
+      "caseCount": 5,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1napzjr",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1napzjr",
+      "cover": "https://media.goodcase.ai/cases/2037ea91856a.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 3,
+        "passed": 3
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-1g5goov",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "AvelyrahnAI · Epic fantasy and sci-fi spectacle",
+        "zh": "AvelyrahnAI · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by AvelyrahnAI.",
+        "zh": "从 AvelyrahnAI 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "AvelyrahnAI",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1g5goov",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1g5goov",
+      "cover": "https://media.goodcase.ai/cases/d0acac113279.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-1picsey",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "Aiwithmaha · Epic fantasy and sci-fi spectacle",
+        "zh": "Aiwithmaha · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Aiwithmaha.",
+        "zh": "从 Aiwithmaha 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "Aiwithmaha",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1picsey",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1picsey",
+      "cover": "https://media.goodcase.ai/cases/d53a700bdc9f.jpg",
+      "gate": {
+        "status": "testing",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-1sduwzc",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "Strength04_X · Epic fantasy and sci-fi spectacle",
+        "zh": "Strength04_X · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Strength04_X.",
+        "zh": "从 Strength04_X 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "Strength04_X",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1sduwzc",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1sduwzc",
+      "cover": "https://media.goodcase.ai/cases/7cb039af9658.jpg",
+      "gate": {
+        "status": "below",
+        "tested": 3,
+        "passed": 2
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-6moylp",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "techhalla · Epic fantasy and sci-fi spectacle",
+        "zh": "techhalla · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by techhalla.",
+        "zh": "从 techhalla 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "techhalla",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-6moylp",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-6moylp",
+      "cover": "https://media.goodcase.ai/media/poster/techhalla-ai-468400e28ba6.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 3,
+        "passed": 3
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-cle9yv",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "Xaroon_x · Epic fantasy and sci-fi spectacle",
+        "zh": "Xaroon_x · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Xaroon_x.",
+        "zh": "从 Xaroon_x 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "Xaroon_x",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-cle9yv",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-cle9yv",
+      "cover": "https://media.goodcase.ai/cases/08ce167502a8.jpg",
+      "gate": {
+        "status": "untestable",
+        "tested": 1,
+        "passed": 1
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-ha1tt9",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "ZaraIrahh · Epic fantasy and sci-fi spectacle",
+        "zh": "ZaraIrahh · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by ZaraIrahh.",
+        "zh": "从 ZaraIrahh 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "ZaraIrahh",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-ha1tt9",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-ha1tt9",
+      "cover": "https://media.goodcase.ai/cases/726954ddc20f.jpg",
+      "gate": {
+        "status": "untestable",
+        "tested": 0,
+        "passed": 0
+      }
+    },
+    {
+      "slug": "epic-fantasy-scifi-spectacle-by-uaxh44",
+      "baseSlug": "epic-fantasy-scifi-spectacle",
+      "kind": "creator_method",
+      "title": {
+        "en": "CharaspowerAI · Epic fantasy and sci-fi spectacle",
+        "zh": "CharaspowerAI · 奇幻科幻大场面"
+      },
+      "description": {
+        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by CharaspowerAI.",
+        "zh": "从 CharaspowerAI 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
+      },
+      "styleTag": null,
+      "creator": "CharaspowerAI",
+      "caseCount": 3,
+      "creatorCount": 1,
+      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-uaxh44",
+      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-uaxh44",
+      "cover": "https://media.goodcase.ai/media/poster/case-1b3b8865bca8.jpg",
+      "gate": {
+        "status": "below",
+        "tested": 3,
+        "passed": 2
+      }
+    },
+    {
       "slug": "action-continuity-choreography",
       "baseSlug": "action-continuity-choreography",
       "kind": "shared",
@@ -286,281 +561,6 @@
         "status": "testing",
         "tested": 1,
         "passed": 1
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "shared",
-      "title": {
-        "en": "Epic fantasy and sci-fi spectacle",
-        "zh": "奇幻科幻大场面"
-      },
-      "description": {
-        "en": "Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.",
-        "zh": "巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 132,
-      "creatorCount": 89,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
-      "cover": "https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261020/6ad4b41e000000000c009966/poster-cover.webp",
-      "gate": {
-        "status": "stable",
-        "tested": 59,
-        "passed": 55
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-1r2e570",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "Zyrellix · Epic fantasy and sci-fi spectacle",
-        "zh": "Zyrellix · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 6 published cases by Zyrellix.",
-        "zh": "从 Zyrellix 的 6 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "Zyrellix",
-      "caseCount": 6,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1r2e570",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1r2e570",
-      "cover": "https://media.goodcase.ai/cases/46f4c2c64145.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 6,
-        "passed": 6
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-18paelt",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "itsSaira_1 · Epic fantasy and sci-fi spectacle",
-        "zh": "itsSaira_1 · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 5 published cases by itsSaira_1.",
-        "zh": "从 itsSaira_1 的 5 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "itsSaira_1",
-      "caseCount": 5,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-18paelt",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-18paelt",
-      "cover": "https://media.goodcase.ai/cases/ce1fbc6b1c76.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 1,
-        "passed": 1
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-1napzjr",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "laviniavelle · Epic fantasy and sci-fi spectacle",
-        "zh": "laviniavelle · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 5 published cases by laviniavelle.",
-        "zh": "从 laviniavelle 的 5 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "laviniavelle",
-      "caseCount": 5,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1napzjr",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1napzjr",
-      "cover": "https://media.goodcase.ai/cases/2037ea91856a.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 3,
-        "passed": 3
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-1g5goov",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "AvelyrahnAI · Epic fantasy and sci-fi spectacle",
-        "zh": "AvelyrahnAI · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by AvelyrahnAI.",
-        "zh": "从 AvelyrahnAI 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "AvelyrahnAI",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1g5goov",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1g5goov",
-      "cover": "https://media.goodcase.ai/cases/d0acac113279.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 1,
-        "passed": 1
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-1picsey",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "Aiwithmaha · Epic fantasy and sci-fi spectacle",
-        "zh": "Aiwithmaha · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Aiwithmaha.",
-        "zh": "从 Aiwithmaha 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "Aiwithmaha",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1picsey",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1picsey",
-      "cover": "https://media.goodcase.ai/cases/d53a700bdc9f.jpg",
-      "gate": {
-        "status": "testing",
-        "tested": 1,
-        "passed": 1
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-1sduwzc",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "Strength04_X · Epic fantasy and sci-fi spectacle",
-        "zh": "Strength04_X · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Strength04_X.",
-        "zh": "从 Strength04_X 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "Strength04_X",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-1sduwzc",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-1sduwzc",
-      "cover": "https://media.goodcase.ai/cases/7cb039af9658.jpg",
-      "gate": {
-        "status": "below",
-        "tested": 3,
-        "passed": 2
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-6moylp",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "techhalla · Epic fantasy and sci-fi spectacle",
-        "zh": "techhalla · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by techhalla.",
-        "zh": "从 techhalla 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "techhalla",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-6moylp",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-6moylp",
-      "cover": "https://media.goodcase.ai/media/poster/techhalla-ai-468400e28ba6.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 3,
-        "passed": 3
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-cle9yv",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "Xaroon_x · Epic fantasy and sci-fi spectacle",
-        "zh": "Xaroon_x · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by Xaroon_x.",
-        "zh": "从 Xaroon_x 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "Xaroon_x",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-cle9yv",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-cle9yv",
-      "cover": "https://media.goodcase.ai/cases/08ce167502a8.jpg",
-      "gate": {
-        "status": "untestable",
-        "tested": 1,
-        "passed": 1
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-ha1tt9",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "ZaraIrahh · Epic fantasy and sci-fi spectacle",
-        "zh": "ZaraIrahh · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by ZaraIrahh.",
-        "zh": "从 ZaraIrahh 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "ZaraIrahh",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-ha1tt9",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-ha1tt9",
-      "cover": "https://media.goodcase.ai/cases/726954ddc20f.jpg",
-      "gate": {
-        "status": "untestable",
-        "tested": 0,
-        "passed": 0
-      }
-    },
-    {
-      "slug": "epic-fantasy-scifi-spectacle-by-uaxh44",
-      "baseSlug": "epic-fantasy-scifi-spectacle",
-      "kind": "creator_method",
-      "title": {
-        "en": "CharaspowerAI · Epic fantasy and sci-fi spectacle",
-        "zh": "CharaspowerAI · 奇幻科幻大场面"
-      },
-      "description": {
-        "en": "A recurring epic fantasy and sci-fi spectacle method derived from 3 published cases by CharaspowerAI.",
-        "zh": "从 CharaspowerAI 的 3 个已发布 Case 中归纳出的「奇幻科幻大场面」方法。"
-      },
-      "styleTag": null,
-      "creator": "CharaspowerAI",
-      "caseCount": 3,
-      "creatorCount": 1,
-      "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle-by-uaxh44",
-      "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle-by-uaxh44",
-      "cover": "https://media.goodcase.ai/media/poster/case-1b3b8865bca8.jpg",
-      "gate": {
-        "status": "below",
-        "tested": 3,
-        "passed": 2
       }
     },
     {
@@ -920,8 +920,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 90,
-      "creatorCount": 75,
+      "caseCount": 95,
+      "creatorCount": 80,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",
       "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
@@ -1323,8 +1323,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 69,
-      "creatorCount": 56,
+      "caseCount": 70,
+      "creatorCount": 57,
       "install": "npx skills add LearnPrompt/goodcase --skill animation-style-consistency",
       "url": "https://goodcase.ai/skills/animation-style-consistency",
       "cover": "https://media.goodcase.ai/cases/34deb8da196d.jpg",
@@ -1776,8 +1776,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 34,
-      "creatorCount": 22,
+      "caseCount": 35,
+      "creatorCount": 23,
       "install": "npx skills add LearnPrompt/goodcase --skill 3d-cartoon-character-short",
       "url": "https://goodcase.ai/skills/3d-cartoon-character-short",
       "cover": "https://media.goodcase.ai/media/poster/3d-5cb0f8fdaefb.jpg",
