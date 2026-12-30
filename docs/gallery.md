@@ -1,26 +1,26 @@
 # Awesome Seedance — Gallery Index
 
-All 1204 cases with full prompts, split per Seedance version and paged so GitHub renders every file. Generated from data/cases.json — do not hand-edit.
+All 1207 cases with full prompts, split per Seedance version and paged so GitHub renders every file. Generated from data/cases.json — do not hand-edit.
 
 ← [Back to README](../README.md)
 
 ## Pages
 
-- [Seedance 2.5 · Part 1/11](./gallery-seedance-2-5-part-1.md) - cases 1–79 of 881.
-- [Seedance 2.5 · Part 2/11](./gallery-seedance-2-5-part-2.md) - cases 80–159 of 881.
-- [Seedance 2.5 · Part 3/11](./gallery-seedance-2-5-part-3.md) - cases 160–230 of 881.
-- [Seedance 2.5 · Part 4/11](./gallery-seedance-2-5-part-4.md) - cases 231–317 of 881.
-- [Seedance 2.5 · Part 5/11](./gallery-seedance-2-5-part-5.md) - cases 318–408 of 881.
-- [Seedance 2.5 · Part 6/11](./gallery-seedance-2-5-part-6.md) - cases 409–502 of 881.
-- [Seedance 2.5 · Part 7/11](./gallery-seedance-2-5-part-7.md) - cases 503–600 of 881.
-- [Seedance 2.5 · Part 8/11](./gallery-seedance-2-5-part-8.md) - cases 601–698 of 881.
-- [Seedance 2.5 · Part 9/11](./gallery-seedance-2-5-part-9.md) - cases 699–790 of 881.
-- [Seedance 2.5 · Part 10/11](./gallery-seedance-2-5-part-10.md) - cases 791–860 of 881.
-- [Seedance 2.5 · Part 11/11](./gallery-seedance-2-5-part-11.md) - cases 861–881 of 881.
-- [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.md) - cases 1–91 of 323.
-- [Seedance 2.0 · Part 2/4](./gallery-seedance-2-0-part-2.md) - cases 92–204 of 323.
-- [Seedance 2.0 · Part 3/4](./gallery-seedance-2-0-part-3.md) - cases 205–291 of 323.
-- [Seedance 2.0 · Part 4/4](./gallery-seedance-2-0-part-4.md) - cases 292–323 of 323.
+- [Seedance 2.5 · Part 1/11](./gallery-seedance-2-5-part-1.md) - cases 1–79 of 883.
+- [Seedance 2.5 · Part 2/11](./gallery-seedance-2-5-part-2.md) - cases 80–159 of 883.
+- [Seedance 2.5 · Part 3/11](./gallery-seedance-2-5-part-3.md) - cases 160–229 of 883.
+- [Seedance 2.5 · Part 4/11](./gallery-seedance-2-5-part-4.md) - cases 230–316 of 883.
+- [Seedance 2.5 · Part 5/11](./gallery-seedance-2-5-part-5.md) - cases 317–408 of 883.
+- [Seedance 2.5 · Part 6/11](./gallery-seedance-2-5-part-6.md) - cases 409–502 of 883.
+- [Seedance 2.5 · Part 7/11](./gallery-seedance-2-5-part-7.md) - cases 503–600 of 883.
+- [Seedance 2.5 · Part 8/11](./gallery-seedance-2-5-part-8.md) - cases 601–698 of 883.
+- [Seedance 2.5 · Part 9/11](./gallery-seedance-2-5-part-9.md) - cases 699–789 of 883.
+- [Seedance 2.5 · Part 10/11](./gallery-seedance-2-5-part-10.md) - cases 790–861 of 883.
+- [Seedance 2.5 · Part 11/11](./gallery-seedance-2-5-part-11.md) - cases 862–883 of 883.
+- [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.md) - cases 1–91 of 324.
+- [Seedance 2.0 · Part 2/4](./gallery-seedance-2-0-part-2.md) - cases 92–205 of 324.
+- [Seedance 2.0 · Part 3/4](./gallery-seedance-2-0-part-3.md) - cases 206–292 of 324.
+- [Seedance 2.0 · Part 4/4](./gallery-seedance-2-0-part-4.md) - cases 293–324 of 324.
 
 ## Also in this repository
 

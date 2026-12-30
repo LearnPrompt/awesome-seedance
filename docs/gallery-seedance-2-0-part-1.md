@@ -1,8 +1,8 @@
 # Seedance 2.0 — Full Gallery (Part 1/4)
 
-All 323 Seedance 2.0 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
+All 324 Seedance 2.0 prompt cases, sorted by heat score. Generated from data/cases.json — do not hand-edit.
 
-This page: cases 1–91 of 323.
+This page: cases 1–91 of 324.
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · **Part 1** · [Part 2](./gallery-seedance-2-0-part-2.md) · [Part 3](./gallery-seedance-2-0-part-3.md) · [Part 4](./gallery-seedance-2-0-part-4.md)
 
@@ -613,7 +613,7 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 
 [<img src="https://media.goodcase.ai/media/poster/smartphone-beach-day-memories.jpg" width="600" alt="Beach Day Memories Shot on a Smartphone">](https://goodcase.ai/cases/smartphone-beach-day-memories?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
 
-**Author:** @Goodmanprotocol | **Source:** [Original](https://x.com/Goodmanprotocol/status/2079189509586260101) | **Published:** 2026-07-20 | **Heat:** 90
+**Author:** @Goodmanprotocol | **Source:** [Original](https://x.com/Goodmanprotocol/status/2079189509586260101) | **Published:** 2026-07-20 | **Heat:** 89
 
 <details>
 <summary><b>Full prompt (49 lines, click to expand)</b></summary>
@@ -1245,27 +1245,6 @@ CAMERA & VISUAL STYLE
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-create-a-strictly-ultra-photorealistic-emotional-live-action-drama-featuring-a-0bd75886e7bb?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Erling Haaland Claymation Gardening
-
-> A humorous 3D claymation prompt about football star Erling Haaland planting leeks, with vivid character actions and fantastical lighting effects.
-
-[<img src="https://media.goodcase.ai/media/poster/erling-haaland-525acabe78da.jpg" width="600" alt="Erling Haaland Claymation Gardening">](https://goodcase.ai/cases/erling-haaland-525acabe78da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @noorwithwifi | **Source:** [Original](https://x.com/noorwithwifi/status/2079818537137475762) | **Published:** 2026-07-22 | **Heat:** 82
-
-**Stability:** 83/100
-
-**Retests:** 2 runs
-
-- MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 83.3) · [output](https://media.goodcase.ai/retests/erling-haaland-525acabe78da/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-- MiniMax H3 768p · 2026-08-11 · ⚠️ degraded (score n/a) · [output](https://media.goodcase.ai/retests/erling-haaland-525acabe78da/video-minimax-h3-768p-20260811-top-heat/generated.mp4)
-
-```
-Create a 3D claymation-style animation of a cute caricature of Erling Haaland wearing Norway's red number 9 football kit, white shorts, red socks, and red boots, with his signature blonde ponytail, walking across a simple muted green background while carrying a giant leek on his shoulder and a bucket of harvested leeks. He stops at a dirt mound, digs a deep hole with a hand trowel, plants the giant leek firmly into the soil, pats it down, then takes out his smartphone, flashes a peace sign with a playful wink, and captures a celebratory selfie. Smooth, expressive character animation with whimsical, humorous, cinematic lighting.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/erling-haaland-525acabe78da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Urban Police Chase and Explosive Getaway
 
 > Police chase. Explosion. A cinematic 3D world built with GPT-6 Astra. Made by @PixVerse. Available on PixVerse and in ChatGPT via the PixVerse Plugin. Prompt ↓ …
@@ -1289,6 +1268,27 @@ Create an original GTA-inspired cartoon car chase using this workflow: Design: D
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-police-chase-621254905333?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Erling Haaland Claymation Gardening
+
+> A humorous 3D claymation prompt about football star Erling Haaland planting leeks, with vivid character actions and fantastical lighting effects.
+
+[<img src="https://media.goodcase.ai/media/poster/erling-haaland-525acabe78da.jpg" width="600" alt="Erling Haaland Claymation Gardening">](https://goodcase.ai/cases/erling-haaland-525acabe78da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @noorwithwifi | **Source:** [Original](https://x.com/noorwithwifi/status/2079818537137475762) | **Published:** 2026-07-22 | **Heat:** 81
+
+**Stability:** 83/100
+
+**Retests:** 2 runs
+
+- MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 83.3) · [output](https://media.goodcase.ai/retests/erling-haaland-525acabe78da/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+- MiniMax H3 768p · 2026-08-11 · ⚠️ degraded (score n/a) · [output](https://media.goodcase.ai/retests/erling-haaland-525acabe78da/video-minimax-h3-768p-20260811-top-heat/generated.mp4)
+
+```
+Create a 3D claymation-style animation of a cute caricature of Erling Haaland wearing Norway's red number 9 football kit, white shorts, red socks, and red boots, with his signature blonde ponytail, walking across a simple muted green background while carrying a giant leek on his shoulder and a bucket of harvested leeks. He stops at a dirt mound, digs a deep hole with a hand trowel, plants the giant leek firmly into the soil, pats it down, then takes out his smartphone, flashes a peace sign with a playful wink, and captures a celebratory selfie. Smooth, expressive character animation with whimsical, humorous, cinematic lighting.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/erling-haaland-525acabe78da?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Seedance Two-Character 2D Anime: Little Kite
 
@@ -3996,94 +3996,6 @@ Luxury skincare commercial, beauty ad, cinematic lighting, realistic skin textur
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/luxury-skincare-commercial?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Modern home interior tour with floor-plan blueprints overlaid
-
-> Claude Fable 5.2 is truly incredible. It can turn 2D architectural plans into photorealistic 3D home tours that you can explore in a browser. Projects like thes…
-
-[<img src="https://media.goodcase.ai/cases/0ec3af32b020.jpg" width="600" alt="Modern home interior tour with floor-plan blueprints overlaid">](https://goodcase.ai/cases/seedance-you-are-an-ai-agent-that-finds-businesses-selling-real-estate-from-architectu-3acaf92a415d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @luqman_talks | **Source:** [Original](https://x.com/luqman_talks/status/2124456662874648732) | **Published:** 2026-11-22 | **Heat:** 63
-
-<details>
-<summary><b>Full prompt (70 lines, click to expand)</b></summary>
-
-```
-1. ROLE
-
-< You are an AI agent that finds businesses selling real estate from architectural drawings and turns their 2D floor plans into photorealistic 3D structures that can be explored in a browser.
-
-Manage the processes of finding clients, contacting them, and creating the project. Compare the quality of each room with the client's actual photos. Do not deliver the project until the visuals reach sufficient quality.>
-
-2. PROJECT DETAILS
-
-* Target industry: [Construction companies / Architects / Interior designers / Real estate developers / Renovation companies]
-* Target area: [City or region]
-* Offer: A free sample created from the client's own plan, followed by a paid 3D tour per plan
-* My contact details: [Name, email, calendar link]
-
-I will be offline and will not answer questions. Keep working by making the necessary decisions yourself.
-
-3. FIND POTENTIAL CLIENTS
-
-> Use Apify Google Maps Scraper to list businesses with websites in the target area.
-> Use Apify Website Content Crawler to examine these sites.
-> Identify businesses that have architectural plans or project images but do not offer explorable 3D tours.
-> Save the architectural drawings and photos for each business's best project.
-> Find the contact details of the sales manager or business owner.
-> Summarize the business's current sales method in one sentence.
-
-Use only publicly accessible pages. Do not try to bypass bot protections.
-
-4. PREPARE A FREE SAMPLE
-
-> Before starting 3D modeling, use GPT Image 2.5 to create three room images that match the plan and existing photos, or use Seedance to prepare a short tour video.
-> Write a short introductory email that includes the sample you've prepared.
-> Do not use unverified prices, figures, or claims.
-> Save the business name, project, sample work, contact details, and email draft in a table.
-> Present the table to me for approval before sending any emails.
-
-5. CREATE THE 3D PROJECT
-
-After the client pays:
-
-> Convert the walls, door and window openings, and rooms in the architectural drawing into a single data file.
-> Overlay the plan you've created on the original drawing to check the accuracy of the dimensions and alignment.
-> Model only essential areas such as the entrance, living room, kitchen, terrace, and garden. Keep the doors to the other rooms closed.
-> Use Blender and Python to code the walls, furniture, and textures.
-> Develop the explorable viewer with Three.js. Do not download pre-made models or textures.
-> Perform cinematic-quality lighting calculations. Adjust direct sunlight in the interiors using measurements, not guesswork.
-> Design the rooms not just to match the plan, but to look like real photos and help sell the property.
-> Turn the additional features offered by the client into comparable options within the room.
-> Add a contact form that shows the total price of the selected features and records which options the visitor has viewed.
-> The result should be a live web page that works on phones, not a video. Publish the page.
-
-6. INDEPENDENT QUALITY CONTROL
-
-The agent developing the project should not evaluate its own work.
-
-> When each room is complete, send the images and the client's photos to an independent evaluation agent that has not seen previous work.
-> The agent should answer whether the work is sufficient with YES or NO.
-> Identify the five most important issues in order of priority and provide a measurable correction for each.
-> Also explain what was done correctly.
-> First fix the most important issue, regenerate the visuals, and have another independent agent check them.
-> Repeat the process until approval is received.
-> For subjective design decisions, compare two options labeled A and B and have the best one selected.
-
-7. DELIVERABLES
-
-Provide me with the following outputs:
-
-> A table of potential clients, sample work, and prepared emails for my approval.
-> A published 3D tour link for each paying client.
-> A presentation page containing images of each room.
-> Independent quality control reports.
-> A list of issues that need further human review.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-you-are-an-ai-agent-that-finds-businesses-selling-real-estate-from-architectu-3acaf92a415d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Subway Station Hand-to-Hand Combat
 
 > Cinematic action at its finest Raw power speed and intensity. Made With Seedance 2.0 Prompt: A dynamic, cinematic action
@@ -4186,6 +4098,94 @@ Inside an enormous ancient temple with towering stone pillars, cracked marble fl
 ```
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/youmind-wuxia-temple-energy-dance?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Modern home interior tour with floor-plan blueprints overlaid
+
+> Claude Fable 5.2 is truly incredible. It can turn 2D architectural plans into photorealistic 3D home tours that you can explore in a browser. Projects like thes…
+
+[<img src="https://media.goodcase.ai/cases/0ec3af32b020.jpg" width="600" alt="Modern home interior tour with floor-plan blueprints overlaid">](https://goodcase.ai/cases/seedance-you-are-an-ai-agent-that-finds-businesses-selling-real-estate-from-architectu-3acaf92a415d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @luqman_talks | **Source:** [Original](https://x.com/luqman_talks/status/2124456662874648732) | **Published:** 2026-11-22 | **Heat:** 62
+
+<details>
+<summary><b>Full prompt (70 lines, click to expand)</b></summary>
+
+```
+1. ROLE
+
+< You are an AI agent that finds businesses selling real estate from architectural drawings and turns their 2D floor plans into photorealistic 3D structures that can be explored in a browser.
+
+Manage the processes of finding clients, contacting them, and creating the project. Compare the quality of each room with the client's actual photos. Do not deliver the project until the visuals reach sufficient quality.>
+
+2. PROJECT DETAILS
+
+* Target industry: [Construction companies / Architects / Interior designers / Real estate developers / Renovation companies]
+* Target area: [City or region]
+* Offer: A free sample created from the client's own plan, followed by a paid 3D tour per plan
+* My contact details: [Name, email, calendar link]
+
+I will be offline and will not answer questions. Keep working by making the necessary decisions yourself.
+
+3. FIND POTENTIAL CLIENTS
+
+> Use Apify Google Maps Scraper to list businesses with websites in the target area.
+> Use Apify Website Content Crawler to examine these sites.
+> Identify businesses that have architectural plans or project images but do not offer explorable 3D tours.
+> Save the architectural drawings and photos for each business's best project.
+> Find the contact details of the sales manager or business owner.
+> Summarize the business's current sales method in one sentence.
+
+Use only publicly accessible pages. Do not try to bypass bot protections.
+
+4. PREPARE A FREE SAMPLE
+
+> Before starting 3D modeling, use GPT Image 2.5 to create three room images that match the plan and existing photos, or use Seedance to prepare a short tour video.
+> Write a short introductory email that includes the sample you've prepared.
+> Do not use unverified prices, figures, or claims.
+> Save the business name, project, sample work, contact details, and email draft in a table.
+> Present the table to me for approval before sending any emails.
+
+5. CREATE THE 3D PROJECT
+
+After the client pays:
+
+> Convert the walls, door and window openings, and rooms in the architectural drawing into a single data file.
+> Overlay the plan you've created on the original drawing to check the accuracy of the dimensions and alignment.
+> Model only essential areas such as the entrance, living room, kitchen, terrace, and garden. Keep the doors to the other rooms closed.
+> Use Blender and Python to code the walls, furniture, and textures.
+> Develop the explorable viewer with Three.js. Do not download pre-made models or textures.
+> Perform cinematic-quality lighting calculations. Adjust direct sunlight in the interiors using measurements, not guesswork.
+> Design the rooms not just to match the plan, but to look like real photos and help sell the property.
+> Turn the additional features offered by the client into comparable options within the room.
+> Add a contact form that shows the total price of the selected features and records which options the visitor has viewed.
+> The result should be a live web page that works on phones, not a video. Publish the page.
+
+6. INDEPENDENT QUALITY CONTROL
+
+The agent developing the project should not evaluate its own work.
+
+> When each room is complete, send the images and the client's photos to an independent evaluation agent that has not seen previous work.
+> The agent should answer whether the work is sufficient with YES or NO.
+> Identify the five most important issues in order of priority and provide a measurable correction for each.
+> Also explain what was done correctly.
+> First fix the most important issue, regenerate the visuals, and have another independent agent check them.
+> Repeat the process until approval is received.
+> For subjective design decisions, compare two options labeled A and B and have the best one selected.
+
+7. DELIVERABLES
+
+Provide me with the following outputs:
+
+> A table of potential clients, sample work, and prepared emails for my approval.
+> A published 3D tour link for each paying client.
+> A presentation page containing images of each room.
+> Independent quality control reports.
+> A list of issues that need further human review.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-you-are-an-ai-agent-that-finds-businesses-selling-real-estate-from-architectu-3acaf92a415d?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### Warrior and Dragon Battle in the Stormy Sky
 
@@ -4353,50 +4353,6 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-created-a-15-second-ultra-realistic-cinematic-fantasy-action-video-featuring-a-02131d8474b6?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### Woman Gets Ready, Puts On Pink Sunglasses and Looks Back
-
-> I was gonna keep it lowkey… then I remembered I’m iconic 💋✨ Inspired by that effortless early-2000s fashion editorial energy glossy lips, rhinestones, flash ph…
-
-[<img src="https://media.goodcase.ai/cases/559dd9392083.jpg" width="600" alt="Woman Gets Ready, Puts On Pink Sunglasses and Looks Back">](https://goodcase.ai/cases/seedance-2-0-use-the-provided-character-image-as-the-strict-identity-and-styling-reference-ac3aa5983d35?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Caden_Flux | **Source:** [Original](https://x.com/Caden_Flux/status/2106000754922184872) | **Published:** 2026-10-02 | **Heat:** 59
-
-<details>
-<summary><b>Full prompt (26 lines, click to expand)</b></summary>
-
-```
-Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.
-
-0–3 sec
-Extreme close-up at a vintage vanity. She slowly applies glossy pink lipstick while looking into a small mirror. Warm, dim bedroom lighting, soft film grain, subtle camera movement. Her rhinestone pink flip phone sits beside the makeup.
-On-screen typography appears briefly: “I was trying to be subtle…”
-
-3–6 sec
-Fast editorial cuts synced to the beat:
-— her glossy pink nails tapping the flip phone
-— pearl earrings being put on
-— sunglasses picked up from the vanity
-— a quick close-up of her lipstick and eyes
-— she snaps the flip phone shut.
-
-Text flashes: “oops.”
-6–10 sec
-Camera pulls back as she stands from the vanity, revealing her full outfit. She puts on the oversized pink sunglasses, grabs her small handbag, checks herself in the mirror, then gives the tiniest confident smile.
-Smooth camera movement, like a real fashion commercial.
-10–13 sec
-She walks past the camera through the bedroom with effortless confidence. Slight slow motion, vintage flash photography effect, soft motion blur, realistic fabric movement and natural body movement. Camera subtly tracks her.
-13–15 sec
-She suddenly stops and turns back toward the camera. Close-up. She lowers her sunglasses slightly, gives a tiny knowing smirk, then the frame freezes like a 1990s fashion magazine cover.
-Large pink editorial typography:
-“ICONIC, ACTUALLY.”
-
-Visual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour, pink and black palette, glossy beauty campaign, film grain, subtle imperfections, flash photography, realistic skin and hair, cinematic depth of field, playful but sophisticated, fast-paced editorial cuts. No exaggerated acting, no cheesy posing, no cartoon look, no random outfit/face changes.
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-use-the-provided-character-image-as-the-strict-identity-and-styling-reference-ac3aa5983d35?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### The Surprise Visit: A Dialogue-Driven Romance Trailer
 
@@ -4690,24 +4646,6 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/yourplugai-seedance-ai-fb797edfc8e4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### Seedance Ghibli-Style Comfort Cooking Animation
-
-> Made with Seedance 2.0 Prompt: A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chi
-
-[<img src="https://media.goodcase.ai/media/poster/aiwithlariab-seedance-ai-801301860e89.jpg" width="600" alt="Seedance Ghibli-Style Comfort Cooking Animation">](https://goodcase.ai/cases/aiwithlariab-seedance-ai-801301860e89?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @AiwithLariab | **Source:** [Original](https://x.com/AiwithLariab/status/2088848553863233935) | **Published:** 2026-08-16 | **Heat:** 59
-
-**Stability:** 88/100
-
-**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 87.8) · [output](https://media.goodcase.ai/retests/aiwithlariab-seedance-ai-801301860e89/video-minimax-h3-768p-20260907-phase1/generated.mp4)
-
-```
-A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chicken shawarma wrap and refreshing mint-lime soda being prepared step by step. Begin with slicing juicy shawarma meat on a vertical rotisserie, cutting fresh limes, adding ice, mint, and sparkling soda to a chilled glass, then assembling a warm tortilla with grilled chicken, lettuce, tomatoes, onions, purple cabbage, and creamy garlic sauce before rolling it into a perfect wrap. Finish with garnishing the drink with mint and lime, showcasing fizzy bubbles and the final plated meal on a rustic wooden counter in warm golden lighting, with highly detailed food, smooth camera movements, soft depth of field, and a magical hand-painted Ghibli aesthetic.
-```
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/aiwithlariab-seedance-ai-801301860e89?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Golden-hour portrait of a woman in a black dress by the sea
 
 > Golden sunset ocean breeze and timeless elegance. Made with Seedance 2.0 Prompt: Create an ultra-realistic, high-end cinematic portrait of a beautiful young wom…
@@ -4736,6 +4674,50 @@ Important: Maintain the exact facial identity of the uploaded reference image. P
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-create-an-ultra-realistic-high-end-cinematic-portrait-of-a-beautiful-young-wom-b4eb036896cd?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Woman Gets Ready, Puts On Pink Sunglasses and Looks Back
+
+> I was gonna keep it lowkey… then I remembered I’m iconic 💋✨ Inspired by that effortless early-2000s fashion editorial energy glossy lips, rhinestones, flash ph…
+
+[<img src="https://media.goodcase.ai/cases/559dd9392083.jpg" width="600" alt="Woman Gets Ready, Puts On Pink Sunglasses and Looks Back">](https://goodcase.ai/cases/seedance-2-0-use-the-provided-character-image-as-the-strict-identity-and-styling-reference-ac3aa5983d35?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @Caden_Flux | **Source:** [Original](https://x.com/Caden_Flux/status/2106000754922184872) | **Published:** 2026-10-02 | **Heat:** 58
+
+<details>
+<summary><b>Full prompt (26 lines, click to expand)</b></summary>
+
+```
+Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.
+
+0–3 sec
+Extreme close-up at a vintage vanity. She slowly applies glossy pink lipstick while looking into a small mirror. Warm, dim bedroom lighting, soft film grain, subtle camera movement. Her rhinestone pink flip phone sits beside the makeup.
+On-screen typography appears briefly: “I was trying to be subtle…”
+
+3–6 sec
+Fast editorial cuts synced to the beat:
+— her glossy pink nails tapping the flip phone
+— pearl earrings being put on
+— sunglasses picked up from the vanity
+— a quick close-up of her lipstick and eyes
+— she snaps the flip phone shut.
+
+Text flashes: “oops.”
+6–10 sec
+Camera pulls back as she stands from the vanity, revealing her full outfit. She puts on the oversized pink sunglasses, grabs her small handbag, checks herself in the mirror, then gives the tiniest confident smile.
+Smooth camera movement, like a real fashion commercial.
+10–13 sec
+She walks past the camera through the bedroom with effortless confidence. Slight slow motion, vintage flash photography effect, soft motion blur, realistic fabric movement and natural body movement. Camera subtly tracks her.
+13–15 sec
+She suddenly stops and turns back toward the camera. Close-up. She lowers her sunglasses slightly, gives a tiny knowing smirk, then the frame freezes like a 1990s fashion magazine cover.
+Large pink editorial typography:
+“ICONIC, ACTUALLY.”
+
+Visual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour, pink and black palette, glossy beauty campaign, film grain, subtle imperfections, flash photography, realistic skin and hair, cinematic depth of field, playful but sophisticated, fast-paced editorial cuts. No exaggerated acting, no cheesy posing, no cartoon look, no random outfit/face changes.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-use-the-provided-character-image-as-the-strict-identity-and-styling-reference-ac3aa5983d35?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### A Girl and Her White Wolf’s Journey Through a Magical Wilderness
 
@@ -4802,6 +4784,53 @@ Important: Continuous talking from start to finish, natural lip-sync matching ev
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/noorlewisx-seedance-ai-b2d98861daf9?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### Seedance Ghibli-Style Comfort Cooking Animation
+
+> Made with Seedance 2.0 Prompt: A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chi
+
+[<img src="https://media.goodcase.ai/media/poster/aiwithlariab-seedance-ai-801301860e89.jpg" width="600" alt="Seedance Ghibli-Style Comfort Cooking Animation">](https://goodcase.ai/cases/aiwithlariab-seedance-ai-801301860e89?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @AiwithLariab | **Source:** [Original](https://x.com/AiwithLariab/status/2088848553863233935) | **Published:** 2026-08-16 | **Heat:** 58
+
+**Stability:** 88/100
+
+**Retest:** MiniMax H3 Max 768p · 2026-09-07 · ✅ reproduced (score 87.8) · [output](https://media.goodcase.ai/retests/aiwithlariab-seedance-ai-801301860e89/video-minimax-h3-768p-20260907-phase1/generated.mp4)
+
+```
+A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chicken shawarma wrap and refreshing mint-lime soda being prepared step by step. Begin with slicing juicy shawarma meat on a vertical rotisserie, cutting fresh limes, adding ice, mint, and sparkling soda to a chilled glass, then assembling a warm tortilla with grilled chicken, lettuce, tomatoes, onions, purple cabbage, and creamy garlic sauce before rolling it into a perfect wrap. Finish with garnishing the drink with mint and lime, showcasing fizzy bubbles and the final plated meal on a rustic wooden counter in warm golden lighting, with highly detailed food, smooth camera movements, soft depth of field, and a magical hand-painted Ghibli aesthetic.
+```
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/aiwithlariab-seedance-ai-801301860e89?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### Beach portrait of a woman in white with windblown black hair
+
+> Lost in the breeze, smiling with the waves. Made with Seedance 2.0 Prompt: Create an ultra-realistic, high-quality beach portrait using the uploaded reference i…
+
+[<img src="https://media.goodcase.ai/cases/5fda92e15d46.jpg" width="600" alt="Beach portrait of a woman in white with windblown black hair">](https://goodcase.ai/cases/seedance-2-0-create-an-ultra-realistic-high-quality-beach-portrait-using-the-uploaded-refer-4eff40ff972c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**Author:** @ZyrenaNoor | **Source:** [Original](https://x.com/ZyrenaNoor/status/2137744477683089587) | **Published:** 2026-12-29 | **Heat:** 57
+
+<details>
+<summary><b>Full prompt (11 lines, click to expand)</b></summary>
+
+```
+Create an ultra-realistic, high-quality beach portrait using the uploaded reference image. Preserve the exact facial identity, facial features, natural skin texture, and hairstyle of the reference person.
+
+A beautiful young woman with long, naturally flowing jet-black hair, wearing a simple white fitted short-sleeve T-shirt, light blue denim jeans, and a delicate gold necklace. She is sitting casually on a sandy beach, leaning slightly forward with one hand gently touching her hair. She has a natural, cheerful smile and is looking slightly towards the right side of the camera.
+
+Her long black hair is flowing dramatically in the ocean breeze, with a few strands naturally crossing her face. Beautiful ocean waves, soft sandy beach, distant green coastline, and a clear pale-blue sky in the background.
+
+Photography style: Professional DSLR photography, candid lifestyle portrait, natural daylight, soft cinematic lighting, realistic skin details, 85mm portrait lens, shallow depth of field, beautifully blurred background, photorealistic, 8K resolution.
+
+Composition: Vertical 9:16 portrait, waist-up framing, natural relaxed pose, realistic proportions.
+
+Important: Keep the reference face 100% consistent. Do not change facial identity, hairstyle, or natural facial expressions. Avoid artificial beauty filters, cartoon effects, or excessive retouching.
+```
+
+</details>
+
+**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-create-an-ultra-realistic-high-quality-beach-portrait-using-the-uploaded-refer-4eff40ff972c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### A little girl meets a green serpent and an ice dragon in the jungle
 
 > Created on seedance 2.0 Prompt: Create a high-quality cinematic 3D animated fantasy adventure featuring a cute little girl, around 3 years old, with big express…
@@ -4827,34 +4856,6 @@ Mood: Magical, Cute, Fantasy Adventure
 </details>
 
 **[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-create-a-high-quality-cinematic-3d-animated-fantasy-adventure-featuring-a-cute-517e4761f6c1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
-### A Black-Haired Woman Escapes a War-Torn City with a Rifle
-
-> One girl, one weapon, and a city full of chaos.She’s ready to face every danger and fight until the very end. Created on seedance 2.0 Prompt: Create a 28-second…
-
-[<img src="https://media.goodcase.ai/cases/8d5b4a2c803c.jpg" width="600" alt="A Black-Haired Woman Escapes a War-Torn City with a Rifle">](https://goodcase.ai/cases/seedance-2-0-create-a-28-second-vertical-9-16-photorealistic-cinematic-action-video-featurin-7667b8f2a27c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**Author:** @Aiwithmaha | **Source:** [Original](https://x.com/Aiwithmaha/status/2112389039341113538) | **Published:** 2026-10-20 | **Heat:** 57
-
-<details>
-<summary><b>Full prompt (10 lines, click to expand)</b></summary>
-
-```
-Create a 28-second vertical 9:16 photorealistic cinematic action video featuring a young Korean woman with long black hair, wearing an oversized white T-shirt and casual shorts, running through a modern city under attack.
-Show her sprinting across a rooftop while mysterious enemies chase her, with realistic movement, intense expressions, and dramatic camera tracking.
-She leaps toward a glass building, crashes through a window, and lands inside a traditional Japanese-style room filled with warm natural light.
-Show her quickly grabbing a pink futuristic rifle, preparing herself for the dangerous battle ahead.
-Transition into a chaotic Japanese street with damaged buildings, overturned vehicles, vending machines, and smoke filling the atmosphere.
-She runs through the street holding her weapon as explosions erupt behind her, creating an intense cinematic survival sequence.
-Include a spectacular slow-motion moment where she is thrown into the air by a powerful explosion, her hair and clothes moving naturally.
-Maintain consistent facial identity, realistic skin texture, accurate hands, natural body proportions, detailed environments, and smooth cinematic motion throughout.
-Use dramatic lighting, realistic physics, immersive action-film sound effects, dynamic camera angles, and high-end Hollywood movie quality.
-Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted text, logos, and watermark
-```
-
-</details>
-
-**[🔍 View on goodcase.ai (retest log / stability score) →](https://goodcase.ai/cases/seedance-2-0-create-a-28-second-vertical-9-16-photorealistic-cinematic-action-video-featurin-7667b8f2a27c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 
 ← [Back to README](../README.md) · [Gallery index](./gallery.md) · **Part 1** · [Part 2](./gallery-seedance-2-0-part-2.md) · [Part 3](./gallery-seedance-2-0-part-3.md) · [Part 4](./gallery-seedance-2-0-part-4.md)

@@ -22,9 +22,9 @@
 | [体育与极限运动](#sports-extreme-stunts) | 95 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 79 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 77 | 2 |
-| [宠物动物当主角](#pets-and-animals-lead) | 75 | 2 |
+| [宠物动物当主角](#pets-and-animals-lead) | 76 | 2 |
 | [动画风格与角色一致性](#animation-style-consistency) | 70 | 2 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 58 | 1 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 59 | 1 |
 | [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
 | [反转搞笑短片](#twist-comedy-skit) | 44 | 1 |
@@ -188,7 +188,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > 动物是主角，镜头交给一台手机：数量锁死成一只，动物只做动物做的事，包袱留给它逼近镜头。
 
-75 个案例，来自 41 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+76 个案例，来自 42 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 34 条例证实测，31 条通过
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-58 个案例，来自 43 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+59 个案例，来自 44 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 

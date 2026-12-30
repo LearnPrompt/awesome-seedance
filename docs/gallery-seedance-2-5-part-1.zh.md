@@ -1,8 +1,8 @@
 # Seedance 2.5 — 全量案例（第 1/11 页）
 
-Seedance 2.5 全部 881 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
+Seedance 2.5 全部 883 条案例，按热度分排序。由 data/cases.json 生成，请勿手改。
 
-本页：第 1–79 条，共 881 条。
+本页：第 1–79 条，共 883 条。
 
 ← [返回 README](../README_zh.md) · [画廊总览](./gallery.zh.md) · **Part 1** · [Part 2](./gallery-seedance-2-5-part-2.zh.md) · [Part 3](./gallery-seedance-2-5-part-3.zh.md) · [Part 4](./gallery-seedance-2-5-part-4.zh.md) · [Part 5](./gallery-seedance-2-5-part-5.zh.md) · [Part 6](./gallery-seedance-2-5-part-6.zh.md) · [Part 7](./gallery-seedance-2-5-part-7.zh.md) · [Part 8](./gallery-seedance-2-5-part-8.zh.md) · [Part 9](./gallery-seedance-2-5-part-9.zh.md) · [Part 10](./gallery-seedance-2-5-part-10.zh.md) · [Part 11](./gallery-seedance-2-5-part-11.zh.md)
 
@@ -1397,84 +1397,6 @@ Use the reference image as the start frame. In one continuous shot, the teacher 
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-use-the-reference-image-as-the-start-frame-247416b57e75?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 冰晶蓝龙在乡野喷火后对镜自照
-
-> 🐉 A curious dragon discovers a mirror—and falls in love with its own reflection! 😂💙🪞 A Dragon’s Life | Episode 3 Created with Seedance 2.5 ✨ Prompt below 👇
-
-[<img src="https://media.goodcase.ai/cases/fa15f3fb2ee1.jpg" width="600" alt="冰晶蓝龙在乡野喷火后对镜自照">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-fantasy-video-16-9-widescreen-wi-4916aa2713af?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @ZunairaSaeedAi | **来源:** [原帖](https://x.com/ZunairaSaeedAi/status/2123257938609586526) | **发布:** 2026-11-19 | **热度:** 91
-
-<details>
-<summary><b>完整 prompt（60 行，点开展开）</b></summary>
-
-```
-Create a 30-second ultra-realistic cinematic fantasy video, 16:9 widescreen, with consistent characters, natural motion, detailed facial expressions, realistic physics, smooth cinematic camera movements, and high-end CGI quality.
-
-CHARACTER CONSISTENCY:
-
-A cute small fantasy dragon with pearly white scales, icy blue scales, vivid sapphire-blue crystal spikes along its head, neck and back, two curved horns, bright blue eyes, small sharp teeth, large blue membranous wings, and a long tail. The dragon has an expressive, adorable face and realistic detailed scales.
-
-A young blonde woman wearing a medieval fantasy dress with a cream-colored blouse, puffed sleeves, and a long dark burgundy-brown skirt. Her hairstyle, face, clothing and proportions must remain consistent throughout the video.
-
-ENVIRONMENT:
-
-A beautiful sunlit countryside meadow with vibrant green grass, rolling hills, a low stone wall, a rustic stone cottage in the background, and distant trees. A tall freestanding oval mirror with an ornate antique gold frame and decorative curved feet stands upright on the grass. The mirror is reflective and remains in exactly the same position throughout the scene.
-
-SHOT-BY-SHOT ACTION AND CAMERA DIRECTIONS:
-
-0–2 seconds:
-Begin with a cinematic wide shot of the countryside. The young woman stands beside the tall ornate golden mirror. The blue-and-white crystal dragon walks into the scene from the left, approaching the woman and the mirror. Gentle natural camera movement, realistic walking motion, warm sunlight.
-
-2–3 seconds:
-Cut to an extreme close-up of the dragon's face. Its vivid blue eyes look forward with curiosity. Show highly detailed white scales, blue crystalline spikes, subtle breathing, and natural eye movement.
-
-3–5 seconds:
-Cut to a frontal medium-wide shot. The dragon lowers its body, spreads both large wings outward, raises its head, and opens its mouth in a dramatic roar. Its wings and body move naturally. The camera captures the full dragon's posture.
-
-5–7 seconds:
-Cut to a side close-up. The dragon turns its head toward the woman and releases a powerful bright orange stream of fire from its mouth. The fire extends horizontally across the foreground toward the woman and mirror. The woman reacts in surprise, raising both arms in front of her face and leaning backward. The fire creates realistic orange light, heat distortion, and glowing reflections. Do not show injuries or destruction.
-
-7–9 seconds:
-The fire disappears. Cut to a wide side shot of the dragon, the woman, and the standing mirror. The dragon lowers its head and begins moving closer to the mirror. The woman remains beside it. Keep the countryside and cottage consistent.
-
-9–12 seconds:
-The dragon slowly approaches the mirror, looking directly at its reflection. Use a medium-wide composition with the dragon in the foreground and the ornate mirror clearly visible. The mirror accurately reflects the dragon's face and body.
-
-12–14 seconds:
-Cut to a close shot framed through the golden mirror. Show the dragon's reflection looking back at itself. It blinks slowly, tilts its head slightly, and studies its own face with curiosity. The reflected movements must match the real dragon precisely.
-
-14–16 seconds:
-Close-up of the dragon beside the mirror. It turns its head slightly, its blue eyes widen, and it looks fascinated by the reflection. Smooth cinematic camera movement, shallow depth of field, realistic sunlight on the crystal spikes.
-
-16–18 seconds:
-Cut to a wider shot showing the dragon and mirror together. The dragon moves its head closer to the mirror, opens its mouth in a playful surprised expression, then relaxes. Keep the woman in the background.
-
-18–24 seconds:
-Cinematic medium-wide shot from a slightly low angle. The dragon stands proudly in front of the mirror, gradually raises its head and opens its large blue wings. Warm sunlight shines from behind, creating beautiful rim lighting around the wings, horns, and crystal spikes. The dragon admires its reflection with a proud, curious, playful expression. The camera remains smooth and cinematic, with subtle movement.
-
-24–26 seconds:
-Cut to a close-up of the dragon's reflection inside the oval mirror. The dragon gently closes its eyes and leans its face toward the mirror. Its expression becomes peaceful and affectionate.
-
-26–28 seconds:
-Extreme close-up through the mirror. The young woman's hand enters gently from the side and touches the dragon's nose with her index finger. The dragon keeps its eyes closed and responds with a soft, affectionate expression. The interaction is gentle, natural, and emotionally warm. Detailed facial animation and realistic contact.
-
-28–30 seconds:
-Finish with a wide cinematic shot of the dragon, the young woman, and the ornate mirror together in the sunlit meadow. The dragon stands beside the mirror with its long blue tail extending behind it. The woman stands next to the dragon. The camera gently pulls back, showing the cottage, stone wall, green hills, and warm sunlight. End with a peaceful cinematic fade to black.
-
-VISUAL STYLE:
-Photorealistic fantasy CGI, cinematic film quality, realistic textures, detailed dragon scales, expressive blue eyes, realistic wing anatomy, natural character motion, physically accurate reflections, warm daylight, soft shadows, beautiful golden-hour highlights, cinematic depth of field, smooth camera transitions, consistent character identity, high detail.
-
-STRICT CONTINUITY:
-The same dragon, woman, dress, mirror, cottage, meadow, lighting direction, and landscape must remain consistent in every shot. The mirror must always reflect the actual dragon in the correct position. The dragon's movements and reflection must synchronize perfectly.
-
-Do not add extra characters, additional dragons, extra mirrors, scene changes, random objects, text, subtitles, logos, watermarks, inconsistent dragon anatomy, distorted faces, flickering, abrupt camera movements, or unrelated actions. Follow the exact chronological sequence described above.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-fantasy-video-16-9-widescreen-wi-4916aa2713af?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### 蓝夹克双辫女剑士破框而出
 
 > 作者分享的 Seedance 2.5 破框特效：角色的剑、手、球鞋和衣摆反复越过上下固定黑边扑向镜头，prompt 写清了图层合成顺序、黑边锁定和整套剑术踢腿连招。需要自备一张角色参考图。
@@ -2220,6 +2142,84 @@ Positive locks: The dart flies in one dead-straight line along the street’s ce
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-30-9ba69b9ac83b?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
+### 冰晶蓝龙在乡野喷火后对镜自照
+
+> 🐉 A curious dragon discovers a mirror—and falls in love with its own reflection! 😂💙🪞 A Dragon’s Life | Episode 3 Created with Seedance 2.5 ✨ Prompt below 👇
+
+[<img src="https://media.goodcase.ai/cases/fa15f3fb2ee1.jpg" width="600" alt="冰晶蓝龙在乡野喷火后对镜自照">](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-fantasy-video-16-9-widescreen-wi-4916aa2713af?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @ZunairaSaeedAi | **来源:** [原帖](https://x.com/ZunairaSaeedAi/status/2123257938609586526) | **发布:** 2026-11-19 | **热度:** 90
+
+<details>
+<summary><b>完整 prompt（60 行，点开展开）</b></summary>
+
+```
+Create a 30-second ultra-realistic cinematic fantasy video, 16:9 widescreen, with consistent characters, natural motion, detailed facial expressions, realistic physics, smooth cinematic camera movements, and high-end CGI quality.
+
+CHARACTER CONSISTENCY:
+
+A cute small fantasy dragon with pearly white scales, icy blue scales, vivid sapphire-blue crystal spikes along its head, neck and back, two curved horns, bright blue eyes, small sharp teeth, large blue membranous wings, and a long tail. The dragon has an expressive, adorable face and realistic detailed scales.
+
+A young blonde woman wearing a medieval fantasy dress with a cream-colored blouse, puffed sleeves, and a long dark burgundy-brown skirt. Her hairstyle, face, clothing and proportions must remain consistent throughout the video.
+
+ENVIRONMENT:
+
+A beautiful sunlit countryside meadow with vibrant green grass, rolling hills, a low stone wall, a rustic stone cottage in the background, and distant trees. A tall freestanding oval mirror with an ornate antique gold frame and decorative curved feet stands upright on the grass. The mirror is reflective and remains in exactly the same position throughout the scene.
+
+SHOT-BY-SHOT ACTION AND CAMERA DIRECTIONS:
+
+0–2 seconds:
+Begin with a cinematic wide shot of the countryside. The young woman stands beside the tall ornate golden mirror. The blue-and-white crystal dragon walks into the scene from the left, approaching the woman and the mirror. Gentle natural camera movement, realistic walking motion, warm sunlight.
+
+2–3 seconds:
+Cut to an extreme close-up of the dragon's face. Its vivid blue eyes look forward with curiosity. Show highly detailed white scales, blue crystalline spikes, subtle breathing, and natural eye movement.
+
+3–5 seconds:
+Cut to a frontal medium-wide shot. The dragon lowers its body, spreads both large wings outward, raises its head, and opens its mouth in a dramatic roar. Its wings and body move naturally. The camera captures the full dragon's posture.
+
+5–7 seconds:
+Cut to a side close-up. The dragon turns its head toward the woman and releases a powerful bright orange stream of fire from its mouth. The fire extends horizontally across the foreground toward the woman and mirror. The woman reacts in surprise, raising both arms in front of her face and leaning backward. The fire creates realistic orange light, heat distortion, and glowing reflections. Do not show injuries or destruction.
+
+7–9 seconds:
+The fire disappears. Cut to a wide side shot of the dragon, the woman, and the standing mirror. The dragon lowers its head and begins moving closer to the mirror. The woman remains beside it. Keep the countryside and cottage consistent.
+
+9–12 seconds:
+The dragon slowly approaches the mirror, looking directly at its reflection. Use a medium-wide composition with the dragon in the foreground and the ornate mirror clearly visible. The mirror accurately reflects the dragon's face and body.
+
+12–14 seconds:
+Cut to a close shot framed through the golden mirror. Show the dragon's reflection looking back at itself. It blinks slowly, tilts its head slightly, and studies its own face with curiosity. The reflected movements must match the real dragon precisely.
+
+14–16 seconds:
+Close-up of the dragon beside the mirror. It turns its head slightly, its blue eyes widen, and it looks fascinated by the reflection. Smooth cinematic camera movement, shallow depth of field, realistic sunlight on the crystal spikes.
+
+16–18 seconds:
+Cut to a wider shot showing the dragon and mirror together. The dragon moves its head closer to the mirror, opens its mouth in a playful surprised expression, then relaxes. Keep the woman in the background.
+
+18–24 seconds:
+Cinematic medium-wide shot from a slightly low angle. The dragon stands proudly in front of the mirror, gradually raises its head and opens its large blue wings. Warm sunlight shines from behind, creating beautiful rim lighting around the wings, horns, and crystal spikes. The dragon admires its reflection with a proud, curious, playful expression. The camera remains smooth and cinematic, with subtle movement.
+
+24–26 seconds:
+Cut to a close-up of the dragon's reflection inside the oval mirror. The dragon gently closes its eyes and leans its face toward the mirror. Its expression becomes peaceful and affectionate.
+
+26–28 seconds:
+Extreme close-up through the mirror. The young woman's hand enters gently from the side and touches the dragon's nose with her index finger. The dragon keeps its eyes closed and responds with a soft, affectionate expression. The interaction is gentle, natural, and emotionally warm. Detailed facial animation and realistic contact.
+
+28–30 seconds:
+Finish with a wide cinematic shot of the dragon, the young woman, and the ornate mirror together in the sunlit meadow. The dragon stands beside the mirror with its long blue tail extending behind it. The woman stands next to the dragon. The camera gently pulls back, showing the cottage, stone wall, green hills, and warm sunlight. End with a peaceful cinematic fade to black.
+
+VISUAL STYLE:
+Photorealistic fantasy CGI, cinematic film quality, realistic textures, detailed dragon scales, expressive blue eyes, realistic wing anatomy, natural character motion, physically accurate reflections, warm daylight, soft shadows, beautiful golden-hour highlights, cinematic depth of field, smooth camera transitions, consistent character identity, high detail.
+
+STRICT CONTINUITY:
+The same dragon, woman, dress, mirror, cottage, meadow, lighting direction, and landscape must remain consistent in every shot. The mirror must always reflect the actual dragon in the correct position. The dragon's movements and reflection must synchronize perfectly.
+
+Do not add extra characters, additional dragons, extra mirrors, scene changes, random objects, text, subtitles, logos, watermarks, inconsistent dragon anatomy, distorted faces, flickering, abrupt camera movements, or unrelated actions. Follow the exact chronological sequence described above.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-fantasy-video-16-9-widescreen-wi-4916aa2713af?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
 ### 美术教室粉色颜料泼洒的校园闹剧
 
 > The smooth animation and realistic details make this AI video stand out. Generated with Seedance 2.5 Prompt below:⤵️
@@ -2465,39 +2465,6 @@ FINAL OUTPUT: A coherent 30.6-second photorealistic Korean school-comedy video. 
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-2-5-main-girl-black-haired-student-850fb2e4f990?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
-### 奶奶与狸猫麻雀逛早市
-
-> Grandma is out here for the shopping with her pet sparrow. Seedance 2.5 on @Flovaai Use my referral link to get offer: https://t.co/l1lPYN3ENF Skill Used: GTA 6…
-
-[<img src="https://media.goodcase.ai/cases/8162eeaeac45.jpg" width="600" alt="奶奶与狸猫麻雀逛早市">](https://goodcase.ai/cases/seedance-grandma-is-out-here-for-the-shopping-with-her-pet-sparrow-d6d07e610943?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
-
-**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2103503970815930610) | **发布:** 2026-09-25 | **热度:** 90
-
-<details>
-<summary><b>完整 prompt（15 行，点开展开）</b></summary>
-
-```
-Grandma is out here for the shopping with her pet sparrow.
-
-Seedance 2.5 on @Flovaai 
-
-Use my referral link to get offer: https://t.co/l1lPYN3ENF
-
-Skill Used: GTA 6–Inspired Showcase: Play My Life
-
-https://t.co/O3E30erhvg
-
-#FlovaCpp #Flovaai @Flovaai_Japan 
-
-50-SECOND VIDEO PROMPT — GTA / AAA CINEMATIC STYLE
-
-Photorealistic AAA cinematic short, GTA-style urban energy: saturated colors, punchy contrast, dynamic camera (low heroic angles, smooth tracking, brief crane and push-ins), rich environmental detail, slightly larger-than-life character presence, filmic grain, sharp fur and fabric simulation. Duration exactly 50 seconds. Natural morning light mixed with colorful market stall canopies. Busy, funny, lively tone. English subtitles at the bottom. Japanese dialogue in a warm elderly Kansai-accented female voice for the grandmother.  CAST (use these exact descriptions every time they appear): - An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) - A giant tanuki (raccoon-dog), about 6.5 feet tall standing on hind legs, thick brown-grey fur, round belly, mischievous dark-ringed eyes, wearing a slightly stained vendor apron, walking upright like a person - A tiny brown sparrow perched on the grandmother’s shoulder - A grumpy middle-aged Japanese fishmonger in a rubber apron  ---  0:00–0:07 — ESTABLISHING   Wide crane shot descending into a crowded Japanese open-air morning market. Fish stalls, vegetable crates, hanging flowers, steam, shouting vendors, bicycles, plastic bags. Camera finds an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walking into the market carrying an empty basket. A tiny brown sparrow is already perched on her right shoulder. She looks delighted and a little overwhelmed.  Dialogue (grandmother):   「今日は安うてええ日やわ。」   Subtitle: “Prices are good today. Dangerous for me.”  ---  0:07–0:16 — FISH STALL**   Medium tracking shot. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) stops at a fish stall piled with ice and silver fish. The grumpy fishmonger slaps a huge fish onto the scale. The tiny sparrow hops down, pecks a piece of dried squid, and flies back to her shoulder. She notices and gently scolds it without real anger.  Dialogue (grandmother):   「あんたまた盗んでるやないの。恥ずかしいわ。」   Subtitle: “You little thief. That’s embarrassing.”  The fishmonger frowns.   Fishmonger: 「ばあさん、そんなに持って帰れんやろ。」   Subtitle: “Grandma, you can’t carry all that.”  ---  **0:16–0:28 — TANUKI ARRIVES AND BARGAINS**   Low heroic angle. The crowd parts. A giant tanuki in a vendor apron walks upright through the aisle, heavy and confident, GTA-style presence. He stops beside an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants), looks at the fishmonger’s price, then slaps a paw on the counter.  Tanuki (deep, playful male voice):   「その値段、冗談やろ。半分でええやろ。」   Subtitle: “That price? You’re joking. Half.”  The fishmonger argues, then reluctantly nods. The giant tanuki grins. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) covers her mouth, laughing.  Dialogue (grandmother):   「もう、あんたまで出てこんでもええのに。」   Subtitle: “You didn’t have to jump in… but thank you.”  ---  0:28–0:40 — CARRYING EVERYTHING   Smooth side-tracking shot through the busy market. The giant tanuki now carries two overflowing wooden crates of fish, vegetables, and flowers on his shoulders like it’s nothing. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walks beside him, still holding her small basket. The tiny sparrow keeps darting down to steal small snacks from open stalls and returning to her shoulder. Shoppers stare and smile. Dynamic market chaos in the background: steam, shouting, hanging lanterns, wet pavement reflections.  Dialogue (grandmother, amused):   「箱二つも買うんやったらええ加減にせな。肩の子も手伝いすぎや。」   Subtitle: “Two crates is too much. And you on my shoulder, stop helping so much.”  ---  0:40–0:50 — FINAL BEAT   The trio stops at the edge of the market near a narrow street. The giant tanuki sets the crates down carefully, then stands proud with paws on his hips. Close-up of an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) looking up at him, then at the tiny sparrow on her shoulder. She reaches up and gently taps the sparrow’s head, then pats the tanuki’s massive forearm.  Dialogue (grandmother, soft and affectionate):   「ほんま、困った相棒やわ。けど…助かった。帰ろか。」   Subtitle: “What a pair of troublemakers. …Still, you saved me. Let’s go home.”  Final shot: slow push-in. The giant tanuki picks the crates up again. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walks ahead. The tiny sparrow settles on her shoulder as they leave the colorful market toward the street. Hold 1.5 seconds, then cut to black.  ---  TECH / STYLE LOCKS   GTA AAA cinematic look: vibrant market colors, strong sunlight shafts through stall roofs, wet ground reflections, dense extras, slightly exaggerated scale on the giant tanuki, ultra-detailed fur, realistic plastic bags and ice, handheld-feeling but stabilized tracking. No text except the English subtitles. Ambient sound: vendors shouting, ice being shoveled, sparrows, footsteps, distant traffic. Keep the grandmother’s appearance identical in every shot using the exact description above.
-```
-
-</details>
-
-**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-grandma-is-out-here-for-the-shopping-with-her-pet-sparrow-d6d07e610943?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
-
 ### Seedance 2.5 印尼女生日常写实短片
 
 > Seedance 2.5 Prompt: Main subject: young Indonesian woman, early 20s, natural everyday appearance, faded mustard-yellow
@@ -2667,6 +2634,39 @@ FINAL FEEL: A genuine Korean birthday memory from the early 2000s, with every sc
 </details>
 
 **[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-a-birthday-worth-remembering-2f852147a691?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
+
+### 奶奶与狸猫麻雀逛早市
+
+> Grandma is out here for the shopping with her pet sparrow. Seedance 2.5 on @Flovaai Use my referral link to get offer: https://t.co/l1lPYN3ENF Skill Used: GTA 6…
+
+[<img src="https://media.goodcase.ai/cases/8162eeaeac45.jpg" width="600" alt="奶奶与狸猫麻雀逛早市">](https://goodcase.ai/cases/seedance-grandma-is-out-here-for-the-shopping-with-her-pet-sparrow-d6d07e610943?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)
+
+**作者:** @Just_sharon7 | **来源:** [原帖](https://x.com/Just_sharon7/status/2103503970815930610) | **发布:** 2026-09-25 | **热度:** 89
+
+<details>
+<summary><b>完整 prompt（15 行，点开展开）</b></summary>
+
+```
+Grandma is out here for the shopping with her pet sparrow.
+
+Seedance 2.5 on @Flovaai 
+
+Use my referral link to get offer: https://t.co/l1lPYN3ENF
+
+Skill Used: GTA 6–Inspired Showcase: Play My Life
+
+https://t.co/O3E30erhvg
+
+#FlovaCpp #Flovaai @Flovaai_Japan 
+
+50-SECOND VIDEO PROMPT — GTA / AAA CINEMATIC STYLE
+
+Photorealistic AAA cinematic short, GTA-style urban energy: saturated colors, punchy contrast, dynamic camera (low heroic angles, smooth tracking, brief crane and push-ins), rich environmental detail, slightly larger-than-life character presence, filmic grain, sharp fur and fabric simulation. Duration exactly 50 seconds. Natural morning light mixed with colorful market stall canopies. Busy, funny, lively tone. English subtitles at the bottom. Japanese dialogue in a warm elderly Kansai-accented female voice for the grandmother.  CAST (use these exact descriptions every time they appear): - An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) - A giant tanuki (raccoon-dog), about 6.5 feet tall standing on hind legs, thick brown-grey fur, round belly, mischievous dark-ringed eyes, wearing a slightly stained vendor apron, walking upright like a person - A tiny brown sparrow perched on the grandmother’s shoulder - A grumpy middle-aged Japanese fishmonger in a rubber apron  ---  0:00–0:07 — ESTABLISHING   Wide crane shot descending into a crowded Japanese open-air morning market. Fish stalls, vegetable crates, hanging flowers, steam, shouting vendors, bicycles, plastic bags. Camera finds an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walking into the market carrying an empty basket. A tiny brown sparrow is already perched on her right shoulder. She looks delighted and a little overwhelmed.  Dialogue (grandmother):   「今日は安うてええ日やわ。」   Subtitle: “Prices are good today. Dangerous for me.”  ---  0:07–0:16 — FISH STALL**   Medium tracking shot. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) stops at a fish stall piled with ice and silver fish. The grumpy fishmonger slaps a huge fish onto the scale. The tiny sparrow hops down, pecks a piece of dried squid, and flies back to her shoulder. She notices and gently scolds it without real anger.  Dialogue (grandmother):   「あんたまた盗んでるやないの。恥ずかしいわ。」   Subtitle: “You little thief. That’s embarrassing.”  The fishmonger frowns.   Fishmonger: 「ばあさん、そんなに持って帰れんやろ。」   Subtitle: “Grandma, you can’t carry all that.”  ---  **0:16–0:28 — TANUKI ARRIVES AND BARGAINS**   Low heroic angle. The crowd parts. A giant tanuki in a vendor apron walks upright through the aisle, heavy and confident, GTA-style presence. He stops beside an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants), looks at the fishmonger’s price, then slaps a paw on the counter.  Tanuki (deep, playful male voice):   「その値段、冗談やろ。半分でええやろ。」   Subtitle: “That price? You’re joking. Half.”  The fishmonger argues, then reluctantly nods. The giant tanuki grins. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) covers her mouth, laughing.  Dialogue (grandmother):   「もう、あんたまで出てこんでもええのに。」   Subtitle: “You didn’t have to jump in… but thank you.”  ---  0:28–0:40 — CARRYING EVERYTHING   Smooth side-tracking shot through the busy market. The giant tanuki now carries two overflowing wooden crates of fish, vegetables, and flowers on his shoulders like it’s nothing. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walks beside him, still holding her small basket. The tiny sparrow keeps darting down to steal small snacks from open stalls and returning to her shoulder. Shoppers stare and smile. Dynamic market chaos in the background: steam, shouting, hanging lanterns, wet pavement reflections.  Dialogue (grandmother, amused):   「箱二つも買うんやったらええ加減にせな。肩の子も手伝いすぎや。」   Subtitle: “Two crates is too much. And you on my shoulder, stop helping so much.”  ---  0:40–0:50 — FINAL BEAT   The trio stops at the edge of the market near a narrow street. The giant tanuki sets the crates down carefully, then stands proud with paws on his hips. Close-up of an elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) looking up at him, then at the tiny sparrow on her shoulder. She reaches up and gently taps the sparrow’s head, then pats the tanuki’s massive forearm.  Dialogue (grandmother, soft and affectionate):   「ほんま、困った相棒やわ。けど…助かった。帰ろか。」   Subtitle: “What a pair of troublemakers. …Still, you saved me. Let’s go home.”  Final shot: slow push-in. The giant tanuki picks the crates up again. An elderly Japanese grandmother (short gray hair in a loose bun, wrinkled kind face, purple-pink floral vest over a patterned blouse, dark pants) walks ahead. The tiny sparrow settles on her shoulder as they leave the colorful market toward the street. Hold 1.5 seconds, then cut to black.  ---  TECH / STYLE LOCKS   GTA AAA cinematic look: vibrant market colors, strong sunlight shafts through stall roofs, wet ground reflections, dense extras, slightly exaggerated scale on the giant tanuki, ultra-detailed fur, realistic plastic bags and ice, handheld-feeling but stabilized tracking. No text except the English subtitles. Ambient sound: vendors shouting, ice being shoveled, sparrows, footsteps, distant traffic. Keep the grandmother’s appearance identical in every shot using the exact description above.
+```
+
+</details>
+
+**[🔍 在 goodcase.ai 查看（复测记录/稳定分）→](https://goodcase.ai/cases/seedance-grandma-is-out-here-for-the-shopping-with-her-pet-sparrow-d6d07e610943?utm_source=awesome-seedance&utm_medium=github&utm_campaign=gallery&utm_content=entry)**
 
 ### 日本公路巴士感染者突袭
 

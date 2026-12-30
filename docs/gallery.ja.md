@@ -1,26 +1,26 @@
 # Awesome Seedance — ギャラリー索引
 
-全 1204 ケースのプロンプト全文。Seedance のバージョンごとにファイルを分け、GitHub が描画できるサイズにページ分割しています。data/cases.json から生成、手編集不可。
+全 1207 ケースのプロンプト全文。Seedance のバージョンごとにファイルを分け、GitHub が描画できるサイズにページ分割しています。data/cases.json から生成、手編集不可。
 
 ← [README に戻る](../README_ja.md)
 
 ## ページ
 
-- [Seedance 2.5 · Part 1/11](./gallery-seedance-2-5-part-1.ja.md) - 881 件中 1–79 件目.
-- [Seedance 2.5 · Part 2/11](./gallery-seedance-2-5-part-2.ja.md) - 881 件中 80–159 件目.
-- [Seedance 2.5 · Part 3/11](./gallery-seedance-2-5-part-3.ja.md) - 881 件中 160–229 件目.
-- [Seedance 2.5 · Part 4/11](./gallery-seedance-2-5-part-4.ja.md) - 881 件中 230–316 件目.
-- [Seedance 2.5 · Part 5/11](./gallery-seedance-2-5-part-5.ja.md) - 881 件中 317–405 件目.
-- [Seedance 2.5 · Part 6/11](./gallery-seedance-2-5-part-6.ja.md) - 881 件中 406–499 件目.
-- [Seedance 2.5 · Part 7/11](./gallery-seedance-2-5-part-7.ja.md) - 881 件中 500–597 件目.
-- [Seedance 2.5 · Part 8/11](./gallery-seedance-2-5-part-8.ja.md) - 881 件中 598–695 件目.
-- [Seedance 2.5 · Part 9/11](./gallery-seedance-2-5-part-9.ja.md) - 881 件中 696–787 件目.
-- [Seedance 2.5 · Part 10/11](./gallery-seedance-2-5-part-10.ja.md) - 881 件中 788–857 件目.
-- [Seedance 2.5 · Part 11/11](./gallery-seedance-2-5-part-11.ja.md) - 881 件中 858–881 件目.
-- [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.ja.md) - 323 件中 1–90 件目.
-- [Seedance 2.0 · Part 2/4](./gallery-seedance-2-0-part-2.ja.md) - 323 件中 91–203 件目.
-- [Seedance 2.0 · Part 3/4](./gallery-seedance-2-0-part-3.ja.md) - 323 件中 204–291 件目.
-- [Seedance 2.0 · Part 4/4](./gallery-seedance-2-0-part-4.ja.md) - 323 件中 292–323 件目.
+- [Seedance 2.5 · Part 1/11](./gallery-seedance-2-5-part-1.ja.md) - 883 件中 1–79 件目.
+- [Seedance 2.5 · Part 2/11](./gallery-seedance-2-5-part-2.ja.md) - 883 件中 80–159 件目.
+- [Seedance 2.5 · Part 3/11](./gallery-seedance-2-5-part-3.ja.md) - 883 件中 160–229 件目.
+- [Seedance 2.5 · Part 4/11](./gallery-seedance-2-5-part-4.ja.md) - 883 件中 230–315 件目.
+- [Seedance 2.5 · Part 5/11](./gallery-seedance-2-5-part-5.ja.md) - 883 件中 316–405 件目.
+- [Seedance 2.5 · Part 6/11](./gallery-seedance-2-5-part-6.ja.md) - 883 件中 406–499 件目.
+- [Seedance 2.5 · Part 7/11](./gallery-seedance-2-5-part-7.ja.md) - 883 件中 500–596 件目.
+- [Seedance 2.5 · Part 8/11](./gallery-seedance-2-5-part-8.ja.md) - 883 件中 597–695 件目.
+- [Seedance 2.5 · Part 9/11](./gallery-seedance-2-5-part-9.ja.md) - 883 件中 696–788 件目.
+- [Seedance 2.5 · Part 10/11](./gallery-seedance-2-5-part-10.ja.md) - 883 件中 789–858 件目.
+- [Seedance 2.5 · Part 11/11](./gallery-seedance-2-5-part-11.ja.md) - 883 件中 859–883 件目.
+- [Seedance 2.0 · Part 1/4](./gallery-seedance-2-0-part-1.ja.md) - 324 件中 1–90 件目.
+- [Seedance 2.0 · Part 2/4](./gallery-seedance-2-0-part-2.ja.md) - 324 件中 91–203 件目.
+- [Seedance 2.0 · Part 3/4](./gallery-seedance-2-0-part-3.ja.md) - 324 件中 204–292 件目.
+- [Seedance 2.0 · Part 4/4](./gallery-seedance-2-0-part-4.ja.md) - 324 件中 293–324 件目.
 
 ## このリポジトリのその他の入口
 

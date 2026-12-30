@@ -22,9 +22,9 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Sports and extreme stunts](#sports-extreme-stunts) | 95 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 77 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 75 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 76 | 2 |
 | [Animation style and character consistency](#animation-style-consistency) | 70 | 2 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 58 | 1 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 59 | 1 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
 | [Twist-ending comedy skit](#twist-comedy-skit) | 44 | 1 |
@@ -188,7 +188,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-75 cases from 41 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+76 cases from 42 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 34 tested, 31 passed
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-58 cases from 43 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+59 cases from 44 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 
