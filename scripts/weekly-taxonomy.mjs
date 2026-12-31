@@ -179,6 +179,7 @@ if (baselineActive) {
 const todoAll = [...newCases, ...dueCarryover];
 const todo = todoAll.slice(0, LIMIT);
 const newSlugs = baselineActive ? new Set(newCases.map((c) => c.slug)) : null;
+const carryoverSlugs = baselineActive ? new Set(dueCarryover.map((c) => c.slug)) : null;
 const todoNewCount = baselineActive ? todo.filter((c) => newSlugs.has(c.slug)).length : todo.length;
 const todoDueCount = todo.length - todoNewCount;
 if (todoAll.length > todo.length) notes.push(`--limit ${LIMIT}：本次只标 ${todo.length}/${todoAll.length} 条`);
@@ -200,7 +201,7 @@ const labelled = await pool(shards, (s) => labelShard(s, library.templates, know
 const rows = labelled.flatMap((x) => x.rows);
 const missing = labelled.flatMap((x) => x.missing);
 if (fatalModelError) notes.unshift(`模型不可用，本次没有任何标注写入。原因：${fatalModelError}。登录过期时在终端跑 claude auth login 重新登录后手动重跑。`);
-const decided = decide(rows, knownIds);
+const decided = decide(rows, knownIds, { carryoverSlugs });
 let { assign, deferred } = decided;
 const { candidates } = decided;
 
