@@ -17,12 +17,18 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import os from "node:os";
 import { loadLibrary, buildTemplateIndex } from "./lib/library.mjs";
-import { applyReview, buildLabelAliases, buildLabelPrompt, buildReviewPrompt, chunk, decide, digestCase, evaluateGates, interpretModelOutput, parseLabelResponse, renderReport, reviewGate, validateLabels, validateReviews } from "./lib/weekly-taxonomy.mjs";
+import { applyReview, buildLabelAliases, buildLabelPrompt, buildReviewPrompt, chunk, decide, digestCase, evaluateBacklogGate, evaluateGates, interpretModelOutput, parseLabelResponse, partitionByBaseline, renderReport, reviewGate, validateLabels, validateReviews } from "./lib/weekly-taxonomy.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const WANT_PUSH = args.includes("--push");
-const LIMIT = args.includes("--limit") ? Number(args[args.indexOf("--limit") + 1]) : Infinity;
+const limitEq = args.find((a) => a.startsWith("--limit="));
+const HAS_LIMIT = args.includes("--limit") || Boolean(limitEq);
+const LIMIT = limitEq ? Number(limitEq.slice("--limit=".length)) : (args.includes("--limit") ? Number(args[args.indexOf("--limit") + 1]) : Infinity);
+if (HAS_LIMIT && (!Number.isInteger(LIMIT) || LIMIT < 1)) {
+  console.error("--limit 需要正整数参数");
+  process.exit(1);
+}
 const STATE_DIR = path.join(os.homedir(), ".awesome-seedance-weekly");
 const REPORT_DIR = path.join(os.homedir(), "Downloads", "awesome-seedance-weekly");
 const PUSH_SWITCH = path.join(STATE_DIR, "auto-push-on");
@@ -38,6 +44,64 @@ let fatalModelError = null;
 function sh(cmd, argv, opts = {}) {
   const r = spawnSync(cmd, argv, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, ...opts });
   return { code: r.status, out: (r.stdout || "") + (r.stderr || "") };
+}
+
+/** 从 git 历史中读取上次修改 data/case-taxonomy.json 时的案例集合与模板集合（纯只读、无状态文件）。 */
+function loadLastTaxonomyBaseline(currentTemplateIds) {
+  const rShallow = spawnSync("git", ["rev-parse", "--is-shallow-repository"], { cwd: ROOT, encoding: "utf8" });
+  if (rShallow.status !== 0 || (rShallow.stdout || "").trim() === "true") return null;
+  const rLog = spawnSync("git", ["log", "-1", "--format=%H %ct", "--", "data/case-taxonomy.json"], { cwd: ROOT, encoding: "utf8" });
+  if (rLog.status !== 0) return null;
+  const parts = (rLog.stdout || "").trim().split(/\s+/);
+  const sha = parts[0];
+  const tsSec = Number(parts[1]);
+  if (!sha || !Number.isFinite(tsSec)) return null;
+  const rCases = spawnSync("git", ["show", `${sha}:data/cases.json`], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+  if (rCases.status !== 0) return null;
+  let prevSlugs;
+  try {
+    const parsed = JSON.parse(rCases.stdout || "");
+    if (!Array.isArray(parsed?.cases)) return null;
+    prevSlugs = new Set(parsed.cases.map((c) => c.slug));
+  } catch {
+    return null;
+  }
+  let templatesChanged = false;
+  const rLib = spawnSync("git", ["show", `${sha}:data/style-library.json`], { cwd: ROOT, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  if (rLib.status !== 0) return null;
+  const rHasLocal = spawnSync("git", ["cat-file", "-e", `${sha}:data/templates-local.json`], { cwd: ROOT, encoding: "utf8" });
+  let prevLocal = { templates: [] };
+  if (rHasLocal.status === 0) {
+    const rLocal = spawnSync("git", ["show", `${sha}:data/templates-local.json`], { cwd: ROOT, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+    if (rLocal.status !== 0) return null;
+    try {
+      prevLocal = JSON.parse(rLocal.stdout || "");
+    } catch {
+      return null;
+    }
+  }
+  try {
+    const prevLib = JSON.parse(rLib.stdout || "");
+    const prevIdSet = new Set([
+      ...(prevLib?.templates || []).map((t) => String(t.id || "")),
+      ...(prevLocal?.templates || []).map((t) => String(t.id || "")),
+    ]);
+    const prevIds = [...prevIdSet].sort().join(",");
+    const curIds = [...currentTemplateIds].sort().join(",");
+    templatesChanged = prevIds !== curIds;
+  } catch {
+    return null;
+  }
+  // 独立统计距离上次「实际重问旧案」的天数，避免每周新案提交重置 28 天计时
+  const rReask = spawnSync("git", ["log", "-1", "--grep=[reask-carryover]", "--fixed-strings", "--format=%ct", "--", "data/case-taxonomy.json"], { cwd: ROOT, encoding: "utf8" });
+  let reaskTsSec = Number((rReask.stdout || "").trim());
+  if (rReask.status !== 0 || !Number.isFinite(reaskTsSec) || reaskTsSec <= 0) {
+    const rFirst = spawnSync("git", ["log", "--reverse", "--format=%ct", "--", "data/case-taxonomy.json"], { cwd: ROOT, encoding: "utf8" });
+    const firstLine = (rFirst.stdout || "").trim().split("\n")[0];
+    reaskTsSec = Number(firstLine) || tsSec;
+  }
+  const daysSinceBaseline = Math.floor((Date.now() - reaskTsSec * 1000) / 86400_000);
+  return { sha: sha.slice(0, 7), prevSlugs, templatesChanged, daysSinceBaseline };
 }
 
 function callModel(prompt, model = MODEL) {
@@ -106,15 +170,28 @@ const knownIds = new Set(library.templates.map((t) => t.id));
 const aliases = buildLabelAliases(library.templates);
 const before = buildTemplateIndex(library.templates, tax, cases);
 const beforeCounts = Object.fromEntries([...before.byTemplate].map(([id, list]) => [id, list.length]));
-const todoAll = cases.filter((c) => !(c.slug in tax.assignments)).sort((a, b) => (b.heatScore || 0) - (a.heatScore || 0));
+const unassignedAll = cases.filter((c) => !(c.slug in tax.assignments)).sort((a, b) => (b.heatScore || 0) - (a.heatScore || 0));
+const baseline = loadLastTaxonomyBaseline(knownIds);
+const { newCases, dueCarryover, skippedCarryover, reaskCarryover, baselineActive } = partitionByBaseline(unassignedAll, baseline);
+if (baselineActive) {
+  notes.push(`基线对照上次归类提交 ${baseline.sha}（距今 ${baseline.daysSinceBaseline} 天，模板${baseline.templatesChanged ? "有变化" : "未变"}）：新案 ${newCases.length} 条，历史留置 ${dueCarryover.length + skippedCarryover.length} 条${reaskCarryover ? "（本轮重问）" : "（本轮跳过）"}。`);
+}
+const todoAll = [...newCases, ...dueCarryover];
 const todo = todoAll.slice(0, LIMIT);
+const newSlugs = baselineActive ? new Set(newCases.map((c) => c.slug)) : null;
+const todoNewCount = baselineActive ? todo.filter((c) => newSlugs.has(c.slug)).length : todo.length;
+const todoDueCount = todo.length - todoNewCount;
 if (todoAll.length > todo.length) notes.push(`--limit ${LIMIT}：本次只标 ${todo.length}/${todoAll.length} 条`);
 
 const empty = { todoCount: todo.length, assign: {}, deferred: [], candidates: {}, added: {}, beforeCounts, totalCases: cases.length, filedAfter: cases.length - before.unassigned.length, gates: [], checks: [], pushed: false, pushEnabled: false };
 if (!todo.length) {
-  notes.push("没有新的未归类案例，本次无事可做。");
-  finish(empty);
-  process.exit(0);
+  const backlogGate = evaluateBacklogGate(unassignedAll.length, cases.length);
+  const baselineSummary = baselineActive
+    ? { newCount: 0, dueCount: 0, skippedCount: skippedCarryover.length, remainingUnassigned: unassignedAll.length }
+    : null;
+  notes.push(backlogGate.pass ? "没有新的或到期的未归类案例，本次无事可做。" : "没有新的或到期的未归类案例，但全库未归类留置占比已超上限，需人工拍板新模板。");
+  finish({ ...empty, gates: [backlogGate], baselineSummary });
+  process.exit(backlogGate.pass ? 0 : 2);
 }
 
 console.log(`labelling ${todo.length} cases in ${Math.ceil(todo.length / 40)} shard(s) with claude -p --model ${MODEL}`);
@@ -148,8 +225,12 @@ if (!SKIP_REVIEW && toReview.length && !fatalModelError) {
   review = { model: REVIEW_MODEL, reviewed: reviews.length, disagreed: applied.disagreed, missing: reviewMissing };
 } else if (SKIP_REVIEW) notes.push("传了 --no-review，跳过验收。");
 
-const { gates, added } = evaluateGates({ todoCount: todo.length, rows, missing, assign, beforeCounts });
+const remainingUnassigned = unassignedAll.length - Object.keys(assign).length;
+const { gates, added } = evaluateGates({ todoCount: todo.length, rows, missing, assign, beforeCounts, newSlugs, remainingUnassigned, totalCases: cases.length });
 if (review) gates.push(reviewGate(review.reviewed, review.disagreed, review.missing));
+const baselineSummary = baselineActive
+  ? { newCount: todoNewCount, dueCount: todoDueCount, skippedCount: skippedCarryover.length, remainingUnassigned }
+  : null;
 
 // 写入归类并重新生成，然后跑仓库自己的检查
 Object.assign(tax.assignments, assign);
@@ -170,15 +251,17 @@ const outside = dirty.filter((f) => !PUSH_PATHS.some((p) => f === p || f.startsW
 checks.push({ name: "改动只落在允许推送的路径内", pass: outside.length === 0, detail: outside.length ? outside.slice(0, 5).join("，") : `${dirty.length} 个文件` });
 
 const after = buildTemplateIndex(library.templates, tax, cases);
-const report = { ...empty, assign, deferred, candidates, added, gates, checks, review, filedAfter: cases.length - after.unassigned.length };
+const report = { ...empty, assign, deferred, candidates, added, gates, checks, review, baselineSummary, filedAfter: cases.length - after.unassigned.length };
 const allPass = gates.every((g) => g.pass) && checks.every((c) => c.pass);
-const pushEnabled = WANT_PUSH && existsSync(PUSH_SWITCH);
+const pushEnabled = WANT_PUSH && !HAS_LIMIT && existsSync(PUSH_SWITCH);
 report.pushEnabled = pushEnabled;
-if (WANT_PUSH && !existsSync(PUSH_SWITCH)) notes.push(`传了 --push 但总开关 ${PUSH_SWITCH} 不存在，本次只出报告。`);
+if (WANT_PUSH && HAS_LIMIT) notes.push("传了 --limit 试跑参数，禁止自动推送，本次只出报告。");
+else if (WANT_PUSH && !existsSync(PUSH_SWITCH)) notes.push(`传了 --push 但总开关 ${PUSH_SWITCH} 不存在，本次只出报告。`);
 
 if (allPass && pushEnabled && Object.keys(assign).length) {
   sh("git", ["add", "--", ...PUSH_PATHS]);
-  const msg = `chore(taxonomy): 每周归类 ${date}，新增 ${Object.keys(assign).length} 条\n\n由 scripts/weekly-taxonomy.mjs 自动生成。闸门与明细见本机报告。`;
+  const tag = reaskCarryover ? " [reask-carryover]" : "";
+  const msg = `chore(taxonomy): 每周归类 ${date}，新增 ${Object.keys(assign).length} 条${tag}\n\n由 scripts/weekly-taxonomy.mjs 自动生成。闸门与明细见本机报告。`;
   const c = sh("git", ["-c", "user.name=LearnPrompt", "-c", "user.email=learnprompt2023@gmail.com", "commit", "-q", "-m", msg]);
   const p = c.code === 0 ? sh("git", ["push", "-q", "origin", "HEAD:main"]) : { code: 1, out: c.out };
   if (p.code === 0) {

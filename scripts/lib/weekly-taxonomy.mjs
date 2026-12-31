@@ -8,11 +8,51 @@
 
 export const SHARD_SIZE = 40;
 export const LOW_CONFIDENCE_MAX_RATIO = 0.2;
+/** 新案不足 10 条时改按绝对数卡闸，避免 1 条低置信度就误杀整批。 */
+export const NEW_CASE_SMALL_BATCH_THRESHOLD = 10;
+export const NEW_CASE_SMALL_BATCH_MAX_LOW = 2;
+/** 历史旧案仅在模板集合变更或距上次归类满 28 天（4 周）时重问，避免每周重复烧额度。 */
+export const CARRYOVER_REASK_DAYS = 28;
+/** 防掩盖退化：本轮之后全库未归类留置占比超过 5% 时卡闸，逼人拍板新模板。 */
+export const UNASSIGNED_BACKLOG_MAX_RATIO = 0.05;
 export const NEW_CLASS_MIN_CASES = 5;
 /** 单个模板一周新增超过这个数、且超过原有条数时视为异常（多半是标注跑偏）。 */
 export const SPIKE_MIN_ADDED = 15;
 /** 验收：第二个模型复核后不同意的比例超过这个数，整批不推。 */
 export const REVIEW_MAX_DISAGREE_RATIO = 0.25;
+
+/**
+ * 基于上次归类提交时的案例基线（纯只读 git 快照），把未归类案例分成新案与历史旧案。
+ * baseline 为 null 时退回全量严格模式（全部视作新案）。
+ */
+export function partitionByBaseline(unassignedCases, baseline) {
+  if (!baseline || !(baseline.prevSlugs instanceof Set)) {
+    return { newCases: [...unassignedCases], dueCarryover: [], skippedCarryover: [], reaskCarryover: false, baselineActive: false };
+  }
+  const newCases = [];
+  const carryover = [];
+  for (const c of unassignedCases) {
+    if (baseline.prevSlugs.has(c.slug)) carryover.push(c);
+    else newCases.push(c);
+  }
+  const reaskCarryover = Boolean(baseline.templatesChanged || (Number.isFinite(baseline.daysSinceBaseline) && baseline.daysSinceBaseline >= CARRYOVER_REASK_DAYS));
+  return {
+    newCases,
+    dueCarryover: reaskCarryover ? carryover : [],
+    skippedCarryover: reaskCarryover ? [] : carryover,
+    reaskCarryover,
+    baselineActive: true,
+  };
+}
+
+export function evaluateBacklogGate(remainingUnassigned, totalCases) {
+  const ratio = totalCases > 0 ? remainingUnassigned / totalCases : 0;
+  return {
+    name: `全库未归类留置占比不超过 ${Math.round(UNASSIGNED_BACKLOG_MAX_RATIO * 100)}%`,
+    pass: ratio <= UNASSIGNED_BACKLOG_MAX_RATIO,
+    detail: `${remainingUnassigned}/${totalCases}（${(ratio * 100).toFixed(1)}%）`,
+  };
+}
 
 const clean = (s) => (s || "").replace(/\s+/g, " ").trim();
 const JUNK_TAG = /^(source-|author-display:|prompt-public|auto-approved|human-reviewed|youmind|seedance|query-|trial-)/i;
@@ -183,16 +223,37 @@ export function decide(rows, knownIds) {
 }
 
 /** 闸门。返回 [{ name, pass, detail }]；全部 pass 才允许推。 */
-export function evaluateGates({ todoCount, rows, missing, assign, beforeCounts }) {
+export function evaluateGates({ todoCount, rows, missing, assign, beforeCounts, newSlugs = null, remainingUnassigned = null, totalCases = null }) {
   const gates = [];
   gates.push({ name: "覆盖率：每条新案例都拿到了标签", pass: missing.length === 0, detail: `${rows.length}/${todoCount} 条有标签，缺 ${missing.length} 条` });
-  const low = rows.filter((r) => r.confidence === "low").length;
-  const ratio = rows.length ? low / rows.length : 0;
-  gates.push({
-    name: `低置信度占比不超过 ${Math.round(LOW_CONFIDENCE_MAX_RATIO * 100)}%`,
-    pass: ratio <= LOW_CONFIDENCE_MAX_RATIO,
-    detail: `${low}/${rows.length}（${(ratio * 100).toFixed(1)}%）`,
-  });
+  const allLow = rows.filter((r) => r.confidence === "low").length;
+  const scopedRows = newSlugs ? rows.filter((r) => newSlugs.has(r.slug)) : rows;
+  const low = scopedRows.filter((r) => r.confidence === "low").length;
+  if (newSlugs && scopedRows.length === 0) {
+    gates.push({
+      name: `新案低置信度占比不超过 ${Math.round(LOW_CONFIDENCE_MAX_RATIO * 100)}%`,
+      pass: true,
+      detail: `本周无新案（重问旧案 ${rows.length} 条中低置信度 ${allLow} 条）`,
+    });
+  } else if (newSlugs && scopedRows.length < NEW_CASE_SMALL_BATCH_THRESHOLD) {
+    gates.push({
+      name: `新案低置信度不超过 ${NEW_CASE_SMALL_BATCH_MAX_LOW} 条（新案不足 ${NEW_CASE_SMALL_BATCH_THRESHOLD} 条）`,
+      pass: low <= NEW_CASE_SMALL_BATCH_MAX_LOW,
+      detail: `新案 ${low}/${scopedRows.length}（全量 ${allLow}/${rows.length}）`,
+    });
+  } else {
+    const ratio = scopedRows.length ? low / scopedRows.length : 0;
+    const prefix = newSlugs ? "新案 " : "";
+    const extra = newSlugs && scopedRows.length !== rows.length ? `；全量 ${allLow}/${rows.length}（${rows.length ? ((allLow / rows.length) * 100).toFixed(1) : "0.0"}%）` : "";
+    gates.push({
+      name: `${newSlugs ? "新案" : ""}低置信度占比不超过 ${Math.round(LOW_CONFIDENCE_MAX_RATIO * 100)}%`,
+      pass: ratio <= LOW_CONFIDENCE_MAX_RATIO,
+      detail: `${prefix}${low}/${scopedRows.length}（${(ratio * 100).toFixed(1)}%）${extra}`,
+    });
+  }
+  if (remainingUnassigned !== null && totalCases !== null) {
+    gates.push(evaluateBacklogGate(remainingUnassigned, totalCases));
+  }
   const added = {};
   for (const v of Object.values(assign)) if (v) added[v] = (added[v] || 0) + 1;
   const spikes = Object.entries(added).filter(([id, n]) => n >= SPIKE_MIN_ADDED && n > (beforeCounts[id] || 0));
@@ -211,7 +272,12 @@ export function renderReport(r) {
   L.push("");
   L.push(`**结论：${r.pushed ? `已推送（${r.commit}）` : ok ? (r.pushEnabled ? "闸门全过，但推送失败，见下" : "闸门全过，自动推送未开启，本次只出报告") : "有闸门未过，未推送"}**`);
   L.push("");
-  L.push(`本周新同步未归类 ${r.todoCount} 条；写入 ${Object.keys(r.assign).length} 条（其中明确留空 ${Object.values(r.assign).filter((v) => v === null).length} 条）；留到下轮 ${r.deferred.length} 条。归类后全库 ${r.totalCases} 条中已归入模板 ${r.filedAfter} 条。`);
+  if (r.baselineSummary) {
+    const bs = r.baselineSummary;
+    L.push(`本次待标 ${r.todoCount} 条（其中新案 ${bs.newCount} 条、到期/换模板重问旧案 ${bs.dueCount} 条），另跳过未满期旧案 ${bs.skippedCount} 条；写入 ${Object.keys(r.assign).length} 条（明确留空 ${Object.values(r.assign).filter((v) => v === null).length} 条）；本轮留置 ${r.deferred.length} 条。归类后全库 ${r.totalCases} 条中已归入模板 ${r.filedAfter} 条，未归类留置 ${bs.remainingUnassigned} 条。`);
+  } else {
+    L.push(`本周新同步未归类 ${r.todoCount} 条；写入 ${Object.keys(r.assign).length} 条（其中明确留空 ${Object.values(r.assign).filter((v) => v === null).length} 条）；留到下轮 ${r.deferred.length} 条。归类后全库 ${r.totalCases} 条中已归入模板 ${r.filedAfter} 条。`);
+  }
   L.push("");
   L.push("## 闸门");
   L.push("");

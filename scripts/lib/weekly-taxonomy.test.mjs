@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applyReview, buildLabelAliases, buildLabelPrompt, buildReviewPrompt, chunk, decide, digestCase, evaluateGates, interpretModelOutput, parseLabelResponse, renderReport, reviewGate, validateLabels, validateReviews, SPIKE_MIN_ADDED } from "./weekly-taxonomy.mjs";
+import { applyReview, buildLabelAliases, buildLabelPrompt, buildReviewPrompt, chunk, decide, digestCase, evaluateBacklogGate, evaluateGates, interpretModelOutput, parseLabelResponse, partitionByBaseline, renderReport, reviewGate, validateLabels, validateReviews, SPIKE_MIN_ADDED } from "./weekly-taxonomy.mjs";
 
 const known = new Set(["handheld-ugc-vlog", "food-asmr"]);
 
@@ -121,4 +121,46 @@ test("validateLabels accepts a template's zh/en title as an alias for its id ins
   const { rows, rejected } = validateLabels([{ slug: "a", label: "美食特写与吃播 ASMR", confidence: "high" }, { slug: "b", label: "FoodASMR", confidence: "high" }, { slug: "c", label: "美食", confidence: "high" }], ["a", "b", "c"], known, aliases);
   assert.deepEqual(rows.map((r) => [r.slug, r.label]), [["a", "food-asmr"], ["b", "food-asmr"]]);
   assert.equal(rejected.length, 1, "a non-matching phrase is still rejected");
+});
+
+test("partitionByBaseline separates new cases from carryover and falls back to strict mode when baseline is unavailable", () => {
+  const cases = [{ slug: "fresh1" }, { slug: "old1" }, { slug: "old2" }];
+  const fallback = partitionByBaseline(cases, null);
+  assert.equal(fallback.baselineActive, false);
+  assert.deepEqual(fallback.newCases.map((c) => c.slug), ["fresh1", "old1", "old2"]);
+  assert.deepEqual(fallback.skippedCarryover, []);
+
+  const recent = partitionByBaseline(cases, { prevSlugs: new Set(["old1", "old2"]), templatesChanged: false, daysSinceBaseline: 7 });
+  assert.equal(recent.baselineActive, true);
+  assert.deepEqual(recent.newCases.map((c) => c.slug), ["fresh1"]);
+  assert.deepEqual(recent.dueCarryover, []);
+  assert.deepEqual(recent.skippedCarryover.map((c) => c.slug), ["old1", "old2"]);
+
+  const dueByAge = partitionByBaseline(cases, { prevSlugs: new Set(["old1", "old2"]), templatesChanged: false, daysSinceBaseline: 28 });
+  assert.deepEqual(dueByAge.dueCarryover.map((c) => c.slug), ["old1", "old2"]);
+  assert.deepEqual(dueByAge.skippedCarryover, []);
+
+  const dueByTpl = partitionByBaseline(cases, { prevSlugs: new Set(["old1", "old2"]), templatesChanged: true, daysSinceBaseline: 3 });
+  assert.deepEqual(dueByTpl.dueCarryover.map((c) => c.slug), ["old1", "old2"]);
+});
+
+test("evaluateGates scopes low-confidence gate to new cases, applies <=2 small-batch cap, and enforces 5% unassigned backlog cap", () => {
+  const rowsPass = [
+    { slug: "n1", label: "food-asmr", confidence: "low" },
+    { slug: "n2", label: "food-asmr", confidence: "low" },
+    { slug: "n3", label: "food-asmr", confidence: "high" },
+    { slug: "old1", label: "unclear", confidence: "low" },
+  ];
+  const g1 = evaluateGates({ todoCount: 4, rows: rowsPass, missing: [], assign: {}, beforeCounts: {}, newSlugs: new Set(["n1", "n2", "n3"]), remainingUnassigned: 42, totalCases: 1200 });
+  assert.equal(g1.gates[1].pass, true, "2 low in small new batch passes even with carryover low");
+  assert.equal(g1.gates[2].pass, true, "42/1200 = 3.5% <= 5%");
+
+  const g2 = evaluateGates({ todoCount: 5, rows: [...rowsPass, { slug: "n4", label: "unclear", confidence: "low" }], missing: [], assign: {}, beforeCounts: {}, newSlugs: new Set(["n1", "n2", "n3", "n4"]), remainingUnassigned: 61, totalCases: 1200 });
+  assert.equal(g2.gates[1].pass, false, "3 low in small new batch fails");
+  assert.equal(g2.gates[2].pass, false, "61/1200 = 5.1% exceeds 5% backlog cap");
+  assert.equal(evaluateBacklogGate(60, 1200).pass, true);
+  assert.equal(evaluateBacklogGate(61, 1200).pass, false);
+
+  const gZero = evaluateGates({ todoCount: 1, rows: [{ slug: "old1", label: "unclear", confidence: "low" }], missing: [], assign: {}, beforeCounts: {}, newSlugs: new Set(), remainingUnassigned: 20, totalCases: 1200 });
+  assert.equal(gZero.gates[1].pass, true);
 });
