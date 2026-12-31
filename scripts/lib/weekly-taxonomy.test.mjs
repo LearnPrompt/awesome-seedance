@@ -164,3 +164,33 @@ test("evaluateGates scopes low-confidence gate to new cases, applies <=2 small-b
   const gZero = evaluateGates({ todoCount: 1, rows: [{ slug: "old1", label: "unclear", confidence: "low" }], missing: [], assign: {}, beforeCounts: {}, newSlugs: new Set(), remainingUnassigned: 20, totalCases: 1200 });
   assert.equal(gZero.gates[1].pass, true);
 });
+
+test("decide never writes null for carryover unclear cases so they remain eligible when templates change", () => {
+  const baseline = { prevSlugs: new Set(["old-h", "old-m", "old-l"]), templatesChanged: false, daysSinceBaseline: 28 };
+  const initial = [{ slug: "old-h" }, { slug: "old-m" }, { slug: "old-l" }, { slug: "new-u" }];
+  const { dueCarryover } = partitionByBaseline(initial, baseline);
+  const carryoverSlugs = new Set(dueCarryover.map((c) => c.slug));
+  const { rows } = validateLabels(
+    [
+      { slug: "old-h", label: "unclear", confidence: "high", why: "still ambiguous" },
+      { slug: "old-m", label: "unclear", confidence: "med", why: "still ambiguous" },
+      { slug: "old-l", label: "unclear", confidence: "low", why: "still ambiguous" },
+      { slug: "new-u", label: "unclear", confidence: "high", why: "non-template" },
+    ],
+    ["old-h", "old-m", "old-l", "new-u"],
+    known
+  );
+  const { assign, deferred } = decide(rows, known, { carryoverSlugs });
+  assert.deepEqual(assign, { "new-u": null }, "only new unclear writes null; carryover never writes null");
+  assert.deepEqual(
+    deferred.map((d) => [d.slug, d.reason]),
+    [
+      ["old-h", "carryover unclear"],
+      ["old-m", "carryover unclear"],
+      ["old-l", "low confidence"],
+    ]
+  );
+  const remaining = initial.filter((c) => !(c.slug in assign));
+  const afterTemplateChange = partitionByBaseline(remaining, { ...baseline, templatesChanged: true, daysSinceBaseline: 1 });
+  assert.deepEqual(afterTemplateChange.dueCarryover.map((c) => c.slug), ["old-h", "old-m", "old-l"]);
+});

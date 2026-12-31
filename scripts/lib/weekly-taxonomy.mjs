@@ -200,10 +200,10 @@ export function validateLabels(raw, shardSlugs, knownIds, aliases = new Map()) {
 /**
  * 把标签变成决定。
  *  - 已知模板 + high/med → 写入
- *  - unclear + high/med → 写 null（明确留空，下轮不再问）
+ *  - unclear + high/med → 新案写 null（明确留空，下轮不再问）；历史留置旧案（carryoverSlugs）永不自动写 null，继续留待模板变更或 4 周后重问
  *  - low，或 new:* → 不写，留到下轮；new:* 另外计入候选新类
  */
-export function decide(rows, knownIds) {
+export function decide(rows, knownIds, { carryoverSlugs = null } = {}) {
   const assign = {};
   const deferred = [];
   const candidates = {};
@@ -214,7 +214,11 @@ export function decide(rows, knownIds) {
     } else if (r.confidence === "low") {
       deferred.push({ ...r, reason: "low confidence" });
     } else if (r.label === "unclear") {
-      assign[r.slug] = null;
+      if (carryoverSlugs?.has(r.slug)) {
+        deferred.push({ ...r, reason: "carryover unclear" });
+      } else {
+        assign[r.slug] = null;
+      }
     } else if (knownIds.has(r.label)) {
       assign[r.slug] = r.label;
     }
