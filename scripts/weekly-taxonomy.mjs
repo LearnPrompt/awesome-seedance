@@ -65,15 +65,23 @@ function loadLastTaxonomyBaseline(currentTemplateIds) {
   }
   let templatesChanged = false;
   const rLib = spawnSync("git", ["show", `${sha}:data/style-library.json`], { cwd: ROOT, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  const rLocal = spawnSync("git", ["show", `${sha}:data/templates-local.json`], { cwd: ROOT, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
   if (rLib.status === 0) {
     try {
       const prevLib = JSON.parse(rLib.stdout || "");
-      const prevIds = (prevLib?.templates || []).map((t) => String(t.id || "")).sort().join(",");
+      const prevLocal = rLocal.status === 0 ? JSON.parse(rLocal.stdout || "") : { templates: [] };
+      const prevIdSet = new Set([
+        ...(prevLib?.templates || []).map((t) => String(t.id || "")),
+        ...(prevLocal?.templates || []).map((t) => String(t.id || "")),
+      ]);
+      const prevIds = [...prevIdSet].sort().join(",");
       const curIds = [...currentTemplateIds].sort().join(",");
       templatesChanged = prevIds !== curIds;
     } catch {
-      templatesChanged = true;
+      return null;
     }
+  } else {
+    return null;
   }
   const daysSinceBaseline = Math.floor((Date.now() - tsSec * 1000) / 86400_000);
   return { sha: sha.slice(0, 7), prevSlugs, templatesChanged, daysSinceBaseline };
@@ -228,9 +236,10 @@ checks.push({ name: "改动只落在允许推送的路径内", pass: outside.len
 const after = buildTemplateIndex(library.templates, tax, cases);
 const report = { ...empty, assign, deferred, candidates, added, gates, checks, review, baselineSummary, filedAfter: cases.length - after.unassigned.length };
 const allPass = gates.every((g) => g.pass) && checks.every((c) => c.pass);
-const pushEnabled = WANT_PUSH && existsSync(PUSH_SWITCH);
+const pushEnabled = WANT_PUSH && !HAS_LIMIT && existsSync(PUSH_SWITCH);
 report.pushEnabled = pushEnabled;
-if (WANT_PUSH && !existsSync(PUSH_SWITCH)) notes.push(`传了 --push 但总开关 ${PUSH_SWITCH} 不存在，本次只出报告。`);
+if (WANT_PUSH && HAS_LIMIT) notes.push("传了 --limit 试跑参数，禁止自动推送，本次只出报告。");
+else if (WANT_PUSH && !existsSync(PUSH_SWITCH)) notes.push(`传了 --push 但总开关 ${PUSH_SWITCH} 不存在，本次只出报告。`);
 
 if (allPass && pushEnabled && Object.keys(assign).length) {
   sh("git", ["add", "--", ...PUSH_PATHS]);
