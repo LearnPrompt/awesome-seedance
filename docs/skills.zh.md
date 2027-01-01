@@ -16,21 +16,21 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 133 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 134 | 10 |
 | [动作连续性编排](#action-continuity-choreography) | 132 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 110 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 95 | 3 |
-| [电影感旅行漫游](#travel-city-walk) | 79 | 5 |
-| [产品广告镜头](#product-ad-shot-design) | 77 | 2 |
-| [宠物动物当主角](#pets-and-animals-lead) | 76 | 2 |
-| [动画风格与角色一致性](#animation-style-consistency) | 70 | 2 |
-| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 59 | 1 |
+| [体育与极限运动](#sports-extreme-stunts) | 96 | 3 |
+| [电影感旅行漫游](#travel-city-walk) | 80 | 5 |
+| [产品广告镜头](#product-ad-shot-design) | 79 | 2 |
+| [宠物动物当主角](#pets-and-animals-lead) | 77 | 2 |
+| [动画风格与角色一致性](#animation-style-consistency) | 71 | 2 |
+| [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 60 | 1 |
+| [早年 DV 家庭录像](#retro-dv-home-video) | 50 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
-| [早年 DV 家庭录像](#retro-dv-home-video) | 48 | 3 |
-| [反转搞笑短片](#twist-comedy-skit) | 44 | 1 |
-| [过程与变换叙事](#process-transformation-story) | 42 | 0 |
+| [反转搞笑短片](#twist-comedy-skit) | 45 | 1 |
+| [过程与变换叙事](#process-transformation-story) | 43 | 0 |
+| [美食特写与吃播 ASMR](#food-asmr) | 40 | 0 |
 | [汽车与载具速度片](#vehicles-at-speed) | 40 | 0 |
-| [美食特写与吃播 ASMR](#food-asmr) | 39 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 35 | 0 |
 | [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
 | [舞台表演与舞蹈 MV](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-133 个案例，来自 90 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+134 个案例，来自 91 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-95 个案例，来自 80 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+96 个案例，来自 81 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -147,7 +147,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > 一个人按场次走过一个地方，每场有自己的时间码、地点和一句短台词，质感靠胶片颗粒和黄金时刻的光。
 
-79 个案例，来自 50 位创作者 · 5 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+80 个案例，来自 51 位创作者 · 5 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 31 条例证实测，29 条通过
 
@@ -169,7 +169,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > 从产品卖点出发，编排开场钩子、使用场景和品牌收束镜头。
 
-77 个案例，来自 51 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+79 个案例，来自 52 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 44 条例证实测，43 条通过
 
@@ -188,7 +188,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > 动物是主角，镜头交给一台手机：数量锁死成一只，动物只做动物做的事，包袱留给它逼近镜头。
 
-76 个案例，来自 42 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+77 个案例，来自 43 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 34 条例证实测，31 条通过
 
@@ -207,7 +207,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > 在多镜头动画中固定角色造型、运动语言和材质画风。
 
-70 个案例，来自 57 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+71 个案例，来自 57 位创作者 · 2 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 38 条例证实测，34 条通过
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > 一个人、一身造型、几个地点：从头写到脚的外观锁撑起整条片子，每个场景只给一个地点、一个动作、一种光。
 
-59 个案例，来自 44 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+60 个案例，来自 45 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 条例证实测，15 条通过
 
@@ -237,6 +237,26 @@ npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait
 | 创作者 | 方法 | 案例 | 安装 | 页面 |
 | --- | --- | --- | --- | --- |
 | MissDelulu9 | 时尚 lookbook 与人像写真片 | 3 | `npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait-by-1rotam5` | [goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait-by-1rotam5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
+<a id="retro-dv-home-video"></a>
+
+### 早年 DV 家庭录像
+
+> 年代感靠机器缺陷清单和一件生活小事撑起来，整条像一盘真的旧带子。
+
+50 个案例，来自 36 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/retro-dv-home-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 34 条例证实测，28 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
+```
+
+| 创作者 | 方法 | 案例 | 安装 | 页面 |
+| --- | --- | --- | --- | --- |
+| oggii_0 | 早年 DV 家庭录像 | 4 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-2zdsi5` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-2zdsi5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| techhalla | 早年 DV 家庭录像 | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-6moylp` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-6moylp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| AIwithkhan | 早年 DV 家庭录像 | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="horror-suspense-short"></a>
 
@@ -258,33 +278,13 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 | AIwithSynthia | 恐怖悬疑短片<br><sub>4 条例证实测，1 条通过</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1ktgmlf` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1ktgmlf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | auqibhabib | 恐怖悬疑短片<br><sub>稳定复现 · 3 条例证实测，3 条通过</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-43hd7f` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-43hd7f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
-<a id="retro-dv-home-video"></a>
-
-### 早年 DV 家庭录像
-
-> 年代感靠机器缺陷清单和一件生活小事撑起来，整条像一盘真的旧带子。
-
-48 个案例，来自 34 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/retro-dv-home-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 34 条例证实测，28 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
-```
-
-| 创作者 | 方法 | 案例 | 安装 | 页面 |
-| --- | --- | --- | --- | --- |
-| oggii_0 | 早年 DV 家庭录像 | 4 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-2zdsi5` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-2zdsi5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| techhalla | 早年 DV 家庭录像 | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-6moylp` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-6moylp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| AIwithkhan | 早年 DV 家庭录像 | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
 <a id="twist-comedy-skit"></a>
 
 ### 反转搞笑短片
 
 > 所有节拍都为一个笑点服务，笑点落在看得见的东西上，荒诞设定配一本正经的镜头。
 
-44 个案例，来自 32 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+45 个案例，来自 33 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 22 条例证实测，19 条通过
 
@@ -302,12 +302,28 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 > 用明确起点、连续步骤和终态，把制作或变化过程压缩成可读叙事。
 
-42 个案例，来自 38 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/process-transformation-story?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+43 个案例，来自 38 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/process-transformation-story?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 22 条例证实测，14 条通过
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill process-transformation-story
+```
+
+暂时还没有创作者方法。
+
+<a id="food-asmr"></a>
+
+### 美食特写与吃播 ASMR
+
+> 烹饪特写、吃播和吃东西的 vlog。成立靠的是每一拍都让食物发生一个看得见的变化，再配上对应的一个声音，而且这道菜从头到尾都是同一道菜。
+
+40 个案例，来自 30 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 18 条例证实测，15 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill food-asmr
 ```
 
 暂时还没有创作者方法。
@@ -324,22 +340,6 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
-```
-
-暂时还没有创作者方法。
-
-<a id="food-asmr"></a>
-
-### 美食特写与吃播 ASMR
-
-> 烹饪特写、吃播和吃东西的 vlog。成立靠的是每一拍都让食物发生一个看得见的变化，再配上对应的一个声音，而且这道菜从头到尾都是同一道菜。
-
-39 个案例，来自 30 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 18 条例证实测，15 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill food-asmr
 ```
 
 暂时还没有创作者方法。

@@ -72,7 +72,7 @@ No storyboard, reference image, sketch, panels, borders, numbers, arrows, annota
 
 ## E2 · GPT Image 2 + Seedance Mouth-Watering Mukbang Short
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 58
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 57
 - Evidence: [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-ai-5f2b0c838698) · [finished media](https://media.goodcase.ai/cases/f0a5f53703c2.mp4) · [poster](https://media.goodcase.ai/cases/b3cd9e34db34.jpg) · [original source](https://x.com/Just_sharon7/status/2089737554061148465)
 - Summary: I was already starving and then I wattched this video of her eating. GPT Image 2 + Seedance 2.5 on @TapNow_AI prompt Ima
 
@@ -150,7 +150,7 @@ She continues walking past traditional houses. A small
 
 ## E3 · Eating a homemade sandwich by a rainy morning kitchen window
 
-- Seedance 2.0 · creator: @iamahmedfaraz66 · heat: 49
+- Seedance 2.0 · creator: @iamahmedfaraz66 · heat: 48
 - Evidence: [GoodCase](https://goodcase.ai/cases/iamahmedfaraz66-seedance-2-0-ai-0d276e4db4c6) · [finished media](https://media.goodcase.ai/cases/46bd5bed3998.mp4) · [poster](https://media.goodcase.ai/cases/3fb10cd1ab1b.jpg) · [original source](https://x.com/iamahmedfaraz66/status/2124518482918486393)
 - Summary: Seedance 2.0 Prompt Create a 15-second ultra-photorealistic cinematic 16:9 lifestyle video set in a cozy Seoul apartment during a rainy early morning. A beautif…
 
@@ -171,7 +171,7 @@ She carries the sandwich to the window, sits comfortably with a steaming cup of 
 
 ## E4 · Restaurant Chef’s Flaming Wok Performance
 
-- Seedance 2.5 · creator: @AynahhX · heat: 49 · stability: 88
+- Seedance 2.5 · creator: @AynahhX · heat: 48 · stability: 88
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-when-the-chef-turns-dinner-into-a-whole-performance-3e51a9b0793e) · [finished media](https://media.goodcase.ai/cases/5d8839944958.mp4) · [poster](https://media.goodcase.ai/cases/23cf7e177f01.jpg) · [original source](https://x.com/AynahhX/status/2102946546035945875)
 - Summary: When the chef turns dinner into a whole performance. 🔥👨‍🍳🥘 Created with Seedance 2.5 Prompt Create a 15-second cinematic 3D animated cooking sequence inside…
 

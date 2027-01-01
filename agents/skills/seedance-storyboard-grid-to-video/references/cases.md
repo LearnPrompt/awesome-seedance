@@ -133,7 +133,7 @@ Create a 12-second 16:9 animated croissant-making sequence that follows the 8-sh
 
 ## E3 · Santa opens a golden perfume and flies over a snowy night city
 
-- Seedance 2.5 · creator: @Xaroon_x · heat: 70
+- Seedance 2.5 · creator: @Xaroon_x · heat: 69
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-spectacular-30-second-hollywood-quality-christmas-commercial-titled-s-becb1ad1b9b6) · [finished media](https://media.goodcase.ai/cases/b28cd61114e8.mp4) · [poster](https://media.goodcase.ai/cases/5f6125f159eb.jpg) · [original source](https://x.com/Xaroon_x/status/2130312395847238038)
 - Summary: Santa's got a magical Christmas surprise 🎅✨ Watch the festive magic come alive with Seedance 2.5 on @WizstarAI Pure Christmas wonder 🎄 #WizstarChristmas #Wizs…
 
@@ -240,7 +240,7 @@ Low tracking, front pursuit, side tracking, shoulder-mounted chase, whip-pans an
 
 ## E5 · Apartment Arrival Storyboard Animation
 
-- Seedance 2.0 · creator: @Just_sharon7 · heat: 55
+- Seedance 2.0 · creator: @Just_sharon7 · heat: 54
 - Evidence: [GoodCase](https://goodcase.ai/cases/apartment-arrival-storyboard-animation) · [finished media](https://media.goodcase.ai/media/video/apartment-arrival-storyboard-animation.mp4) · [poster](https://media.goodcase.ai/media/poster/apartment-arrival-storyboard-animation.jpg) · [original source](https://x.com/Just_sharon7/status/2083912532692001128)
 - Summary: A cinematic 3D character animation sequence based on a storyboard, depicting a woman returning home and interacting with her apartment.
 
@@ -506,7 +506,7 @@ SHOT 4 — 0:06–0
 
 ## E8 · Volcanic Eruption Turns Into a Sea of Popcorn
 
-- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 35
+- Seedance 2.5 · creator: @ElsaSofia__AI · heat: 34
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-17-second-ultra-realistic-cinematic-vertical-video-featuring-the-woman-6be0338020cb) · [finished media](https://media.goodcase.ai/cases/75519cb11dc5.mp4) · [poster](https://media.goodcase.ai/cases/d81423b0e9e5.jpg) · [original source](https://x.com/ElsaSofia__AI/status/2104753404627268008)
 - Summary: Made with Seedance 2.5 Duration: 17 seconds Aspect Ratio: 16:9 Prompt: Create a 17-second ultra-realistic cinematic vertical video featuring the woman from the …
 

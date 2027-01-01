@@ -6,7 +6,7 @@ Generated from `data/cases.json` + `data/case-taxonomy.json`. Do not hand-edit.
 
 ## E1 · Seoul Summer Night Vlog
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 98 · stability: 76
+- Seedance 2.5 · creator: @AIwithkhan · heat: 97 · stability: 76
 - Evidence: [GoodCase](https://goodcase.ai/cases/vlog-c8171f712492) · [finished media](https://media.goodcase.ai/media/video/vlog-c8171f712492.mp4) · [poster](https://media.goodcase.ai/media/poster/vlog-c8171f712492.jpg) · [original source](https://x.com/AIwithkhan/status/2092971211169100048)
 - Summary: 一份详尽的脚本式提示词，用于创作一段展现首尔夏夜怀旧家庭录像风格的视频。
 
@@ -334,7 +334,7 @@ Authentic low-quality smartphone microphone. Distant Korean street conversations
 
 ## E8 · Early-2000s Seoul Couple's Afternoon Drive
 
-- Seedance 2.5 · creator: @AIwithkhan · heat: 85
+- Seedance 2.5 · creator: @AIwithkhan · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-create-a-30-second-1080p-ultra-realistic-early-2000s-consumer-dv-camcorder-hom-a3fa022a7b4e) · [finished media](https://media.goodcase.ai/cases/0c1a24cc546f.mp4) · [poster](https://media.goodcase.ai/cases/64e9f9e3ac3b.jpg) · [original source](https://x.com/AIwithkhan/status/2104776214066188611)
 - Summary: A Little Drive, A Little Love ❤️ Seedance 2.5 Prompt: Create a 30-second, 1080p ultra-realistic early-2000s consumer DV camcorder home video of a young Korean c…
 

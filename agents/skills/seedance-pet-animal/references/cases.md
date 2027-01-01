@@ -62,7 +62,7 @@ The camera naturally lowers a little as he walks further along the path beside t
 
 ## E3 · A small rooster leaves giant tracks on wet concrete
 
-- Seedance 2.5 · creator: @Ambani_Wessley · heat: 83
+- Seedance 2.5 · creator: @Ambani_Wessley · heat: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-a-small-rooster-walks-on-wet-concrete-leaving-giant-chicken-tracks-25b16f13a3fb) · [finished media](https://media.goodcase.ai/cases/4f0fa1f89cf3.mp4) · [poster](https://media.goodcase.ai/cases/6f8b5d0e802a.jpg) · [original source](https://x.com/Ambani_Wessley/status/2120560736804245591)
 - Summary: A rooster walked across my fresh cement and left the biggest chicken tracks I've ever seen 💀 Made this with Pika" "Seedance 2.5 4K. Look at the cement texture …
 
@@ -195,7 +195,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 
 ## E6 · Underwater Animal Orchestra
 
-- Seedance 2.5 · creator: @thisismariaa25 · heat: 69 · stability: 80
+- Seedance 2.5 · creator: @thisismariaa25 · heat: 68 · stability: 80
 - Evidence: [GoodCase](https://goodcase.ai/cases/underwater-animal-orchestra) · [finished media](https://media.goodcase.ai/media/video/underwater-animal-orchestra.mp4) · [poster](https://media.goodcase.ai/cases/650742381d92.jpg) · [original source](https://x.com/thisismariaa25/status/2087112692809060493)
 - Summary: A creative cinematic prompt for Seedance 2.5 depicting an orchestra of sea animals like octopuses and dolphins performing deep underwater.
 
@@ -255,7 +255,7 @@ Maintain consistent animal appearances throughout the entire video.
 
 ## E8 · Woman rescues a rain-soaked kitten, then they share spaghetti
 
-- Seedance 2.5 · creator: @Aiwithmaha · heat: 65
+- Seedance 2.5 · creator: @Aiwithmaha · heat: 64
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-create-a-30-second-ultra-realistic-cinematic-emotional-short-film-in-vertical-9-020b16110b31) · [finished media](https://media.goodcase.ai/cases/184bd993e72a.mp4) · [poster](https://media.goodcase.ai/cases/9568bce8bc64.jpg) · [original source](https://x.com/Aiwithmaha/status/2118903281280020855)
 - Summary: A little kindness can turn a rainy day into a beautiful story. Sometimes, saving a tiny life means everything! Made using Seedance 2.5 on @CuddlerAI #CuddlerHal…
 

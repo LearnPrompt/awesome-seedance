@@ -16,21 +16,21 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 133 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 134 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 132 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 110 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 95 | 3 |
-| [Cinematic travel montage](#travel-city-walk) | 79 | 5 |
-| [Product ad shot design](#product-ad-shot-design) | 77 | 2 |
-| [Pets and animals as the lead](#pets-and-animals-lead) | 76 | 2 |
-| [Animation style and character consistency](#animation-style-consistency) | 70 | 2 |
-| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 59 | 1 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 96 | 3 |
+| [Cinematic travel montage](#travel-city-walk) | 80 | 5 |
+| [Product ad shot design](#product-ad-shot-design) | 79 | 2 |
+| [Pets and animals as the lead](#pets-and-animals-lead) | 77 | 2 |
+| [Animation style and character consistency](#animation-style-consistency) | 71 | 2 |
+| [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 60 | 1 |
+| [Early-2000s DV home video](#retro-dv-home-video) | 50 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
-| [Early-2000s DV home video](#retro-dv-home-video) | 48 | 3 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 44 | 1 |
-| [Process and transformation story](#process-transformation-story) | 42 | 0 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 45 | 1 |
+| [Process and transformation story](#process-transformation-story) | 43 | 0 |
+| [Food close-ups and eating ASMR](#food-asmr) | 40 | 0 |
 | [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
-| [Food close-ups and eating ASMR](#food-asmr) | 39 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 35 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-133 cases from 90 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+134 cases from 91 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 59 tested, 55 passed
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-95 cases from 80 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+96 cases from 81 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 
@@ -147,7 +147,7 @@ npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts
 
 > One traveller moves through a place scene by scene, each with its own timecode, location and one short line; polish comes from film grain and golden-hour light.
 
-79 cases from 50 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+80 cases from 51 creators · 5 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/travel-city-walk?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 31 tested, 29 passed
 
@@ -169,7 +169,7 @@ npx skills add LearnPrompt/goodcase --skill travel-city-walk
 
 > Turn a product benefit into an opening hook, usage scene, and branded closing shot.
 
-77 cases from 51 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+79 cases from 52 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/product-ad-shot-design?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 44 tested, 43 passed
 
@@ -188,7 +188,7 @@ npx skills add LearnPrompt/goodcase --skill product-ad-shot-design
 
 > The animal is the lead and a phone is the only camera: lock the count to one, keep it behaving like an animal, let the payoff be it closing in on the lens.
 
-76 cases from 42 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+77 cases from 43 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/pets-and-animals-lead?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 34 tested, 31 passed
 
@@ -207,7 +207,7 @@ npx skills add LearnPrompt/goodcase --skill pets-and-animals-lead
 
 > Keep character design, movement language, and visual texture stable across animated shots.
 
-70 cases from 57 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+71 cases from 57 creators · 2 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/animation-style-consistency?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 38 tested, 34 passed
 
@@ -226,7 +226,7 @@ npx skills add LearnPrompt/goodcase --skill animation-style-consistency
 
 > One person, one look, a handful of places: a head-to-toe appearance lock carries the clip, each scene gets one location, one gesture and one light.
 
-59 cases from 44 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+60 cases from 45 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 19 tested, 15 passed
 
@@ -237,6 +237,26 @@ npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait
 | Creator | Method | Cases | Install | Page |
 | --- | --- | --- | --- | --- |
 | MissDelulu9 | Fashion lookbook and portrait film | 3 | `npx skills add LearnPrompt/goodcase --skill fashion-lookbook-portrait-by-1rotam5` | [goodcase.ai](https://goodcase.ai/skills/fashion-lookbook-portrait-by-1rotam5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+
+<a id="retro-dv-home-video"></a>
+
+### Early-2000s DV home video
+
+> Period feel bought with a camcorder-flaw list and one small everyday event, so the clip plays like a real old tape.
+
+50 cases from 36 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+Stable · 34 tested, 28 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
+```
+
+| Creator | Method | Cases | Install | Page |
+| --- | --- | --- | --- | --- |
+| oggii_0 | Early-2000s DV home video | 4 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-2zdsi5` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-2zdsi5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| techhalla | Early-2000s DV home video | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-6moylp` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-6moylp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
+| AIwithkhan | Early-2000s DV home video | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
 <a id="horror-suspense-short"></a>
 
@@ -258,33 +278,13 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 | AIwithSynthia | Horror and suspense short<br><sub>4 tested, 1 passed</sub> | 8 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-1ktgmlf` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-1ktgmlf?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 | auqibhabib | Horror and suspense short<br><sub>Stable · 3 tested, 3 passed</sub> | 5 | `npx skills add LearnPrompt/goodcase --skill horror-suspense-short-by-43hd7f` | [goodcase.ai](https://goodcase.ai/skills/horror-suspense-short-by-43hd7f?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
 
-<a id="retro-dv-home-video"></a>
-
-### Early-2000s DV home video
-
-> Period feel bought with a camcorder-flaw list and one small everyday event, so the clip plays like a real old tape.
-
-48 cases from 34 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-Stable · 34 tested, 28 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill retro-dv-home-video
-```
-
-| Creator | Method | Cases | Install | Page |
-| --- | --- | --- | --- | --- |
-| oggii_0 | Early-2000s DV home video | 4 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-2zdsi5` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-2zdsi5?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| techhalla | Early-2000s DV home video | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-6moylp` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-6moylp?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-| AIwithkhan | Early-2000s DV home video | 3 | `npx skills add LearnPrompt/goodcase --skill retro-dv-home-video-by-wat8s8` | [goodcase.ai](https://goodcase.ai/skills/retro-dv-home-video-by-wat8s8?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=methods) |
-
 <a id="twist-comedy-skit"></a>
 
 ### Twist-ending comedy skit
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-44 cases from 32 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+45 cases from 33 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 22 tested, 19 passed
 
@@ -302,12 +302,28 @@ npx skills add LearnPrompt/goodcase --skill twist-comedy-skit
 
 > Compress making or transformation into a readable story with a clear start, continuous steps, and end state.
 
-42 cases from 38 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/process-transformation-story?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+43 cases from 38 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/process-transformation-story?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 22 tested, 14 passed
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill process-transformation-story
+```
+
+No creator methods yet.
+
+<a id="food-asmr"></a>
+
+### Food close-ups and eating ASMR
+
+> Cooking close-ups, mukbang and eating vlogs. They work when every beat shows one visible change in the food and one matching sound, and the dish stays the same dish from first frame to last.
+
+40 cases from 30 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+Stable · 18 tested, 15 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill food-asmr
 ```
 
 No creator methods yet.
@@ -324,22 +340,6 @@ Stable · 13 tested, 12 passed
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
-```
-
-No creator methods yet.
-
-<a id="food-asmr"></a>
-
-### Food close-ups and eating ASMR
-
-> Cooking close-ups, mukbang and eating vlogs. They work when every beat shows one visible change in the food and one matching sound, and the dish stays the same dish from first frame to last.
-
-39 cases from 30 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/food-asmr?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-Stable · 18 tested, 15 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill food-asmr
 ```
 
 No creator methods yet.
