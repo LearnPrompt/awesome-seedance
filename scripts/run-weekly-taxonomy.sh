@@ -64,7 +64,7 @@ if [ "$PREP_CODE" -ne 0 ]; then
 fi
 cd "$REPO_DIR"
 log "已对齐 origin/main：$(git log --oneline -1)，工作区 $(git status --porcelain | wc -l | tr -d ' ') 处改动"
-node scripts/weekly-taxonomy.mjs "$@" 2>&1 | tee -a "$LOG"
+node scripts/weekly-taxonomy.mjs "$@" </dev/null 2>&1 | tee -a "$LOG"
 CODE=${PIPESTATUS[0]}
 log "weekly taxonomy 结束：exit $CODE（0 全过，2 有闸门未过，其他为运行错误）"
 if [ "$CODE" -ne 0 ] && [ "$CODE" -ne 2 ] && [ ! -f "$REPORT_DIR/$DATE.md" ]; then
