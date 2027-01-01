@@ -64,7 +64,7 @@
 | 2 | 发给任意 AI 对话，拿到一条按这个结构写好的 Seedance 提示语 |
 | 3 | 粘到 Seedance（即梦 / Dreamina）生成；效果不对先回头看常见坑，再改提示语重跑 |
 
-## 这一类的案例（已归类 85 条，按热度）
+## 这一类的案例（已归类 92 条，按热度）
 
 | 预览 | 案例 | 版本 | 热度 |
 | --- | --- | --- | --- |
@@ -76,12 +76,12 @@
 | <a href="https://goodcase.ai/cases/0x-zyven-seedance-2-5-ai-53f045f60e5a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/96ff2e5a63b2.jpg" width="160" alt="雪夜末班，乘客向老站长挥手告别"></a> | [雪夜末班，乘客向老站长挥手告别](https://goodcase.ai/cases/0x-zyven-seedance-2-5-ai-53f045f60e5a?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 82 |
 | <a href="https://goodcase.ai/cases/seedance-for-a-moment-everything-stopped-aec7d1f285c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/29026eab0155.jpg" width="160" alt="海滩救援后的俏皮喷水"></a> | [海滩救援后的俏皮喷水](https://goodcase.ai/cases/seedance-for-a-moment-everything-stopped-aec7d1f285c4?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 81 |
 | <a href="https://goodcase.ai/cases/seedance-2-5-horizontal-16-9-video-26-seconds-eight-shots-with-hard-cuts-a-scene-from-a-l-537f76c15ae7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/4a4ef135a952.jpg" width="160" alt="海难巨女沉睡沙滩，岛民与小狗探视"></a> | [海难巨女沉睡沙滩，岛民与小狗探视](https://goodcase.ai/cases/seedance-2-5-horizontal-16-9-video-26-seconds-eight-shots-with-hard-cuts-a-scene-from-a-l-537f76c15ae7?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 80 |
+| <a href="https://goodcase.ai/cases/0xdripz-seedance-2-6-ai-ebb60e5561b3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/812cc05b649a.jpg" width="160" alt="宇航员误落撒哈拉获赠薄荷茶"></a> | [宇航员误落撒哈拉获赠薄荷茶](https://goodcase.ai/cases/0xdripz-seedance-2-6-ai-ebb60e5561b3?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 79 |
 | <a href="https://goodcase.ai/cases/korean-fantasy-romance-drama?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/media/poster/korean-fantasy-romance-drama.jpg" width="160" alt="Korean Fantasy Romance Drama"></a> | [Korean Fantasy Romance Drama](https://goodcase.ai/cases/korean-fantasy-romance-drama?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.0 | 79 |
 | <a href="https://goodcase.ai/cases/seedance-2-5-imagine-being-so-dangerous-that-even-explosions-are-just-background-effects-b4cf0b723ee1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/835ae0551b0e.jpg" width="160" alt="粉发女子在午夜公路爆炸前从容走来"></a> | [粉发女子在午夜公路爆炸前从容走来](https://goodcase.ai/cases/seedance-2-5-imagine-being-so-dangerous-that-even-explosions-are-just-background-effects-b4cf0b723ee1?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 79 |
 | <a href="https://goodcase.ai/cases/seedance-2-5-one-girl-5d30a4a6712c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/3133beac79ec.jpg" width="160" alt="渔村少女驾艇抢救海啸受困者"></a> | [渔村少女驾艇抢救海啸受困者](https://goodcase.ai/cases/seedance-2-5-one-girl-5d30a4a6712c?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 79 |
-| <a href="https://goodcase.ai/cases/seedance-this-is-not-the-ending-you-think-it-is-4b817978c02e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/ce27afa4b3de.jpg" width="160" alt="枪口下闪回的金色恋歌"></a> | [枪口下闪回的金色恋歌](https://goodcase.ai/cases/seedance-this-is-not-the-ending-you-think-it-is-4b817978c02e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 79 |
 
-其余 73 条在[完整画廊](../../gallery.zh.md)和 [goodcase.ai](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) 上。
+其余 80 条在[完整画廊](../../gallery.zh.md)和 [goodcase.ai](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) 上。
 
 ---
 

@@ -64,7 +64,7 @@ Fights read as real when the prompt specifies biomechanics, contact points and a
 | 2 | Send it to any AI chat and get back a Seedance prompt written to this structure. |
 | 3 | Paste that prompt into Seedance (Dreamina / Jimeng) and generate. If the result is off, check the pitfalls first, then adjust and re-run. |
 
-## Cases in this category (132 filed, by heat)
+## Cases in this category (135 filed, by heat)
 
 | Preview | Case | Version | Heat |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Fights read as real when the prompt specifies biomechanics, contact points and a
 | <a href="https://goodcase.ai/cases/seedance-2-5-create-an-80-second-cinematic-korean-fantasy-action-scene-with-photorealistic-v-438797e2b058?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/bd6273343ddf.jpg" width="160" alt="A girl in a blue gown fights students with a floral magic sword"></a> | [A girl in a blue gown fights students with a floral magic sword](https://goodcase.ai/cases/seedance-2-5-create-an-80-second-cinematic-korean-fantasy-action-scene-with-photorealistic-v-438797e2b058?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 82 |
 | <a href="https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases"><img src="https://media.goodcase.ai/cases/55522a6c2335.jpg" width="160" alt="【全局视觉、物理光效与合规总控】"></a> | [【全局视觉、物理光效与合规总控】](https://goodcase.ai/cases/seedance-2-5-aeb264bc146e?utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases) | 2.5 | 81 |
 
-The other 120 are in the [full gallery](../../gallery.md) and on [goodcase.ai](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases).
+The other 123 are in the [full gallery](../../gallery.md) and on [goodcase.ai](https://goodcase.ai/cases?filter=video&q=seedance&utm_source=awesome-seedance&utm_medium=github&utm_campaign=templates&utm_content=cases).
 
 ---
 
