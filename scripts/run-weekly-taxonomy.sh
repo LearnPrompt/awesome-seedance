@@ -25,20 +25,20 @@ fail_report() {
   # 准备阶段失败：runner 没跑起来，这里自己写报告，保证「每次执行完都有一份报告」。
   local step="$1" detail="$2" file="$REPORT_DIR/$DATE.md"
   {
-    echo "# awesome-seedance 每周归类报告 · $DATE"
+    echo "# awesome-seedance 每周归类报告 · ${DATE}"
     echo
     echo "**结论：准备阶段失败，本次没有标注、没有推送**"
     echo
-    echo "失败步骤：$step"
+    echo "失败步骤：${step}"
     echo
     echo '```'
     echo "$detail" | tail -20
     echo '```'
     echo
-    echo "专用 clone：$REPO_DIR。日志：$LOG。修好后可以手动重跑：bash scripts/run-weekly-taxonomy.sh"
+    echo "专用 clone：${REPO_DIR}。日志：${LOG}。修好后可以手动重跑：bash scripts/run-weekly-taxonomy.sh"
   } > "$file"
-  log "ABORT：$step 失败，已写失败报告 $file"
-  osascript -e "display notification \"准备阶段失败：$step，见报告\" with title \"awesome-seedance 每周归类\"" >/dev/null 2>&1 || true
+  log "ABORT：${step} 失败，已写失败报告 ${file}"
+  osascript -e "display notification \"准备阶段失败：${step}，见报告\" with title \"awesome-seedance 每周归类\"" >/dev/null 2>&1 || true
   exit 1
 }
 
@@ -64,10 +64,10 @@ if [ "$PREP_CODE" -ne 0 ]; then
 fi
 cd "$REPO_DIR"
 log "已对齐 origin/main：$(git log --oneline -1)，工作区 $(git status --porcelain | wc -l | tr -d ' ') 处改动"
-node scripts/weekly-taxonomy.mjs "$@" 2>&1 | tee -a "$LOG"
+node scripts/weekly-taxonomy.mjs "$@" </dev/null 2>&1 | tee -a "$LOG"
 CODE=${PIPESTATUS[0]}
-log "weekly taxonomy 结束：exit $CODE（0 全过，2 有闸门未过，其他为运行错误）"
+log "weekly taxonomy 结束：exit ${CODE}（0 全过，2 有闸门未过，其他为运行错误）"
 if [ "$CODE" -ne 0 ] && [ "$CODE" -ne 2 ] && [ ! -f "$REPORT_DIR/$DATE.md" ]; then
-  fail_report "node scripts/weekly-taxonomy.mjs（exit $CODE）" "$(tail -30 "$LOG")"
+  fail_report "node scripts/weekly-taxonomy.mjs（exit ${CODE}）" "$(tail -30 "$LOG")"
 fi
 exit "$CODE"

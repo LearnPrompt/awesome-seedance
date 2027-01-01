@@ -1,5 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { applyReview, buildLabelAliases, buildLabelPrompt, buildReviewPrompt, chunk, decide, digestCase, evaluateBacklogGate, evaluateGates, interpretModelOutput, parseLabelResponse, partitionByBaseline, renderReport, reviewGate, validateLabels, validateReviews, SPIKE_MIN_ADDED } from "./weekly-taxonomy.mjs";
 
 const known = new Set(["handheld-ugc-vlog", "food-asmr"]);
@@ -193,4 +198,73 @@ test("decide never writes null for carryover unclear cases so they remain eligib
   const remaining = initial.filter((c) => !(c.slug in assign));
   const afterTemplateChange = partitionByBaseline(remaining, { ...baseline, templatesChanged: true, daysSinceBaseline: 1 });
   assert.deepEqual(afterTemplateChange.dueCarryover.map((c) => c.slug), ["old-h", "old-m", "old-l"]);
+});
+
+test("run-weekly-taxonomy.sh via /bin/bash -s handles UTF-8 variable boundaries, stdin-reading node, exit codes 0/2/1, and fail report", () => {
+  const scriptPath = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "run-weekly-taxonomy.sh");
+  const scriptContent = fs.readFileSync(scriptPath, "utf8");
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), "weekly-taxonomy-sh-"));
+  try {
+    const bareRepo = path.join(tmpRoot, "origin.git");
+    const workClone = path.join(tmpRoot, "clone");
+    const fakeBin = path.join(tmpRoot, "bin");
+    fs.mkdirSync(fakeBin, { recursive: true });
+
+    const gitEnv = {
+      ...process.env,
+      GIT_AUTHOR_NAME: "Test",
+      GIT_AUTHOR_EMAIL: "test@example.com",
+      GIT_COMMITTER_NAME: "Test",
+      GIT_COMMITTER_EMAIL: "test@example.com",
+    };
+    assert.equal(spawnSync("git", ["init", "--bare", "-b", "main", bareRepo], { env: gitEnv }).status, 0);
+    assert.equal(spawnSync("git", ["clone", bareRepo, workClone], { env: gitEnv }).status, 0);
+    fs.mkdirSync(path.join(workClone, "scripts"), { recursive: true });
+    fs.writeFileSync(path.join(workClone, "scripts", "weekly-taxonomy.mjs"), "// stub\n");
+    assert.equal(spawnSync("git", ["-C", workClone, "add", "."], { env: gitEnv }).status, 0);
+    assert.equal(spawnSync("git", ["-C", workClone, "commit", "-m", "init"], { env: gitEnv }).status, 0);
+    assert.equal(spawnSync("git", ["-C", workClone, "push", "-u", "origin", "main"], { env: gitEnv }).status, 0);
+
+    // Stub node that drains stdin (would corrupt bash -s if stdin were not detached) and exits with FAKE_NODE_EXIT.
+    const fakeNode = path.join(fakeBin, "node");
+    fs.writeFileSync(fakeNode, "#!/bin/sh\ncat >/dev/null\necho \"FAKE_NODE_EXIT=${FAKE_NODE_EXIT}\"\nexit \"${FAKE_NODE_EXIT:-0}\"\n", { mode: 0o755 });
+    // No-op osascript stub so tests never pop desktop notifications.
+    const fakeOsascript = path.join(fakeBin, "osascript");
+    fs.writeFileSync(fakeOsascript, "#!/bin/sh\nexit 0\n", { mode: 0o755 });
+
+    for (const code of [0, 2, 1]) {
+      const fakeHome = path.join(tmpRoot, `home-${code}`);
+      fs.mkdirSync(fakeHome, { recursive: true });
+      const res = spawnSync("/bin/bash", ["-s", "--", "--push"], {
+        input: scriptContent,
+        encoding: "utf8",
+        env: {
+          PATH: `${fakeBin}:/usr/bin:/bin`,
+          HOME: fakeHome,
+          LC_ALL: "en_US.UTF-8",
+          LANG: "en_US.UTF-8",
+          WEEKLY_REPO_DIR: workClone,
+          FAKE_NODE_EXIT: String(code),
+        },
+      });
+      assert.equal(res.status, code, `expected exit ${code}, got ${res.status}, stderr=${res.stderr}`);
+      assert.doesNotMatch(res.stderr || "", /unbound variable/i);
+      const logText = fs.readFileSync(path.join(fakeHome, ".awesome-seedance-weekly", "weekly.log"), "utf8");
+      assert.match(logText, new RegExp(`weekly taxonomy 结束：exit ${code}（0 全过`));
+
+      const reportDir = path.join(fakeHome, "Downloads", "awesome-seedance-weekly");
+      const reports = fs.readdirSync(reportDir).filter((f) => f.endsWith(".md"));
+      if (code === 1) {
+        assert.equal(reports.length, 1, "exit 1 without runner report must write fail_report");
+        const rep = fs.readFileSync(path.join(reportDir, reports[0]), "utf8");
+        assert.match(rep, /失败步骤：node scripts\/weekly-taxonomy\.mjs（exit 1）/);
+        assert.match(rep, /专用 clone：.+。日志：.+。/);
+        assert.match(logText, /ABORT：node scripts\/weekly-taxonomy\.mjs（exit 1） 失败/);
+      } else {
+        assert.equal(reports.length, 0, `exit ${code} should not create a prep fail_report`);
+      }
+    }
+  } finally {
+    fs.rmSync(tmpRoot, { recursive: true, force: true });
+  }
 });
