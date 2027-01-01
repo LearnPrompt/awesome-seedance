@@ -24,8 +24,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 134,
-      "creatorCount": 91,
+      "caseCount": 135,
+      "creatorCount": 92,
       "install": "npx skills add LearnPrompt/goodcase --skill epic-fantasy-scifi-spectacle",
       "url": "https://goodcase.ai/skills/epic-fantasy-scifi-spectacle",
       "cover": "https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261020/6ad4b41e000000000c009966/poster-cover.webp",
@@ -920,8 +920,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 96,
-      "creatorCount": 81,
+      "caseCount": 100,
+      "creatorCount": 85,
       "install": "npx skills add LearnPrompt/goodcase --skill sports-extreme-stunts",
       "url": "https://goodcase.ai/skills/sports-extreme-stunts",
       "cover": "https://media.goodcase.ai/cases/fcdb4b8b3c09.jpg",
@@ -1651,8 +1651,8 @@
       },
       "styleTag": null,
       "creator": null,
-      "caseCount": 45,
-      "creatorCount": 33,
+      "caseCount": 47,
+      "creatorCount": 35,
       "install": "npx skills add LearnPrompt/goodcase --skill twist-comedy-skit",
       "url": "https://goodcase.ai/skills/twist-comedy-skit",
       "cover": "https://media.goodcase.ai/media/poster/2d-sticker-capybara-kitchen-prank.jpg",
@@ -1713,6 +1713,31 @@
       }
     },
     {
+      "slug": "vehicles-at-speed",
+      "baseSlug": "vehicles-at-speed",
+      "kind": "shared",
+      "title": {
+        "en": "Cars and vehicles at speed",
+        "zh": "汽车与载具速度片"
+      },
+      "description": {
+        "en": "One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.",
+        "zh": "机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。"
+      },
+      "styleTag": null,
+      "creator": null,
+      "caseCount": 41,
+      "creatorCount": 29,
+      "install": "npx skills add LearnPrompt/goodcase --skill vehicles-at-speed",
+      "url": "https://goodcase.ai/skills/vehicles-at-speed",
+      "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",
+      "gate": {
+        "status": "stable",
+        "tested": 13,
+        "passed": 12
+      }
+    },
+    {
       "slug": "food-asmr",
       "baseSlug": "food-asmr",
       "kind": "shared",
@@ -1735,31 +1760,6 @@
         "status": "stable",
         "tested": 18,
         "passed": 15
-      }
-    },
-    {
-      "slug": "vehicles-at-speed",
-      "baseSlug": "vehicles-at-speed",
-      "kind": "shared",
-      "title": {
-        "en": "Cars and vehicles at speed",
-        "zh": "汽车与载具速度片"
-      },
-      "description": {
-        "en": "One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.",
-        "zh": "机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。"
-      },
-      "styleTag": null,
-      "creator": null,
-      "caseCount": 40,
-      "creatorCount": 28,
-      "install": "npx skills add LearnPrompt/goodcase --skill vehicles-at-speed",
-      "url": "https://goodcase.ai/skills/vehicles-at-speed",
-      "cover": "https://media.goodcase.ai/cases/588d8908ac46.jpg",
-      "gate": {
-        "status": "stable",
-        "tested": 13,
-        "passed": 12
       }
     },
     {

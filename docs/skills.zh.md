@@ -16,10 +16,10 @@
 
 | Skill | 案例 | 创作者方法 |
 | --- | --- | --- |
-| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 134 | 10 |
+| [奇幻科幻大场面](#epic-fantasy-scifi-spectacle) | 135 | 10 |
 | [动作连续性编排](#action-continuity-choreography) | 132 | 10 |
 | [POV / Vlog 临场感](#pov-vlog-presence) | 110 | 12 |
-| [体育与极限运动](#sports-extreme-stunts) | 96 | 3 |
+| [体育与极限运动](#sports-extreme-stunts) | 100 | 3 |
 | [电影感旅行漫游](#travel-city-walk) | 80 | 5 |
 | [产品广告镜头](#product-ad-shot-design) | 79 | 2 |
 | [宠物动物当主角](#pets-and-animals-lead) | 77 | 2 |
@@ -27,10 +27,10 @@
 | [时尚 lookbook 与人像写真片](#fashion-lookbook-portrait) | 60 | 1 |
 | [早年 DV 家庭录像](#retro-dv-home-video) | 50 | 3 |
 | [恐怖悬疑短片](#horror-suspense-short) | 49 | 3 |
-| [反转搞笑短片](#twist-comedy-skit) | 45 | 1 |
+| [反转搞笑短片](#twist-comedy-skit) | 47 | 1 |
 | [过程与变换叙事](#process-transformation-story) | 43 | 0 |
+| [汽车与载具速度片](#vehicles-at-speed) | 41 | 0 |
 | [美食特写与吃播 ASMR](#food-asmr) | 40 | 0 |
-| [汽车与载具速度片](#vehicles-at-speed) | 40 | 0 |
 | [3D 卡通角色短片](#3d-cartoon-character-short) | 35 | 0 |
 | [电影感剧情短片](#cinematic-drama-scene) | 19 | 0 |
 | [舞台表演与舞蹈 MV](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@
 
 > 巨龙、泰坦、世界观展示：每个实体单独定义，镜头按时间码切，尺度感靠低机位和参照物换来。
 
-134 个案例，来自 91 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+135 个案例，来自 92 位创作者 · 10 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 59 条例证实测，55 条通过
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > 全押在动作闭环上：从助跑到落地按顺序写出来，要哪几项物理就点名哪几项，负面清单专门打掉飞行、悬浮和瞬移。
 
-96 个案例，来自 81 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+100 个案例，来自 85 位创作者 · 3 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 17 条例证实测，14 条通过
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 
 > 所有节拍都为一个笑点服务，笑点落在看得见的东西上，荒诞设定配一本正经的镜头。
 
-45 个案例，来自 33 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+47 个案例，来自 35 位创作者 · 1 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 稳定复现 · 22 条例证实测，19 条通过
 
@@ -312,6 +312,22 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 暂时还没有创作者方法。
 
+<a id="vehicles-at-speed"></a>
+
+### 汽车与载具速度片
+
+> 机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。
+
+41 个案例，来自 29 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+稳定复现 · 13 条例证实测，12 条通过
+
+```bash
+npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
+```
+
+暂时还没有创作者方法。
+
 <a id="food-asmr"></a>
 
 ### 美食特写与吃播 ASMR
@@ -324,22 +340,6 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill food-asmr
-```
-
-暂时还没有创作者方法。
-
-<a id="vehicles-at-speed"></a>
-
-### 汽车与载具速度片
-
-> 机器从头到尾是同一台，出力的是镜头：先按部件锁车，再用编号分镜表把时长排满，每秒换机位。
-
-40 个案例，来自 28 位创作者 · 0 个创作者方法 · [在 goodcase.ai 打开](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-稳定复现 · 13 条例证实测，12 条通过
-
-```bash
-npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
 ```
 
 暂时还没有创作者方法。

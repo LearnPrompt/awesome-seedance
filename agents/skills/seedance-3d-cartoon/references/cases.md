@@ -222,7 +222,7 @@ Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, 
 
 ## E7 · Toddler Copies Dad’s Shaving, Foam Beard Makes Parents Laugh
 
-- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 93
+- Seedance 2.5 · creator: @Zarnab_with_Ai · heat: 92
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-made-with-seedance-2-5-d46c440165fa) · [finished media](https://media.goodcase.ai/cases/8713505d38ad.mp4) · [poster](https://media.goodcase.ai/cases/e7b938f20d48.jpg) · [original source](https://x.com/Zarnab_with_Ai/status/2106560621932384657)
 - Summary: Made with seedance 2.5 Prompt 👇 Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format. Scene: A cute little toddl…
 

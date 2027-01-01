@@ -91,7 +91,7 @@ SINGLE CONTINUOUS SHOT（00:00-00:29）
 
 ## E2 · The 5 PM Office Escape
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 85
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 84
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-leaving-work-at-five-shouldn-t-require-stealth-mode-but-her-boss-made-it-a-mis-8495c8c9337e) · [finished media](https://media.goodcase.ai/cases/45855b91fd6e.mp4) · [poster](https://media.goodcase.ai/cases/199c37ba7f84.jpg) · [original source](https://x.com/Just_sharon7/status/2099440985872933199)
 - Summary: Leaving work at five shouldn’t require stealth mode, but her boss made it a mission. Seedance 2.5 0n @SJinn_Agent Prompt SCENE CONTEXT A 30-second realistic AAA…
 
@@ -318,7 +318,7 @@ ABSOLUTE LOCKS: Exactly one hard cut at 27s. First 27 seconds completely continu
 
 ## E7 · Three Children Search for a Mysterious Station Beneath the Snow
 
-- Seedance 2.5 · creator: @Just_sharon7 · heat: 71 · stability: 82
+- Seedance 2.5 · creator: @Just_sharon7 · heat: 70 · stability: 82
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-a-mysterious-train-station-is-buried-beneath-the-snow-and-three-friends-are-de-118e70d4e33e) · [finished media](https://media.goodcase.ai/cases/9007759eac57.mp4) · [poster](https://media.goodcase.ai/cases/79e519115cd2.jpg) · [original source](https://x.com/Just_sharon7/status/2099820658880548879)
 - Summary: A mysterious train station is buried beneath the snow, and three friends are determined to find it before sunrise. Seedance 2.5 on @SJinn_Agent Prompt A 30-seco…
 
@@ -352,7 +352,7 @@ Sequence:
 
 ## E8 · A shop clerk presents headphones and a speaker in a game store
 
-- Seedance 2.5 · creator: @Alifkhanzxx · heat: 67
+- Seedance 2.5 · creator: @Alifkhanzxx · heat: 66
 - Evidence: [GoodCase](https://goodcase.ai/cases/alifkhanzxx-seedance-2-5-ai-7c42c1122082) · [finished media](https://media.goodcase.ai/cases/517c0be9ca4d.mp4) · [poster](https://media.goodcase.ai/cases/514b46557ffd.jpg) · [original source](https://x.com/Alifkhanzxx/status/2124942301915177307)
 - Summary: This might be the most unexpected product placement in GTA 6. A digital camera sitting in a virtual shop, with an NPC doing the selling. I wanted to see how AI …
 

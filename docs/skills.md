@@ -16,10 +16,10 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 | Skill | Cases | Creator methods |
 | --- | --- | --- |
-| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 134 | 10 |
+| [Epic fantasy and sci-fi spectacle](#epic-fantasy-scifi-spectacle) | 135 | 10 |
 | [Action continuity choreography](#action-continuity-choreography) | 132 | 10 |
 | [POV and vlog presence](#pov-vlog-presence) | 110 | 12 |
-| [Sports and extreme stunts](#sports-extreme-stunts) | 96 | 3 |
+| [Sports and extreme stunts](#sports-extreme-stunts) | 100 | 3 |
 | [Cinematic travel montage](#travel-city-walk) | 80 | 5 |
 | [Product ad shot design](#product-ad-shot-design) | 79 | 2 |
 | [Pets and animals as the lead](#pets-and-animals-lead) | 77 | 2 |
@@ -27,10 +27,10 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 | [Fashion lookbook and portrait film](#fashion-lookbook-portrait) | 60 | 1 |
 | [Early-2000s DV home video](#retro-dv-home-video) | 50 | 3 |
 | [Horror and suspense short](#horror-suspense-short) | 49 | 3 |
-| [Twist-ending comedy skit](#twist-comedy-skit) | 45 | 1 |
+| [Twist-ending comedy skit](#twist-comedy-skit) | 47 | 1 |
 | [Process and transformation story](#process-transformation-story) | 43 | 0 |
+| [Cars and vehicles at speed](#vehicles-at-speed) | 41 | 0 |
 | [Food close-ups and eating ASMR](#food-asmr) | 40 | 0 |
-| [Cars and vehicles at speed](#vehicles-at-speed) | 40 | 0 |
 | [3D cartoon character short](#3d-cartoon-character-short) | 35 | 0 |
 | [Cinematic drama scene](#cinematic-drama-scene) | 19 | 0 |
 | [Stage and dance music video](#stage-dance-music-video) | 12 | 0 |
@@ -44,7 +44,7 @@ Each Skill installs with one line through the [skills CLI](https://github.com/ve
 
 > Dragons, titans, world reveals: one definition block per entity, timecoded cuts, and scale bought with low angles and reference objects.
 
-134 cases from 91 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+135 cases from 92 creators · 10 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/epic-fantasy-scifi-spectacle?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 59 tested, 55 passed
 
@@ -127,7 +127,7 @@ npx skills add LearnPrompt/goodcase --skill pov-vlog-presence
 
 > It all rides on the action loop: write every link from run-up to landing in order, name the physics you want by part, and spend the negative list on flying, hovering and teleporting.
 
-96 cases from 81 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+100 cases from 85 creators · 3 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/sports-extreme-stunts?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 17 tested, 14 passed
 
@@ -284,7 +284,7 @@ npx skills add LearnPrompt/goodcase --skill horror-suspense-short
 
 > Every beat serves one punchline that lands on something visible; absurd setups shot with a straight-faced camera.
 
-45 cases from 33 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+47 cases from 35 creators · 1 creator method · [Open on goodcase.ai](https://goodcase.ai/skills/twist-comedy-skit?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
 
 Stable · 22 tested, 19 passed
 
@@ -312,6 +312,22 @@ npx skills add LearnPrompt/goodcase --skill process-transformation-story
 
 No creator methods yet.
 
+<a id="vehicles-at-speed"></a>
+
+### Cars and vehicles at speed
+
+> One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.
+
+41 cases from 29 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
+
+Stable · 13 tested, 12 passed
+
+```bash
+npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
+```
+
+No creator methods yet.
+
 <a id="food-asmr"></a>
 
 ### Food close-ups and eating ASMR
@@ -324,22 +340,6 @@ Stable · 18 tested, 15 passed
 
 ```bash
 npx skills add LearnPrompt/goodcase --skill food-asmr
-```
-
-No creator methods yet.
-
-<a id="vehicles-at-speed"></a>
-
-### Cars and vehicles at speed
-
-> One machine from first frame to last while the camera does the work: lock the vehicle part by part, then fill the runtime with a numbered cut list that moves every second.
-
-40 cases from 28 creators · 0 creator methods · [Open on goodcase.ai](https://goodcase.ai/skills/vehicles-at-speed?utm_source=awesome-seedance&utm_medium=github&utm_campaign=skills&utm_content=official)
-
-Stable · 13 tested, 12 passed
-
-```bash
-npx skills add LearnPrompt/goodcase --skill vehicles-at-speed
 ```
 
 No creator methods yet.
